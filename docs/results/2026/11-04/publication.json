@@ -1,0 +1,64 @@
+{
+  "accepted_pr_head": "9d4fc833984fa492406f8f796ecd13277c1c1591",
+  "accepted_tree_equals_merge_tree": true,
+  "main_fast_forwarded": true,
+  "merge_sha": "bdc97871a6521f76a542289b718cc53f4cd6c5b7",
+  "merged": true,
+  "merged_at": "2026-11-04T21:20:26Z",
+  "merged_tree": "90ce062c8effa93ed71f596db67fba1a2e8e9cab",
+  "post_merge_invariants": {
+    "all_sizing_ledgers_accounted": 3536,
+    "disjoint_pilot_main": true,
+    "fresh_installation": false,
+    "maximum_integrated_energy_residual": 1.1107545858997438e-14,
+    "maximum_mass_sum_residual": 2.4145766220648064e-16,
+    "physical_validation": false,
+    "stages": {
+      "main": {
+        "cases": 96,
+        "counts": {
+          "conditional": 2240,
+          "infeasible": 1024
+        },
+        "groups": 16,
+        "scheduled": 3264
+      },
+      "pilot": {
+        "cases": 8,
+        "counts": {
+          "conditional": 199,
+          "infeasible": 73
+        },
+        "groups": 4,
+        "scheduled": 272
+      }
+    }
+  },
+  "pr_url": "https://github.com/alvarovillalbaa/propulsion-architectures/pull/1",
+  "remote_gates": {
+    "PR_workflow_runs": 0,
+    "branch_protection": false,
+    "check_runs": 0,
+    "commit_statuses": 0,
+    "hosted_CI_proof": false,
+    "required_status_checks": [],
+    "review_threads": 0,
+    "reviews": 0,
+    "ruleset_query": "403: GitHub private-plan feature unavailable; no retry or policy change. Merge API accepted without admin bypass."
+  },
+  "repository": "alvarovillalbaa/propulsion-architectures",
+  "scope": "AE-03 only. No other repo modified, environment installed, hardware operated or provider called.",
+  "spec": "AE-03",
+  "state": "closed",
+  "temporary_resources_removed": true,
+  "verified_payloads": {
+    "docs/results/2026/11-04/source-export-v2.json": "3bad79fbde6cb465afa90fb438653ca8d68ed4fe5b971d7749804d57ca44c3ec",
+    "examples/system-cards-v2.json": "98a238879fe9cd167a2068f11b92d468a4aacf4e16a6dfdd41a69efdeee8ad72",
+    "experiments/history/v1-source.tar.gz": "c083b737aa53587e460e9aa272cbd4335a7dcd5f9241cef9ab63b9431bb5765d",
+    "results/main-v2/analysis.json": "3641f6a6d416b7519a02e328f7873ffcfe6221f22c4b58d8c0a93a686e17a978",
+    "results/main-v2/study.json.gz": "9b369661e35241f8694a12877df5e38860fb22c99f1be12dca78d5d3c9e9dcec",
+    "validation/diagnostics-v2.json": "e544ef5b792b3d493ef0302051943d6060cbb1ac400a40229daf2b84605e1a75"
+  },
+  "version": "0.1.1",
+  "visibility": "private"
+}
