@@ -1,0 +1,34 @@
+{
+  "analysis_artifact": {
+    "artifact_id": "ae03-analysis",
+    "hash_scope": "payload",
+    "locator": "results/main/analysis.json",
+    "sha256": "50462c88ee67276eebeb30d0556301522cea604c65ee72411d6a4c6f48f3a0cd"
+  },
+  "arm_id": "conventional-common-thermal_mass-0.6",
+  "attempted_count": 96,
+  "estimate": {
+    "method": "All-scheduled conditional mass mean; scientific infeasibility is a valid classified result, not an execution error.",
+    "status": "reported",
+    "unit": "kg",
+    "value": 2207.1667595045806
+  },
+  "evidence_class": "synthetic_fixture",
+  "experiment_id": "ae03-main-v1",
+  "failed_count": 0,
+  "failures": [],
+  "independent_unit_count": 16,
+  "limitations": [
+    "Synthetic sensitivity fixtures; no measured aircraft/component validation.",
+    "Required sizing at fixed prescribed shaft load; aircraft mass feedback and installation unknown.",
+    "No fuel approval, certification, physical test, lifecycle climate or price claim."
+  ],
+  "metric_id": "conditional-mass",
+  "project_id": "AE-03",
+  "result_id": "ae03-conventional-common-thermal_mass-0.6",
+  "scheduled_count": 96,
+  "schema_version": "0.1.0",
+  "unattempted_count": 0,
+  "unattempted_reasons": [],
+  "valid_count": 96
+}

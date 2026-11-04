@@ -15,7 +15,23 @@ Python 3.11–3.12, standard library only; no installation:
 PYTHONPATH=src python3.12 -m propulsion_architectures evaluate examples/evaluate.json
 PYTHONPATH=src python3.12 -m propulsion_architectures optimize-buffer examples/optimize-buffer.json
 PYTHONPATH=src python3.12 -m unittest discover -s tests/unit
+PYTHONPATH=src python3.12 scripts/study.py replay pilot
+PYTHONPATH=src python3.12 scripts/study.py replay main
+PYTHONPATH=src python3.12 scripts/analyze.py main --check
+PYTHONPATH=src python3.12 scripts/diagnostics.py --check
+PYTHONPATH=src python3.12 scripts/export.py --check
+PYTHONPATH=src python3.12 scripts/verify.py
+PYTHONPATH=src python3.12 scripts/check_source_export.py --python python3.11
+git diff --check
 ```
+
+The frozen main study completed 3,264 evaluations across 96 profiles: 2,200
+conditional and 1,064 infeasible. Buffer optimization did not meet its 2% mass
+improvement threshold. See the [thesis](reports/thesis.md),
+[acceptance map](docs/references/acceptance.md) and [source register](docs/sources/README.md).
+All frontiers, paired effects, break-even brackets and technology thresholds
+are in `results/main/analysis.json`. Portable system cards are in
+`examples/system-cards.json`; their required applicability checks remain explicit.
 
 The [model reference](docs/references/model.md) defines every boundary and API.
 The [original spec](docs/sources/AE-03-propulsion-architectures.md) owns scope.
@@ -23,3 +39,16 @@ Source facts are separate from invented component maps and chosen mission
 segments. Local Storage Guard fails its reserve; no new environment is installed.
 Human research review is deferred by the explicit user instruction. Code and
 documents are delivered privately with no redistribution license assigned.
+
+FND-01 exchange checking requires its released validator and pinned validation
+packages, already available read-only in the development machine. Run with a
+compatible existing Python interpreter, without installing anything:
+
+```sh
+PYTHONPATH=src python scripts/check_contracts.py --contracts-repo ../research-contracts
+```
+
+Runtime and standalone examples need no FND-01 checkout. Pilot/main outcomes and
+freezes are immutable. Future experiments use a new version and preserve prior
+results. The current runner only provides the already frozen pilot/main IDs;
+`freeze` or `run` refuses to overwrite existing records.

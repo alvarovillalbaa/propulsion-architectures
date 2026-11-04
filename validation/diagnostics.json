@@ -1,0 +1,2282 @@
+{
+  "constant_analytic": [
+    {
+      "actual_source_J": 22500000.0,
+      "chain": "battery",
+      "expected_source_J": 22500000.0,
+      "relative_error": 0.0
+    },
+    {
+      "actual_source_J": 36000000.0,
+      "chain": "conventional",
+      "expected_source_J": 36000000.0,
+      "relative_error": 0.0
+    },
+    {
+      "actual_source_J": 36000000.0,
+      "chain": "saf",
+      "expected_source_J": 36000000.0,
+      "relative_error": 0.0
+    },
+    {
+      "actual_source_J": 36000000.0,
+      "chain": "hydrogen_fc",
+      "expected_source_J": 36000000.0,
+      "relative_error": 0.0
+    },
+    {
+      "actual_source_J": 36000000.0,
+      "chain": "hydrogen_combustion",
+      "expected_source_J": 36000000.0,
+      "relative_error": 0.0
+    }
+  ],
+  "independent_decimal_intervals": 30400,
+  "maximum_normalized_energy_residual": 2.6397693268056874e-16,
+  "maximum_normalized_mass_error": 2.1515423800411587e-16,
+  "maximum_refinement_energy_error": 2.5587792764955455e-05,
+  "physical_validation": false,
+  "purpose": "Numerical solution verification only",
+  "step_refinement_cases": [
+    {
+      "chain": "battery",
+      "relative_energy_to_7_5s": [
+        5.605190034637107e-08,
+        1.1210451886145106e-08
+      ],
+      "scenario": "light-w100-d1.0-T263.15",
+      "statuses": [
+        "infeasible",
+        "infeasible",
+        "infeasible"
+      ],
+      "temperature_30_vs_7_5_K": 1.1368683772161603e-13
+    },
+    {
+      "chain": "conventional",
+      "relative_energy_to_7_5s": [
+        6.498372334276358e-07,
+        1.299754504575331e-07
+      ],
+      "scenario": "light-w100-d1.0-T263.15",
+      "statuses": [
+        "conditional",
+        "conditional",
+        "conditional"
+      ],
+      "temperature_30_vs_7_5_K": 1.7053025658242404e-13
+    },
+    {
+      "chain": "saf",
+      "relative_energy_to_7_5s": [
+        6.498372334276358e-07,
+        1.299754504575331e-07
+      ],
+      "scenario": "light-w100-d1.0-T263.15",
+      "statuses": [
+        "conditional",
+        "conditional",
+        "conditional"
+      ],
+      "temperature_30_vs_7_5_K": 1.7053025658242404e-13
+    },
+    {
+      "chain": "hydrogen_fc",
+      "relative_energy_to_7_5s": [
+        1.9446694541904336e-05,
+        2.3792325809388503e-05
+      ],
+      "scenario": "light-w100-d1.0-T263.15",
+      "statuses": [
+        "conditional",
+        "conditional",
+        "conditional"
+      ],
+      "temperature_30_vs_7_5_K": 0.0012123539641493153
+    },
+    {
+      "chain": "hydrogen_combustion",
+      "relative_energy_to_7_5s": [
+        6.498372277203466e-07,
+        1.2997544479098938e-07
+      ],
+      "scenario": "light-w100-d1.0-T263.15",
+      "statuses": [
+        "conditional",
+        "conditional",
+        "conditional"
+      ],
+      "temperature_30_vs_7_5_K": 1.7053025658242404e-13
+    },
+    {
+      "chain": "battery",
+      "relative_energy_to_7_5s": [
+        5.605190034637107e-08,
+        1.1210451886145106e-08
+      ],
+      "scenario": "light-w100-d1.0-T313.15",
+      "statuses": [
+        "infeasible",
+        "infeasible",
+        "infeasible"
+      ],
+      "temperature_30_vs_7_5_K": 1.1368683772161603e-13
+    },
+    {
+      "chain": "conventional",
+      "relative_energy_to_7_5s": [
+        6.498372334276358e-07,
+        1.299754504575331e-07
+      ],
+      "scenario": "light-w100-d1.0-T313.15",
+      "statuses": [
+        "conditional",
+        "conditional",
+        "conditional"
+      ],
+      "temperature_30_vs_7_5_K": 1.7053025658242404e-13
+    },
+    {
+      "chain": "saf",
+      "relative_energy_to_7_5s": [
+        6.498372334276358e-07,
+        1.299754504575331e-07
+      ],
+      "scenario": "light-w100-d1.0-T313.15",
+      "statuses": [
+        "conditional",
+        "conditional",
+        "conditional"
+      ],
+      "temperature_30_vs_7_5_K": 1.7053025658242404e-13
+    },
+    {
+      "chain": "hydrogen_fc",
+      "relative_energy_to_7_5s": [
+        1.9446694541904336e-05,
+        2.3792325809388503e-05
+      ],
+      "scenario": "light-w100-d1.0-T313.15",
+      "statuses": [
+        "conditional",
+        "conditional",
+        "conditional"
+      ],
+      "temperature_30_vs_7_5_K": 0.0012123539641493153
+    },
+    {
+      "chain": "hydrogen_combustion",
+      "relative_energy_to_7_5s": [
+        6.498372277203466e-07,
+        1.2997544479098938e-07
+      ],
+      "scenario": "light-w100-d1.0-T313.15",
+      "statuses": [
+        "conditional",
+        "conditional",
+        "conditional"
+      ],
+      "temperature_30_vs_7_5_K": 1.7053025658242404e-13
+    },
+    {
+      "chain": "battery",
+      "relative_energy_to_7_5s": [
+        5.302545337068324e-08,
+        1.0605164591950203e-08
+      ],
+      "scenario": "light-w101-d1.0-T263.15",
+      "statuses": [
+        "infeasible",
+        "infeasible",
+        "infeasible"
+      ],
+      "temperature_30_vs_7_5_K": 5.684341886080802e-14
+    },
+    {
+      "chain": "conventional",
+      "relative_energy_to_7_5s": [
+        6.132885741678258e-07,
+        1.2266526882159542e-07
+      ],
+      "scenario": "light-w101-d1.0-T263.15",
+      "statuses": [
+        "conditional",
+        "conditional",
+        "conditional"
+      ],
+      "temperature_30_vs_7_5_K": 5.684341886080802e-14
+    },
+    {
+      "chain": "saf",
+      "relative_energy_to_7_5s": [
+        6.132885741678258e-07,
+        1.2266526882159542e-07
+      ],
+      "scenario": "light-w101-d1.0-T263.15",
+      "statuses": [
+        "conditional",
+        "conditional",
+        "conditional"
+      ],
+      "temperature_30_vs_7_5_K": 5.684341886080802e-14
+    },
+    {
+      "chain": "hydrogen_fc",
+      "relative_energy_to_7_5s": [
+        2.1260668016534236e-05,
+        2.390567174629053e-05
+      ],
+      "scenario": "light-w101-d1.0-T263.15",
+      "statuses": [
+        "conditional",
+        "conditional",
+        "conditional"
+      ],
+      "temperature_30_vs_7_5_K": 2.8421709430404007e-13
+    },
+    {
+      "chain": "hydrogen_combustion",
+      "relative_energy_to_7_5s": [
+        6.132885666185939e-07,
+        1.226652629144333e-07
+      ],
+      "scenario": "light-w101-d1.0-T263.15",
+      "statuses": [
+        "conditional",
+        "conditional",
+        "conditional"
+      ],
+      "temperature_30_vs_7_5_K": 5.684341886080802e-14
+    },
+    {
+      "chain": "battery",
+      "relative_energy_to_7_5s": [
+        5.302545337068324e-08,
+        1.0605164591950203e-08
+      ],
+      "scenario": "light-w101-d1.0-T313.15",
+      "statuses": [
+        "infeasible",
+        "infeasible",
+        "infeasible"
+      ],
+      "temperature_30_vs_7_5_K": 5.684341886080802e-14
+    },
+    {
+      "chain": "conventional",
+      "relative_energy_to_7_5s": [
+        6.132885741678258e-07,
+        1.2266526882159542e-07
+      ],
+      "scenario": "light-w101-d1.0-T313.15",
+      "statuses": [
+        "conditional",
+        "conditional",
+        "conditional"
+      ],
+      "temperature_30_vs_7_5_K": 5.684341886080802e-14
+    },
+    {
+      "chain": "saf",
+      "relative_energy_to_7_5s": [
+        6.132885741678258e-07,
+        1.2266526882159542e-07
+      ],
+      "scenario": "light-w101-d1.0-T313.15",
+      "statuses": [
+        "conditional",
+        "conditional",
+        "conditional"
+      ],
+      "temperature_30_vs_7_5_K": 5.684341886080802e-14
+    },
+    {
+      "chain": "hydrogen_fc",
+      "relative_energy_to_7_5s": [
+        2.1260668016534236e-05,
+        2.390567174629053e-05
+      ],
+      "scenario": "light-w101-d1.0-T313.15",
+      "statuses": [
+        "conditional",
+        "conditional",
+        "conditional"
+      ],
+      "temperature_30_vs_7_5_K": 2.8421709430404007e-13
+    },
+    {
+      "chain": "hydrogen_combustion",
+      "relative_energy_to_7_5s": [
+        6.132885666185939e-07,
+        1.226652629144333e-07
+      ],
+      "scenario": "light-w101-d1.0-T313.15",
+      "statuses": [
+        "conditional",
+        "conditional",
+        "conditional"
+      ],
+      "temperature_30_vs_7_5_K": 5.684341886080802e-14
+    },
+    {
+      "chain": "battery",
+      "relative_energy_to_7_5s": [
+        6.78467481362944e-08,
+        1.3569434926903874e-08
+      ],
+      "scenario": "light-w102-d1.0-T263.15",
+      "statuses": [
+        "infeasible",
+        "infeasible",
+        "infeasible"
+      ],
+      "temperature_30_vs_7_5_K": 0.0
+    },
+    {
+      "chain": "conventional",
+      "relative_energy_to_7_5s": [
+        7.912401240582672e-07,
+        1.582577659834047e-07
+      ],
+      "scenario": "light-w102-d1.0-T263.15",
+      "statuses": [
+        "conditional",
+        "conditional",
+        "conditional"
+      ],
+      "temperature_30_vs_7_5_K": 5.684341886080802e-14
+    },
+    {
+      "chain": "saf",
+      "relative_energy_to_7_5s": [
+        7.912401240582672e-07,
+        1.582577659834047e-07
+      ],
+      "scenario": "light-w102-d1.0-T263.15",
+      "statuses": [
+        "conditional",
+        "conditional",
+        "conditional"
+      ],
+      "temperature_30_vs_7_5_K": 5.684341886080802e-14
+    },
+    {
+      "chain": "hydrogen_fc",
+      "relative_energy_to_7_5s": [
+        1.2498238220551517e-05,
+        1.5013179383383237e-05
+      ],
+      "scenario": "light-w102-d1.0-T263.15",
+      "statuses": [
+        "conditional",
+        "conditional",
+        "conditional"
+      ],
+      "temperature_30_vs_7_5_K": 0.001215286221849965
+    },
+    {
+      "chain": "hydrogen_combustion",
+      "relative_energy_to_7_5s": [
+        7.912401237124031e-07,
+        1.5825776444022942e-07
+      ],
+      "scenario": "light-w102-d1.0-T263.15",
+      "statuses": [
+        "conditional",
+        "conditional",
+        "conditional"
+      ],
+      "temperature_30_vs_7_5_K": 5.684341886080802e-14
+    },
+    {
+      "chain": "battery",
+      "relative_energy_to_7_5s": [
+        6.78467481362944e-08,
+        1.3569434926903874e-08
+      ],
+      "scenario": "light-w102-d1.0-T313.15",
+      "statuses": [
+        "infeasible",
+        "infeasible",
+        "infeasible"
+      ],
+      "temperature_30_vs_7_5_K": 0.0
+    },
+    {
+      "chain": "conventional",
+      "relative_energy_to_7_5s": [
+        7.912401240582672e-07,
+        1.582577659834047e-07
+      ],
+      "scenario": "light-w102-d1.0-T313.15",
+      "statuses": [
+        "conditional",
+        "conditional",
+        "conditional"
+      ],
+      "temperature_30_vs_7_5_K": 5.684341886080802e-14
+    },
+    {
+      "chain": "saf",
+      "relative_energy_to_7_5s": [
+        7.912401240582672e-07,
+        1.582577659834047e-07
+      ],
+      "scenario": "light-w102-d1.0-T313.15",
+      "statuses": [
+        "conditional",
+        "conditional",
+        "conditional"
+      ],
+      "temperature_30_vs_7_5_K": 5.684341886080802e-14
+    },
+    {
+      "chain": "hydrogen_fc",
+      "relative_energy_to_7_5s": [
+        1.2498238220551517e-05,
+        1.5013179383383237e-05
+      ],
+      "scenario": "light-w102-d1.0-T313.15",
+      "statuses": [
+        "conditional",
+        "conditional",
+        "conditional"
+      ],
+      "temperature_30_vs_7_5_K": 0.001215286221849965
+    },
+    {
+      "chain": "hydrogen_combustion",
+      "relative_energy_to_7_5s": [
+        7.912401237124031e-07,
+        1.5825776444022942e-07
+      ],
+      "scenario": "light-w102-d1.0-T313.15",
+      "statuses": [
+        "conditional",
+        "conditional",
+        "conditional"
+      ],
+      "temperature_30_vs_7_5_K": 5.684341886080802e-14
+    },
+    {
+      "chain": "battery",
+      "relative_energy_to_7_5s": [
+        5.691551510221374e-08,
+        1.1383159416702943e-08
+      ],
+      "scenario": "light-w103-d1.0-T263.15",
+      "statuses": [
+        "infeasible",
+        "infeasible",
+        "infeasible"
+      ],
+      "temperature_30_vs_7_5_K": 1.1368683772161603e-13
+    },
+    {
+      "chain": "conventional",
+      "relative_energy_to_7_5s": [
+        6.602465858862587e-07,
+        1.320574433346513e-07
+      ],
+      "scenario": "light-w103-d1.0-T263.15",
+      "statuses": [
+        "conditional",
+        "conditional",
+        "conditional"
+      ],
+      "temperature_30_vs_7_5_K": 1.1368683772161603e-13
+    },
+    {
+      "chain": "saf",
+      "relative_energy_to_7_5s": [
+        6.602465858862587e-07,
+        1.320574433346513e-07
+      ],
+      "scenario": "light-w103-d1.0-T263.15",
+      "statuses": [
+        "conditional",
+        "conditional",
+        "conditional"
+      ],
+      "temperature_30_vs_7_5_K": 1.1368683772161603e-13
+    },
+    {
+      "chain": "hydrogen_fc",
+      "relative_energy_to_7_5s": [
+        2.4336940550357706e-05,
+        2.5587792764955455e-05
+      ],
+      "scenario": "light-w103-d1.0-T263.15",
+      "statuses": [
+        "conditional",
+        "conditional",
+        "conditional"
+      ],
+      "temperature_30_vs_7_5_K": 0.008094289218831818
+    },
+    {
+      "chain": "hydrogen_combustion",
+      "relative_energy_to_7_5s": [
+        6.602465901362232e-07,
+        1.3205745485483956e-07
+      ],
+      "scenario": "light-w103-d1.0-T263.15",
+      "statuses": [
+        "conditional",
+        "conditional",
+        "conditional"
+      ],
+      "temperature_30_vs_7_5_K": 1.1368683772161603e-13
+    },
+    {
+      "chain": "battery",
+      "relative_energy_to_7_5s": [
+        5.691551510221374e-08,
+        1.1383159416702943e-08
+      ],
+      "scenario": "light-w103-d1.0-T313.15",
+      "statuses": [
+        "infeasible",
+        "infeasible",
+        "infeasible"
+      ],
+      "temperature_30_vs_7_5_K": 1.1368683772161603e-13
+    },
+    {
+      "chain": "conventional",
+      "relative_energy_to_7_5s": [
+        6.602465858862587e-07,
+        1.320574433346513e-07
+      ],
+      "scenario": "light-w103-d1.0-T313.15",
+      "statuses": [
+        "conditional",
+        "conditional",
+        "conditional"
+      ],
+      "temperature_30_vs_7_5_K": 1.1368683772161603e-13
+    },
+    {
+      "chain": "saf",
+      "relative_energy_to_7_5s": [
+        6.602465858862587e-07,
+        1.320574433346513e-07
+      ],
+      "scenario": "light-w103-d1.0-T313.15",
+      "statuses": [
+        "conditional",
+        "conditional",
+        "conditional"
+      ],
+      "temperature_30_vs_7_5_K": 1.1368683772161603e-13
+    },
+    {
+      "chain": "hydrogen_fc",
+      "relative_energy_to_7_5s": [
+        2.4336940550357706e-05,
+        2.5587792764955455e-05
+      ],
+      "scenario": "light-w103-d1.0-T313.15",
+      "statuses": [
+        "conditional",
+        "conditional",
+        "conditional"
+      ],
+      "temperature_30_vs_7_5_K": 0.008094289218831818
+    },
+    {
+      "chain": "hydrogen_combustion",
+      "relative_energy_to_7_5s": [
+        6.602465901362232e-07,
+        1.3205745485483956e-07
+      ],
+      "scenario": "light-w103-d1.0-T313.15",
+      "statuses": [
+        "conditional",
+        "conditional",
+        "conditional"
+      ],
+      "temperature_30_vs_7_5_K": 1.1368683772161603e-13
+    },
+    {
+      "chain": "battery",
+      "relative_energy_to_7_5s": [
+        5.6696048153758194e-08,
+        1.1339274774658883e-08
+      ],
+      "scenario": "light-w104-d1.0-T263.15",
+      "statuses": [
+        "infeasible",
+        "infeasible",
+        "infeasible"
+      ],
+      "temperature_30_vs_7_5_K": 5.684341886080802e-14
+    },
+    {
+      "chain": "conventional",
+      "relative_energy_to_7_5s": [
+        6.576020885556177e-07,
+        1.3152852343455212e-07
+      ],
+      "scenario": "light-w104-d1.0-T263.15",
+      "statuses": [
+        "conditional",
+        "conditional",
+        "conditional"
+      ],
+      "temperature_30_vs_7_5_K": 0.0
+    },
+    {
+      "chain": "saf",
+      "relative_energy_to_7_5s": [
+        6.576020885556177e-07,
+        1.3152852343455212e-07
+      ],
+      "scenario": "light-w104-d1.0-T263.15",
+      "statuses": [
+        "conditional",
+        "conditional",
+        "conditional"
+      ],
+      "temperature_30_vs_7_5_K": 0.0
+    },
+    {
+      "chain": "hydrogen_fc",
+      "relative_energy_to_7_5s": [
+        2.4180484889705843e-05,
+        2.550051789043699e-05
+      ],
+      "scenario": "light-w104-d1.0-T263.15",
+      "statuses": [
+        "conditional",
+        "conditional",
+        "conditional"
+      ],
+      "temperature_30_vs_7_5_K": 0.00857425244305432
+    },
+    {
+      "chain": "hydrogen_combustion",
+      "relative_energy_to_7_5s": [
+        6.576020887134839e-07,
+        1.3152851945959318e-07
+      ],
+      "scenario": "light-w104-d1.0-T263.15",
+      "statuses": [
+        "conditional",
+        "conditional",
+        "conditional"
+      ],
+      "temperature_30_vs_7_5_K": 0.0
+    },
+    {
+      "chain": "battery",
+      "relative_energy_to_7_5s": [
+        5.6696048153758194e-08,
+        1.1339274774658883e-08
+      ],
+      "scenario": "light-w104-d1.0-T313.15",
+      "statuses": [
+        "infeasible",
+        "infeasible",
+        "infeasible"
+      ],
+      "temperature_30_vs_7_5_K": 5.684341886080802e-14
+    },
+    {
+      "chain": "conventional",
+      "relative_energy_to_7_5s": [
+        6.576020885556177e-07,
+        1.3152852343455212e-07
+      ],
+      "scenario": "light-w104-d1.0-T313.15",
+      "statuses": [
+        "conditional",
+        "conditional",
+        "conditional"
+      ],
+      "temperature_30_vs_7_5_K": 0.0
+    },
+    {
+      "chain": "saf",
+      "relative_energy_to_7_5s": [
+        6.576020885556177e-07,
+        1.3152852343455212e-07
+      ],
+      "scenario": "light-w104-d1.0-T313.15",
+      "statuses": [
+        "conditional",
+        "conditional",
+        "conditional"
+      ],
+      "temperature_30_vs_7_5_K": 0.0
+    },
+    {
+      "chain": "hydrogen_fc",
+      "relative_energy_to_7_5s": [
+        2.4180484889705843e-05,
+        2.550051789043699e-05
+      ],
+      "scenario": "light-w104-d1.0-T313.15",
+      "statuses": [
+        "conditional",
+        "conditional",
+        "conditional"
+      ],
+      "temperature_30_vs_7_5_K": 0.00857425244305432
+    },
+    {
+      "chain": "hydrogen_combustion",
+      "relative_energy_to_7_5s": [
+        6.576020887134839e-07,
+        1.3152851945959318e-07
+      ],
+      "scenario": "light-w104-d1.0-T313.15",
+      "statuses": [
+        "conditional",
+        "conditional",
+        "conditional"
+      ],
+      "temperature_30_vs_7_5_K": 0.0
+    },
+    {
+      "chain": "battery",
+      "relative_energy_to_7_5s": [
+        5.572681155473684e-08,
+        1.1145423040447647e-08
+      ],
+      "scenario": "light-w105-d1.0-T263.15",
+      "statuses": [
+        "infeasible",
+        "infeasible",
+        "infeasible"
+      ],
+      "temperature_30_vs_7_5_K": 1.1368683772161603e-13
+    },
+    {
+      "chain": "conventional",
+      "relative_energy_to_7_5s": [
+        6.459167624714804e-07,
+        1.2919130565825125e-07
+      ],
+      "scenario": "light-w105-d1.0-T263.15",
+      "statuses": [
+        "conditional",
+        "conditional",
+        "conditional"
+      ],
+      "temperature_30_vs_7_5_K": 5.684341886080802e-14
+    },
+    {
+      "chain": "saf",
+      "relative_energy_to_7_5s": [
+        6.459167624714804e-07,
+        1.2919130565825125e-07
+      ],
+      "scenario": "light-w105-d1.0-T263.15",
+      "statuses": [
+        "conditional",
+        "conditional",
+        "conditional"
+      ],
+      "temperature_30_vs_7_5_K": 5.684341886080802e-14
+    },
+    {
+      "chain": "hydrogen_fc",
+      "relative_energy_to_7_5s": [
+        2.3505175079733076e-05,
+        2.511796984506381e-05
+      ],
+      "scenario": "light-w105-d1.0-T263.15",
+      "statuses": [
+        "conditional",
+        "conditional",
+        "conditional"
+      ],
+      "temperature_30_vs_7_5_K": 5.684341886080802e-14
+    },
+    {
+      "chain": "hydrogen_combustion",
+      "relative_energy_to_7_5s": [
+        6.459167657533966e-07,
+        1.291913117432947e-07
+      ],
+      "scenario": "light-w105-d1.0-T263.15",
+      "statuses": [
+        "conditional",
+        "conditional",
+        "conditional"
+      ],
+      "temperature_30_vs_7_5_K": 5.684341886080802e-14
+    },
+    {
+      "chain": "battery",
+      "relative_energy_to_7_5s": [
+        5.572681155473684e-08,
+        1.1145423040447647e-08
+      ],
+      "scenario": "light-w105-d1.0-T313.15",
+      "statuses": [
+        "infeasible",
+        "infeasible",
+        "infeasible"
+      ],
+      "temperature_30_vs_7_5_K": 1.1368683772161603e-13
+    },
+    {
+      "chain": "conventional",
+      "relative_energy_to_7_5s": [
+        6.459167624714804e-07,
+        1.2919130565825125e-07
+      ],
+      "scenario": "light-w105-d1.0-T313.15",
+      "statuses": [
+        "conditional",
+        "conditional",
+        "conditional"
+      ],
+      "temperature_30_vs_7_5_K": 5.684341886080802e-14
+    },
+    {
+      "chain": "saf",
+      "relative_energy_to_7_5s": [
+        6.459167624714804e-07,
+        1.2919130565825125e-07
+      ],
+      "scenario": "light-w105-d1.0-T313.15",
+      "statuses": [
+        "conditional",
+        "conditional",
+        "conditional"
+      ],
+      "temperature_30_vs_7_5_K": 5.684341886080802e-14
+    },
+    {
+      "chain": "hydrogen_fc",
+      "relative_energy_to_7_5s": [
+        2.3505175079733076e-05,
+        2.511796984506381e-05
+      ],
+      "scenario": "light-w105-d1.0-T313.15",
+      "statuses": [
+        "conditional",
+        "conditional",
+        "conditional"
+      ],
+      "temperature_30_vs_7_5_K": 5.684341886080802e-14
+    },
+    {
+      "chain": "hydrogen_combustion",
+      "relative_energy_to_7_5s": [
+        6.459167657533966e-07,
+        1.291913117432947e-07
+      ],
+      "scenario": "light-w105-d1.0-T313.15",
+      "statuses": [
+        "conditional",
+        "conditional",
+        "conditional"
+      ],
+      "temperature_30_vs_7_5_K": 5.684341886080802e-14
+    },
+    {
+      "chain": "battery",
+      "relative_energy_to_7_5s": [
+        7.119633089704404e-08,
+        1.4239345337377301e-08
+      ],
+      "scenario": "light-w106-d1.0-T263.15",
+      "statuses": [
+        "conditional",
+        "conditional",
+        "conditional"
+      ],
+      "temperature_30_vs_7_5_K": 1.1368683772161603e-13
+    },
+    {
+      "chain": "conventional",
+      "relative_energy_to_7_5s": [
+        8.207003136999475e-07,
+        1.6415016871216246e-07
+      ],
+      "scenario": "light-w106-d1.0-T263.15",
+      "statuses": [
+        "conditional",
+        "conditional",
+        "conditional"
+      ],
+      "temperature_30_vs_7_5_K": 0.0
+    },
+    {
+      "chain": "saf",
+      "relative_energy_to_7_5s": [
+        8.207003136999475e-07,
+        1.6415016871216246e-07
+      ],
+      "scenario": "light-w106-d1.0-T263.15",
+      "statuses": [
+        "conditional",
+        "conditional",
+        "conditional"
+      ],
+      "temperature_30_vs_7_5_K": 0.0
+    },
+    {
+      "chain": "hydrogen_fc",
+      "relative_energy_to_7_5s": [
+        1.0533134409081908e-05,
+        1.679582835601808e-05
+      ],
+      "scenario": "light-w106-d1.0-T263.15",
+      "statuses": [
+        "conditional",
+        "conditional",
+        "conditional"
+      ],
+      "temperature_30_vs_7_5_K": 0.004755438674578727
+    },
+    {
+      "chain": "hydrogen_combustion",
+      "relative_energy_to_7_5s": [
+        8.207003098920092e-07,
+        1.6415016976216562e-07
+      ],
+      "scenario": "light-w106-d1.0-T263.15",
+      "statuses": [
+        "conditional",
+        "conditional",
+        "conditional"
+      ],
+      "temperature_30_vs_7_5_K": 0.0
+    },
+    {
+      "chain": "battery",
+      "relative_energy_to_7_5s": [
+        7.119633089704404e-08,
+        1.4239345337377301e-08
+      ],
+      "scenario": "light-w106-d1.0-T313.15",
+      "statuses": [
+        "conditional",
+        "conditional",
+        "conditional"
+      ],
+      "temperature_30_vs_7_5_K": 1.1368683772161603e-13
+    },
+    {
+      "chain": "conventional",
+      "relative_energy_to_7_5s": [
+        8.207003136999475e-07,
+        1.6415016871216246e-07
+      ],
+      "scenario": "light-w106-d1.0-T313.15",
+      "statuses": [
+        "conditional",
+        "conditional",
+        "conditional"
+      ],
+      "temperature_30_vs_7_5_K": 0.0
+    },
+    {
+      "chain": "saf",
+      "relative_energy_to_7_5s": [
+        8.207003136999475e-07,
+        1.6415016871216246e-07
+      ],
+      "scenario": "light-w106-d1.0-T313.15",
+      "statuses": [
+        "conditional",
+        "conditional",
+        "conditional"
+      ],
+      "temperature_30_vs_7_5_K": 0.0
+    },
+    {
+      "chain": "hydrogen_fc",
+      "relative_energy_to_7_5s": [
+        1.0533134409081908e-05,
+        1.679582835601808e-05
+      ],
+      "scenario": "light-w106-d1.0-T313.15",
+      "statuses": [
+        "conditional",
+        "conditional",
+        "conditional"
+      ],
+      "temperature_30_vs_7_5_K": 0.004755438674578727
+    },
+    {
+      "chain": "hydrogen_combustion",
+      "relative_energy_to_7_5s": [
+        8.207003098920092e-07,
+        1.6415016976216562e-07
+      ],
+      "scenario": "light-w106-d1.0-T313.15",
+      "statuses": [
+        "conditional",
+        "conditional",
+        "conditional"
+      ],
+      "temperature_30_vs_7_5_K": 0.0
+    },
+    {
+      "chain": "battery",
+      "relative_energy_to_7_5s": [
+        5.29217620681124e-08,
+        1.0584414946643193e-08
+      ],
+      "scenario": "light-w107-d1.0-T263.15",
+      "statuses": [
+        "infeasible",
+        "infeasible",
+        "infeasible"
+      ],
+      "temperature_30_vs_7_5_K": 5.684341886080802e-14
+    },
+    {
+      "chain": "conventional",
+      "relative_energy_to_7_5s": [
+        6.120345126079744e-07,
+        1.2241443845261108e-07
+      ],
+      "scenario": "light-w107-d1.0-T263.15",
+      "statuses": [
+        "conditional",
+        "conditional",
+        "conditional"
+      ],
+      "temperature_30_vs_7_5_K": 0.0
+    },
+    {
+      "chain": "saf",
+      "relative_energy_to_7_5s": [
+        6.120345126079744e-07,
+        1.2241443845261108e-07
+      ],
+      "scenario": "light-w107-d1.0-T263.15",
+      "statuses": [
+        "conditional",
+        "conditional",
+        "conditional"
+      ],
+      "temperature_30_vs_7_5_K": 0.0
+    },
+    {
+      "chain": "hydrogen_fc",
+      "relative_energy_to_7_5s": [
+        1.9397572198144766e-05,
+        2.3245823762719484e-05
+      ],
+      "scenario": "light-w107-d1.0-T263.15",
+      "statuses": [
+        "conditional",
+        "conditional",
+        "conditional"
+      ],
+      "temperature_30_vs_7_5_K": 1.1368683772161603e-13
+    },
+    {
+      "chain": "hydrogen_combustion",
+      "relative_energy_to_7_5s": [
+        6.120345293035678e-07,
+        1.22414451467506e-07
+      ],
+      "scenario": "light-w107-d1.0-T263.15",
+      "statuses": [
+        "conditional",
+        "conditional",
+        "conditional"
+      ],
+      "temperature_30_vs_7_5_K": 0.0
+    },
+    {
+      "chain": "battery",
+      "relative_energy_to_7_5s": [
+        5.29217620681124e-08,
+        1.0584414946643193e-08
+      ],
+      "scenario": "light-w107-d1.0-T313.15",
+      "statuses": [
+        "infeasible",
+        "infeasible",
+        "infeasible"
+      ],
+      "temperature_30_vs_7_5_K": 5.684341886080802e-14
+    },
+    {
+      "chain": "conventional",
+      "relative_energy_to_7_5s": [
+        6.120345126079744e-07,
+        1.2241443845261108e-07
+      ],
+      "scenario": "light-w107-d1.0-T313.15",
+      "statuses": [
+        "conditional",
+        "conditional",
+        "conditional"
+      ],
+      "temperature_30_vs_7_5_K": 0.0
+    },
+    {
+      "chain": "saf",
+      "relative_energy_to_7_5s": [
+        6.120345126079744e-07,
+        1.2241443845261108e-07
+      ],
+      "scenario": "light-w107-d1.0-T313.15",
+      "statuses": [
+        "conditional",
+        "conditional",
+        "conditional"
+      ],
+      "temperature_30_vs_7_5_K": 0.0
+    },
+    {
+      "chain": "hydrogen_fc",
+      "relative_energy_to_7_5s": [
+        1.9397572198144766e-05,
+        2.3245823762719484e-05
+      ],
+      "scenario": "light-w107-d1.0-T313.15",
+      "statuses": [
+        "conditional",
+        "conditional",
+        "conditional"
+      ],
+      "temperature_30_vs_7_5_K": 1.1368683772161603e-13
+    },
+    {
+      "chain": "hydrogen_combustion",
+      "relative_energy_to_7_5s": [
+        6.120345293035678e-07,
+        1.22414451467506e-07
+      ],
+      "scenario": "light-w107-d1.0-T313.15",
+      "statuses": [
+        "conditional",
+        "conditional",
+        "conditional"
+      ],
+      "temperature_30_vs_7_5_K": 0.0
+    },
+    {
+      "chain": "battery",
+      "relative_energy_to_7_5s": [
+        4.398407616262087e-08,
+        8.796875260591692e-09
+      ],
+      "scenario": "regional-w100-d1.0-T263.15",
+      "statuses": [
+        "infeasible",
+        "infeasible",
+        "infeasible"
+      ],
+      "temperature_30_vs_7_5_K": 1.1368683772161603e-13
+    },
+    {
+      "chain": "conventional",
+      "relative_energy_to_7_5s": [
+        5.136388208115551e-07,
+        1.0273407962122984e-07
+      ],
+      "scenario": "regional-w100-d1.0-T263.15",
+      "statuses": [
+        "conditional",
+        "conditional",
+        "conditional"
+      ],
+      "temperature_30_vs_7_5_K": 0.0
+    },
+    {
+      "chain": "saf",
+      "relative_energy_to_7_5s": [
+        5.136388208115551e-07,
+        1.0273407962122984e-07
+      ],
+      "scenario": "regional-w100-d1.0-T263.15",
+      "statuses": [
+        "conditional",
+        "conditional",
+        "conditional"
+      ],
+      "temperature_30_vs_7_5_K": 0.0
+    },
+    {
+      "chain": "hydrogen_fc",
+      "relative_energy_to_7_5s": [
+        5.9055777225911436e-06,
+        1.0427866913031784e-05
+      ],
+      "scenario": "regional-w100-d1.0-T263.15",
+      "statuses": [
+        "infeasible",
+        "infeasible",
+        "infeasible"
+      ],
+      "temperature_30_vs_7_5_K": 0.008554769575937371
+    },
+    {
+      "chain": "hydrogen_combustion",
+      "relative_energy_to_7_5s": [
+        5.136388101220026e-07,
+        1.0273407018639182e-07
+      ],
+      "scenario": "regional-w100-d1.0-T263.15",
+      "statuses": [
+        "conditional",
+        "conditional",
+        "conditional"
+      ],
+      "temperature_30_vs_7_5_K": 0.0
+    },
+    {
+      "chain": "battery",
+      "relative_energy_to_7_5s": [
+        4.398407616262087e-08,
+        8.796875260591692e-09
+      ],
+      "scenario": "regional-w100-d1.0-T313.15",
+      "statuses": [
+        "infeasible",
+        "infeasible",
+        "infeasible"
+      ],
+      "temperature_30_vs_7_5_K": 1.1368683772161603e-13
+    },
+    {
+      "chain": "conventional",
+      "relative_energy_to_7_5s": [
+        5.136388208115551e-07,
+        1.0273407962122984e-07
+      ],
+      "scenario": "regional-w100-d1.0-T313.15",
+      "statuses": [
+        "conditional",
+        "conditional",
+        "conditional"
+      ],
+      "temperature_30_vs_7_5_K": 0.0
+    },
+    {
+      "chain": "saf",
+      "relative_energy_to_7_5s": [
+        5.136388208115551e-07,
+        1.0273407962122984e-07
+      ],
+      "scenario": "regional-w100-d1.0-T313.15",
+      "statuses": [
+        "conditional",
+        "conditional",
+        "conditional"
+      ],
+      "temperature_30_vs_7_5_K": 0.0
+    },
+    {
+      "chain": "hydrogen_fc",
+      "relative_energy_to_7_5s": [
+        5.9055777225911436e-06,
+        1.0427866913031784e-05
+      ],
+      "scenario": "regional-w100-d1.0-T313.15",
+      "statuses": [
+        "infeasible",
+        "infeasible",
+        "infeasible"
+      ],
+      "temperature_30_vs_7_5_K": 0.008554769575937371
+    },
+    {
+      "chain": "hydrogen_combustion",
+      "relative_energy_to_7_5s": [
+        5.136388101220026e-07,
+        1.0273407018639182e-07
+      ],
+      "scenario": "regional-w100-d1.0-T313.15",
+      "statuses": [
+        "conditional",
+        "conditional",
+        "conditional"
+      ],
+      "temperature_30_vs_7_5_K": 0.0
+    },
+    {
+      "chain": "battery",
+      "relative_energy_to_7_5s": [
+        3.214521725398433e-08,
+        6.429083125010988e-09
+      ],
+      "scenario": "regional-w101-d1.0-T263.15",
+      "statuses": [
+        "infeasible",
+        "infeasible",
+        "infeasible"
+      ],
+      "temperature_30_vs_7_5_K": 5.684341886080802e-14
+    },
+    {
+      "chain": "conventional",
+      "relative_energy_to_7_5s": [
+        3.7194152957705255e-07,
+        7.439287289026341e-08
+      ],
+      "scenario": "regional-w101-d1.0-T263.15",
+      "statuses": [
+        "conditional",
+        "conditional",
+        "conditional"
+      ],
+      "temperature_30_vs_7_5_K": 5.684341886080802e-14
+    },
+    {
+      "chain": "saf",
+      "relative_energy_to_7_5s": [
+        3.7194152957705255e-07,
+        7.439287289026341e-08
+      ],
+      "scenario": "regional-w101-d1.0-T263.15",
+      "statuses": [
+        "conditional",
+        "conditional",
+        "conditional"
+      ],
+      "temperature_30_vs_7_5_K": 5.684341886080802e-14
+    },
+    {
+      "chain": "hydrogen_fc",
+      "relative_energy_to_7_5s": [
+        1.3401895248003191e-05,
+        1.4631305954232424e-05
+      ],
+      "scenario": "regional-w101-d1.0-T263.15",
+      "statuses": [
+        "infeasible",
+        "infeasible",
+        "infeasible"
+      ],
+      "temperature_30_vs_7_5_K": 2.2737367544323206e-13
+    },
+    {
+      "chain": "hydrogen_combustion",
+      "relative_energy_to_7_5s": [
+        3.71941519297488e-07,
+        7.439288906895676e-08
+      ],
+      "scenario": "regional-w101-d1.0-T263.15",
+      "statuses": [
+        "infeasible",
+        "infeasible",
+        "infeasible"
+      ],
+      "temperature_30_vs_7_5_K": 5.684341886080802e-14
+    },
+    {
+      "chain": "battery",
+      "relative_energy_to_7_5s": [
+        3.214521725398433e-08,
+        6.429083125010988e-09
+      ],
+      "scenario": "regional-w101-d1.0-T313.15",
+      "statuses": [
+        "infeasible",
+        "infeasible",
+        "infeasible"
+      ],
+      "temperature_30_vs_7_5_K": 5.684341886080802e-14
+    },
+    {
+      "chain": "conventional",
+      "relative_energy_to_7_5s": [
+        3.7194152957705255e-07,
+        7.439287289026341e-08
+      ],
+      "scenario": "regional-w101-d1.0-T313.15",
+      "statuses": [
+        "conditional",
+        "conditional",
+        "conditional"
+      ],
+      "temperature_30_vs_7_5_K": 5.684341886080802e-14
+    },
+    {
+      "chain": "saf",
+      "relative_energy_to_7_5s": [
+        3.7194152957705255e-07,
+        7.439287289026341e-08
+      ],
+      "scenario": "regional-w101-d1.0-T313.15",
+      "statuses": [
+        "conditional",
+        "conditional",
+        "conditional"
+      ],
+      "temperature_30_vs_7_5_K": 5.684341886080802e-14
+    },
+    {
+      "chain": "hydrogen_fc",
+      "relative_energy_to_7_5s": [
+        1.3401895248003191e-05,
+        1.4631305954232424e-05
+      ],
+      "scenario": "regional-w101-d1.0-T313.15",
+      "statuses": [
+        "infeasible",
+        "infeasible",
+        "infeasible"
+      ],
+      "temperature_30_vs_7_5_K": 2.2737367544323206e-13
+    },
+    {
+      "chain": "hydrogen_combustion",
+      "relative_energy_to_7_5s": [
+        3.71941519297488e-07,
+        7.439288906895676e-08
+      ],
+      "scenario": "regional-w101-d1.0-T313.15",
+      "statuses": [
+        "infeasible",
+        "infeasible",
+        "infeasible"
+      ],
+      "temperature_30_vs_7_5_K": 5.684341886080802e-14
+    },
+    {
+      "chain": "battery",
+      "relative_energy_to_7_5s": [
+        3.6504147358872095e-08,
+        7.300858626266838e-09
+      ],
+      "scenario": "regional-w102-d1.0-T263.15",
+      "statuses": [
+        "infeasible",
+        "infeasible",
+        "infeasible"
+      ],
+      "temperature_30_vs_7_5_K": 5.684341886080802e-14
+    },
+    {
+      "chain": "conventional",
+      "relative_energy_to_7_5s": [
+        4.246084616331584e-07,
+        8.492692274819157e-08
+      ],
+      "scenario": "regional-w102-d1.0-T263.15",
+      "statuses": [
+        "conditional",
+        "conditional",
+        "conditional"
+      ],
+      "temperature_30_vs_7_5_K": 1.1368683772161603e-13
+    },
+    {
+      "chain": "saf",
+      "relative_energy_to_7_5s": [
+        4.246084616331584e-07,
+        8.492692274819157e-08
+      ],
+      "scenario": "regional-w102-d1.0-T263.15",
+      "statuses": [
+        "conditional",
+        "conditional",
+        "conditional"
+      ],
+      "temperature_30_vs_7_5_K": 1.1368683772161603e-13
+    },
+    {
+      "chain": "hydrogen_fc",
+      "relative_energy_to_7_5s": [
+        1.1946570544703588e-05,
+        1.472918859157207e-05
+      ],
+      "scenario": "regional-w102-d1.0-T263.15",
+      "statuses": [
+        "infeasible",
+        "infeasible",
+        "infeasible"
+      ],
+      "temperature_30_vs_7_5_K": 0.0043004374290944725
+    },
+    {
+      "chain": "hydrogen_combustion",
+      "relative_energy_to_7_5s": [
+        4.2460847291002266e-07,
+        8.492693230717345e-08
+      ],
+      "scenario": "regional-w102-d1.0-T263.15",
+      "statuses": [
+        "infeasible",
+        "infeasible",
+        "infeasible"
+      ],
+      "temperature_30_vs_7_5_K": 1.1368683772161603e-13
+    },
+    {
+      "chain": "battery",
+      "relative_energy_to_7_5s": [
+        3.6504147358872095e-08,
+        7.300858626266838e-09
+      ],
+      "scenario": "regional-w102-d1.0-T313.15",
+      "statuses": [
+        "infeasible",
+        "infeasible",
+        "infeasible"
+      ],
+      "temperature_30_vs_7_5_K": 5.684341886080802e-14
+    },
+    {
+      "chain": "conventional",
+      "relative_energy_to_7_5s": [
+        4.246084616331584e-07,
+        8.492692274819157e-08
+      ],
+      "scenario": "regional-w102-d1.0-T313.15",
+      "statuses": [
+        "conditional",
+        "conditional",
+        "conditional"
+      ],
+      "temperature_30_vs_7_5_K": 1.1368683772161603e-13
+    },
+    {
+      "chain": "saf",
+      "relative_energy_to_7_5s": [
+        4.246084616331584e-07,
+        8.492692274819157e-08
+      ],
+      "scenario": "regional-w102-d1.0-T313.15",
+      "statuses": [
+        "conditional",
+        "conditional",
+        "conditional"
+      ],
+      "temperature_30_vs_7_5_K": 1.1368683772161603e-13
+    },
+    {
+      "chain": "hydrogen_fc",
+      "relative_energy_to_7_5s": [
+        1.1946570544703588e-05,
+        1.472918859157207e-05
+      ],
+      "scenario": "regional-w102-d1.0-T313.15",
+      "statuses": [
+        "infeasible",
+        "infeasible",
+        "infeasible"
+      ],
+      "temperature_30_vs_7_5_K": 0.0043004374290944725
+    },
+    {
+      "chain": "hydrogen_combustion",
+      "relative_energy_to_7_5s": [
+        4.2460847291002266e-07,
+        8.492693230717345e-08
+      ],
+      "scenario": "regional-w102-d1.0-T313.15",
+      "statuses": [
+        "infeasible",
+        "infeasible",
+        "infeasible"
+      ],
+      "temperature_30_vs_7_5_K": 1.1368683772161603e-13
+    },
+    {
+      "chain": "battery",
+      "relative_energy_to_7_5s": [
+        4.5236640857173415e-08,
+        9.047379421998744e-09
+      ],
+      "scenario": "regional-w103-d1.0-T263.15",
+      "statuses": [
+        "infeasible",
+        "infeasible",
+        "infeasible"
+      ],
+      "temperature_30_vs_7_5_K": 0.0
+    },
+    {
+      "chain": "conventional",
+      "relative_energy_to_7_5s": [
+        5.245749821000163e-07,
+        1.0492147073432075e-07
+      ],
+      "scenario": "regional-w103-d1.0-T263.15",
+      "statuses": [
+        "conditional",
+        "conditional",
+        "conditional"
+      ],
+      "temperature_30_vs_7_5_K": 0.0
+    },
+    {
+      "chain": "saf",
+      "relative_energy_to_7_5s": [
+        5.245749821000163e-07,
+        1.0492147073432075e-07
+      ],
+      "scenario": "regional-w103-d1.0-T263.15",
+      "statuses": [
+        "conditional",
+        "conditional",
+        "conditional"
+      ],
+      "temperature_30_vs_7_5_K": 0.0
+    },
+    {
+      "chain": "hydrogen_fc",
+      "relative_energy_to_7_5s": [
+        7.839279371513435e-06,
+        1.019668909627977e-05
+      ],
+      "scenario": "regional-w103-d1.0-T263.15",
+      "statuses": [
+        "infeasible",
+        "infeasible",
+        "infeasible"
+      ],
+      "temperature_30_vs_7_5_K": 0.0014521865244887522
+    },
+    {
+      "chain": "hydrogen_combustion",
+      "relative_energy_to_7_5s": [
+        5.245749651069487e-07,
+        1.0492144923684576e-07
+      ],
+      "scenario": "regional-w103-d1.0-T263.15",
+      "statuses": [
+        "infeasible",
+        "infeasible",
+        "infeasible"
+      ],
+      "temperature_30_vs_7_5_K": 0.0
+    },
+    {
+      "chain": "battery",
+      "relative_energy_to_7_5s": [
+        4.5236640857173415e-08,
+        9.047379421998744e-09
+      ],
+      "scenario": "regional-w103-d1.0-T313.15",
+      "statuses": [
+        "infeasible",
+        "infeasible",
+        "infeasible"
+      ],
+      "temperature_30_vs_7_5_K": 0.0
+    },
+    {
+      "chain": "conventional",
+      "relative_energy_to_7_5s": [
+        5.245749821000163e-07,
+        1.0492147073432075e-07
+      ],
+      "scenario": "regional-w103-d1.0-T313.15",
+      "statuses": [
+        "conditional",
+        "conditional",
+        "conditional"
+      ],
+      "temperature_30_vs_7_5_K": 0.0
+    },
+    {
+      "chain": "saf",
+      "relative_energy_to_7_5s": [
+        5.245749821000163e-07,
+        1.0492147073432075e-07
+      ],
+      "scenario": "regional-w103-d1.0-T313.15",
+      "statuses": [
+        "conditional",
+        "conditional",
+        "conditional"
+      ],
+      "temperature_30_vs_7_5_K": 0.0
+    },
+    {
+      "chain": "hydrogen_fc",
+      "relative_energy_to_7_5s": [
+        7.839279371513435e-06,
+        1.019668909627977e-05
+      ],
+      "scenario": "regional-w103-d1.0-T313.15",
+      "statuses": [
+        "infeasible",
+        "infeasible",
+        "infeasible"
+      ],
+      "temperature_30_vs_7_5_K": 0.0014521865244887522
+    },
+    {
+      "chain": "hydrogen_combustion",
+      "relative_energy_to_7_5s": [
+        5.245749651069487e-07,
+        1.0492144923684576e-07
+      ],
+      "scenario": "regional-w103-d1.0-T313.15",
+      "statuses": [
+        "infeasible",
+        "infeasible",
+        "infeasible"
+      ],
+      "temperature_30_vs_7_5_K": 0.0
+    },
+    {
+      "chain": "battery",
+      "relative_energy_to_7_5s": [
+        4.106248260425692e-08,
+        8.212542518104934e-09
+      ],
+      "scenario": "regional-w104-d1.0-T263.15",
+      "statuses": [
+        "infeasible",
+        "infeasible",
+        "infeasible"
+      ],
+      "temperature_30_vs_7_5_K": 0.0
+    },
+    {
+      "chain": "conventional",
+      "relative_energy_to_7_5s": [
+        4.794788985354216e-07,
+        9.590167131997575e-08
+      ],
+      "scenario": "regional-w104-d1.0-T263.15",
+      "statuses": [
+        "conditional",
+        "conditional",
+        "conditional"
+      ],
+      "temperature_30_vs_7_5_K": 1.1368683772161603e-13
+    },
+    {
+      "chain": "saf",
+      "relative_energy_to_7_5s": [
+        4.794788985354216e-07,
+        9.590167131997575e-08
+      ],
+      "scenario": "regional-w104-d1.0-T263.15",
+      "statuses": [
+        "conditional",
+        "conditional",
+        "conditional"
+      ],
+      "temperature_30_vs_7_5_K": 1.1368683772161603e-13
+    },
+    {
+      "chain": "hydrogen_fc",
+      "relative_energy_to_7_5s": [
+        8.697394051665237e-07,
+        1.1788618107385406e-05
+      ],
+      "scenario": "regional-w104-d1.0-T263.15",
+      "statuses": [
+        "infeasible",
+        "infeasible",
+        "infeasible"
+      ],
+      "temperature_30_vs_7_5_K": 0.0035110488120153605
+    },
+    {
+      "chain": "hydrogen_combustion",
+      "relative_energy_to_7_5s": [
+        4.794788904790979e-07,
+        9.590167738765486e-08
+      ],
+      "scenario": "regional-w104-d1.0-T263.15",
+      "statuses": [
+        "conditional",
+        "conditional",
+        "conditional"
+      ],
+      "temperature_30_vs_7_5_K": 1.1368683772161603e-13
+    },
+    {
+      "chain": "battery",
+      "relative_energy_to_7_5s": [
+        4.106248260425692e-08,
+        8.212542518104934e-09
+      ],
+      "scenario": "regional-w104-d1.0-T313.15",
+      "statuses": [
+        "infeasible",
+        "infeasible",
+        "infeasible"
+      ],
+      "temperature_30_vs_7_5_K": 0.0
+    },
+    {
+      "chain": "conventional",
+      "relative_energy_to_7_5s": [
+        4.794788985354216e-07,
+        9.590167131997575e-08
+      ],
+      "scenario": "regional-w104-d1.0-T313.15",
+      "statuses": [
+        "conditional",
+        "conditional",
+        "conditional"
+      ],
+      "temperature_30_vs_7_5_K": 1.1368683772161603e-13
+    },
+    {
+      "chain": "saf",
+      "relative_energy_to_7_5s": [
+        4.794788985354216e-07,
+        9.590167131997575e-08
+      ],
+      "scenario": "regional-w104-d1.0-T313.15",
+      "statuses": [
+        "conditional",
+        "conditional",
+        "conditional"
+      ],
+      "temperature_30_vs_7_5_K": 1.1368683772161603e-13
+    },
+    {
+      "chain": "hydrogen_fc",
+      "relative_energy_to_7_5s": [
+        8.697394051665237e-07,
+        1.1788618107385406e-05
+      ],
+      "scenario": "regional-w104-d1.0-T313.15",
+      "statuses": [
+        "infeasible",
+        "infeasible",
+        "infeasible"
+      ],
+      "temperature_30_vs_7_5_K": 0.0035110488120153605
+    },
+    {
+      "chain": "hydrogen_combustion",
+      "relative_energy_to_7_5s": [
+        4.794788904790979e-07,
+        9.590167738765486e-08
+      ],
+      "scenario": "regional-w104-d1.0-T313.15",
+      "statuses": [
+        "conditional",
+        "conditional",
+        "conditional"
+      ],
+      "temperature_30_vs_7_5_K": 1.1368683772161603e-13
+    },
+    {
+      "chain": "battery",
+      "relative_energy_to_7_5s": [
+        3.740570630313495e-08,
+        7.481177953021175e-09
+      ],
+      "scenario": "regional-w105-d1.0-T263.15",
+      "statuses": [
+        "infeasible",
+        "infeasible",
+        "infeasible"
+      ],
+      "temperature_30_vs_7_5_K": 1.7053025658242404e-13
+    },
+    {
+      "chain": "conventional",
+      "relative_energy_to_7_5s": [
+        4.354772582490874e-07,
+        8.710080951413157e-08
+      ],
+      "scenario": "regional-w105-d1.0-T263.15",
+      "statuses": [
+        "conditional",
+        "conditional",
+        "conditional"
+      ],
+      "temperature_30_vs_7_5_K": 0.0
+    },
+    {
+      "chain": "saf",
+      "relative_energy_to_7_5s": [
+        4.354772582490874e-07,
+        8.710080951413157e-08
+      ],
+      "scenario": "regional-w105-d1.0-T263.15",
+      "statuses": [
+        "conditional",
+        "conditional",
+        "conditional"
+      ],
+      "temperature_30_vs_7_5_K": 0.0
+    },
+    {
+      "chain": "hydrogen_fc",
+      "relative_energy_to_7_5s": [
+        8.229317570354252e-06,
+        1.3296483074650988e-05
+      ],
+      "scenario": "regional-w105-d1.0-T263.15",
+      "statuses": [
+        "infeasible",
+        "infeasible",
+        "infeasible"
+      ],
+      "temperature_30_vs_7_5_K": 0.00113667469071288
+    },
+    {
+      "chain": "hydrogen_combustion",
+      "relative_energy_to_7_5s": [
+        4.354772744647661e-07,
+        8.71008298921234e-08
+      ],
+      "scenario": "regional-w105-d1.0-T263.15",
+      "statuses": [
+        "infeasible",
+        "infeasible",
+        "infeasible"
+      ],
+      "temperature_30_vs_7_5_K": 0.0
+    },
+    {
+      "chain": "battery",
+      "relative_energy_to_7_5s": [
+        3.740570630313495e-08,
+        7.481177953021175e-09
+      ],
+      "scenario": "regional-w105-d1.0-T313.15",
+      "statuses": [
+        "infeasible",
+        "infeasible",
+        "infeasible"
+      ],
+      "temperature_30_vs_7_5_K": 1.7053025658242404e-13
+    },
+    {
+      "chain": "conventional",
+      "relative_energy_to_7_5s": [
+        4.354772582490874e-07,
+        8.710080951413157e-08
+      ],
+      "scenario": "regional-w105-d1.0-T313.15",
+      "statuses": [
+        "conditional",
+        "conditional",
+        "conditional"
+      ],
+      "temperature_30_vs_7_5_K": 0.0
+    },
+    {
+      "chain": "saf",
+      "relative_energy_to_7_5s": [
+        4.354772582490874e-07,
+        8.710080951413157e-08
+      ],
+      "scenario": "regional-w105-d1.0-T313.15",
+      "statuses": [
+        "conditional",
+        "conditional",
+        "conditional"
+      ],
+      "temperature_30_vs_7_5_K": 0.0
+    },
+    {
+      "chain": "hydrogen_fc",
+      "relative_energy_to_7_5s": [
+        8.229317570354252e-06,
+        1.3296483074650988e-05
+      ],
+      "scenario": "regional-w105-d1.0-T313.15",
+      "statuses": [
+        "infeasible",
+        "infeasible",
+        "infeasible"
+      ],
+      "temperature_30_vs_7_5_K": 0.00113667469071288
+    },
+    {
+      "chain": "hydrogen_combustion",
+      "relative_energy_to_7_5s": [
+        4.354772744647661e-07,
+        8.71008298921234e-08
+      ],
+      "scenario": "regional-w105-d1.0-T313.15",
+      "statuses": [
+        "infeasible",
+        "infeasible",
+        "infeasible"
+      ],
+      "temperature_30_vs_7_5_K": 0.0
+    },
+    {
+      "chain": "battery",
+      "relative_energy_to_7_5s": [
+        3.963021742190961e-08,
+        7.926083768269565e-09
+      ],
+      "scenario": "regional-w106-d1.0-T263.15",
+      "statuses": [
+        "infeasible",
+        "infeasible",
+        "infeasible"
+      ],
+      "temperature_30_vs_7_5_K": 1.1368683772161603e-13
+    },
+    {
+      "chain": "conventional",
+      "relative_energy_to_7_5s": [
+        4.6226048609796325e-07,
+        9.245778998008064e-08
+      ],
+      "scenario": "regional-w106-d1.0-T263.15",
+      "statuses": [
+        "conditional",
+        "conditional",
+        "conditional"
+      ],
+      "temperature_30_vs_7_5_K": 1.7053025658242404e-13
+    },
+    {
+      "chain": "saf",
+      "relative_energy_to_7_5s": [
+        4.6226048609796325e-07,
+        9.245778998008064e-08
+      ],
+      "scenario": "regional-w106-d1.0-T263.15",
+      "statuses": [
+        "conditional",
+        "conditional",
+        "conditional"
+      ],
+      "temperature_30_vs_7_5_K": 1.7053025658242404e-13
+    },
+    {
+      "chain": "hydrogen_fc",
+      "relative_energy_to_7_5s": [
+        3.482499868999115e-06,
+        1.1919708015864846e-05
+      ],
+      "scenario": "regional-w106-d1.0-T263.15",
+      "statuses": [
+        "infeasible",
+        "infeasible",
+        "infeasible"
+      ],
+      "temperature_30_vs_7_5_K": 0.0012214068210028017
+    },
+    {
+      "chain": "hydrogen_combustion",
+      "relative_energy_to_7_5s": [
+        4.622604998262302e-07,
+        9.245779648464823e-08
+      ],
+      "scenario": "regional-w106-d1.0-T263.15",
+      "statuses": [
+        "infeasible",
+        "infeasible",
+        "infeasible"
+      ],
+      "temperature_30_vs_7_5_K": 1.7053025658242404e-13
+    },
+    {
+      "chain": "battery",
+      "relative_energy_to_7_5s": [
+        3.963021742190961e-08,
+        7.926083768269565e-09
+      ],
+      "scenario": "regional-w106-d1.0-T313.15",
+      "statuses": [
+        "infeasible",
+        "infeasible",
+        "infeasible"
+      ],
+      "temperature_30_vs_7_5_K": 1.1368683772161603e-13
+    },
+    {
+      "chain": "conventional",
+      "relative_energy_to_7_5s": [
+        4.6226048609796325e-07,
+        9.245778998008064e-08
+      ],
+      "scenario": "regional-w106-d1.0-T313.15",
+      "statuses": [
+        "conditional",
+        "conditional",
+        "conditional"
+      ],
+      "temperature_30_vs_7_5_K": 1.7053025658242404e-13
+    },
+    {
+      "chain": "saf",
+      "relative_energy_to_7_5s": [
+        4.6226048609796325e-07,
+        9.245778998008064e-08
+      ],
+      "scenario": "regional-w106-d1.0-T313.15",
+      "statuses": [
+        "conditional",
+        "conditional",
+        "conditional"
+      ],
+      "temperature_30_vs_7_5_K": 1.7053025658242404e-13
+    },
+    {
+      "chain": "hydrogen_fc",
+      "relative_energy_to_7_5s": [
+        3.482499868999115e-06,
+        1.1919708015864846e-05
+      ],
+      "scenario": "regional-w106-d1.0-T313.15",
+      "statuses": [
+        "infeasible",
+        "infeasible",
+        "infeasible"
+      ],
+      "temperature_30_vs_7_5_K": 0.0012214068210028017
+    },
+    {
+      "chain": "hydrogen_combustion",
+      "relative_energy_to_7_5s": [
+        4.622604998262302e-07,
+        9.245779648464823e-08
+      ],
+      "scenario": "regional-w106-d1.0-T313.15",
+      "statuses": [
+        "infeasible",
+        "infeasible",
+        "infeasible"
+      ],
+      "temperature_30_vs_7_5_K": 1.7053025658242404e-13
+    },
+    {
+      "chain": "battery",
+      "relative_energy_to_7_5s": [
+        4.040811438741655e-08,
+        8.081661292240118e-09
+      ],
+      "scenario": "regional-w107-d1.0-T263.15",
+      "statuses": [
+        "infeasible",
+        "infeasible",
+        "infeasible"
+      ],
+      "temperature_30_vs_7_5_K": 5.684341886080802e-14
+    },
+    {
+      "chain": "conventional",
+      "relative_energy_to_7_5s": [
+        4.7161478611810876e-07,
+        9.432875539926818e-08
+      ],
+      "scenario": "regional-w107-d1.0-T263.15",
+      "statuses": [
+        "conditional",
+        "conditional",
+        "conditional"
+      ],
+      "temperature_30_vs_7_5_K": 5.684341886080802e-14
+    },
+    {
+      "chain": "saf",
+      "relative_energy_to_7_5s": [
+        4.7161478611810876e-07,
+        9.432875539926818e-08
+      ],
+      "scenario": "regional-w107-d1.0-T263.15",
+      "statuses": [
+        "conditional",
+        "conditional",
+        "conditional"
+      ],
+      "temperature_30_vs_7_5_K": 5.684341886080802e-14
+    },
+    {
+      "chain": "hydrogen_fc",
+      "relative_energy_to_7_5s": [
+        9.358711022877245e-07,
+        1.1468300772116261e-05
+      ],
+      "scenario": "regional-w107-d1.0-T263.15",
+      "statuses": [
+        "infeasible",
+        "infeasible",
+        "infeasible"
+      ],
+      "temperature_30_vs_7_5_K": 0.0010892562990534316
+    },
+    {
+      "chain": "hydrogen_combustion",
+      "relative_energy_to_7_5s": [
+        4.7161480638772434e-07,
+        9.432878328298924e-08
+      ],
+      "scenario": "regional-w107-d1.0-T263.15",
+      "statuses": [
+        "infeasible",
+        "infeasible",
+        "infeasible"
+      ],
+      "temperature_30_vs_7_5_K": 5.684341886080802e-14
+    },
+    {
+      "chain": "battery",
+      "relative_energy_to_7_5s": [
+        4.040811438741655e-08,
+        8.081661292240118e-09
+      ],
+      "scenario": "regional-w107-d1.0-T313.15",
+      "statuses": [
+        "infeasible",
+        "infeasible",
+        "infeasible"
+      ],
+      "temperature_30_vs_7_5_K": 5.684341886080802e-14
+    },
+    {
+      "chain": "conventional",
+      "relative_energy_to_7_5s": [
+        4.7161478611810876e-07,
+        9.432875539926818e-08
+      ],
+      "scenario": "regional-w107-d1.0-T313.15",
+      "statuses": [
+        "conditional",
+        "conditional",
+        "conditional"
+      ],
+      "temperature_30_vs_7_5_K": 5.684341886080802e-14
+    },
+    {
+      "chain": "saf",
+      "relative_energy_to_7_5s": [
+        4.7161478611810876e-07,
+        9.432875539926818e-08
+      ],
+      "scenario": "regional-w107-d1.0-T313.15",
+      "statuses": [
+        "conditional",
+        "conditional",
+        "conditional"
+      ],
+      "temperature_30_vs_7_5_K": 5.684341886080802e-14
+    },
+    {
+      "chain": "hydrogen_fc",
+      "relative_energy_to_7_5s": [
+        9.358711022877245e-07,
+        1.1468300772116261e-05
+      ],
+      "scenario": "regional-w107-d1.0-T313.15",
+      "statuses": [
+        "infeasible",
+        "infeasible",
+        "infeasible"
+      ],
+      "temperature_30_vs_7_5_K": 0.0010892562990534316
+    },
+    {
+      "chain": "hydrogen_combustion",
+      "relative_energy_to_7_5s": [
+        4.7161480638772434e-07,
+        9.432878328298924e-08
+      ],
+      "scenario": "regional-w107-d1.0-T313.15",
+      "statuses": [
+        "infeasible",
+        "infeasible",
+        "infeasible"
+      ],
+      "temperature_30_vs_7_5_K": 5.684341886080802e-14
+    }
+  ]
+}

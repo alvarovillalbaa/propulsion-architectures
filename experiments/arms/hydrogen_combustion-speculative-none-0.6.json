@@ -1,0 +1,6 @@
+{
+  "ablation": "none",
+  "chain": "hydrogen_combustion",
+  "fc_fraction": 0.6,
+  "maturity": "speculative"
+}

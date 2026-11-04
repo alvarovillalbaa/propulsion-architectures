@@ -1,0 +1,6 @@
+{
+  "ablation": "containment",
+  "chain": "conventional",
+  "fc_fraction": 0.6,
+  "maturity": "common"
+}
