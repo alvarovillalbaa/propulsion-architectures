@@ -168,5 +168,13 @@ class ModelTests(unittest.TestCase):
               {'status':'infeasible','installed_mass_kg':0,'gross_source_J':0}]
         self.assertEqual(pareto(rows),rows[:1])
 
+    def test_ideal_lossless_chain(self):
+        self.constant()
+        self.c['efficiency_maps']['discharge']['points']=[[0,1],[1,1]]
+        r=evaluate(self.m,self.c)
+        self.assertEqual(r['energy']['heat_J'],0)
+        self.assertEqual(r['mass_ledger_kg']['cooling'],0)
+        self.assertEqual(r['maximum_normalized_residual'],0)
+
 
 if __name__=='__main__':unittest.main()

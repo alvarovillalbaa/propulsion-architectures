@@ -1,0 +1,2 @@
+# Supplied source snapshots retain original Markdown hard breaks byte-for-byte.
+docs/sources/AE-03-propulsion-architectures.md -whitespace

@@ -212,7 +212,7 @@ def evaluate(mission, card, *, step_s=30, fc_fraction=.6, ablation="none", trace
             coolant_W = heat_W * thermal["coolant_fraction"]
             exhaust_W = heat_W - coolant_W
             ambient = segment["temperature_K"]
-            next_T = ambient + coolant_W / conductance + (temperature - ambient - coolant_W / conductance) * math.exp(-conductance * dt / heat_capacity)
+            next_T = ambient if conductance == 0 else ambient + coolant_W / conductance + (temperature - ambient - coolant_W / conductance) * math.exp(-conductance * dt / heat_capacity)
             delta_U = heat_capacity * (next_T - temperature)
             rejected = coolant_W * dt - delta_U
             source = (withdrawn_W + buffer_W) * dt
