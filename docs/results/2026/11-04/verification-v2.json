@@ -1,0 +1,50 @@
+{
+  "CLI": {
+    "evaluate": "PASS in both installed interpreters",
+    "invalid_input_exit": 2,
+    "optimize_buffer": "4 candidates verified"
+  },
+  "FND01": {
+    "FND01_envelopes": 45,
+    "dependencies": {
+      "jsonschema": "4.24.0",
+      "referencing": "0.30.2"
+    },
+    "domain_cards_structural_and_semantic": 5,
+    "linked_arm_bundles": 34,
+    "schema_pins_verified": true,
+    "tamper_rejections": 3,
+    "validator_revision_note": "FND-01 released checkout, read-only; no environment installed or modified"
+  },
+  "all_sizing_ledgers_accounted": 3536,
+  "checked_source_revision": "0266b241a093d413a35ace5dd3f712e8528ab232",
+  "disjoint_pilot_main": true,
+  "fresh_installation": false,
+  "maximum_integrated_energy_residual": 1.1107545858997438e-14,
+  "maximum_mass_sum_residual": 2.4145766220648064e-16,
+  "numerical_diagnostics_sha256": "e544ef5b792b3d493ef0302051943d6060cbb1ac400a40229daf2b84605e1a75",
+  "physical_validation": false,
+  "source_export": "PASS",
+  "source_spec_matches_supplied_zip": true,
+  "stages": {
+    "main": {
+      "cases": 96,
+      "counts": {
+        "conditional": 2240,
+        "infeasible": 1024
+      },
+      "groups": 16,
+      "scheduled": 3264
+    },
+    "pilot": {
+      "cases": 8,
+      "counts": {
+        "conditional": 199,
+        "infeasible": 73
+      },
+      "groups": 4,
+      "scheduled": 272
+    }
+  },
+  "unit_tests": 28
+}

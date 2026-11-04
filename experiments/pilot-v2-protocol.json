@@ -1,0 +1,75 @@
+{
+  "analysis": "Complete denominators first; mass-energy Pareto per matched mission; paired effect aggregated within group then equally across groups; 2000 seeded bootstrap draws; H1 descriptive, H2 sole inferential endpoint, H3 taxonomy conditional only.",
+  "budget": {
+    "maximum_attempts": 272,
+    "provider_calls": 0,
+    "spend_EUR": 0,
+    "step_s": 30,
+    "wall_seconds": 120
+  },
+  "cases": 8,
+  "evidence_class": "synthetic_fixture",
+  "frozen_at": "2026-11-04T21:15:52.105581+00:00",
+  "groups": 4,
+  "human_review": "deferred_by_user",
+  "hypotheses": {
+    "H1": "At least one matched installed-mass rank reversal after full versus carrier-only boundary; descriptive finite-fixture endpoint including infeasible sized systems.",
+    "H2": "Optimized FC rating grid reduces conditional mass by at least 2% versus fixed 0.6 without reducing feasible coverage; equal-weight group effects, 95% whole-group bootstrap.",
+    "H3": "Conditional SAF leaves engine components unchanged; empirical compatibility/engineering-change count inconclusive without selected engine/fuel."
+  },
+  "id": "ae03-pilot-v2",
+  "independent_unit": "Synthetic family/world; time samples, temperatures and durations nested. No physical population inference.",
+  "input_path": "experiments/pilot-v2-missions.json.gz",
+  "input_sha256": "75eb124adb36cb2fbc65a09040152829eb6404a45f2d5ba58d3ab70906b3da5d",
+  "limitations": [
+    "No empirical validation, aircraft feedback, emissions, costs, fuel approval, certification or production qualification."
+  ],
+  "missing_policy": "Retain infeasible, unsupported, errors and unattempted; complete-pair estimates are conditional with coverage beside them; no retries or replacing cases.",
+  "primary_outcomes": [
+    "rank_reversal_count",
+    "paired_FC_mass_reduction_percent"
+  ],
+  "sample_size": "Finite sensitivity enumeration, not powered empirical study. Pilot estimates conditional H2 variation; budget caps at 16 synthetic groups. 2% threshold is a software scenario decision, not aviation accuracy.",
+  "scheduled_attempts": 272,
+  "source_bindings": {
+    "component_cards/battery.json": "f6fcf93de465392f0d4f0c00f47a66b896a7747e88a98dbe684d6af8b06ae5f4",
+    "component_cards/conventional.json": "9692ff1970eab0a63717f9dfbda10540f4c28c5a15dc2fe2c09d4821aa49d26e",
+    "component_cards/hydrogen_combustion.json": "8a5ed364e0635e33ce132708c3066dac47e9b686682ad2d3dfb4876e40bee5cc",
+    "component_cards/hydrogen_fc.json": "ab7edbd177718417773d2549911e6d63171e2c6bded598bd4886af1f617f90de",
+    "component_cards/saf.json": "c82a33a26522183dbf21fd8a4176c69ef00f112887420e5624ff0a948a3dff91",
+    "docs/references/model.md": "df56a4619f54ac3fb94b8b33b26b34d45b87a36fde278433594a863f645b049d",
+    "reference_missions/light.json": "6d1647cd63f35907b15423051b14afbdb9e352c538f77099581f2c4a35b805c0",
+    "reference_missions/regional.json": "32755e885bb03b72d9ca37235315a7d2aead03669d37e56e4f734a6c2ddfec51",
+    "runtime-lock.json": "81cdfd89666eb7842c3fdfd8e028b32acc2d54cd62788f2b9a520f0deb229a30",
+    "schemas/component-card.schema.json": "84a6ee5491e8de68232c3abe2fb4b1c2587d8a418850bcddc442c7f1eec46f72",
+    "scripts/analyze.py": "905702f4ae72a652fe75a68802d483b59b20afea7fd6f6c2c7903572612923c1",
+    "scripts/check_contracts.py": "5c85a947e4b108277783fb2219b2e5aa939a57ef8c48ba66a5fe294c16e281e7",
+    "scripts/check_source_export.py": "242468d958394e63f10f119cb4b18eccc91dcfdc74d8113bf2e2730c7620d65b",
+    "scripts/common.py": "36624ea4610484dd6eea47eff0dfc1dd04b7d4567e24d216bb47b2db3eaf42a0",
+    "scripts/diagnostics.py": "f8a54e97db18b1dce6a09a2e03ecf95c6c865cce5e2de2d21842605e524adad6",
+    "scripts/export.py": "5246bbfd1603b68d9da5556701d569e0f21533f13cf4514c37837eec2b76698d",
+    "scripts/fixtures.py": "2a344608a716368d4822393e2a7a3d1cb67bc065637b7f2be8ecb8389de2cf58",
+    "scripts/study.py": "a0521e2054695ad5e232e3d271a6fcdf05167aa9db162b3ca9216c37eeaf8611",
+    "scripts/verify.py": "23bf9cf38ffbc12c6a438b5b4da8bf2f07568d17e57e1cb309fa0dfcb15cb3a3",
+    "src/propulsion_architectures/__init__.py": "b54c23450b8b57f0e6acf50950d00178ce2706f4b319b737f50e9fafbe38d723",
+    "src/propulsion_architectures/__main__.py": "fbc7a78fa09ba8c7e48a2eace9a9e8444d9e6b5f6d8f1f1720c5fa9ef5c5a023",
+    "src/propulsion_architectures/model.py": "3c39f179b797551acdca998a048a5ee07edcc1a5ecbc5b97997b8ab10437eb75",
+    "tests/unit/test_model.py": "7bcad648f1081c6bc51cf5f601282257316658510a1fe4e3ccc99abf942e5045"
+  },
+  "source_revision": "cfbe7b0351acc6136ff9e3056c0d69d2ab02634f",
+  "split": "v2 pilot worlds 2..3, original climb shape; main worlds 200..207, unseen climb shape and ambient/duration grid. Disjoint from v1. No training or surrogate fitting.",
+  "stage": "pilot",
+  "stopping_rule": "Exhaust matrix, preserve every attempt; stop on 120 s budget and retain remaining unattempted.",
+  "supersedes": {
+    "archive_sha256": "c083b737aa53587e460e9aa272cbd4335a7dcd5f9241cef9ab63b9431bb5765d",
+    "protocol": "ae03-pilot-v1",
+    "reason": "Correct instantaneous ramp-start buffer peak rating; preserve v1 outcomes and rerun disjoint worlds.",
+    "source_archive": "experiments/history/v1-source.tar.gz"
+  },
+  "tolerances": {
+    "analytic_mass_energy_relative": 0.001,
+    "conservation_relative": 1e-12,
+    "cross_interpreter_float_relative": 2e-12,
+    "transient_energy_step_refinement_relative": 0.01
+  }
+}

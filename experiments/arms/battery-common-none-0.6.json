@@ -1,0 +1,6 @@
+{
+  "ablation": "none",
+  "chain": "battery",
+  "fc_fraction": 0.6,
+  "maturity": "common"
+}

@@ -1,0 +1,89 @@
+{
+  "analysis": "Complete denominators first; mass-energy Pareto per matched mission; paired effect aggregated within group then equally across groups; 2000 seeded bootstrap draws; H1 descriptive, H2 sole inferential endpoint, H3 taxonomy conditional only.",
+  "budget": {
+    "maximum_attempts": 3264,
+    "provider_calls": 0,
+    "spend_EUR": 0,
+    "step_s": 30,
+    "wall_seconds": 120
+  },
+  "cases": 96,
+  "evidence_class": "synthetic_fixture",
+  "frozen_at": "2026-11-04T21:09:16.421458+00:00",
+  "groups": 16,
+  "human_review": "deferred_by_user",
+  "hypotheses": {
+    "H1": "At least one matched installed-mass rank reversal after full versus carrier-only boundary; descriptive finite-fixture endpoint including infeasible sized systems.",
+    "H2": "Optimized FC rating grid reduces conditional mass by at least 2% versus fixed 0.6 without reducing feasible coverage; equal-weight group effects, 95% whole-group bootstrap.",
+    "H3": "Conditional SAF leaves engine components unchanged; empirical compatibility/engineering-change count inconclusive without selected engine/fuel."
+  },
+  "id": "ae03-main-v1",
+  "independent_unit": "Synthetic family/world; time samples, temperatures and durations nested. No physical population inference.",
+  "input_path": "experiments/main-missions.json.gz",
+  "input_sha256": "2c84c33b92a2088f1aa3f8271a9ceefc3612d09bafd7d14ecb6826fb69bffd18",
+  "limitations": [
+    "No empirical validation, aircraft feedback, emissions, costs, fuel approval, certification or production qualification."
+  ],
+  "missing_policy": "Retain infeasible, unsupported, errors and unattempted; complete-pair estimates are conditional with coverage beside them; no retries or replacing cases.",
+  "pilot_design_basis": {
+    "analysis_sha256": "62b8b8c6378705061d39240664fe5f3f0106695c42ecc11055a98067665b79c3",
+    "conditional_H2": {
+      "effect": {
+        "groups": 2,
+        "interpretation": "Conditional synthetic group-resampling interval; no empirical population coverage claim",
+        "interval_95_percent": [
+          0.0,
+          0.0
+        ],
+        "mean_percent": 0.0
+      },
+      "fixed_conditional_cases": 4,
+      "grid_conditional_cases": 4,
+      "outcome": "not supported at the preregistered 2% threshold",
+      "paired_cases": 4,
+      "scheduled_cases": 8
+    },
+    "decision": "Exhaust bounded sensitivity grid; do not infer empirical statistical power."
+  },
+  "primary_outcomes": [
+    "rank_reversal_count",
+    "paired_FC_mass_reduction_percent"
+  ],
+  "sample_size": "Finite sensitivity enumeration, not powered empirical study. Pilot estimates conditional H2 variation; budget caps at 16 synthetic groups. 2% threshold is a software scenario decision, not aviation accuracy.",
+  "scheduled_attempts": 3264,
+  "source_bindings": {
+    "component_cards/battery.json": "f6fcf93de465392f0d4f0c00f47a66b896a7747e88a98dbe684d6af8b06ae5f4",
+    "component_cards/conventional.json": "9692ff1970eab0a63717f9dfbda10540f4c28c5a15dc2fe2c09d4821aa49d26e",
+    "component_cards/hydrogen_combustion.json": "8a5ed364e0635e33ce132708c3066dac47e9b686682ad2d3dfb4876e40bee5cc",
+    "component_cards/hydrogen_fc.json": "ab7edbd177718417773d2549911e6d63171e2c6bded598bd4886af1f617f90de",
+    "component_cards/saf.json": "c82a33a26522183dbf21fd8a4176c69ef00f112887420e5624ff0a948a3dff91",
+    "docs/references/model.md": "2d960f189548f4a4b23ebf505eafe5cbf641707e2ea38fdda562da62217b04d6",
+    "reference_missions/light.json": "6d1647cd63f35907b15423051b14afbdb9e352c538f77099581f2c4a35b805c0",
+    "reference_missions/regional.json": "32755e885bb03b72d9ca37235315a7d2aead03669d37e56e4f734a6c2ddfec51",
+    "runtime-lock.json": "901c3517028f1cd79e4e22495970bc22c30bfc43ee1af72eb16fe23d1ed7ffa2",
+    "schemas/component-card.schema.json": "84a6ee5491e8de68232c3abe2fb4b1c2587d8a418850bcddc442c7f1eec46f72",
+    "scripts/analyze.py": "5bf7ce445a3a2106ee9540cb731d29b968c8efe3875e0b834e9ea04b9bdb9a4c",
+    "scripts/check_contracts.py": "59cac37b07056fa8cde0b781f8c58161386646f8b4d0f36bc48c10153409f010",
+    "scripts/check_source_export.py": "62e713dd6cd685ed86c0aed6b75c7369999ea7698c84dbd6ccf41b6449011160",
+    "scripts/common.py": "36624ea4610484dd6eea47eff0dfc1dd04b7d4567e24d216bb47b2db3eaf42a0",
+    "scripts/diagnostics.py": "6c5eab549b9621524f02ef061cde9754f55e9dbfc8c372289221b8d44d0ab02a",
+    "scripts/export.py": "98bd1e13cff87f219c326268f4ee98384878b58a3284520d8225e69e89dfc320",
+    "scripts/fixtures.py": "4b66736451960c01855981504ebda6a8b249ae86441fca5637ecfd792195f9d7",
+    "scripts/study.py": "5d650ba5e5038faf156b2f9b35bdf95dedc9516b5bd62eba29f898978590aeab",
+    "scripts/verify.py": "9a85d3478f731e53a6d86baacb970ee34b0d7fd1cc5009ac51f9e895ee621394",
+    "src/propulsion_architectures/__init__.py": "f7fe15f77bd8383ed15b6f21858e175ed4c8f516062c1d0543b9a6433d8a523a",
+    "src/propulsion_architectures/__main__.py": "fbc7a78fa09ba8c7e48a2eace9a9e8444d9e6b5f6d8f1f1720c5fa9ef5c5a023",
+    "src/propulsion_architectures/model.py": "64ff64810873bf67f8457d712cb729730a2413e6fb82e7a6784878db08ff630d",
+    "tests/unit/test_model.py": "5b128da25b7a0332320f8270ae96eba5980ca1ce15f635e4ef20724cb5ac3906"
+  },
+  "source_revision": "a5c89da1cadaa91d62b49ffedfc6578e88dfdcef",
+  "split": "Pilot worlds 0..1, original climb shape; main worlds 100..107, unseen climb shape and ambient/duration grid. No training or surrogate fitting.",
+  "stage": "main",
+  "stopping_rule": "Exhaust matrix, preserve every attempt; stop on 120 s budget and retain remaining unattempted.",
+  "tolerances": {
+    "analytic_mass_energy_relative": 0.001,
+    "conservation_relative": 1e-12,
+    "cross_interpreter_float_relative": 2e-12,
+    "transient_energy_step_refinement_relative": 0.01
+  }
+}

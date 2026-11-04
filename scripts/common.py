@@ -30,6 +30,7 @@ def sha(path):
 def bindings():
     paths = [*ROOT.glob('src/**/*.py'), *ROOT.glob('scripts/*.py'),
              *ROOT.glob('component_cards/*.json'), *ROOT.glob('reference_missions/*.json'),
+             *ROOT.glob('schemas/*.json'), *ROOT.glob('tests/unit/*.py'),
              ROOT / 'docs/references/model.md', ROOT / 'runtime-lock.json']
     return {str(p.relative_to(ROOT)): sha(p) for p in sorted(paths)}
 

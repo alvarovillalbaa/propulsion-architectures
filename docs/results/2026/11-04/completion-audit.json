@@ -1,0 +1,113 @@
+{
+  "authoritative_study": "ae03-main-v2",
+  "development_version": "0.1.1",
+  "required_remaining_development_actions": [
+    "Publish verified branch and integrate PR after repository gates"
+  ],
+  "requirements": {
+    "AE-03-R1": {
+      "development_evidence": [
+        "complete five-chain ledgers",
+        "src/propulsion_architectures/model.py",
+        "results/main-v2/study.json.gz"
+      ],
+      "verified": true
+    },
+    "AE-03-R2": {
+      "development_evidence": [
+        "analytic and transient numerical gates",
+        "validation/diagnostics-v2.json",
+        "tests/unit/test_model.py"
+      ],
+      "verified": true
+    },
+    "AE-03-R3": {
+      "development_evidence": [
+        "five analyzed synthetic branches; actual components explicitly data-limited",
+        "component_cards",
+        "reports/thesis.md"
+      ],
+      "verified": true
+    },
+    "AE-03-R4": {
+      "development_evidence": [
+        "96 matched profiles, base/uncertainty/ablations, explicit unmet buffers",
+        "experiments/main-v2-protocol.json",
+        "results/main-v2/analysis.json"
+      ],
+      "verified": true
+    },
+    "AE-03-R5": {
+      "development_evidence": [
+        "provenance/domains and synthetic holdouts; no empirical generalization or extrapolated crossover",
+        "docs/sources/README.md",
+        "results/main-v2/analysis.json"
+      ],
+      "verified": true
+    },
+    "AE-03-R6": {
+      "development_evidence": [
+        "H1 conditional accounting support, H2 not supported, H3 empirical inconclusive; reusable cards",
+        "reports/thesis.md",
+        "examples/system-cards-v2.json"
+      ],
+      "verified": true
+    },
+    "AE-03-T1": {
+      "development_evidence": [
+        "taxonomy, public-reference scales and declared synthetic missions/maturity frozen",
+        "docs/models/decisions/scope.md",
+        "reference_missions"
+      ],
+      "verified": true
+    },
+    "AE-03-T2": {
+      "development_evidence": [
+        "evidence-bearing T2 cards, schema, valid/invalid fixtures, analytic balances",
+        "schemas/component-card.schema.json",
+        "validation/diagnostics-v2.json"
+      ],
+      "verified": true
+    },
+    "AE-03-T3": {
+      "development_evidence": [
+        "offline library, mission solver, CLI, constraints and unsupported states",
+        "src/propulsion_architectures",
+        "README.md"
+      ],
+      "verified": true
+    },
+    "AE-03-T4": {
+      "development_evidence": [
+        "paired matrix, omissions, uncertainty, frontier, break-even/technology thresholds",
+        "results/main-v2/analysis.json",
+        "reports/main-v2-counts.csv"
+      ],
+      "verified": true
+    },
+    "AE-03-T5": {
+      "development_evidence": [
+        "thesis, reusable system cards, source register and next-fidelity evidence plan",
+        "reports/thesis.md",
+        "examples/system-cards-v2.json"
+      ],
+      "verified": true
+    },
+    "common-reproducibility": {
+      "development_evidence": [
+        "committed freezes before outcomes, disjoint versions, exact source hashes, ledger counts, gitless second-interpreter proof",
+        "experiments/history/v1-source.tar.gz",
+        "docs/results/2026/11-04/source-export-v2.json"
+      ],
+      "verified": true
+    }
+  },
+  "scientific_limits": [
+    "Actual aircraft demand histories and component maps unavailable; all five real-equipment branches data-limited.",
+    "Numerical verification is not physical validation. Human scientific review deferred by explicit user instruction.",
+    "No certification, fuel qualification, LCA, cost forecast, production readiness, fresh installation or hosted CI proof."
+  ],
+  "scope": "Single-spec computational library and synthetic threshold/sensitivity release permitted by the spec; no adjacent project modified.",
+  "spec": "AE-03",
+  "v1_preserved_and_replayed": true
+}

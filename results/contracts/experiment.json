@@ -1,0 +1,763 @@
+{
+  "analysis_plan": "Complete denominators first; mass-energy Pareto per matched mission; paired effect aggregated within group then equally across groups; 2000 seeded bootstrap draws; H1 descriptive, H2 sole inferential endpoint, H3 taxonomy conditional only.",
+  "arms": [
+    {
+      "arm_id": "battery-common-auxiliaries-0.6",
+      "budget": {
+        "max_input_tokens": 0,
+        "max_model_calls": 0,
+        "max_output_tokens": 0,
+        "max_spend": {
+          "amount": 0,
+          "currency": "EUR"
+        },
+        "max_tool_calls": 0,
+        "max_wall_time_ms": 120000
+      },
+      "configuration_ref": "experiments/arms/battery-common-auxiliaries-0.6.json",
+      "configuration_sha256": "8cdc3df3f746328aa505c4ca108d79295ab12d6a9eccd6341e6f628754d464c0",
+      "kind": "classical"
+    },
+    {
+      "arm_id": "battery-common-buffer_transients-0.6",
+      "budget": {
+        "max_input_tokens": 0,
+        "max_model_calls": 0,
+        "max_output_tokens": 0,
+        "max_spend": {
+          "amount": 0,
+          "currency": "EUR"
+        },
+        "max_tool_calls": 0,
+        "max_wall_time_ms": 120000
+      },
+      "configuration_ref": "experiments/arms/battery-common-buffer_transients-0.6.json",
+      "configuration_sha256": "d9f31aebb7a3effad701fb14d62b5f5e8f7bc5ae0a69fb9dbdccf0cf15d676a2",
+      "kind": "classical"
+    },
+    {
+      "arm_id": "battery-common-containment-0.6",
+      "budget": {
+        "max_input_tokens": 0,
+        "max_model_calls": 0,
+        "max_output_tokens": 0,
+        "max_spend": {
+          "amount": 0,
+          "currency": "EUR"
+        },
+        "max_tool_calls": 0,
+        "max_wall_time_ms": 120000
+      },
+      "configuration_ref": "experiments/arms/battery-common-containment-0.6.json",
+      "configuration_sha256": "fc1d5c522eca46f7372e516aa8f721f7cccff9a01c349ea0951e99df21abb1be",
+      "kind": "classical"
+    },
+    {
+      "arm_id": "battery-common-none-0.6",
+      "budget": {
+        "max_input_tokens": 0,
+        "max_model_calls": 0,
+        "max_output_tokens": 0,
+        "max_spend": {
+          "amount": 0,
+          "currency": "EUR"
+        },
+        "max_tool_calls": 0,
+        "max_wall_time_ms": 120000
+      },
+      "configuration_ref": "experiments/arms/battery-common-none-0.6.json",
+      "configuration_sha256": "e6bc355940c2abd7d71589d48a73012f08f6683d2e1d66385e0023ff869e6503",
+      "kind": "classical"
+    },
+    {
+      "arm_id": "battery-common-thermal_mass-0.6",
+      "budget": {
+        "max_input_tokens": 0,
+        "max_model_calls": 0,
+        "max_output_tokens": 0,
+        "max_spend": {
+          "amount": 0,
+          "currency": "EUR"
+        },
+        "max_tool_calls": 0,
+        "max_wall_time_ms": 120000
+      },
+      "configuration_ref": "experiments/arms/battery-common-thermal_mass-0.6.json",
+      "configuration_sha256": "651b5199d519baff7b724394cf4cd916f516b33637b0cd9df1833b345d6fc544",
+      "kind": "classical"
+    },
+    {
+      "arm_id": "battery-speculative-none-0.6",
+      "budget": {
+        "max_input_tokens": 0,
+        "max_model_calls": 0,
+        "max_output_tokens": 0,
+        "max_spend": {
+          "amount": 0,
+          "currency": "EUR"
+        },
+        "max_tool_calls": 0,
+        "max_wall_time_ms": 120000
+      },
+      "configuration_ref": "experiments/arms/battery-speculative-none-0.6.json",
+      "configuration_sha256": "33c3db927223084877801f1101c0ffc41f0f4ebed2f7faa1e7c83b0815aaf6fa",
+      "kind": "classical"
+    },
+    {
+      "arm_id": "conventional-common-auxiliaries-0.6",
+      "budget": {
+        "max_input_tokens": 0,
+        "max_model_calls": 0,
+        "max_output_tokens": 0,
+        "max_spend": {
+          "amount": 0,
+          "currency": "EUR"
+        },
+        "max_tool_calls": 0,
+        "max_wall_time_ms": 120000
+      },
+      "configuration_ref": "experiments/arms/conventional-common-auxiliaries-0.6.json",
+      "configuration_sha256": "28d59bb1c91177e4923e4cd38dd33efb79a3bb4c2dff11be704929c1ef2e8bed",
+      "kind": "classical"
+    },
+    {
+      "arm_id": "conventional-common-buffer_transients-0.6",
+      "budget": {
+        "max_input_tokens": 0,
+        "max_model_calls": 0,
+        "max_output_tokens": 0,
+        "max_spend": {
+          "amount": 0,
+          "currency": "EUR"
+        },
+        "max_tool_calls": 0,
+        "max_wall_time_ms": 120000
+      },
+      "configuration_ref": "experiments/arms/conventional-common-buffer_transients-0.6.json",
+      "configuration_sha256": "98b09ec2e410dbd82256b602a6cb5fdcc28b75e6898e7b2ecc058c41136ecab6",
+      "kind": "classical"
+    },
+    {
+      "arm_id": "conventional-common-containment-0.6",
+      "budget": {
+        "max_input_tokens": 0,
+        "max_model_calls": 0,
+        "max_output_tokens": 0,
+        "max_spend": {
+          "amount": 0,
+          "currency": "EUR"
+        },
+        "max_tool_calls": 0,
+        "max_wall_time_ms": 120000
+      },
+      "configuration_ref": "experiments/arms/conventional-common-containment-0.6.json",
+      "configuration_sha256": "70a146ff5e28a288f9de09e9dd761709aa4d84ea8c028d172197169cecbb6528",
+      "kind": "classical"
+    },
+    {
+      "arm_id": "conventional-common-none-0.6",
+      "budget": {
+        "max_input_tokens": 0,
+        "max_model_calls": 0,
+        "max_output_tokens": 0,
+        "max_spend": {
+          "amount": 0,
+          "currency": "EUR"
+        },
+        "max_tool_calls": 0,
+        "max_wall_time_ms": 120000
+      },
+      "configuration_ref": "experiments/arms/conventional-common-none-0.6.json",
+      "configuration_sha256": "a30c5540e6622ed86ae063aa19c4133599bfee64c44e9e82574371ae6ddd1ee8",
+      "kind": "classical"
+    },
+    {
+      "arm_id": "conventional-common-thermal_mass-0.6",
+      "budget": {
+        "max_input_tokens": 0,
+        "max_model_calls": 0,
+        "max_output_tokens": 0,
+        "max_spend": {
+          "amount": 0,
+          "currency": "EUR"
+        },
+        "max_tool_calls": 0,
+        "max_wall_time_ms": 120000
+      },
+      "configuration_ref": "experiments/arms/conventional-common-thermal_mass-0.6.json",
+      "configuration_sha256": "68da61e6c28134215d4c2b2650fcf9271e258799e9c6cee04d4a89a22f714808",
+      "kind": "classical"
+    },
+    {
+      "arm_id": "conventional-speculative-none-0.6",
+      "budget": {
+        "max_input_tokens": 0,
+        "max_model_calls": 0,
+        "max_output_tokens": 0,
+        "max_spend": {
+          "amount": 0,
+          "currency": "EUR"
+        },
+        "max_tool_calls": 0,
+        "max_wall_time_ms": 120000
+      },
+      "configuration_ref": "experiments/arms/conventional-speculative-none-0.6.json",
+      "configuration_sha256": "89a801c7fb6a841c985f8bfbd6ac57f52cdc316f74dd9317ef944b03cf6c8f80",
+      "kind": "classical"
+    },
+    {
+      "arm_id": "hydrogen_combustion-common-auxiliaries-0.6",
+      "budget": {
+        "max_input_tokens": 0,
+        "max_model_calls": 0,
+        "max_output_tokens": 0,
+        "max_spend": {
+          "amount": 0,
+          "currency": "EUR"
+        },
+        "max_tool_calls": 0,
+        "max_wall_time_ms": 120000
+      },
+      "configuration_ref": "experiments/arms/hydrogen_combustion-common-auxiliaries-0.6.json",
+      "configuration_sha256": "cfa4b2bc50abf59bdfe1a50a42b3c933b235e4ffbc3d1ba297ec6a142cc2b600",
+      "kind": "classical"
+    },
+    {
+      "arm_id": "hydrogen_combustion-common-buffer_transients-0.6",
+      "budget": {
+        "max_input_tokens": 0,
+        "max_model_calls": 0,
+        "max_output_tokens": 0,
+        "max_spend": {
+          "amount": 0,
+          "currency": "EUR"
+        },
+        "max_tool_calls": 0,
+        "max_wall_time_ms": 120000
+      },
+      "configuration_ref": "experiments/arms/hydrogen_combustion-common-buffer_transients-0.6.json",
+      "configuration_sha256": "fdeb2052a97b22f69448f79ca52ae65556e74cb033cc5e8878b2d73d1759893a",
+      "kind": "classical"
+    },
+    {
+      "arm_id": "hydrogen_combustion-common-containment-0.6",
+      "budget": {
+        "max_input_tokens": 0,
+        "max_model_calls": 0,
+        "max_output_tokens": 0,
+        "max_spend": {
+          "amount": 0,
+          "currency": "EUR"
+        },
+        "max_tool_calls": 0,
+        "max_wall_time_ms": 120000
+      },
+      "configuration_ref": "experiments/arms/hydrogen_combustion-common-containment-0.6.json",
+      "configuration_sha256": "5363a9d335866e1308e331a2c23396c8d5a8cc8b922db10781efb316aa46e6b8",
+      "kind": "classical"
+    },
+    {
+      "arm_id": "hydrogen_combustion-common-none-0.6",
+      "budget": {
+        "max_input_tokens": 0,
+        "max_model_calls": 0,
+        "max_output_tokens": 0,
+        "max_spend": {
+          "amount": 0,
+          "currency": "EUR"
+        },
+        "max_tool_calls": 0,
+        "max_wall_time_ms": 120000
+      },
+      "configuration_ref": "experiments/arms/hydrogen_combustion-common-none-0.6.json",
+      "configuration_sha256": "9aae5ace31e09033f712c66f9469c5d8e5b7fac18056e3ad13275597b1b93824",
+      "kind": "classical"
+    },
+    {
+      "arm_id": "hydrogen_combustion-common-thermal_mass-0.6",
+      "budget": {
+        "max_input_tokens": 0,
+        "max_model_calls": 0,
+        "max_output_tokens": 0,
+        "max_spend": {
+          "amount": 0,
+          "currency": "EUR"
+        },
+        "max_tool_calls": 0,
+        "max_wall_time_ms": 120000
+      },
+      "configuration_ref": "experiments/arms/hydrogen_combustion-common-thermal_mass-0.6.json",
+      "configuration_sha256": "361bd0c373c718b85088ad4ba89088c5ee9539036c131de4a48c807f2215c9d0",
+      "kind": "classical"
+    },
+    {
+      "arm_id": "hydrogen_combustion-speculative-none-0.6",
+      "budget": {
+        "max_input_tokens": 0,
+        "max_model_calls": 0,
+        "max_output_tokens": 0,
+        "max_spend": {
+          "amount": 0,
+          "currency": "EUR"
+        },
+        "max_tool_calls": 0,
+        "max_wall_time_ms": 120000
+      },
+      "configuration_ref": "experiments/arms/hydrogen_combustion-speculative-none-0.6.json",
+      "configuration_sha256": "6f23749734a560e30a0bcc4dd1b0630fc458d2ba599c6696aaef012a745a0e40",
+      "kind": "classical"
+    },
+    {
+      "arm_id": "hydrogen_fc-common-auxiliaries-0.6",
+      "budget": {
+        "max_input_tokens": 0,
+        "max_model_calls": 0,
+        "max_output_tokens": 0,
+        "max_spend": {
+          "amount": 0,
+          "currency": "EUR"
+        },
+        "max_tool_calls": 0,
+        "max_wall_time_ms": 120000
+      },
+      "configuration_ref": "experiments/arms/hydrogen_fc-common-auxiliaries-0.6.json",
+      "configuration_sha256": "65452400a40fbf02d4b3181584134f234bba8544680fa24b6496ab7a9546a83d",
+      "kind": "classical"
+    },
+    {
+      "arm_id": "hydrogen_fc-common-buffer_transients-0.6",
+      "budget": {
+        "max_input_tokens": 0,
+        "max_model_calls": 0,
+        "max_output_tokens": 0,
+        "max_spend": {
+          "amount": 0,
+          "currency": "EUR"
+        },
+        "max_tool_calls": 0,
+        "max_wall_time_ms": 120000
+      },
+      "configuration_ref": "experiments/arms/hydrogen_fc-common-buffer_transients-0.6.json",
+      "configuration_sha256": "15b35d154182ce663787dec980a9a7d7d4e803f974aabca8849a8be48a0e52a6",
+      "kind": "classical"
+    },
+    {
+      "arm_id": "hydrogen_fc-common-containment-0.6",
+      "budget": {
+        "max_input_tokens": 0,
+        "max_model_calls": 0,
+        "max_output_tokens": 0,
+        "max_spend": {
+          "amount": 0,
+          "currency": "EUR"
+        },
+        "max_tool_calls": 0,
+        "max_wall_time_ms": 120000
+      },
+      "configuration_ref": "experiments/arms/hydrogen_fc-common-containment-0.6.json",
+      "configuration_sha256": "00ceff1181077fd23db5c8248033f4ba6c90385b3b8cd0f2a88ff3d772514517",
+      "kind": "classical"
+    },
+    {
+      "arm_id": "hydrogen_fc-common-grid-0.4",
+      "budget": {
+        "max_input_tokens": 0,
+        "max_model_calls": 0,
+        "max_output_tokens": 0,
+        "max_spend": {
+          "amount": 0,
+          "currency": "EUR"
+        },
+        "max_tool_calls": 0,
+        "max_wall_time_ms": 120000
+      },
+      "configuration_ref": "experiments/arms/hydrogen_fc-common-grid-0.4.json",
+      "configuration_sha256": "79db5cb443ceed382bb2d1ccecf4f114f44a782f7075b402117f50f465234aef",
+      "kind": "classical"
+    },
+    {
+      "arm_id": "hydrogen_fc-common-grid-0.6",
+      "budget": {
+        "max_input_tokens": 0,
+        "max_model_calls": 0,
+        "max_output_tokens": 0,
+        "max_spend": {
+          "amount": 0,
+          "currency": "EUR"
+        },
+        "max_tool_calls": 0,
+        "max_wall_time_ms": 120000
+      },
+      "configuration_ref": "experiments/arms/hydrogen_fc-common-grid-0.6.json",
+      "configuration_sha256": "df489b613f3d3087f785e7dc859b03c2d24c26db56ac9d806a71357818d33ab2",
+      "kind": "classical"
+    },
+    {
+      "arm_id": "hydrogen_fc-common-grid-0.8",
+      "budget": {
+        "max_input_tokens": 0,
+        "max_model_calls": 0,
+        "max_output_tokens": 0,
+        "max_spend": {
+          "amount": 0,
+          "currency": "EUR"
+        },
+        "max_tool_calls": 0,
+        "max_wall_time_ms": 120000
+      },
+      "configuration_ref": "experiments/arms/hydrogen_fc-common-grid-0.8.json",
+      "configuration_sha256": "34c2c490cc8d0bb8bd79004aa31530cf571e7050c3f93eba9e768af48cfa1ecf",
+      "kind": "classical"
+    },
+    {
+      "arm_id": "hydrogen_fc-common-grid-1.0",
+      "budget": {
+        "max_input_tokens": 0,
+        "max_model_calls": 0,
+        "max_output_tokens": 0,
+        "max_spend": {
+          "amount": 0,
+          "currency": "EUR"
+        },
+        "max_tool_calls": 0,
+        "max_wall_time_ms": 120000
+      },
+      "configuration_ref": "experiments/arms/hydrogen_fc-common-grid-1.0.json",
+      "configuration_sha256": "58445c8fc4da97038f54e6c7b4be27aa8ef499a5ddf9959ab970d38f883144e5",
+      "kind": "classical"
+    },
+    {
+      "arm_id": "hydrogen_fc-common-none-0.6",
+      "budget": {
+        "max_input_tokens": 0,
+        "max_model_calls": 0,
+        "max_output_tokens": 0,
+        "max_spend": {
+          "amount": 0,
+          "currency": "EUR"
+        },
+        "max_tool_calls": 0,
+        "max_wall_time_ms": 120000
+      },
+      "configuration_ref": "experiments/arms/hydrogen_fc-common-none-0.6.json",
+      "configuration_sha256": "8699f11917fe0b8b5b9f9cf7a81466694cac31d6812204b52f0f2c7b0c7a33f7",
+      "kind": "classical"
+    },
+    {
+      "arm_id": "hydrogen_fc-common-thermal_mass-0.6",
+      "budget": {
+        "max_input_tokens": 0,
+        "max_model_calls": 0,
+        "max_output_tokens": 0,
+        "max_spend": {
+          "amount": 0,
+          "currency": "EUR"
+        },
+        "max_tool_calls": 0,
+        "max_wall_time_ms": 120000
+      },
+      "configuration_ref": "experiments/arms/hydrogen_fc-common-thermal_mass-0.6.json",
+      "configuration_sha256": "45ba06e0cd843eb30ac76ce2a36beb4a4d778124935b79469c87bbf3770a66e8",
+      "kind": "classical"
+    },
+    {
+      "arm_id": "hydrogen_fc-speculative-none-0.6",
+      "budget": {
+        "max_input_tokens": 0,
+        "max_model_calls": 0,
+        "max_output_tokens": 0,
+        "max_spend": {
+          "amount": 0,
+          "currency": "EUR"
+        },
+        "max_tool_calls": 0,
+        "max_wall_time_ms": 120000
+      },
+      "configuration_ref": "experiments/arms/hydrogen_fc-speculative-none-0.6.json",
+      "configuration_sha256": "a953432d05698d74d7a922405086e1202e2ddf793bf7656b5c0c7184326281de",
+      "kind": "classical"
+    },
+    {
+      "arm_id": "saf-common-auxiliaries-0.6",
+      "budget": {
+        "max_input_tokens": 0,
+        "max_model_calls": 0,
+        "max_output_tokens": 0,
+        "max_spend": {
+          "amount": 0,
+          "currency": "EUR"
+        },
+        "max_tool_calls": 0,
+        "max_wall_time_ms": 120000
+      },
+      "configuration_ref": "experiments/arms/saf-common-auxiliaries-0.6.json",
+      "configuration_sha256": "4d9d317e71984e0110fff75c722b6bb6f2337d6562a298211d5349023cca2866",
+      "kind": "classical"
+    },
+    {
+      "arm_id": "saf-common-buffer_transients-0.6",
+      "budget": {
+        "max_input_tokens": 0,
+        "max_model_calls": 0,
+        "max_output_tokens": 0,
+        "max_spend": {
+          "amount": 0,
+          "currency": "EUR"
+        },
+        "max_tool_calls": 0,
+        "max_wall_time_ms": 120000
+      },
+      "configuration_ref": "experiments/arms/saf-common-buffer_transients-0.6.json",
+      "configuration_sha256": "bf4328b35de6218786804d0021073a771f864ec67c957a487752d0f2f2781cf3",
+      "kind": "classical"
+    },
+    {
+      "arm_id": "saf-common-containment-0.6",
+      "budget": {
+        "max_input_tokens": 0,
+        "max_model_calls": 0,
+        "max_output_tokens": 0,
+        "max_spend": {
+          "amount": 0,
+          "currency": "EUR"
+        },
+        "max_tool_calls": 0,
+        "max_wall_time_ms": 120000
+      },
+      "configuration_ref": "experiments/arms/saf-common-containment-0.6.json",
+      "configuration_sha256": "49a2c8b74f626ad7001713cfdbc096ea5544f62ae4e770306dc6f15335d3a4dc",
+      "kind": "classical"
+    },
+    {
+      "arm_id": "saf-common-none-0.6",
+      "budget": {
+        "max_input_tokens": 0,
+        "max_model_calls": 0,
+        "max_output_tokens": 0,
+        "max_spend": {
+          "amount": 0,
+          "currency": "EUR"
+        },
+        "max_tool_calls": 0,
+        "max_wall_time_ms": 120000
+      },
+      "configuration_ref": "experiments/arms/saf-common-none-0.6.json",
+      "configuration_sha256": "471cc0c352362eeded223b65def94925da99f3f857383d9b6a98a83ab52f7e30",
+      "kind": "classical"
+    },
+    {
+      "arm_id": "saf-common-thermal_mass-0.6",
+      "budget": {
+        "max_input_tokens": 0,
+        "max_model_calls": 0,
+        "max_output_tokens": 0,
+        "max_spend": {
+          "amount": 0,
+          "currency": "EUR"
+        },
+        "max_tool_calls": 0,
+        "max_wall_time_ms": 120000
+      },
+      "configuration_ref": "experiments/arms/saf-common-thermal_mass-0.6.json",
+      "configuration_sha256": "7262f34d4d64c9e531cccc83d227356a575b5242d5cfdfe61e5884eae9e45046",
+      "kind": "classical"
+    },
+    {
+      "arm_id": "saf-speculative-none-0.6",
+      "budget": {
+        "max_input_tokens": 0,
+        "max_model_calls": 0,
+        "max_output_tokens": 0,
+        "max_spend": {
+          "amount": 0,
+          "currency": "EUR"
+        },
+        "max_tool_calls": 0,
+        "max_wall_time_ms": 120000
+      },
+      "configuration_ref": "experiments/arms/saf-speculative-none-0.6.json",
+      "configuration_sha256": "0b360a0129c9c0a343b92af48c9c0395d98a5f87fa1c6f70eb5974e272833d81",
+      "kind": "classical"
+    }
+  ],
+  "code_revision": "a5c89da1cadaa91d62b49ffedfc6578e88dfdcef",
+  "dependency_lock_sha256": "901c3517028f1cd79e4e22495970bc22c30bfc43ee1af72eb16fe23d1ed7ffa2",
+  "experiment_id": "ae03-main-v1",
+  "failure_policy": "Retain infeasible, unsupported, errors and unattempted; complete-pair estimates are conditional with coverage beside them; no retries or replacing cases.",
+  "independent_unit": "Synthetic family/world; time samples, temperatures and durations nested. No physical population inference.",
+  "input_artifacts": [
+    {
+      "artifact_id": "ae03-missions",
+      "hash_scope": "payload",
+      "locator": "experiments/main-missions.json.gz",
+      "sha256": "2c84c33b92a2088f1aa3f8271a9ceefc3612d09bafd7d14ecb6826fb69bffd18"
+    },
+    {
+      "artifact_id": "ae03-battery",
+      "hash_scope": "payload",
+      "locator": "component_cards/battery.json",
+      "sha256": "f6fcf93de465392f0d4f0c00f47a66b896a7747e88a98dbe684d6af8b06ae5f4"
+    },
+    {
+      "artifact_id": "ae03-conventional",
+      "hash_scope": "payload",
+      "locator": "component_cards/conventional.json",
+      "sha256": "9692ff1970eab0a63717f9dfbda10540f4c28c5a15dc2fe2c09d4821aa49d26e"
+    },
+    {
+      "artifact_id": "ae03-saf",
+      "hash_scope": "payload",
+      "locator": "component_cards/saf.json",
+      "sha256": "c82a33a26522183dbf21fd8a4176c69ef00f112887420e5624ff0a948a3dff91"
+    },
+    {
+      "artifact_id": "ae03-hydrogen_fc",
+      "hash_scope": "payload",
+      "locator": "component_cards/hydrogen_fc.json",
+      "sha256": "ab7edbd177718417773d2549911e6d63171e2c6bded598bd4886af1f617f90de"
+    },
+    {
+      "artifact_id": "ae03-hydrogen_combustion",
+      "hash_scope": "payload",
+      "locator": "component_cards/hydrogen_combustion.json",
+      "sha256": "8a5ed364e0635e33ce132708c3066dac47e9b686682ad2d3dfb4876e40bee5cc"
+    }
+  ],
+  "input_manifests": [
+    {
+      "artifact_id": "ae03-dataset-manifest",
+      "hash_scope": "manifest",
+      "locator": "results/contracts/dataset.json",
+      "sha256": "04fbdf55af9444edcc765ebd67a56054c88ce31080684891fa0dfa9201cf0a5b"
+    },
+    {
+      "artifact_id": "ae03-mission-manifest",
+      "hash_scope": "manifest",
+      "locator": "results/contracts/missions.artifact.json",
+      "sha256": "769b1cf3ba34e895fe3baf2dd31538bbb2359d6172367bb1deafb16ee273850e"
+    }
+  ],
+  "limitations": [
+    "Synthetic sensitivity fixtures; no measured aircraft/component validation.",
+    "Required sizing at fixed prescribed shaft load; aircraft mass feedback and installation unknown.",
+    "No fuel approval, certification, physical test, lifecycle climate or price claim."
+  ],
+  "metrics": [
+    {
+      "aggregation": "All-scheduled mean if fully conditional; otherwise not estimated",
+      "definition": "Installed mass when all declared inequalities pass; suppress mean unless every scheduled case passes.",
+      "denominator": "96 scheduled profiles per arm, 16 synthetic family/world groups; failure counts retained",
+      "direction": "minimize",
+      "metric_id": "conditional-mass",
+      "unit": "kg"
+    }
+  ],
+  "primary_metric_id": "conditional-mass",
+  "project_id": "AE-03",
+  "protocol_id": "ae03-main-v1",
+  "protocol_sha256": "b95961ce24be23bab52752d40c4d4c05e976d40190b8410a89fdb6673bd1231f",
+  "repetitions_per_scenario": 1,
+  "scenario_ids": [
+    "light-w100-d0.5-T263.15",
+    "light-w100-d0.5-T313.15",
+    "light-w100-d1.0-T263.15",
+    "light-w100-d1.0-T313.15",
+    "light-w100-d1.5-T263.15",
+    "light-w100-d1.5-T313.15",
+    "light-w101-d0.5-T263.15",
+    "light-w101-d0.5-T313.15",
+    "light-w101-d1.0-T263.15",
+    "light-w101-d1.0-T313.15",
+    "light-w101-d1.5-T263.15",
+    "light-w101-d1.5-T313.15",
+    "light-w102-d0.5-T263.15",
+    "light-w102-d0.5-T313.15",
+    "light-w102-d1.0-T263.15",
+    "light-w102-d1.0-T313.15",
+    "light-w102-d1.5-T263.15",
+    "light-w102-d1.5-T313.15",
+    "light-w103-d0.5-T263.15",
+    "light-w103-d0.5-T313.15",
+    "light-w103-d1.0-T263.15",
+    "light-w103-d1.0-T313.15",
+    "light-w103-d1.5-T263.15",
+    "light-w103-d1.5-T313.15",
+    "light-w104-d0.5-T263.15",
+    "light-w104-d0.5-T313.15",
+    "light-w104-d1.0-T263.15",
+    "light-w104-d1.0-T313.15",
+    "light-w104-d1.5-T263.15",
+    "light-w104-d1.5-T313.15",
+    "light-w105-d0.5-T263.15",
+    "light-w105-d0.5-T313.15",
+    "light-w105-d1.0-T263.15",
+    "light-w105-d1.0-T313.15",
+    "light-w105-d1.5-T263.15",
+    "light-w105-d1.5-T313.15",
+    "light-w106-d0.5-T263.15",
+    "light-w106-d0.5-T313.15",
+    "light-w106-d1.0-T263.15",
+    "light-w106-d1.0-T313.15",
+    "light-w106-d1.5-T263.15",
+    "light-w106-d1.5-T313.15",
+    "light-w107-d0.5-T263.15",
+    "light-w107-d0.5-T313.15",
+    "light-w107-d1.0-T263.15",
+    "light-w107-d1.0-T313.15",
+    "light-w107-d1.5-T263.15",
+    "light-w107-d1.5-T313.15",
+    "regional-w100-d0.5-T263.15",
+    "regional-w100-d0.5-T313.15",
+    "regional-w100-d1.0-T263.15",
+    "regional-w100-d1.0-T313.15",
+    "regional-w100-d1.5-T263.15",
+    "regional-w100-d1.5-T313.15",
+    "regional-w101-d0.5-T263.15",
+    "regional-w101-d0.5-T313.15",
+    "regional-w101-d1.0-T263.15",
+    "regional-w101-d1.0-T313.15",
+    "regional-w101-d1.5-T263.15",
+    "regional-w101-d1.5-T313.15",
+    "regional-w102-d0.5-T263.15",
+    "regional-w102-d0.5-T313.15",
+    "regional-w102-d1.0-T263.15",
+    "regional-w102-d1.0-T313.15",
+    "regional-w102-d1.5-T263.15",
+    "regional-w102-d1.5-T313.15",
+    "regional-w103-d0.5-T263.15",
+    "regional-w103-d0.5-T313.15",
+    "regional-w103-d1.0-T263.15",
+    "regional-w103-d1.0-T313.15",
+    "regional-w103-d1.5-T263.15",
+    "regional-w103-d1.5-T313.15",
+    "regional-w104-d0.5-T263.15",
+    "regional-w104-d0.5-T313.15",
+    "regional-w104-d1.0-T263.15",
+    "regional-w104-d1.0-T313.15",
+    "regional-w104-d1.5-T263.15",
+    "regional-w104-d1.5-T313.15",
+    "regional-w105-d0.5-T263.15",
+    "regional-w105-d0.5-T313.15",
+    "regional-w105-d1.0-T263.15",
+    "regional-w105-d1.0-T313.15",
+    "regional-w105-d1.5-T263.15",
+    "regional-w105-d1.5-T313.15",
+    "regional-w106-d0.5-T263.15",
+    "regional-w106-d0.5-T313.15",
+    "regional-w106-d1.0-T263.15",
+    "regional-w106-d1.0-T313.15",
+    "regional-w106-d1.5-T263.15",
+    "regional-w106-d1.5-T313.15",
+    "regional-w107-d0.5-T263.15",
+    "regional-w107-d0.5-T313.15",
+    "regional-w107-d1.0-T263.15",
+    "regional-w107-d1.0-T313.15",
+    "regional-w107-d1.5-T263.15",
+    "regional-w107-d1.5-T313.15"
+  ],
+  "schema_version": "0.1.0",
+  "seed_policy": "Pilot worlds 0..1, original climb shape; main worlds 100..107, unseen climb shape and ambient/duration grid. No training or surrogate fitting.",
+  "split_policy": "Pilot worlds 0..1, original climb shape; main worlds 100..107, unseen climb shape and ambient/duration grid. No training or surrogate fitting.",
+  "stopping_rule": "Exhaust matrix, preserve every attempt; stop on 120 s budget and retain remaining unattempted.",
+  "study_stage": "fixture"
+}

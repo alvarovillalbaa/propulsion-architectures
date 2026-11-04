@@ -1,0 +1,35 @@
+{
+  "artifact_id": "ae03-v2-battery",
+  "artifact_type": "PropulsionChain-battery",
+  "evidence_class": "synthetic_fixture",
+  "limitations": [
+    "Synthetic sensitivity fixtures; no measured aircraft/component validation.",
+    "Required sizing at fixed prescribed shaft load; aircraft mass feedback and installation unknown.",
+    "No fuel approval, certification, physical test, lifecycle climate or price claim."
+  ],
+  "payload_path": "component_cards/battery.json",
+  "payload_schema": "urn:ae03:component-card:v1",
+  "payload_sha256": "f6fcf93de465392f0d4f0c00f47a66b896a7747e88a98dbe684d6af8b06ae5f4",
+  "producer_version": "0.1.1",
+  "project_id": "AE-03",
+  "provenance": {
+    "created_at": "2026-11-04T21:16:03.583541+00:00",
+    "parent_artifact_ids": [],
+    "producer_revision": "81a54f9787dc317cfbb0b3eec28924c7aac59b27",
+    "source_refs": [
+      "docs/sources/AE-03-propulsion-architectures.md",
+      "docs/sources/README.md"
+    ]
+  },
+  "schema_version": "0.1.0",
+  "units": {
+    "altitude": "m",
+    "energy": "J",
+    "mass": "kg",
+    "power": "W",
+    "rotation": "rad/s",
+    "temperature": "K",
+    "time": "s",
+    "volume": "m3"
+  }
+}

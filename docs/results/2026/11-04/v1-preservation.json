@@ -1,0 +1,8 @@
+{
+  "revision": "c555903d02a45d258fd6e310b2133adf9ed5f24b",
+  "source_archive": "experiments/history/v1-source.tar.gz",
+  "sha256": "c083b737aa53587e460e9aa272cbd4335a7dcd5f9241cef9ab63b9431bb5765d",
+  "reason": "Buffer power rating used interval average rather than instantaneous ramp-start peak. Preserve all original source, protocols and outcomes; v2 corrects sizing and uses disjoint draws.",
+  "status": "superseded_numerical_buffer_sizing",
+  "original_main_ledger_sha256": "84f8f48f9ff2b33101ca822e4a8d79a59fa88de32f15b70fc2ca75c25d339e8a"
+}

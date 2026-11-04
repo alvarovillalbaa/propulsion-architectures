@@ -88,7 +88,7 @@ def main():
     invalid = deepcopy(cards[0]); invalid['components'].pop('wiring_controls')
     write('tests/fixtures/invalid-card.json', invalid)
     write('runtime-lock.json', {'python': 'CPython 3.11 or 3.12', 'runtime_dependencies': [],
-                               'install_required': False, 'network': 'none', 'model_version': '0.1.0'})
+                               'install_required': False, 'network': 'none', 'model_version': '0.1.1'})
 
 
 if __name__ == '__main__': main()

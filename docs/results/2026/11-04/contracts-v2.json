@@ -1,0 +1,12 @@
+{
+  "FND01_envelopes": 45,
+  "dependencies": {
+    "jsonschema": "4.24.0",
+    "referencing": "0.30.2"
+  },
+  "domain_cards_structural_and_semantic": 5,
+  "linked_arm_bundles": 34,
+  "schema_pins_verified": true,
+  "tamper_rejections": 3,
+  "validator_revision_note": "FND-01 released checkout, read-only; no environment installed or modified"
+}

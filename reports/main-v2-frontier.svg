@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="440" viewBox="0 0 1000 440">
+<rect width="1000" height="440" fill="white"/>
+<text x="30" y="25" font-size="17">AE-03 conditional synthetic mass–source-energy frontier</text>
+<text x="30" y="48" font-size="12">light-w200-d0.5-T263.15; fixture only, aircraft feasibility unknown</text>
+<path d="M 80 70 V 365 H 700" fill="none" stroke="black"/>
+<text x="280" y="420">Installed system mass (kg)</text>
+<text x="12" y="65">Source (kWh)</text>
+<circle cx="610.000" cy="274.128" r="5" fill="#075985"/>
+<text x="618.000" y="266.128" font-size="12">battery: 563.8 kg, 68.2 kWh</text>
+<circle cx="248.051" cy="95.000" r="5" fill="#075985"/>
+<text x="256.051" y="87.000" font-size="12">saf: 178.8 kg, 202.7 kWh</text>
+<circle cx="374.422" cy="195.918" r="5" fill="#075985"/>
+<text x="382.422" y="187.918" font-size="12">hydrogen_fc: 313.2 kg, 126.9 kWh</text>
+</svg>

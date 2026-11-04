@@ -1,0 +1,35 @@
+{
+  "artifact_id": "ae03-missions",
+  "artifact_type": "PropulsionChain-missions",
+  "evidence_class": "synthetic_fixture",
+  "limitations": [
+    "Synthetic sensitivity fixtures; no measured aircraft/component validation.",
+    "Required sizing at fixed prescribed shaft load; aircraft mass feedback and installation unknown.",
+    "No fuel approval, certification, physical test, lifecycle climate or price claim."
+  ],
+  "payload_path": "experiments/main-missions.json.gz",
+  "payload_schema": "urn:ae03:mission-set:v1",
+  "payload_sha256": "2c84c33b92a2088f1aa3f8271a9ceefc3612d09bafd7d14ecb6826fb69bffd18",
+  "producer_version": "0.1.0",
+  "project_id": "AE-03",
+  "provenance": {
+    "created_at": "2026-11-04T21:09:16.421458+00:00",
+    "parent_artifact_ids": [],
+    "producer_revision": "a5c89da1cadaa91d62b49ffedfc6578e88dfdcef",
+    "source_refs": [
+      "docs/sources/AE-03-propulsion-architectures.md",
+      "docs/sources/README.md"
+    ]
+  },
+  "schema_version": "0.1.0",
+  "units": {
+    "altitude": "m",
+    "energy": "J",
+    "mass": "kg",
+    "power": "W",
+    "rotation": "rad/s",
+    "temperature": "K",
+    "time": "s",
+    "volume": "m3"
+  }
+}
