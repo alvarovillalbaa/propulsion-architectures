@@ -4,15 +4,15 @@ Last updated: 2026-11-04
 
 ## Abstract
 
-This workbench compares five shaft-driven propulsion chains at an identical
+The authoritative v2 study compares five shaft-driven propulsion chains at an identical
 prescribed task. Sixteen synthetic family/world groups generate 96 main mission
 profiles and 3,264 scheduled evaluations, including four individual boundary
 omissions, a separately labeled speculative maturity scenario and four fuel-cell
-rating choices. All evaluations completed: 2,200 satisfy the declared model
-inequalities and 1,064 are infeasible. No execution errors were excluded.
+rating choices. All evaluations completed: 2,240 satisfy the declared model
+inequalities and 1,024 are infeasible. No execution errors were excluded.
 Carrier-only mass rankings reverse after full installation accounting in all
-96 profiles. Optimizing fuel-cell rating gives a 0.686% conditional mass reduction
-(synthetic group-bootstrap interval 0.180–1.251%), below the frozen 2% decision
+96 profiles. Optimizing fuel-cell rating gives a 0.781% conditional mass reduction
+(synthetic group-bootstrap interval 0–2.342%), not supporting the frozen 2% decision
 threshold. No actual-aircraft, fuel-approval or physical-feasibility conclusion
 follows from these invented component maps.
 
@@ -62,17 +62,17 @@ curves or source images are redistributed.
 
 ## Protocol and methods
 
-The [pilot protocol](../experiments/pilot-protocol.json) was committed before
-272 evaluations across four synthetic groups. It found 181 conditional and 91
+The [v2 pilot protocol](../experiments/pilot-v2-protocol.json) was committed before
+272 evaluations across four synthetic groups. It found 199 conditional and 73
 infeasible results; fixed and optimized fuel-cell choices had equal conditional
 mass in the eligible pilot pairs. The main protocol was separately committed
 before execution, using that pilot for a bounded sensitivity budget, not an
-empirical power calculation. Pilot worlds 0–1 and original climb shape are
-disjoint from main worlds 100–107 and the changed climb profile. Main varies
+empirical power calculation. Pilot worlds 2–3 and original climb shape are
+disjoint from main worlds 200–207 and the changed climb profile. Main varies
 duration by 0.5/1/1.5 and ambient by 263.15/313.15 K. Temperatures and timestamps
 within a world are nested cases, not independent aircraft observations.
 
-The [main protocol](../experiments/main-protocol.json) binds source files, cards,
+The [v2 main protocol](../experiments/main-v2-protocol.json) binds source files, cards,
 reference missions, numerical tolerances and raw mission bytes. H1 is a
 descriptive boundary-ranking endpoint. H2 is the sole inferential endpoint:
 at least 2% conditional mass reduction without decreased feasible coverage.
@@ -106,52 +106,52 @@ while retaining nominal physics intentionally creates an incomplete comparison.
 
 ## Results and denominators
 
-The full immutable ledger is `results/main/study.json.gz`; the analysis, all
+The full immutable ledger is `results/main-v2/study.json.gz`; the analysis, all
 frontiers, assumptions, break-even brackets, technology thresholds and paired
-effects are in `results/main/analysis.json`. `reports/main-counts.csv` reproduces
+effects are in `results/main-v2/analysis.json`. `reports/main-v2-counts.csv` reproduces
 all 34 arm denominators. Every arm has 96 scheduled and attempted profiles.
 
 | Common baseline branch | Conditional | Infeasible | Scheduled |
 |---|---:|---:|---:|
 | Battery electric | 18 | 78 | 96 |
-| Conventional combustion | 88 | 8 | 96 |
-| Conditional SAF | 88 | 8 | 96 |
+| Conventional combustion | 92 | 4 | 96 |
+| Conditional SAF | 92 | 4 | 96 |
 | Hydrogen fuel-cell electric | 48 | 48 | 96 |
-| Conceptual hydrogen combustion | 68 | 28 | 96 |
+| Conceptual hydrogen combustion | 72 | 24 | 96 |
 
-In all 3,264 arms combined, installed mass is violated 1,062 times and installed
-volume 262 times; some rows violate both. Two infeasible rows violate only
+In all 3,264 evaluations combined, installed mass is violated 1,022 times and installed
+volume 260 times; some rows violate both. Two infeasible rows violate only
 volume. No unsupported map domain, execution error or unattempted case appears
 in this frozen in-domain matrix; dedicated rejection tests cover those inputs.
 
 H1 has 480 pairwise mass-ranking reversals over 96 profiles when moving from
 carrier-only to full installed mass. The endpoint includes infeasible sized
 systems; it diagnoses boundary omission rather than a viable architecture winner.
-Omitting hydrogen-combustion containment changes conditional cases from 68 to 96.
-Omitting conventional/SAF thermal bookkeeping mass changes 88 to 96. These are
+Omitting hydrogen-combustion containment changes conditional cases from 72 to 96.
+Omitting conventional/SAF thermal bookkeeping mass changes 92 to 96. These are
 examples of optimistic accounting, not candidate aircraft improvements.
 
 For H2, 48/96 profiles have both fixed and grid-feasible fuel-cell systems. They
 come from eight light-aircraft synthetic groups; no regional fuel-cell system
 passes the installation limits, so the conditional effect does not generalize
-to that family. Equal-weight group means give 0.685708% reduction, with 2,000
-seeded whole-group resamples giving 0.180460–1.251109%. The 2% hypothesis is
+to that family. Equal-weight group means give 0.780517% reduction, with 2,000
+seeded whole-group resamples giving 0–2.341550%. The 2% hypothesis is
 **not supported**. Feasible coverage stays 48/96. H3 is **empirically inconclusive**:
 the unchanged SAF engine is a conditional modeling assumption, not an observation
 of engineering effort or evidence of current fuel compatibility.
 
 Per-mission mass–source-energy frontiers retain all conditionally feasible,
-nondominated branches; one deterministic example is `reports/main-frontier.svg`.
+nondominated branches; one deterministic example is `reports/main-v2-frontier.svg`.
 No mass break-even crossing is demonstrated on adjacent jointly feasible
 duration-grid endpoints for battery versus conventional or fuel-cell systems.
 The tool reports that absence instead of extrapolating a crossover. Technology
-thresholds remain available for every baseline sized system. In 124/480 baseline
+thresholds remain available for every baseline sized system. In 126/480 baseline
 rows, even zero containment mass could not meet the chosen total mass limit.
 Required storage-specific-energy thresholds explicitly retain other parameters
 and do not assert that the required technology exists.
 
 Sensitivity associations are descriptive and family-normalized. Battery mass
-has correlation 0.846 with prescribed cruise power fraction across 16 groups.
+has correlation 0.881 with prescribed cruise power fraction across 16 groups.
 Conventional/SAF associations with the shared technology draw are strong, but
 storage, efficiency, cooling and power density are correlated by construction:
 their contributions cannot be independently causally identified from this design.
@@ -159,18 +159,18 @@ That identifiability limit is retained beside every coefficient.
 
 ## Verification and reproducibility
 
-Twenty-seven T2 unit tests cover independent analytic energy/mass, all five
+Twenty-eight T2 unit tests cover independent analytic energy/mass, all five
 transient balance identities, reserves, gross versus usable storage, buffer
 deficits, thermal/rating failures, invalid maps/units, extrapolation, complete
 subsystem roles, ideal lossless behavior and bounded optimization.
 Independent Decimal integration of 30,400 representative trajectory intervals
-gives maximum normalized residual 2.640e-16; independent mass discrepancy is
-2.152e-16. The exact shaft-power integral is also checked independently.
+gives maximum normalized residual 2.602e-16; independent mass discrepancy is
+2.701e-16. The exact shaft-power integral is also checked independently.
 All 3,536 pilot/main sizing ledgers close their integrated identities; maximum
-normalized global energy residual is 1.090e-14.
+normalized global energy residual is 1.111e-14.
 
 Across 160 matched branch/profile refinements at 30/15/7.5 seconds, maximum
-source-energy difference relative to 7.5 seconds is 2.559e-5 (0.00256%), below
+source-energy difference relative to 7.5 seconds is 2.418e-5 (0.00242%), below
 the frozen 1% numerical gate. Constant-demand analytic energy cases pass the
 0.1% gate. These are numerical verification results, not physical accuracy.
 
@@ -182,12 +182,24 @@ fixture is rejected semantically. Matching jsonschema 4.24.0 and referencing
 standard-library only. Exported system cards carry applicability and provenance
 for future AE-01/02/05 consumers; no consumer is modified in this spec.
 
-Main execution used 2.784 seconds wall time and 2.737 CPU seconds, with zero
+Main execution used 2.683 seconds wall time and 2.671 CPU seconds, with zero
 provider calls and EUR 0 purchased spend. The complete repository artifacts
 remain bounded; no environment, database, large build or dependency download
 was created after the failed Storage Guard preflight. A gitless, network-denied
 source check on another installed interpreter is recorded separately in
-`docs/results/2026/11-04/source-export.json`; it does not constitute a fresh install.
+`docs/results/2026/11-04/source-export-v2.json`; it does not constitute a fresh install.
+
+## Preserved v1 deviation
+
+V1 used interval-average buffer power instead of the instantaneous upward
+ramp-start peak. The light reference under-sized that rating by 14.052 kW. An
+independent regression fails against original v1 source and passes on v0.1.1.
+V2 freezes fresh pilot/main protocols and disjoint worlds after the correction.
+`experiments/history/v1-source.tar.gz` preserves all original bound source,
+inputs and outputs for historical replay, including v1's original paths.
+The v2 source-export check also replays that archive. V1 files remain visible
+for provenance; reproduce their linked exchange inside the original source
+archive because current runtime/lock have advanced. No v1 outcome was edited.
 
 ## Conclusions and next evidence
 

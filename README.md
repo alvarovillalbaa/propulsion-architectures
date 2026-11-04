@@ -25,13 +25,13 @@ PYTHONPATH=src python3.12 scripts/check_source_export.py --python python3.11
 git diff --check
 ```
 
-The frozen main study completed 3,264 evaluations across 96 profiles: 2,200
-conditional and 1,064 infeasible. Buffer optimization did not meet its 2% mass
+The authoritative frozen v2 study completed 3,264 evaluations across 96 profiles: 2,240
+conditional and 1,024 infeasible. Buffer optimization did not meet its 2% mass
 improvement threshold. See the [thesis](reports/thesis.md),
 [acceptance map](docs/references/acceptance.md) and [source register](docs/sources/README.md).
 All frontiers, paired effects, break-even brackets and technology thresholds
-are in `results/main/analysis.json`. Portable system cards are in
-`examples/system-cards.json`; their required applicability checks remain explicit.
+are in `results/main-v2/analysis.json`. Portable system cards are in
+`examples/system-cards-v2.json`; their required applicability checks remain explicit.
 
 The [model reference](docs/references/model.md) defines every boundary and API.
 The [original spec](docs/sources/AE-03-propulsion-architectures.md) owns scope.
@@ -51,4 +51,7 @@ PYTHONPATH=src python scripts/check_contracts.py --contracts-repo ../research-co
 Runtime and standalone examples need no FND-01 checkout. Pilot/main outcomes and
 freezes are immutable. Future experiments use a new version and preserve prior
 results. The current runner only provides the already frozen pilot/main IDs;
-`freeze` or `run` refuses to overwrite existing records.
+`freeze` or `run` refuses to overwrite existing records. Version 0.1.1 corrects
+instantaneous buffer peak-power sizing. The superseded v1 source and outcomes
+remain unchanged and replayable in `experiments/history/v1-source.tar.gz`.
+Current commands select v2; the source-export check replays both lineages.

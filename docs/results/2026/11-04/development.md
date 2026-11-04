@@ -12,6 +12,12 @@ conservation assertions corrected those checks before freezing. A lossless-chain
 case exposed zero cooling conductance; the model now handles it before any frozen
 pilot outcome. The original exploratory baseline remains preserved.
 
+After v1 numerical/source-export checks, a final audit found instantaneous
+buffer power was under-sized using interval averages. `buffer-peak-regression.json`
+proves the old-source failure and corrected-source pass. V1 source, original
+freezes and all outcomes are preserved. V2 uses new disjoint pilot/main worlds
+and independently committed freezes. No v1 result was silently corrected.
+
 The original supplied spec uses Markdown hard breaks. Its source bytes are
 preserved; `.gitattributes` marks that source snapshot's whitespace intentionally.
 All authored changes pass `git diff --check`. A source register records that
