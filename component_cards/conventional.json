@@ -1,0 +1,198 @@
+{
+  "auxiliary_fraction": 0.018,
+  "buffer": {
+    "capacity_fraction": 1,
+    "density_kg_m3": 1600,
+    "efficiency": 0.96,
+    "energy_J_kg": 720000,
+    "power_W_kg": 2000,
+    "ramp_fraction_per_s": 0.01,
+    "usable_fraction": 0.8
+  },
+  "carrier": {
+    "basis": "LHV",
+    "conditions": "Hypothetical 288.15 K pack / liquid hydrocarbon at 288.15 K / LH2 at 20 K; no tank pressure model",
+    "containment_volume_fraction": 0.1,
+    "degradation_fraction": 0.08,
+    "density_kg_m3": 800,
+    "energy_J_kg": 43000000.0,
+    "storage_loss_fraction": 0.002,
+    "tank_kg_per_kg": 0.15,
+    "usable_fraction": 0.95
+  },
+  "chain": "conventional",
+  "compatibility": "unknown: no engine/fuel selected; SAF represents conditional drop-in property variation, not an approval",
+  "components": {
+    "converter": {
+      "W_kg": 2200,
+      "kg_m3": 1400,
+      "rating_basis": "converter_rating",
+      "source": "Invented T2 power-density fixture v1"
+    },
+    "propulsor": {
+      "W_kg": 8000,
+      "kg_m3": 1400,
+      "rating_basis": "shaft_peak",
+      "source": "Invented T2 power-density fixture v1"
+    },
+    "pumps_compressors": {
+      "W_kg": 25000,
+      "kg_m3": 1400,
+      "rating_basis": "converter_rating",
+      "source": "Invented T2 power-density fixture v1"
+    },
+    "transmission": {
+      "W_kg": 15000,
+      "kg_m3": 1400,
+      "rating_basis": "shaft_peak",
+      "source": "Invented T2 power-density fixture v1"
+    },
+    "wiring_controls": {
+      "W_kg": 20000,
+      "kg_m3": 1400,
+      "rating_basis": "shaft_peak",
+      "source": "Invented T2 power-density fixture v1"
+    }
+  },
+  "domain": {
+    "altitude_m": [
+      0,
+      8000
+    ],
+    "rotation_rad_s": [
+      100,
+      400
+    ],
+    "temperature_K": [
+      250,
+      320
+    ]
+  },
+  "efficiency_maps": {
+    "converter": {
+      "extrapolation": "reject",
+      "heldout": [
+        [
+          0.25,
+          0.27
+        ],
+        [
+          0.75,
+          0.31
+        ]
+      ],
+      "points": [
+        [
+          0,
+          0.22
+        ],
+        [
+          0.5,
+          0.32
+        ],
+        [
+          1,
+          0.3
+        ]
+      ],
+      "source": "Invented piecewise-linear T2 curve v1; held-out points test interpolation only"
+    },
+    "propulsive": {
+      "extrapolation": "reject",
+      "heldout": [
+        [
+          0.25,
+          0.75
+        ],
+        [
+          0.75,
+          0.81
+        ]
+      ],
+      "points": [
+        [
+          0,
+          0.7
+        ],
+        [
+          0.5,
+          0.8
+        ],
+        [
+          1,
+          0.82
+        ]
+      ],
+      "source": "Invented piecewise-linear T2 curve v1; held-out points test interpolation only"
+    },
+    "transmission": {
+      "extrapolation": "reject",
+      "heldout": [
+        [
+          0.25,
+          0.975
+        ],
+        [
+          0.75,
+          0.98
+        ]
+      ],
+      "points": [
+        [
+          0,
+          0.97
+        ],
+        [
+          0.5,
+          0.98
+        ],
+        [
+          1,
+          0.98
+        ]
+      ],
+      "source": "Invented piecewise-linear T2 curve v1; held-out points test interpolation only"
+    }
+  },
+  "evidence_class": "synthetic_fixture",
+  "id": "conventional-v1",
+  "limitations": [
+    "No physical maps, certification, fuel approval or aircraft installation validation.",
+    "Power-density scaling is hypothetical within declared 5 MW shaft domain."
+  ],
+  "provenance": {
+    "date": "2026-11-04",
+    "parameter_status": "All component numerical values invented; no calibrated data",
+    "source": "AE-03 owned hypothetical T2 fixture v1"
+  },
+  "ratings": {
+    "continuous_fraction": 0.9,
+    "maximum_W": 5000000.0,
+    "reference_peak_W": 100000.0,
+    "transient_seconds": 300
+  },
+  "schema_version": 1,
+  "thermal": {
+    "capacity_J_kg_K": 3000,
+    "coolant_fraction": 0.3,
+    "density_kg_m3": 650,
+    "design_delta_K": 45,
+    "maximum_K": 355,
+    "rejection_W_kg": 2500,
+    "sizing_fraction": 1
+  },
+  "uncertainty": {
+    "scope": "Parameter sensitivity, no empirical confidence",
+    "type": "correlated bounded synthetic draws"
+  },
+  "units": {
+    "altitude": "m",
+    "energy": "J",
+    "mass": "kg",
+    "power": "W",
+    "rotation": "rad/s",
+    "temperature": "K",
+    "time": "s",
+    "volume": "m3"
+  }
+}

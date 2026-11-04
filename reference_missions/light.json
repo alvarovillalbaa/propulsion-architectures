@@ -1,0 +1,88 @@
+{
+  "evidence_class": "synthetic_fixture",
+  "family": "light",
+  "id": "light-reference-v1",
+  "limitations": [
+    "Source-anchored synthetic demand envelope; no measured profile or aerodynamic mass feedback.",
+    "Reserve is a flown 900 s scenario, not a regulatory reserve requirement.",
+    "Equal task is prescribed shaft profile and payload; global aircraft feasibility unknown."
+  ],
+  "payload_kg": 240,
+  "range_m": 200000,
+  "schema_version": 1,
+  "segments": [
+    {
+      "altitude_m": 0,
+      "duration_s": 120,
+      "reserve": false,
+      "rotation_rad_s": 250,
+      "shaft_W": [
+        120000,
+        120000
+      ],
+      "temperature_K": 288.15
+    },
+    {
+      "altitude_m": 1500,
+      "duration_s": 480,
+      "reserve": false,
+      "rotation_rad_s": 240,
+      "shaft_W": [
+        102000.0,
+        78000.0
+      ],
+      "temperature_K": 283.15
+    },
+    {
+      "altitude_m": 2438.4,
+      "duration_s": 2601.088711691166,
+      "reserve": false,
+      "rotation_rad_s": 220,
+      "shaft_W": [
+        72000.0,
+        72000.0
+      ],
+      "temperature_K": 273.15
+    },
+    {
+      "altitude_m": 1000,
+      "duration_s": 300,
+      "reserve": false,
+      "rotation_rad_s": 200,
+      "shaft_W": [
+        42000.0,
+        24000.0
+      ],
+      "temperature_K": 288.15
+    },
+    {
+      "altitude_m": 1000,
+      "duration_s": 900,
+      "reserve": true,
+      "rotation_rad_s": 220,
+      "shaft_W": [
+        66000.0,
+        66000.0
+      ],
+      "temperature_K": 288.15
+    }
+  ],
+  "source": {
+    "assumptions": "Prescribed shaft profile, segment times/fractions, reserves, limits and light payload are research choices; no actual flight trajectory or aircraft replacement sizing",
+    "reference": "NASA X-57 Mod IV overview",
+    "reference_facts": "two 60 kW cruise motors; 172 mph cruise",
+    "source_id": "NASA-X57"
+  },
+  "system_mass_limit_kg": 650,
+  "system_volume_limit_m3": 1.5,
+  "units": {
+    "altitude": "m",
+    "energy": "J",
+    "mass": "kg",
+    "power": "W",
+    "rotation": "rad/s",
+    "temperature": "K",
+    "time": "s",
+    "volume": "m3"
+  }
+}

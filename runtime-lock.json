@@ -1,0 +1,7 @@
+{
+  "install_required": false,
+  "model_version": "0.1.0",
+  "network": "none",
+  "python": "CPython 3.11 or 3.12",
+  "runtime_dependencies": []
+}

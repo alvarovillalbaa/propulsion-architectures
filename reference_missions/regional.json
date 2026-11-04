@@ -1,0 +1,88 @@
+{
+  "evidence_class": "synthetic_fixture",
+  "family": "regional",
+  "id": "regional-reference-v1",
+  "limitations": [
+    "Source-anchored synthetic demand envelope; no measured profile or aerodynamic mass feedback.",
+    "Reserve is a flown 900 s scenario, not a regulatory reserve requirement.",
+    "Equal task is prescribed shaft profile and payload; global aircraft feasibility unknown."
+  ],
+  "payload_kg": 5250,
+  "range_m": 672500.0,
+  "schema_version": 1,
+  "segments": [
+    {
+      "altitude_m": 0,
+      "duration_s": 120,
+      "reserve": false,
+      "rotation_rad_s": 250,
+      "shaft_W": [
+        3579359.3856,
+        3579359.3856
+      ],
+      "temperature_K": 288.15
+    },
+    {
+      "altitude_m": 1500,
+      "duration_s": 480,
+      "reserve": false,
+      "rotation_rad_s": 240,
+      "shaft_W": [
+        3042455.47776,
+        2326583.6006400003
+      ],
+      "temperature_K": 283.15
+    },
+    {
+      "altitude_m": 5000,
+      "duration_s": 5173.076923076923,
+      "reserve": false,
+      "rotation_rad_s": 220,
+      "shaft_W": [
+        2147615.63136,
+        2147615.63136
+      ],
+      "temperature_K": 273.15
+    },
+    {
+      "altitude_m": 1000,
+      "duration_s": 300,
+      "reserve": false,
+      "rotation_rad_s": 200,
+      "shaft_W": [
+        1252775.78496,
+        715871.8771200001
+      ],
+      "temperature_K": 288.15
+    },
+    {
+      "altitude_m": 1000,
+      "duration_s": 900,
+      "reserve": true,
+      "rotation_rad_s": 220,
+      "shaft_W": [
+        1968647.6620800002,
+        1968647.6620800002
+      ],
+      "temperature_K": 288.15
+    }
+  ],
+  "source": {
+    "assumptions": "Prescribed shaft profile, segment times/fractions, reserves, limits and light payload are research choices; no actual flight trajectory or aircraft replacement sizing",
+    "reference": "ATR 42-600 June 2022 manufacturer sheet",
+    "reference_facts": "2400 SHP per engine; 5250 kg max payload; 1345 km max-pax range",
+    "source_id": "ATR-2022"
+  },
+  "system_mass_limit_kg": 6500,
+  "system_volume_limit_m3": 16,
+  "units": {
+    "altitude": "m",
+    "energy": "J",
+    "mass": "kg",
+    "power": "W",
+    "rotation": "rad/s",
+    "temperature": "K",
+    "time": "s",
+    "volume": "m3"
+  }
+}
