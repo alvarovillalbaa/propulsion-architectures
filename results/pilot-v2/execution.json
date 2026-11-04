@@ -1,0 +1,15 @@
+{
+  "attempted": 272,
+  "counts": {
+    "conditional": 199,
+    "infeasible": 73
+  },
+  "cpu_s": 0.22602,
+  "end": "2026-11-04T21:15:52.559115+00:00",
+  "ledger_sha256": "403d3ace25737d559e5f91a99cf3c840542e9a2f33230fd801aaf6ea1f4ca359",
+  "provider_calls": 0,
+  "purchased_spend_EUR": 0,
+  "scheduled": 272,
+  "start": "2026-11-04T21:15:52.331889+00:00",
+  "wall_s": 0.2271749589126557
+}
