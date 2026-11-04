@@ -1,0 +1,1492 @@
+{
+  "H1": {
+    "denominator": "All sized baseline pairs, including infeasible systems; not an operational ranking",
+    "outcome": "supported as boundary-accounting sensitivity",
+    "rank_reversal_case_count": 8,
+    "rank_reversal_pair_count": 40,
+    "scheduled_cases": 8
+  },
+  "H2": {
+    "effect": {
+      "groups": 2,
+      "interpretation": "Conditional synthetic group-resampling interval; no empirical population coverage claim",
+      "interval_95_percent": [
+        0.0,
+        0.0
+      ],
+      "mean_percent": 0.0
+    },
+    "fixed_conditional_cases": 4,
+    "grid_conditional_cases": 4,
+    "outcome": "not supported at the preregistered 2% threshold",
+    "paired_cases": 4,
+    "scheduled_cases": 8
+  },
+  "H3": {
+    "outcome": "conditional taxonomy supported; empirical hypothesis inconclusive",
+    "reason": "SAF shares engine cards by construction; no selected approved blend/engine or measured engineering-change data."
+  },
+  "arm_counts": {
+    "battery/common/auxiliaries/0.6": {
+      "conditional": 1,
+      "infeasible": 7
+    },
+    "battery/common/buffer_transients/0.6": {
+      "conditional": 1,
+      "infeasible": 7
+    },
+    "battery/common/containment/0.6": {
+      "conditional": 2,
+      "infeasible": 6
+    },
+    "battery/common/none/0.6": {
+      "conditional": 1,
+      "infeasible": 7
+    },
+    "battery/common/thermal_mass/0.6": {
+      "conditional": 1,
+      "infeasible": 7
+    },
+    "battery/speculative/none/0.6": {
+      "conditional": 3,
+      "infeasible": 5
+    },
+    "conventional/common/auxiliaries/0.6": {
+      "conditional": 8
+    },
+    "conventional/common/buffer_transients/0.6": {
+      "conditional": 7,
+      "infeasible": 1
+    },
+    "conventional/common/containment/0.6": {
+      "conditional": 8
+    },
+    "conventional/common/none/0.6": {
+      "conditional": 7,
+      "infeasible": 1
+    },
+    "conventional/common/thermal_mass/0.6": {
+      "conditional": 8
+    },
+    "conventional/speculative/none/0.6": {
+      "conditional": 8
+    },
+    "hydrogen_combustion/common/auxiliaries/0.6": {
+      "conditional": 5,
+      "infeasible": 3
+    },
+    "hydrogen_combustion/common/buffer_transients/0.6": {
+      "conditional": 5,
+      "infeasible": 3
+    },
+    "hydrogen_combustion/common/containment/0.6": {
+      "conditional": 8
+    },
+    "hydrogen_combustion/common/none/0.6": {
+      "conditional": 5,
+      "infeasible": 3
+    },
+    "hydrogen_combustion/common/thermal_mass/0.6": {
+      "conditional": 8
+    },
+    "hydrogen_combustion/speculative/none/0.6": {
+      "conditional": 7,
+      "infeasible": 1
+    },
+    "hydrogen_fc/common/auxiliaries/0.6": {
+      "conditional": 4,
+      "infeasible": 4
+    },
+    "hydrogen_fc/common/buffer_transients/0.6": {
+      "conditional": 4,
+      "infeasible": 4
+    },
+    "hydrogen_fc/common/containment/0.6": {
+      "conditional": 4,
+      "infeasible": 4
+    },
+    "hydrogen_fc/common/grid/0.4": {
+      "conditional": 4,
+      "infeasible": 4
+    },
+    "hydrogen_fc/common/grid/0.6": {
+      "conditional": 4,
+      "infeasible": 4
+    },
+    "hydrogen_fc/common/grid/0.8": {
+      "conditional": 4,
+      "infeasible": 4
+    },
+    "hydrogen_fc/common/grid/1.0": {
+      "conditional": 4,
+      "infeasible": 4
+    },
+    "hydrogen_fc/common/none/0.6": {
+      "conditional": 4,
+      "infeasible": 4
+    },
+    "hydrogen_fc/common/thermal_mass/0.6": {
+      "conditional": 4,
+      "infeasible": 4
+    },
+    "hydrogen_fc/speculative/none/0.6": {
+      "conditional": 4,
+      "infeasible": 4
+    },
+    "saf/common/auxiliaries/0.6": {
+      "conditional": 8
+    },
+    "saf/common/buffer_transients/0.6": {
+      "conditional": 8
+    },
+    "saf/common/containment/0.6": {
+      "conditional": 8
+    },
+    "saf/common/none/0.6": {
+      "conditional": 8
+    },
+    "saf/common/thermal_mass/0.6": {
+      "conditional": 8
+    },
+    "saf/speculative/none/0.6": {
+      "conditional": 8
+    }
+  },
+  "attempted": 272,
+  "boundary_rank_reversals": [
+    {
+      "carrier_only_mass_difference_kg": 15.81068660918243,
+      "chains": [
+        "conventional",
+        "hydrogen_fc"
+      ],
+      "full_mass_difference_kg": -152.75073032336329,
+      "scenario": "light-w0-d0.7-T278.15",
+      "statuses": [
+        "conditional",
+        "conditional"
+      ]
+    },
+    {
+      "carrier_only_mass_difference_kg": 13.219967717401909,
+      "chains": [
+        "conventional",
+        "hydrogen_combustion"
+      ],
+      "full_mass_difference_kg": -17.03605823313484,
+      "scenario": "light-w0-d0.7-T278.15",
+      "statuses": [
+        "conditional",
+        "conditional"
+      ]
+    },
+    {
+      "carrier_only_mass_difference_kg": 15.504835267061527,
+      "chains": [
+        "saf",
+        "hydrogen_fc"
+      ],
+      "full_mass_difference_kg": -153.10837654432822,
+      "scenario": "light-w0-d0.7-T278.15",
+      "statuses": [
+        "conditional",
+        "conditional"
+      ]
+    },
+    {
+      "carrier_only_mass_difference_kg": 12.914116375281006,
+      "chains": [
+        "saf",
+        "hydrogen_combustion"
+      ],
+      "full_mass_difference_kg": -17.393704454099776,
+      "scenario": "light-w0-d0.7-T278.15",
+      "statuses": [
+        "conditional",
+        "conditional"
+      ]
+    },
+    {
+      "carrier_only_mass_difference_kg": -2.5907188917805204,
+      "chains": [
+        "hydrogen_fc",
+        "hydrogen_combustion"
+      ],
+      "full_mass_difference_kg": 135.71467209022845,
+      "scenario": "light-w0-d0.7-T278.15",
+      "statuses": [
+        "conditional",
+        "conditional"
+      ]
+    },
+    {
+      "carrier_only_mass_difference_kg": 22.31947216539177,
+      "chains": [
+        "conventional",
+        "hydrogen_fc"
+      ],
+      "full_mass_difference_kg": -154.77741964121543,
+      "scenario": "light-w0-d1.3-T278.15",
+      "statuses": [
+        "conditional",
+        "conditional"
+      ]
+    },
+    {
+      "carrier_only_mass_difference_kg": 18.793950697747523,
+      "chains": [
+        "conventional",
+        "hydrogen_combustion"
+      ],
+      "full_mass_difference_kg": -24.21903331095362,
+      "scenario": "light-w0-d1.3-T278.15",
+      "statuses": [
+        "conditional",
+        "conditional"
+      ]
+    },
+    {
+      "carrier_only_mass_difference_kg": 21.884663611578613,
+      "chains": [
+        "saf",
+        "hydrogen_fc"
+      ],
+      "full_mass_difference_kg": -155.28586153666748,
+      "scenario": "light-w0-d1.3-T278.15",
+      "statuses": [
+        "conditional",
+        "conditional"
+      ]
+    },
+    {
+      "carrier_only_mass_difference_kg": 18.359142143934367,
+      "chains": [
+        "saf",
+        "hydrogen_combustion"
+      ],
+      "full_mass_difference_kg": -24.72747520640567,
+      "scenario": "light-w0-d1.3-T278.15",
+      "statuses": [
+        "conditional",
+        "conditional"
+      ]
+    },
+    {
+      "carrier_only_mass_difference_kg": -3.5255214676442463,
+      "chains": [
+        "hydrogen_fc",
+        "hydrogen_combustion"
+      ],
+      "full_mass_difference_kg": 130.5583863302618,
+      "scenario": "light-w0-d1.3-T278.15",
+      "statuses": [
+        "conditional",
+        "conditional"
+      ]
+    },
+    {
+      "carrier_only_mass_difference_kg": 21.100519599620274,
+      "chains": [
+        "conventional",
+        "hydrogen_fc"
+      ],
+      "full_mass_difference_kg": -134.20648236823644,
+      "scenario": "light-w1-d0.7-T278.15",
+      "statuses": [
+        "conditional",
+        "conditional"
+      ]
+    },
+    {
+      "carrier_only_mass_difference_kg": 17.199931396980347,
+      "chains": [
+        "conventional",
+        "hydrogen_combustion"
+      ],
+      "full_mass_difference_kg": -23.72485095684226,
+      "scenario": "light-w1-d0.7-T278.15",
+      "statuses": [
+        "conditional",
+        "conditional"
+      ]
+    },
+    {
+      "carrier_only_mass_difference_kg": 20.702589573268604,
+      "chains": [
+        "saf",
+        "hydrogen_fc"
+      ],
+      "full_mass_difference_kg": -134.67447097224797,
+      "scenario": "light-w1-d0.7-T278.15",
+      "statuses": [
+        "conditional",
+        "conditional"
+      ]
+    },
+    {
+      "carrier_only_mass_difference_kg": 16.802001370628673,
+      "chains": [
+        "saf",
+        "hydrogen_combustion"
+      ],
+      "full_mass_difference_kg": -24.1928395608538,
+      "scenario": "light-w1-d0.7-T278.15",
+      "statuses": [
+        "conditional",
+        "conditional"
+      ]
+    },
+    {
+      "carrier_only_mass_difference_kg": -3.9005882026399297,
+      "chains": [
+        "hydrogen_fc",
+        "hydrogen_combustion"
+      ],
+      "full_mass_difference_kg": 110.48163141139418,
+      "scenario": "light-w1-d0.7-T278.15",
+      "statuses": [
+        "conditional",
+        "conditional"
+      ]
+    },
+    {
+      "carrier_only_mass_difference_kg": 30.631140854830235,
+      "chains": [
+        "conventional",
+        "hydrogen_fc"
+      ],
+      "full_mass_difference_kg": -135.8547016238942,
+      "scenario": "light-w1-d1.3-T278.15",
+      "statuses": [
+        "conditional",
+        "conditional"
+      ]
+    },
+    {
+      "carrier_only_mass_difference_kg": 25.10522788159973,
+      "chains": [
+        "conventional",
+        "hydrogen_combustion"
+      ],
+      "full_mass_difference_kg": -34.629079383018734,
+      "scenario": "light-w1-d1.3-T278.15",
+      "statuses": [
+        "conditional",
+        "conditional"
+      ]
+    },
+    {
+      "carrier_only_mass_difference_kg": 30.050317375834062,
+      "chains": [
+        "saf",
+        "hydrogen_fc"
+      ],
+      "full_mass_difference_kg": -136.53778345012543,
+      "scenario": "light-w1-d1.3-T278.15",
+      "statuses": [
+        "conditional",
+        "conditional"
+      ]
+    },
+    {
+      "carrier_only_mass_difference_kg": 24.524404402603558,
+      "chains": [
+        "saf",
+        "hydrogen_combustion"
+      ],
+      "full_mass_difference_kg": -35.31216120924998,
+      "scenario": "light-w1-d1.3-T278.15",
+      "statuses": [
+        "conditional",
+        "conditional"
+      ]
+    },
+    {
+      "carrier_only_mass_difference_kg": -5.525912973230508,
+      "chains": [
+        "hydrogen_fc",
+        "hydrogen_combustion"
+      ],
+      "full_mass_difference_kg": 101.22562224087545,
+      "scenario": "light-w1-d1.3-T278.15",
+      "statuses": [
+        "conditional",
+        "conditional"
+      ]
+    },
+    {
+      "carrier_only_mass_difference_kg": 916.4984646595449,
+      "chains": [
+        "conventional",
+        "hydrogen_fc"
+      ],
+      "full_mass_difference_kg": -5619.36167492341,
+      "scenario": "regional-w0-d0.7-T278.15",
+      "statuses": [
+        "conditional",
+        "infeasible"
+      ]
+    },
+    {
+      "carrier_only_mass_difference_kg": 748.8477625549199,
+      "chains": [
+        "conventional",
+        "hydrogen_combustion"
+      ],
+      "full_mass_difference_kg": -968.1789109251686,
+      "scenario": "regional-w0-d0.7-T278.15",
+      "statuses": [
+        "conditional",
+        "infeasible"
+      ]
+    },
+    {
+      "carrier_only_mass_difference_kg": 899.1734531226275,
+      "chains": [
+        "saf",
+        "hydrogen_fc"
+      ],
+      "full_mass_difference_kg": -5639.626041042791,
+      "scenario": "regional-w0-d0.7-T278.15",
+      "statuses": [
+        "conditional",
+        "infeasible"
+      ]
+    },
+    {
+      "carrier_only_mass_difference_kg": 731.5227510180025,
+      "chains": [
+        "saf",
+        "hydrogen_combustion"
+      ],
+      "full_mass_difference_kg": -988.4432770445501,
+      "scenario": "regional-w0-d0.7-T278.15",
+      "statuses": [
+        "conditional",
+        "infeasible"
+      ]
+    },
+    {
+      "carrier_only_mass_difference_kg": -167.65070210462505,
+      "chains": [
+        "hydrogen_fc",
+        "hydrogen_combustion"
+      ],
+      "full_mass_difference_kg": 4651.182763998241,
+      "scenario": "regional-w0-d0.7-T278.15",
+      "statuses": [
+        "infeasible",
+        "infeasible"
+      ]
+    },
+    {
+      "carrier_only_mass_difference_kg": 1477.2220376896698,
+      "chains": [
+        "conventional",
+        "hydrogen_fc"
+      ],
+      "full_mass_difference_kg": -7650.939552774002,
+      "scenario": "regional-w0-d1.3-T278.15",
+      "statuses": [
+        "infeasible",
+        "infeasible"
+      ]
+    },
+    {
+      "carrier_only_mass_difference_kg": 1208.542853905546,
+      "chains": [
+        "conventional",
+        "hydrogen_combustion"
+      ],
+      "full_mass_difference_kg": -1562.514789532922,
+      "scenario": "regional-w0-d1.3-T278.15",
+      "statuses": [
+        "infeasible",
+        "infeasible"
+      ]
+    },
+    {
+      "carrier_only_mass_difference_kg": 1449.2617232789858,
+      "chains": [
+        "saf",
+        "hydrogen_fc"
+      ],
+      "full_mass_difference_kg": -7683.643603032427,
+      "scenario": "regional-w0-d1.3-T278.15",
+      "statuses": [
+        "conditional",
+        "infeasible"
+      ]
+    },
+    {
+      "carrier_only_mass_difference_kg": 1180.582539494862,
+      "chains": [
+        "saf",
+        "hydrogen_combustion"
+      ],
+      "full_mass_difference_kg": -1595.218839791347,
+      "scenario": "regional-w0-d1.3-T278.15",
+      "statuses": [
+        "conditional",
+        "infeasible"
+      ]
+    },
+    {
+      "carrier_only_mass_difference_kg": -268.67918378412367,
+      "chains": [
+        "hydrogen_fc",
+        "hydrogen_combustion"
+      ],
+      "full_mass_difference_kg": 6088.42476324108,
+      "scenario": "regional-w0-d1.3-T278.15",
+      "statuses": [
+        "infeasible",
+        "infeasible"
+      ]
+    },
+    {
+      "carrier_only_mass_difference_kg": 716.429278775766,
+      "chains": [
+        "conventional",
+        "hydrogen_fc"
+      ],
+      "full_mass_difference_kg": -4160.209746719341,
+      "scenario": "regional-w1-d0.7-T278.15",
+      "statuses": [
+        "conditional",
+        "infeasible"
+      ]
+    },
+    {
+      "carrier_only_mass_difference_kg": 588.341294605426,
+      "chains": [
+        "conventional",
+        "hydrogen_combustion"
+      ],
+      "full_mass_difference_kg": -798.0113265786522,
+      "scenario": "regional-w1-d0.7-T278.15",
+      "statuses": [
+        "conditional",
+        "conditional"
+      ]
+    },
+    {
+      "carrier_only_mass_difference_kg": 702.8176740860392,
+      "chains": [
+        "saf",
+        "hydrogen_fc"
+      ],
+      "full_mass_difference_kg": -4176.194629584024,
+      "scenario": "regional-w1-d0.7-T278.15",
+      "statuses": [
+        "conditional",
+        "infeasible"
+      ]
+    },
+    {
+      "carrier_only_mass_difference_kg": 574.7296899156993,
+      "chains": [
+        "saf",
+        "hydrogen_combustion"
+      ],
+      "full_mass_difference_kg": -813.9962094433358,
+      "scenario": "regional-w1-d0.7-T278.15",
+      "statuses": [
+        "conditional",
+        "conditional"
+      ]
+    },
+    {
+      "carrier_only_mass_difference_kg": -128.08798417033998,
+      "chains": [
+        "hydrogen_fc",
+        "hydrogen_combustion"
+      ],
+      "full_mass_difference_kg": 3362.1984201406885,
+      "scenario": "regional-w1-d0.7-T278.15",
+      "statuses": [
+        "infeasible",
+        "conditional"
+      ]
+    },
+    {
+      "carrier_only_mass_difference_kg": 1091.5438890004014,
+      "chains": [
+        "conventional",
+        "hydrogen_fc"
+      ],
+      "full_mass_difference_kg": -4227.032375041439,
+      "scenario": "regional-w1-d1.3-T278.15",
+      "statuses": [
+        "conditional",
+        "infeasible"
+      ]
+    },
+    {
+      "carrier_only_mass_difference_kg": 900.3699683172707,
+      "chains": [
+        "conventional",
+        "hydrogen_combustion"
+      ],
+      "full_mass_difference_kg": -1221.2391674976625,
+      "scenario": "regional-w1-d1.3-T278.15",
+      "statuses": [
+        "conditional",
+        "infeasible"
+      ]
+    },
+    {
+      "carrier_only_mass_difference_kg": 1070.7133265435275,
+      "chains": [
+        "saf",
+        "hydrogen_fc"
+      ],
+      "full_mass_difference_kg": -4251.494891289058,
+      "scenario": "regional-w1-d1.3-T278.15",
+      "statuses": [
+        "conditional",
+        "infeasible"
+      ]
+    },
+    {
+      "carrier_only_mass_difference_kg": 879.5394058603969,
+      "chains": [
+        "saf",
+        "hydrogen_combustion"
+      ],
+      "full_mass_difference_kg": -1245.7016837452811,
+      "scenario": "regional-w1-d1.3-T278.15",
+      "statuses": [
+        "conditional",
+        "infeasible"
+      ]
+    },
+    {
+      "carrier_only_mass_difference_kg": -191.17392068313063,
+      "chains": [
+        "hydrogen_fc",
+        "hydrogen_combustion"
+      ],
+      "full_mass_difference_kg": 3005.7932075437766,
+      "scenario": "regional-w1-d1.3-T278.15",
+      "statuses": [
+        "infeasible",
+        "infeasible"
+      ]
+    }
+  ],
+  "break_even_intervals": [
+    {
+      "ambient_K": 278.15,
+      "comparison": "battery/conventional",
+      "conclusion": "no crossing demonstrated on feasible sampled endpoints",
+      "duration_factor_brackets": [],
+      "eligible_adjacent_pairs": 0,
+      "group": "light-w0"
+    },
+    {
+      "ambient_K": 278.15,
+      "comparison": "battery/hydrogen_fc",
+      "conclusion": "no crossing demonstrated on feasible sampled endpoints",
+      "duration_factor_brackets": [],
+      "eligible_adjacent_pairs": 0,
+      "group": "light-w0"
+    },
+    {
+      "ambient_K": 278.15,
+      "comparison": "battery/conventional",
+      "conclusion": "no crossing demonstrated on feasible sampled endpoints",
+      "duration_factor_brackets": [],
+      "eligible_adjacent_pairs": 0,
+      "group": "light-w1"
+    },
+    {
+      "ambient_K": 278.15,
+      "comparison": "battery/hydrogen_fc",
+      "conclusion": "no crossing demonstrated on feasible sampled endpoints",
+      "duration_factor_brackets": [],
+      "eligible_adjacent_pairs": 0,
+      "group": "light-w1"
+    },
+    {
+      "ambient_K": 278.15,
+      "comparison": "battery/conventional",
+      "conclusion": "no crossing demonstrated on feasible sampled endpoints",
+      "duration_factor_brackets": [],
+      "eligible_adjacent_pairs": 0,
+      "group": "regional-w0"
+    },
+    {
+      "ambient_K": 278.15,
+      "comparison": "battery/hydrogen_fc",
+      "conclusion": "no crossing demonstrated on feasible sampled endpoints",
+      "duration_factor_brackets": [],
+      "eligible_adjacent_pairs": 0,
+      "group": "regional-w0"
+    },
+    {
+      "ambient_K": 278.15,
+      "comparison": "battery/conventional",
+      "conclusion": "no crossing demonstrated on feasible sampled endpoints",
+      "duration_factor_brackets": [],
+      "eligible_adjacent_pairs": 0,
+      "group": "regional-w1"
+    },
+    {
+      "ambient_K": 278.15,
+      "comparison": "battery/hydrogen_fc",
+      "conclusion": "no crossing demonstrated on feasible sampled endpoints",
+      "duration_factor_brackets": [],
+      "eligible_adjacent_pairs": 0,
+      "group": "regional-w1"
+    }
+  ],
+  "constraint_counts": {
+    "installed_mass": 91,
+    "installed_volume": 26
+  },
+  "counts": {
+    "conditional": 181,
+    "infeasible": 91
+  },
+  "frontiers": [
+    {
+      "conditional_chains": [
+        "battery",
+        "saf",
+        "hydrogen_fc"
+      ],
+      "points": [
+        {
+          "chain": "battery",
+          "mass_kg": 579.250263651401,
+          "source_J": 318483934.4886989
+        },
+        {
+          "chain": "saf",
+          "mass_kg": 166.44360341464602,
+          "source_J": 858161710.2523761
+        },
+        {
+          "chain": "hydrogen_fc",
+          "mass_kg": 319.55197995897424,
+          "source_J": 584769235.8632708
+        }
+      ],
+      "scenario": "light-w0-d0.7-T278.15"
+    },
+    {
+      "conditional_chains": [
+        "saf",
+        "hydrogen_fc"
+      ],
+      "points": [
+        {
+          "chain": "saf",
+          "mass_kg": 176.49664838045368,
+          "source_J": 1219991547.4791691
+        },
+        {
+          "chain": "hydrogen_fc",
+          "mass_kg": 331.78250991712116,
+          "source_J": 841350504.5269697
+        }
+      ],
+      "scenario": "light-w0-d1.3-T278.15"
+    },
+    {
+      "conditional_chains": [
+        "saf",
+        "hydrogen_fc"
+      ],
+      "points": [
+        {
+          "chain": "saf",
+          "mass_kg": 182.94739806174184,
+          "source_J": 900953297.142863
+        },
+        {
+          "chain": "hydrogen_fc",
+          "mass_kg": 317.6218690339898,
+          "source_J": 567810978.8858266
+        }
+      ],
+      "scenario": "light-w1-d0.7-T278.15"
+    },
+    {
+      "conditional_chains": [
+        "saf",
+        "hydrogen_fc"
+      ],
+      "points": [
+        {
+          "chain": "saf",
+          "mass_kg": 197.28694620972212,
+          "source_J": 1315042328.5654001
+        },
+        {
+          "chain": "hydrogen_fc",
+          "mass_kg": 333.82472965984755,
+          "source_J": 838557547.6827629
+        }
+      ],
+      "scenario": "light-w1-d1.3-T278.15"
+    },
+    {
+      "conditional_chains": [
+        "saf"
+      ],
+      "points": [
+        {
+          "chain": "saf",
+          "mass_kg": 5666.4100435369455,
+          "source_J": 45088200128.18184
+        }
+      ],
+      "scenario": "regional-w0-d0.7-T278.15"
+    },
+    {
+      "conditional_chains": [
+        "saf"
+      ],
+      "points": [
+        {
+          "chain": "saf",
+          "mass_kg": 6495.722319473111,
+          "source_J": 72766488444.14656
+        }
+      ],
+      "scenario": "regional-w0-d1.3-T278.15"
+    },
+    {
+      "conditional_chains": [
+        "saf"
+      ],
+      "points": [
+        {
+          "chain": "saf",
+          "mass_kg": 5468.291109949281,
+          "source_J": 33122618496.926144
+        }
+      ],
+      "scenario": "regional-w1-d0.7-T278.15"
+    },
+    {
+      "conditional_chains": [
+        "saf"
+      ],
+      "points": [
+        {
+          "chain": "saf",
+          "mass_kg": 6033.466668811636,
+          "source_J": 50689304388.64228
+        }
+      ],
+      "scenario": "regional-w1-d1.3-T278.15"
+    }
+  ],
+  "independent_synthetic_groups": 4,
+  "limitations": [
+    "No measured aircraft, calibrated component curve, LCA, price forecast or certification evidence.",
+    "Main includes unseen synthetic profile shape; no trained surrogate, independent empirical holdout or physical validation."
+  ],
+  "paired_buffer_comparisons": [
+    {
+      "fixed_status": "conditional",
+      "grid_status": "conditional",
+      "group": "light-w0",
+      "mass_reduction_percent": 0.0,
+      "scenario": "light-w0-d0.7-T278.15",
+      "selected_fraction": 0.6
+    },
+    {
+      "fixed_status": "conditional",
+      "grid_status": "conditional",
+      "group": "light-w0",
+      "mass_reduction_percent": 0.0,
+      "scenario": "light-w0-d1.3-T278.15",
+      "selected_fraction": 0.6
+    },
+    {
+      "fixed_status": "conditional",
+      "grid_status": "conditional",
+      "group": "light-w1",
+      "mass_reduction_percent": 0.0,
+      "scenario": "light-w1-d0.7-T278.15",
+      "selected_fraction": 0.6
+    },
+    {
+      "fixed_status": "conditional",
+      "grid_status": "conditional",
+      "group": "light-w1",
+      "mass_reduction_percent": 0.0,
+      "scenario": "light-w1-d1.3-T278.15",
+      "selected_fraction": 0.6
+    },
+    {
+      "fixed_status": "unavailable",
+      "grid_status": "unavailable",
+      "group": "regional-w0",
+      "mass_reduction_percent": null,
+      "scenario": "regional-w0-d0.7-T278.15"
+    },
+    {
+      "fixed_status": "unavailable",
+      "grid_status": "unavailable",
+      "group": "regional-w0",
+      "mass_reduction_percent": null,
+      "scenario": "regional-w0-d1.3-T278.15"
+    },
+    {
+      "fixed_status": "unavailable",
+      "grid_status": "unavailable",
+      "group": "regional-w1",
+      "mass_reduction_percent": null,
+      "scenario": "regional-w1-d0.7-T278.15"
+    },
+    {
+      "fixed_status": "unavailable",
+      "grid_status": "unavailable",
+      "group": "regional-w1",
+      "mass_reduction_percent": null,
+      "scenario": "regional-w1-d1.3-T278.15"
+    }
+  ],
+  "scenario_count": 8,
+  "scheduled": 272,
+  "sensitivity": [
+    {
+      "caveat": "Descriptive association in correlated synthetic design, not independent causal attribution; includes infeasible sized systems.",
+      "chain": "battery",
+      "factor": "storage",
+      "group_correlation": -0.2841577706541998,
+      "groups": 4
+    },
+    {
+      "caveat": "Descriptive association in correlated synthetic design, not independent causal attribution; includes infeasible sized systems.",
+      "chain": "battery",
+      "factor": "tank",
+      "group_correlation": -0.01961897121779395,
+      "groups": 4
+    },
+    {
+      "caveat": "Descriptive association in correlated synthetic design, not independent causal attribution; includes infeasible sized systems.",
+      "chain": "battery",
+      "factor": "power_density",
+      "group_correlation": -0.2841577706541998,
+      "groups": 4
+    },
+    {
+      "caveat": "Descriptive association in correlated synthetic design, not independent causal attribution; includes infeasible sized systems.",
+      "chain": "battery",
+      "factor": "efficiency",
+      "group_correlation": 0.2841577706541979,
+      "groups": 4
+    },
+    {
+      "caveat": "Descriptive association in correlated synthetic design, not independent causal attribution; includes infeasible sized systems.",
+      "chain": "battery",
+      "factor": "cooling",
+      "group_correlation": 0.2841577706541988,
+      "groups": 4
+    },
+    {
+      "caveat": "Descriptive association in correlated synthetic design, not independent causal attribution; includes infeasible sized systems.",
+      "chain": "battery",
+      "factor": "cruise_fraction",
+      "group_correlation": 0.9760626439316937,
+      "groups": 4
+    },
+    {
+      "caveat": "Descriptive association in correlated synthetic design, not independent causal attribution; includes infeasible sized systems.",
+      "chain": "conventional",
+      "factor": "storage",
+      "group_correlation": -0.6941018219349512,
+      "groups": 4
+    },
+    {
+      "caveat": "Descriptive association in correlated synthetic design, not independent causal attribution; includes infeasible sized systems.",
+      "chain": "conventional",
+      "factor": "tank",
+      "group_correlation": 0.44069338564788274,
+      "groups": 4
+    },
+    {
+      "caveat": "Descriptive association in correlated synthetic design, not independent causal attribution; includes infeasible sized systems.",
+      "chain": "conventional",
+      "factor": "power_density",
+      "group_correlation": -0.6941018219349512,
+      "groups": 4
+    },
+    {
+      "caveat": "Descriptive association in correlated synthetic design, not independent causal attribution; includes infeasible sized systems.",
+      "chain": "conventional",
+      "factor": "efficiency",
+      "group_correlation": 0.6941018219349497,
+      "groups": 4
+    },
+    {
+      "caveat": "Descriptive association in correlated synthetic design, not independent causal attribution; includes infeasible sized systems.",
+      "chain": "conventional",
+      "factor": "cooling",
+      "group_correlation": 0.6941018219349504,
+      "groups": 4
+    },
+    {
+      "caveat": "Descriptive association in correlated synthetic design, not independent causal attribution; includes infeasible sized systems.",
+      "chain": "conventional",
+      "factor": "cruise_fraction",
+      "group_correlation": 0.772079570475192,
+      "groups": 4
+    },
+    {
+      "caveat": "Descriptive association in correlated synthetic design, not independent causal attribution; includes infeasible sized systems.",
+      "chain": "saf",
+      "factor": "storage",
+      "group_correlation": -0.6971167190555224,
+      "groups": 4
+    },
+    {
+      "caveat": "Descriptive association in correlated synthetic design, not independent causal attribution; includes infeasible sized systems.",
+      "chain": "saf",
+      "factor": "tank",
+      "group_correlation": 0.4444298657120469,
+      "groups": 4
+    },
+    {
+      "caveat": "Descriptive association in correlated synthetic design, not independent causal attribution; includes infeasible sized systems.",
+      "chain": "saf",
+      "factor": "power_density",
+      "group_correlation": -0.6971167190555224,
+      "groups": 4
+    },
+    {
+      "caveat": "Descriptive association in correlated synthetic design, not independent causal attribution; includes infeasible sized systems.",
+      "chain": "saf",
+      "factor": "efficiency",
+      "group_correlation": 0.697116719055521,
+      "groups": 4
+    },
+    {
+      "caveat": "Descriptive association in correlated synthetic design, not independent causal attribution; includes infeasible sized systems.",
+      "chain": "saf",
+      "factor": "cooling",
+      "group_correlation": 0.6971167190555217,
+      "groups": 4
+    },
+    {
+      "caveat": "Descriptive association in correlated synthetic design, not independent causal attribution; includes infeasible sized systems.",
+      "chain": "saf",
+      "factor": "cruise_fraction",
+      "group_correlation": 0.7694208174550309,
+      "groups": 4
+    },
+    {
+      "caveat": "Descriptive association in correlated synthetic design, not independent causal attribution; includes infeasible sized systems.",
+      "chain": "hydrogen_fc",
+      "factor": "storage",
+      "group_correlation": 0.29700953391248586,
+      "groups": 4
+    },
+    {
+      "caveat": "Descriptive association in correlated synthetic design, not independent causal attribution; includes infeasible sized systems.",
+      "chain": "hydrogen_fc",
+      "factor": "tank",
+      "group_correlation": -0.568796285574698,
+      "groups": 4
+    },
+    {
+      "caveat": "Descriptive association in correlated synthetic design, not independent causal attribution; includes infeasible sized systems.",
+      "chain": "hydrogen_fc",
+      "factor": "power_density",
+      "group_correlation": 0.29700953391248586,
+      "groups": 4
+    },
+    {
+      "caveat": "Descriptive association in correlated synthetic design, not independent causal attribution; includes infeasible sized systems.",
+      "chain": "hydrogen_fc",
+      "factor": "efficiency",
+      "group_correlation": -0.29700953391248774,
+      "groups": 4
+    },
+    {
+      "caveat": "Descriptive association in correlated synthetic design, not independent causal attribution; includes infeasible sized systems.",
+      "chain": "hydrogen_fc",
+      "factor": "cooling",
+      "group_correlation": -0.29700953391248686,
+      "groups": 4
+    },
+    {
+      "caveat": "Descriptive association in correlated synthetic design, not independent causal attribution; includes infeasible sized systems.",
+      "chain": "hydrogen_fc",
+      "factor": "cruise_fraction",
+      "group_correlation": 0.9241055532573759,
+      "groups": 4
+    },
+    {
+      "caveat": "Descriptive association in correlated synthetic design, not independent causal attribution; includes infeasible sized systems.",
+      "chain": "hydrogen_combustion",
+      "factor": "storage",
+      "group_correlation": -0.6476525506716441,
+      "groups": 4
+    },
+    {
+      "caveat": "Descriptive association in correlated synthetic design, not independent causal attribution; includes infeasible sized systems.",
+      "chain": "hydrogen_combustion",
+      "factor": "tank",
+      "group_correlation": 0.3840086524285726,
+      "groups": 4
+    },
+    {
+      "caveat": "Descriptive association in correlated synthetic design, not independent causal attribution; includes infeasible sized systems.",
+      "chain": "hydrogen_combustion",
+      "factor": "power_density",
+      "group_correlation": -0.6476525506716441,
+      "groups": 4
+    },
+    {
+      "caveat": "Descriptive association in correlated synthetic design, not independent causal attribution; includes infeasible sized systems.",
+      "chain": "hydrogen_combustion",
+      "factor": "efficiency",
+      "group_correlation": 0.6476525506716425,
+      "groups": 4
+    },
+    {
+      "caveat": "Descriptive association in correlated synthetic design, not independent causal attribution; includes infeasible sized systems.",
+      "chain": "hydrogen_combustion",
+      "factor": "cooling",
+      "group_correlation": 0.6476525506716432,
+      "groups": 4
+    },
+    {
+      "caveat": "Descriptive association in correlated synthetic design, not independent causal attribution; includes infeasible sized systems.",
+      "chain": "hydrogen_combustion",
+      "factor": "cruise_fraction",
+      "group_correlation": 0.8101329505631438,
+      "groups": 4
+    }
+  ],
+  "stage": "pilot",
+  "technology_thresholds": [
+    {
+      "chain": "battery",
+      "interpretation": "Mass threshold only; negative tank allowance means even zero tank mass cannot pass. Other constraints unchanged; required technology not demonstrated.",
+      "maximum_tank_kg_per_kg_to_meet_mass_limit": 0.297830777396171,
+      "required_carrier_energy_J_kg_at_same_other_parameters": 868774.2781673125,
+      "scenario": "light-w0-d0.7-T278.15",
+      "status": "conditional"
+    },
+    {
+      "chain": "conventional",
+      "interpretation": "Mass threshold only; negative tank allowance means even zero tank mass cannot pass. Other constraints unchanged; required technology not demonstrated.",
+      "maximum_tank_kg_per_kg_to_meet_mass_limit": 23.516859729805095,
+      "required_carrier_energy_J_kg_at_same_other_parameters": 2262824.8231831184,
+      "scenario": "light-w0-d0.7-T278.15",
+      "status": "conditional"
+    },
+    {
+      "chain": "saf",
+      "interpretation": "Mass threshold only; negative tank allowance means even zero tank mass cannot pass. Other constraints unchanged; required technology not demonstrated.",
+      "maximum_tank_kg_per_kg_to_meet_mass_limit": 23.884612625752162,
+      "required_carrier_energy_J_kg_at_same_other_parameters": 2262824.8231831193,
+      "scenario": "light-w0-d0.7-T278.15",
+      "status": "conditional"
+    },
+    {
+      "chain": "hydrogen_fc",
+      "interpretation": "Mass threshold only; negative tank allowance means even zero tank mass cannot pass. Other constraints unchanged; required technology not demonstrated.",
+      "maximum_tank_kg_per_kg_to_meet_mass_limit": 72.1578381700667,
+      "required_carrier_energy_J_kg_at_same_other_parameters": 9982550.849349907,
+      "scenario": "light-w0-d0.7-T278.15",
+      "status": "conditional"
+    },
+    {
+      "chain": "hydrogen_combustion",
+      "interpretation": "Mass threshold only; negative tank allowance means even zero tank mass cannot pass. Other constraints unchanged; required technology not demonstrated.",
+      "maximum_tank_kg_per_kg_to_meet_mass_limit": 66.87069338446291,
+      "required_carrier_energy_J_kg_at_same_other_parameters": 10760194.174300043,
+      "scenario": "light-w0-d0.7-T278.15",
+      "status": "conditional"
+    },
+    {
+      "chain": "battery",
+      "interpretation": "Mass threshold only; negative tank allowance means even zero tank mass cannot pass. Other constraints unchanged; required technology not demonstrated.",
+      "maximum_tank_kg_per_kg_to_meet_mass_limit": -0.08919899536524863,
+      "required_carrier_energy_J_kg_at_same_other_parameters": 1237945.490922947,
+      "scenario": "light-w0-d1.3-T278.15",
+      "status": "infeasible"
+    },
+    {
+      "chain": "conventional",
+      "interpretation": "Mass threshold only; negative tank allowance means even zero tank mass cannot pass. Other constraints unchanged; required technology not demonstrated.",
+      "maximum_tank_kg_per_kg_to_meet_mass_limit": 16.2455541345514,
+      "required_carrier_energy_J_kg_at_same_other_parameters": 3216907.8679793105,
+      "scenario": "light-w0-d1.3-T278.15",
+      "status": "conditional"
+    },
+    {
+      "chain": "saf",
+      "interpretation": "Mass threshold only; negative tank allowance means even zero tank mass cannot pass. Other constraints unchanged; required technology not demonstrated.",
+      "maximum_tank_kg_per_kg_to_meet_mass_limit": 16.504237446569665,
+      "required_carrier_energy_J_kg_at_same_other_parameters": 3216907.8679793114,
+      "scenario": "light-w0-d1.3-T278.15",
+      "status": "conditional"
+    },
+    {
+      "chain": "hydrogen_fc",
+      "interpretation": "Mass threshold only; negative tank allowance means even zero tank mass cannot pass. Other constraints unchanged; required technology not demonstrated.",
+      "maximum_tank_kg_per_kg_to_meet_mass_limit": 49.31903525390244,
+      "required_carrier_energy_J_kg_at_same_other_parameters": 14513430.869177174,
+      "scenario": "light-w0-d1.3-T278.15",
+      "status": "conditional"
+    },
+    {
+      "chain": "hydrogen_combustion",
+      "interpretation": "Mass threshold only; negative tank allowance means even zero tank mass cannot pass. Other constraints unchanged; required technology not demonstrated.",
+      "maximum_tank_kg_per_kg_to_meet_mass_limit": 46.74133921761458,
+      "required_carrier_energy_J_kg_at_same_other_parameters": 15297053.906098867,
+      "scenario": "light-w0-d1.3-T278.15",
+      "status": "conditional"
+    },
+    {
+      "chain": "battery",
+      "interpretation": "Mass threshold only; negative tank allowance means even zero tank mass cannot pass. Other constraints unchanged; required technology not demonstrated.",
+      "maximum_tank_kg_per_kg_to_meet_mass_limit": 0.08007164914576084,
+      "required_carrier_energy_J_kg_at_same_other_parameters": 846365.3461743761,
+      "scenario": "light-w1-d0.7-T278.15",
+      "status": "infeasible"
+    },
+    {
+      "chain": "conventional",
+      "interpretation": "Mass threshold only; negative tank allowance means even zero tank mass cannot pass. Other constraints unchanged; required technology not demonstrated.",
+      "maximum_tank_kg_per_kg_to_meet_mass_limit": 17.50407667105301,
+      "required_carrier_energy_J_kg_at_same_other_parameters": 2433159.0588272973,
+      "scenario": "light-w1-d0.7-T278.15",
+      "status": "conditional"
+    },
+    {
+      "chain": "saf",
+      "interpretation": "Mass threshold only; negative tank allowance means even zero tank mass cannot pass. Other constraints unchanged; required technology not demonstrated.",
+      "maximum_tank_kg_per_kg_to_meet_mass_limit": 17.7816378211188,
+      "required_carrier_energy_J_kg_at_same_other_parameters": 2433159.0588272973,
+      "scenario": "light-w1-d0.7-T278.15",
+      "status": "conditional"
+    },
+    {
+      "chain": "hydrogen_fc",
+      "interpretation": "Mass threshold only; negative tank allowance means even zero tank mass cannot pass. Other constraints unchanged; required technology not demonstrated.",
+      "maximum_tank_kg_per_kg_to_meet_mass_limit": 61.7449245557397,
+      "required_carrier_energy_J_kg_at_same_other_parameters": 9696771.538529912,
+      "scenario": "light-w1-d0.7-T278.15",
+      "status": "conditional"
+    },
+    {
+      "chain": "hydrogen_combustion",
+      "interpretation": "Mass threshold only; negative tank allowance means even zero tank mass cannot pass. Other constraints unchanged; required technology not demonstrated.",
+      "maximum_tank_kg_per_kg_to_meet_mass_limit": 50.225341578997295,
+      "required_carrier_energy_J_kg_at_same_other_parameters": 11877386.853165671,
+      "scenario": "light-w1-d0.7-T278.15",
+      "status": "conditional"
+    },
+    {
+      "chain": "battery",
+      "interpretation": "Mass threshold only; negative tank allowance means even zero tank mass cannot pass. Other constraints unchanged; required technology not demonstrated.",
+      "maximum_tank_kg_per_kg_to_meet_mass_limit": -0.2609726617113701,
+      "required_carrier_energy_J_kg_at_same_other_parameters": 1236943.7067636086,
+      "scenario": "light-w1-d1.3-T278.15",
+      "status": "infeasible"
+    },
+    {
+      "chain": "conventional",
+      "interpretation": "Mass threshold only; negative tank allowance means even zero tank mass cannot pass. Other constraints unchanged; required technology not demonstrated.",
+      "maximum_tank_kg_per_kg_to_meet_mass_limit": 11.677393362353993,
+      "required_carrier_energy_J_kg_at_same_other_parameters": 3551468.3886914873,
+      "scenario": "light-w1-d1.3-T278.15",
+      "status": "conditional"
+    },
+    {
+      "chain": "saf",
+      "interpretation": "Mass threshold only; negative tank allowance means even zero tank mass cannot pass. Other constraints unchanged; required technology not demonstrated.",
+      "maximum_tank_kg_per_kg_to_meet_mass_limit": 11.8675542627893,
+      "required_carrier_energy_J_kg_at_same_other_parameters": 3551468.3886914873,
+      "scenario": "light-w1-d1.3-T278.15",
+      "status": "conditional"
+    },
+    {
+      "chain": "hydrogen_fc",
+      "interpretation": "Mass threshold only; negative tank allowance means even zero tank mass cannot pass. Other constraints unchanged; required technology not demonstrated.",
+      "maximum_tank_kg_per_kg_to_meet_mass_limit": 41.15735526455368,
+      "required_carrier_energy_J_kg_at_same_other_parameters": 14432195.63469323,
+      "scenario": "light-w1-d1.3-T278.15",
+      "status": "conditional"
+    },
+    {
+      "chain": "hydrogen_combustion",
+      "interpretation": "Mass threshold only; negative tank allowance means even zero tank mass cannot pass. Other constraints unchanged; required technology not demonstrated.",
+      "maximum_tank_kg_per_kg_to_meet_mass_limit": 34.09517480187478,
+      "required_carrier_energy_J_kg_at_same_other_parameters": 17336377.495028216,
+      "scenario": "light-w1-d1.3-T278.15",
+      "status": "conditional"
+    },
+    {
+      "chain": "battery",
+      "interpretation": "Mass threshold only; negative tank allowance means even zero tank mass cannot pass. Other constraints unchanged; required technology not demonstrated.",
+      "maximum_tank_kg_per_kg_to_meet_mass_limit": -0.8334172258276945,
+      "required_carrier_energy_J_kg_at_same_other_parameters": 6279445.939091315,
+      "scenario": "regional-w0-d0.7-T278.15",
+      "status": "infeasible"
+    },
+    {
+      "chain": "conventional",
+      "interpretation": "Mass threshold only; negative tank allowance means even zero tank mass cannot pass. Other constraints unchanged; required technology not demonstrated.",
+      "maximum_tank_kg_per_kg_to_meet_mass_limit": 0.8634305700557747,
+      "required_carrier_energy_J_kg_at_same_other_parameters": 27621637.773373064,
+      "scenario": "regional-w0-d0.7-T278.15",
+      "status": "conditional"
+    },
+    {
+      "chain": "saf",
+      "interpretation": "Mass threshold only; negative tank allowance means even zero tank mass cannot pass. Other constraints unchanged; required technology not demonstrated.",
+      "maximum_tank_kg_per_kg_to_meet_mass_limit": 0.8913820286066111,
+      "required_carrier_energy_J_kg_at_same_other_parameters": 27621637.773373075,
+      "scenario": "regional-w0-d0.7-T278.15",
+      "status": "conditional"
+    },
+    {
+      "chain": "hydrogen_fc",
+      "interpretation": "Mass threshold only; negative tank allowance means even zero tank mass cannot pass. Other constraints unchanged; required technology not demonstrated.",
+      "maximum_tank_kg_per_kg_to_meet_mass_limit": -14.261994576851064,
+      "required_carrier_energy_J_kg_at_same_other_parameters": null,
+      "scenario": "regional-w0-d0.7-T278.15",
+      "status": "infeasible"
+    },
+    {
+      "chain": "hydrogen_combustion",
+      "interpretation": "Mass threshold only; negative tank allowance means even zero tank mass cannot pass. Other constraints unchanged; required technology not demonstrated.",
+      "maximum_tank_kg_per_kg_to_meet_mass_limit": 4.158585816344929,
+      "required_carrier_energy_J_kg_at_same_other_parameters": 131510092.81067537,
+      "scenario": "regional-w0-d0.7-T278.15",
+      "status": "infeasible"
+    },
+    {
+      "chain": "battery",
+      "interpretation": "Mass threshold only; negative tank allowance means even zero tank mass cannot pass. Other constraints unchanged; required technology not demonstrated.",
+      "maximum_tank_kg_per_kg_to_meet_mass_limit": -0.8968337117024553,
+      "required_carrier_energy_J_kg_at_same_other_parameters": 10139431.611437965,
+      "scenario": "regional-w0-d1.3-T278.15",
+      "status": "infeasible"
+    },
+    {
+      "chain": "conventional",
+      "interpretation": "Mass threshold only; negative tank allowance means even zero tank mass cannot pass. Other constraints unchanged; required technology not demonstrated.",
+      "maximum_tank_kg_per_kg_to_meet_mass_limit": 0.15463494616944518,
+      "required_carrier_energy_J_kg_at_same_other_parameters": 44577729.430993006,
+      "scenario": "regional-w0-d1.3-T278.15",
+      "status": "infeasible"
+    },
+    {
+      "chain": "saf",
+      "interpretation": "Mass threshold only; negative tank allowance means even zero tank mass cannot pass. Other constraints unchanged; required technology not demonstrated.",
+      "maximum_tank_kg_per_kg_to_meet_mass_limit": 0.17195447036198724,
+      "required_carrier_energy_J_kg_at_same_other_parameters": 44577729.430992976,
+      "scenario": "regional-w0-d1.3-T278.15",
+      "status": "conditional"
+    },
+    {
+      "chain": "hydrogen_fc",
+      "interpretation": "Mass threshold only; negative tank allowance means even zero tank mass cannot pass. Other constraints unchanged; required technology not demonstrated.",
+      "maximum_tank_kg_per_kg_to_meet_mass_limit": -13.990981743331222,
+      "required_carrier_energy_J_kg_at_same_other_parameters": null,
+      "scenario": "regional-w0-d1.3-T278.15",
+      "status": "infeasible"
+    },
+    {
+      "chain": "hydrogen_combustion",
+      "interpretation": "Mass threshold only; negative tank allowance means even zero tank mass cannot pass. Other constraints unchanged; required technology not demonstrated.",
+      "maximum_tank_kg_per_kg_to_meet_mass_limit": 2.196407503493707,
+      "required_carrier_energy_J_kg_at_same_other_parameters": 212240178.61860552,
+      "scenario": "regional-w0-d1.3-T278.15",
+      "status": "infeasible"
+    },
+    {
+      "chain": "battery",
+      "interpretation": "Mass threshold only; negative tank allowance means even zero tank mass cannot pass. Other constraints unchanged; required technology not demonstrated.",
+      "maximum_tank_kg_per_kg_to_meet_mass_limit": -0.7859512141263428,
+      "required_carrier_energy_J_kg_at_same_other_parameters": 4584576.633880107,
+      "scenario": "regional-w1-d0.7-T278.15",
+      "status": "infeasible"
+    },
+    {
+      "chain": "conventional",
+      "interpretation": "Mass threshold only; negative tank allowance means even zero tank mass cannot pass. Other constraints unchanged; required technology not demonstrated.",
+      "maximum_tank_kg_per_kg_to_meet_mass_limit": 1.2771438919074731,
+      "required_carrier_energy_J_kg_at_same_other_parameters": 21219677.292019673,
+      "scenario": "regional-w1-d0.7-T278.15",
+      "status": "conditional"
+    },
+    {
+      "chain": "saf",
+      "interpretation": "Mass threshold only; negative tank allowance means even zero tank mass cannot pass. Other constraints unchanged; required technology not demonstrated.",
+      "maximum_tank_kg_per_kg_to_meet_mass_limit": 1.3113010502860851,
+      "required_carrier_energy_J_kg_at_same_other_parameters": 21219677.29201967,
+      "scenario": "regional-w1-d0.7-T278.15",
+      "status": "conditional"
+    },
+    {
+      "chain": "hydrogen_fc",
+      "interpretation": "Mass threshold only; negative tank allowance means even zero tank mass cannot pass. Other constraints unchanged; required technology not demonstrated.",
+      "maximum_tank_kg_per_kg_to_meet_mass_limit": -10.71772340734951,
+      "required_carrier_energy_J_kg_at_same_other_parameters": null,
+      "scenario": "regional-w1-d0.7-T278.15",
+      "status": "infeasible"
+    },
+    {
+      "chain": "hydrogen_combustion",
+      "interpretation": "Mass threshold only; negative tank allowance means even zero tank mass cannot pass. Other constraints unchanged; required technology not demonstrated.",
+      "maximum_tank_kg_per_kg_to_meet_mass_limit": 5.303879721270618,
+      "required_carrier_energy_J_kg_at_same_other_parameters": 102907134.15995233,
+      "scenario": "regional-w1-d0.7-T278.15",
+      "status": "conditional"
+    },
+    {
+      "chain": "battery",
+      "interpretation": "Mass threshold only; negative tank allowance means even zero tank mass cannot pass. Other constraints unchanged; required technology not demonstrated.",
+      "maximum_tank_kg_per_kg_to_meet_mass_limit": -0.8603832955297296,
+      "required_carrier_energy_J_kg_at_same_other_parameters": 7028693.7795164455,
+      "scenario": "regional-w1-d1.3-T278.15",
+      "status": "infeasible"
+    },
+    {
+      "chain": "conventional",
+      "interpretation": "Mass threshold only; negative tank allowance means even zero tank mass cannot pass. Other constraints unchanged; required technology not demonstrated.",
+      "maximum_tank_kg_per_kg_to_meet_mass_limit": 0.4879858641571138,
+      "required_carrier_energy_J_kg_at_same_other_parameters": 32473600.52115942,
+      "scenario": "regional-w1-d1.3-T278.15",
+      "status": "conditional"
+    },
+    {
+      "chain": "saf",
+      "interpretation": "Mass threshold only; negative tank allowance means even zero tank mass cannot pass. Other constraints unchanged; required technology not demonstrated.",
+      "maximum_tank_kg_per_kg_to_meet_mass_limit": 0.5103056521194703,
+      "required_carrier_energy_J_kg_at_same_other_parameters": 32473600.521159425,
+      "scenario": "regional-w1-d1.3-T278.15",
+      "status": "conditional"
+    },
+    {
+      "chain": "hydrogen_fc",
+      "interpretation": "Mass threshold only; negative tank allowance means even zero tank mass cannot pass. Other constraints unchanged; required technology not demonstrated.",
+      "maximum_tank_kg_per_kg_to_meet_mass_limit": -7.253218556987244,
+      "required_carrier_energy_J_kg_at_same_other_parameters": null,
+      "scenario": "regional-w1-d1.3-T278.15",
+      "status": "infeasible"
+    },
+    {
+      "chain": "hydrogen_combustion",
+      "interpretation": "Mass threshold only; negative tank allowance means even zero tank mass cannot pass. Other constraints unchanged; required technology not demonstrated.",
+      "maximum_tank_kg_per_kg_to_meet_mass_limit": 3.11923196769973,
+      "required_carrier_energy_J_kg_at_same_other_parameters": 157484259.51531315,
+      "scenario": "regional-w1-d1.3-T278.15",
+      "status": "infeasible"
+    }
+  ]
+}
