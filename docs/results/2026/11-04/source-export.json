@@ -1,0 +1,86 @@
+{
+  "commands": [
+    {
+      "args": [
+        "_export_tests.py"
+      ],
+      "exit_code": 0,
+      "output_tail": "...........................\n----------------------------------------------------------------------\nRan 27 tests in 0.024s\n\nOK\n"
+    },
+    {
+      "args": [
+        "scripts/study.py",
+        "replay",
+        "pilot"
+      ],
+      "exit_code": 0,
+      "output_tail": "{\"replay\": \"pilot\", \"scheduled\": 272, \"counts\": {\"conditional\": 181, \"infeasible\": 91}, \"status\": \"PASS\"}\n"
+    },
+    {
+      "args": [
+        "scripts/study.py",
+        "replay",
+        "main"
+      ],
+      "exit_code": 0,
+      "output_tail": "{\"replay\": \"main\", \"scheduled\": 3264, \"counts\": {\"conditional\": 2200, \"infeasible\": 1064}, \"status\": \"PASS\"}\n"
+    },
+    {
+      "args": [
+        "scripts/analyze.py",
+        "pilot",
+        "--check"
+      ],
+      "exit_code": 0,
+      "output_tail": "{\"stage\": \"pilot\", \"scheduled\": 272, \"counts\": {\"conditional\": 181, \"infeasible\": 91}, \"H1\": {\"outcome\": \"supported as boundary-accounting sensitivity\", \"rank_reversal_pair_count\": 40, \"rank_reversal_case_count\": 8, \"scheduled_cases\": 8, \"denominator\": \"All sized baseline pairs, including infeasible systems; not an operational ranking\"}, \"H2\": {\"outcome\": \"not supported at the preregistered 2% threshold\", \"paired_cases\": 4, \"scheduled_cases\": 8, \"fixed_conditional_cases\": 4, \"grid_conditional_cases\": 4, \"effect\": {\"mean_percent\": 0.0, \"interval_95_percent\": [0.0, 0.0], \"groups\": 2, \"interpretation\": \"Conditional synthetic group-resampling interval; no empirical population coverage claim\"}}, \"H3\": {\"outcome\": \"conditional taxonomy supported; empirical hypothesis inconclusive\", \"reason\": \"SAF shares engine cards by construction; no selected approved blend/engine or measured engineering-change data.\"}}\n"
+    },
+    {
+      "args": [
+        "scripts/analyze.py",
+        "main",
+        "--check"
+      ],
+      "exit_code": 0,
+      "output_tail": "{\"stage\": \"main\", \"scheduled\": 3264, \"counts\": {\"conditional\": 2200, \"infeasible\": 1064}, \"H1\": {\"outcome\": \"supported as boundary-accounting sensitivity\", \"rank_reversal_pair_count\": 480, \"rank_reversal_case_count\": 96, \"scheduled_cases\": 96, \"denominator\": \"All sized baseline pairs, including infeasible systems; not an operational ranking\"}, \"H2\": {\"outcome\": \"not supported at the preregistered 2% threshold\", \"paired_cases\": 48, \"scheduled_cases\": 96, \"fixed_conditional_cases\": 48, \"grid_conditional_cases\": 48, \"effect\": {\"mean_percent\": 0.6857075927754382, \"interval_95_percent\": [0.18045955208270617, 1.251108817495739], \"groups\": 8, \"interpretation\": \"Conditional synthetic group-resampling interval; no empirical population coverage claim\"}}, \"H3\": {\"outcome\": \"conditional taxonomy supported; empirical hypothesis inconclusive\", \"reason\": \"SAF shares engine cards by construction; no selected approved blend/engine or measured engineering-change data.\"}}\n"
+    },
+    {
+      "args": [
+        "scripts/diagnostics.py",
+        "--check"
+      ],
+      "exit_code": 0,
+      "output_tail": "{\"independent_decimal_intervals\": 30400, \"maximum_normalized_energy_residual\": 2.6397693268056874e-16, \"maximum_normalized_mass_error\": 4.65786817573677e-16, \"maximum_refinement_energy_error\": 2.5587792764955455e-05, \"physical_validation\": false, \"purpose\": \"Numerical solution verification only\"}\n"
+    },
+    {
+      "args": [
+        "scripts/export.py",
+        "--check"
+      ],
+      "exit_code": 0,
+      "output_tail": "{\"exported_system_cards\": 5, \"FND01_result_arms\": 34, \"check\": true}\n"
+    },
+    {
+      "args": [
+        "scripts/verify.py"
+      ],
+      "exit_code": 0,
+      "output_tail": "{\"stages\": {\"pilot\": {\"groups\": 4, \"cases\": 8, \"scheduled\": 272, \"counts\": {\"conditional\": 181, \"infeasible\": 91}}, \"main\": {\"groups\": 16, \"cases\": 96, \"scheduled\": 3264, \"counts\": {\"conditional\": 2200, \"infeasible\": 1064}}}, \"all_sizing_ledgers_accounted\": 3536, \"maximum_integrated_energy_residual\": 1.0891885972871914e-14, \"maximum_mass_sum_residual\": 2.248602458215632e-16, \"disjoint_pilot_main\": true, \"physical_validation\": false, \"fresh_installation\": false}\n"
+    },
+    {
+      "args": [
+        "_export_cli.py"
+      ],
+      "exit_code": 0,
+      "output_tail": "24, \"t_s\": 4311.088711691158, \"temperature_end_K\": 302.4338967572956, \"temperature_start_K\": 302.43389591652675, \"thermal_change_J\": 0.03645434059224352}, {\"auxiliary_W\": 1830.9137198221315, \"buffer_withdrawn_W\": 0, \"carrier_input_W\": 77469.00156110153, \"dt_s\": 30.0, \"exhaust_J\": 0.0, \"rejected_J\": 344070.02591724327, \"reserve\": true, \"residual_J\": 0.0, \"shaft_W\": 66000.0, \"source_J\": 2328727.501836719, \"storage_lost_J\": 4657.45500367324, \"t_s\": 4341.088711691158, \"temperature_end_K\": 302.4338972396896, \"temperature_start_K\": 302.4338967572956, \"thermal_change_J\": 0.02091580250832195}, {\"auxiliary_W\": 1830.9137198221315, \"buffer_withdrawn_W\": 0, \"carrier_input_W\": 77469.00156110153, \"dt_s\": 30.0, \"exhaust_J\": 0.0, \"rejected_J\": 344070.0348325324, \"reserve\": true, \"residual_J\": 0.0, \"shaft_W\": 66000.0, \"source_J\": 2328727.501836719, \"storage_lost_J\": 4657.45500367324, \"t_s\": 4371.088711691158, \"temperature_end_K\": 302.4338975164648, \"temperature_start_K\": 302.4338972396896, \"thermal_change_J\": 0.012000513363851632}], \"unknown_constraints\": [\"airframe mass feedback\", \"installation geometry\", \"fault tolerance\", \"fuel compatibility approval\", \"altitude derating within map\", \"physical component validation\"], \"unmet_boundary\": \"Required sizing trajectory; with deficient buffer, delivery is unsupported and shaft shortfall is unknown\", \"unmet_buffer_peak_W\": 0, \"unmet_buffer_stored_J\": 0, \"unmet_shaft_J\": 0, \"volume_ledger_m3\": {\"buffer\": 0.0, \"containment_insulation\": 0.046773455290053195, \"cooling\": 0.0222350455471754, \"energy_carrier\": 0.3118230352670213, \"inverter\": 0.008571428571428572, \"motor\": 0.017142857142857144, \"propulsor\": 0.010714285714285714, \"pumps_compressors\": 0.004282476315816961, \"transmission\": 0.005714285714285714, \"wiring_controls\": 0.004285714285714286}}\n"
+    }
+  ],
+  "fresh_installation": false,
+  "gitless": true,
+  "network": "socket and DNS operations denied",
+  "proof": "All discrete replay values exact; floats within 2e-12 normalized. Figures/tables and exchange files checked. No fresh install or empirical validation.",
+  "source_python": "3.12.14",
+  "source_revision": "c555903d02a45d258fd6e310b2133adf9ed5f24b",
+  "status": "PASS",
+  "target_python": "Python 3.11.16",
+  "temporary_resources_removed": true
+}

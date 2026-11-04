@@ -14,24 +14,24 @@ def check(repository):
     from research_contracts import validate, validate_bundle
     from jsonschema import Draft202012Validator
     envelopes=0
-    for path in sorted((ROOT/'results/contracts').glob('*.json')):
+    for path in sorted((ROOT/'results/contracts-v2').glob('*.json')):
         if path.name=='bundle.json':continue
         kind='artifact' if path.name.endswith('.artifact.json') else 'result' if path.name.endswith('.result.json') else path.stem
         errors=validate(read(path),kind,root=ROOT)
         if errors:raise ValueError((path.name,errors))
         envelopes+=1
-    bundle=read('results/contracts/bundle.json')
+    bundle=read('results/contracts-v2/bundle.json')
     errors=validate_bundle(bundle,root=ROOT)
     if errors:raise ValueError(errors)
     # Validate every arm's cross-record identity, not just one representative.
-    result_paths=sorted((ROOT/'results/contracts').glob('*.result.json'))
+    result_paths=sorted((ROOT/'results/contracts-v2').glob('*.result.json'))
     for path in result_paths:
         candidate=deepcopy(bundle);candidate['result']=read(path)
         errors=validate_bundle(candidate,root=ROOT)
         if errors:raise ValueError((path.name,errors))
     bad=deepcopy(bundle);bad['result']['arm_id']='unknown'
     assert validate_bundle(bad,root=ROOT)
-    artifact=read('results/contracts/system-cards.artifact.json')
+    artifact=read('results/contracts-v2/system-cards.artifact.json')
     bad=deepcopy(artifact);bad['payload_sha256']='0'*64
     assert validate(bad,'artifact',root=ROOT)
     bad=deepcopy(artifact);bad['payload_path']='../escape.json'
@@ -58,5 +58,5 @@ def check(repository):
 if __name__=='__main__':
     p=argparse.ArgumentParser();p.add_argument('--contracts-repo',type=Path,required=True);p.add_argument('--record',action='store_true');a=p.parse_args()
     r=check(a.contracts_repo)
-    if a.record:write('docs/results/2026/11-04/contracts.json',r)
+    if a.record:write('docs/results/2026/11-04/contracts-v2.json',r)
     print(json.dumps(r))

@@ -189,18 +189,23 @@ def evaluate(mission, card, *, step_s=30, fc_fraction=.6, ablation="none", trace
             if electric: drive *= efficiency(card, "motor", load) * efficiency(card, "inverter", load)
             demand = power / drive * (1 + aux_fraction)
             auxiliary = power / drive * aux_fraction
-            buffer_W = 0
+            buffer_W = 0; buffer_peak_interval = 0
             if chain == "hydrogen_fc":
                 target = min(demand, rating)
                 ramp = rating * buf["ramp_fraction_per_s"]
                 if ablation == "buffer_transients" or target <= fc_previous:
                     fc_W = target; fc_next = target
+                    fc_start = target
                 else:
+                    fc_start = fc_previous
                     reach = min(dt, (target - fc_previous) / ramp)
                     fc_next = min(target, fc_previous + ramp * dt)
                     fc_W = (fc_previous + min(target, fc_previous + ramp * reach)) / 2 * reach / dt + target * (dt - reach) / dt
                 fc_previous = fc_next
                 buffer_W = (demand - fc_W) / buf["efficiency"]
+                # A power rating must cover the ramp-start instantaneous demand,
+                # while stored energy integrates the average ramp over dt.
+                buffer_peak_interval = (demand - fc_start) / buf["efficiency"]
                 conversion_load = min(1., fc_W / rating)
                 input_W = fc_W / efficiency(card, "converter", conversion_load)
             elif chain == "battery":
@@ -227,7 +232,7 @@ def evaluate(mission, card, *, step_s=30, fc_fraction=.6, ablation="none", trace
                       "reserve_shaft_J": power * dt if segment["reserve"] else 0,
                       "reserve_source_J": source if segment["reserve"] else 0}
             for k, v in values.items(): totals[k] += v
-            buffer_peak = max(buffer_peak, buffer_W)
+            buffer_peak = max(buffer_peak, buffer_peak_interval)
             max_temp = max(max_temp, temperature, next_T)
             if max(temperature, next_T) > thermal["maximum_K"]: constraints.add("coolant_temperature")
             if load > card["ratings"]["continuous_fraction"]:
@@ -237,6 +242,7 @@ def evaluate(mission, card, *, step_s=30, fc_fraction=.6, ablation="none", trace
             if trace:
                 rows.append({"t_s": elapsed, "dt_s": dt, "shaft_W": power, "carrier_input_W": input_W,
                              "buffer_withdrawn_W": buffer_W, "source_J": source, "storage_lost_J": storage_lost,
+                             "buffer_peak_stored_W": buffer_peak_interval,
                              "exhaust_J": exhaust_W * dt, "rejected_J": rejected, "thermal_change_J": delta_U,
                              "temperature_start_K": temperature, "temperature_end_K": next_T,
                              "auxiliary_W": auxiliary, "reserve": segment["reserve"], "residual_J": residual})

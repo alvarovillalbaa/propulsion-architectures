@@ -22,7 +22,7 @@ def diagnostics():
         residual=abs(r['gross_source_J']-expected)/expected
         assert residual<=.001
         analytic.append({'chain':chain,'expected_source_J':expected,'actual_source_J':r['gross_source_J'],'relative_error':residual})
-    cases=read('experiments/main-missions.json.gz')
+    cases=read('experiments/main-v2-missions.json.gz')
     # One entire case per synthetic world plus both ambient extremes.
     selected=[c for c in cases if c['duration_factor']==1]
     for case in selected:
@@ -33,7 +33,10 @@ def diagnostics():
             assert max(diffs)<=.01,(case['mission']['id'],chain,diffs)
             refinements.append({'scenario':case['mission']['id'],'chain':chain,'relative_energy_to_7_5s':diffs,
                                 'temperature_30_vs_7_5_K':abs(rs[0]['maximum_coolant_K']-rs[2]['maximum_coolant_K']),
-                                'statuses':[r['status'] for r in rs]})
+                                'statuses':[r['status'] for r in rs],
+                                'buffer_peak_refinement_W':[r['buffer_peak_W'] for r in rs]})
+            if chain=='hydrogen_fc':
+                assert max(r['buffer_peak_W'] for r in rs)-min(r['buffer_peak_W'] for r in rs)<1e-6
             r=rs[0]
             with localcontext() as ctx:
                 ctx.prec=40
@@ -62,6 +65,6 @@ def diagnostics():
 
 if __name__=='__main__':
     p=argparse.ArgumentParser();p.add_argument('--check',action='store_true');a=p.parse_args();r=diagnostics()
-    if a.check:compare(read('validation/diagnostics.json'),r)
-    else:write('validation/diagnostics.json',r)
+    if a.check:compare(read('validation/diagnostics-v2.json'),r)
+    else:write('validation/diagnostics-v2.json',r)
     print(json.dumps({k:v for k,v in r.items() if k not in ('constant_analytic','step_refinement_cases')}))

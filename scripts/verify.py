@@ -9,10 +9,10 @@ def check():
     attempts=0;max_energy=0.;max_mass=0.
     stages={}
     for stage in ('pilot','main'):
-        p=read(f'experiments/{stage}-protocol.json');cases=read(p['input_path']);ledger=read(f'results/{stage}/study.json.gz')
+        p=read(f'experiments/{stage}-v2-protocol.json');cases=read(p['input_path']);ledger=read(f'results/{stage}-v2/study.json.gz')
         assert p['source_bindings']==bindings()
         assert p['input_sha256']==sha(p['input_path'])
-        assert ledger['protocol_sha256']==sha(f'experiments/{stage}-protocol.json')
+        assert ledger['protocol_sha256']==sha(f'experiments/{stage}-v2-protocol.json')
         assert ledger['scheduled']==p['scheduled_attempts']==len(cases)*34==len(ledger['rows'])
         assert ledger['counts']==dict(Counter(r['status'] for r in ledger['rows']))
         assert sum(ledger['counts'].values())==ledger['scheduled']
@@ -37,14 +37,19 @@ def check():
             assert error<=1e-12 and mass_error<=1e-12
             assert r['energy']['reserve_shaft_J']>0
         stages[stage]={'groups':p['groups'],'cases':p['cases'],'scheduled':p['scheduled_attempts'],'counts':ledger['counts']}
-    pilot={c['group'] for c in read('experiments/pilot-missions.json.gz')}
-    main={c['group'] for c in read('experiments/main-missions.json.gz')}
+    pilot={c['group'] for c in read('experiments/pilot-v2-missions.json.gz')}
+    main={c['group'] for c in read('experiments/main-v2-missions.json.gz')}
     assert not pilot & main
-    diagnostics=read('validation/diagnostics.json')
+    old={c['group'] for stage in ('pilot','main') for c in read(f'experiments/{stage}-missions.json.gz')}
+    assert not (pilot|main)&old
+    preservation=read('docs/results/2026/11-04/v1-preservation.json')
+    assert preservation['sha256']==sha(preservation['source_archive'])
+    assert preservation['original_main_ledger_sha256']==sha('results/main/study.json.gz')
+    diagnostics=read('validation/diagnostics-v2.json')
     assert diagnostics['maximum_refinement_energy_error']<=.01
     # Export integrity is independently checked even without optional jsonschema.
     from common import ROOT
-    for path in (ROOT/'results/contracts').glob('*.artifact.json'):
+    for path in (ROOT/'results/contracts-v2').glob('*.artifact.json'):
         artifact=read(path);assert artifact['payload_sha256']==sha(artifact['payload_path'])
         payload=(ROOT/artifact['payload_path']).resolve();assert payload.is_relative_to(ROOT)
     return {'stages':stages,'all_sizing_ledgers_accounted':attempts,

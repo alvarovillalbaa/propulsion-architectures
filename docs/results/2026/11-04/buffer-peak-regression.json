@@ -1,0 +1,15 @@
+{
+  "old_model_test_exit": 1,
+  "corrected_model_test_exit": 0,
+  "original": {
+    "buffer_rating_W": 130828.2175833703,
+    "required_instantaneous_W": 144880.09299464468,
+    "shortfall_W": 14051.875411274392
+  },
+  "corrected": {
+    "buffer_rating_W": 144880.09299464468,
+    "required_instantaneous_W": 144880.09299464468,
+    "shortfall_W": 0.0
+  },
+  "temporary_resources_removed": true
+}

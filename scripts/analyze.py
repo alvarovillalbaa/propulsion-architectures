@@ -30,7 +30,7 @@ def correlation(x,y):
 
 
 def analyze(stage):
-    ledger=read(f'results/{stage}/study.json.gz');cases=read(f'experiments/{stage}-missions.json.gz')
+    ledger=read(f'results/{stage}-v2/study.json.gz');cases=read(f'experiments/{stage}-v2-missions.json.gz')
     case_by_id={c['mission']['id']:c for c in cases}
     by_case=defaultdict(list);counts=defaultdict(Counter)
     for row in ledger['rows']:
@@ -133,8 +133,8 @@ def analyze(stage):
 def figure(analysis):
     pts=next((f for f in analysis['frontiers'] if len(f['points'])>1),analysis['frontiers'][0])
     points=pts['points'];maxx=max((p['mass_kg'] for p in points),default=1);maxy=max((p['source_J']/3.6e6 for p in points),default=1)
-    lines=['<svg xmlns="http://www.w3.org/2000/svg" width="780" height="440" viewBox="0 0 780 440">',
-           '<rect width="780" height="440" fill="white"/>',
+    lines=['<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="440" viewBox="0 0 1000 440">',
+           '<rect width="1000" height="440" fill="white"/>',
            '<text x="30" y="25" font-size="17">AE-03 conditional synthetic mass–source-energy frontier</text>',
            f'<text x="30" y="48" font-size="12">{pts["scenario"]}; fixture only, aircraft feasibility unknown</text>',
            '<path d="M 80 70 V 365 H 700" fill="none" stroke="black"/>',
@@ -160,14 +160,14 @@ def main():
     p=argparse.ArgumentParser();p.add_argument('stage',choices=('pilot','main'));p.add_argument('--check',action='store_true');a=p.parse_args()
     result=analyze(a.stage)
     if a.check:
-        compare(read(f'results/{a.stage}/analysis.json'),result)
-        assert (ROOT/f'reports/{a.stage}-frontier.svg').read_text()==figure(result)
-        assert (ROOT/f'reports/{a.stage}-counts.csv').read_text()==table(result)
+        compare(read(f'results/{a.stage}-v2/analysis.json'),result)
+        assert (ROOT/f'reports/{a.stage}-v2-frontier.svg').read_text()==figure(result)
+        assert (ROOT/f'reports/{a.stage}-v2-counts.csv').read_text()==table(result)
     else:
-        write(f'results/{a.stage}/analysis.json',result)
+        write(f'results/{a.stage}-v2/analysis.json',result)
         (ROOT/'reports').mkdir(exist_ok=True)
-        (ROOT/f'reports/{a.stage}-frontier.svg').write_text(figure(result))
-        (ROOT/f'reports/{a.stage}-counts.csv').write_text(table(result))
+        (ROOT/f'reports/{a.stage}-v2-frontier.svg').write_text(figure(result))
+        (ROOT/f'reports/{a.stage}-v2-counts.csv').write_text(table(result))
     print(json.dumps({k:result[k] for k in ('stage','scheduled','counts','H1','H2','H3')}))
 
 

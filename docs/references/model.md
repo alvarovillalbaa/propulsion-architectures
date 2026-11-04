@@ -2,7 +2,7 @@
 
 Last updated: 2026-11-04
 
-Version 0.1.0 solves **prescribed shaft-power sizing**, not aircraft performance.
+Version 0.1.1 solves **prescribed shaft-power sizing**, not aircraft performance.
 `evaluate(mission, card, step_s=30, fc_fraction=.6, ablation='none', trace=False)`
 returns required installed mass/volume, energy/heat ledger, reserve use,
 constraints and optional interval trajectory. `optimize_buffer` enumerates a
@@ -70,8 +70,12 @@ with containment/insulation mass proportional to loaded carrier and a separate
 volume overhead. No pressurization or cryogenic feed model is represented.
 
 Buffer mass is the maximum of mission stored-energy requirement divided by
-usable specific energy and peak stored-power requirement divided by power
-density. `capacity_fraction` can deliberately supply less and flags unmet buffer
+usable specific energy and instantaneous peak stored-power requirement divided
+by power density. At the start of the upward ramp the buffer supports the whole
+DC demand; its power rating is never the interval-average energy draw. Version
+0.1.0 underestimated that peak and its v1 study is superseded; original source
+and outcomes remain replayable in `experiments/history/v1-source.tar.gz`.
+`capacity_fraction` can deliberately supply less and flags unmet buffer
 energy/power. Such results are infeasible; `unmet_shaft_J` is unknown because no
 faulted-delivery dynamics are qualified. `unmet_buffer_stored_J` is explicit.
 All energy trajectories are **required-sizing trajectories**, not a delivered

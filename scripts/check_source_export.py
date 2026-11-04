@@ -36,13 +36,21 @@ socket.socket=DisabledSocket;socket.create_connection=denied;socket.getaddrinfo=
             result=subprocess.run([str(interpreter),'-I','-S','-B','-c',wrapper+'\nsys.argv='+repr(args)+';runpy.run_path(sys.argv[0],run_name="__main__")'],cwd=root,capture_output=True,text=True,timeout=180)
             receipt['commands'].append({'args':args,'exit_code':result.returncode,'output_tail':(result.stdout+result.stderr)[-1800:]})
             if result.returncode:
-                receipt['status']='FAIL';write('docs/results/2026/11-04/source-export-failure.json',receipt)
+                receipt['status']='FAIL';write('docs/results/2026/11-04/source-export-v2-failure.json',receipt)
                 raise ValueError(receipt['commands'][-1])
+        legacy=Path(temp)/'v1';legacy.mkdir()
+        with tarfile.open(root/'experiments/history/v1-source.tar.gz','r:gz') as t:t.extractall(legacy,filter='data')
+        for stage in ('pilot','main'):
+            args=['scripts/study.py','replay',stage]
+            result=subprocess.run([str(interpreter),'-I','-S','-B','-c',wrapper+'\nsys.argv='+repr(args)+';runpy.run_path(sys.argv[0],run_name="__main__")'],cwd=legacy,capture_output=True,text=True,timeout=180)
+            receipt['commands'].append({'legacy_v1':True,'args':args,'exit_code':result.returncode,'output_tail':(result.stdout+result.stderr)[-1500:]})
+            if result.returncode:raise ValueError(receipt['commands'][-1])
     receipt.update(status='PASS',temporary_resources_removed=True,
         target_python=subprocess.check_output([str(interpreter),'--version'],text=True).strip(),
         source_revision=subprocess.check_output(['git','rev-parse','HEAD'],cwd=ROOT,text=True).strip(),
-        proof='All discrete replay values exact; floats within 2e-12 normalized. Figures/tables and exchange files checked. No fresh install or empirical validation.')
-    write('docs/results/2026/11-04/source-export.json',receipt)
+        original_v1_source_replayed=True,
+        proof='Current v2 and original v1 source replayed. All discrete values exact; floats within 2e-12 normalized. Figures/tables and exchange files checked. No fresh install or empirical validation.')
+    write('docs/results/2026/11-04/source-export-v2.json',receipt)
     print(json.dumps({k:v for k,v in receipt.items() if k!='commands'}))
 
 

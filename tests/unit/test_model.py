@@ -77,6 +77,18 @@ class ModelTests(unittest.TestCase):
         self.assertAlmostEqual(r['gross_source_J'],r['energy']['carrier_withdrawn_J']+r['energy']['buffer_withdrawn_J'])
         self.assertGreaterEqual(r['buffer_available_J']+1e-6,r['buffer_required_stored_J'])
 
+    def test_buffer_rating_covers_instantaneous_start_peak(self):
+        c=load('component_cards/hydrogen_fc.json')
+        r=evaluate(self.m,c,trace=True)
+        peak=self.m['segments'][0]['shaft_W'][0]
+        # At t=0 the fuel cell is stopped. All DC demand comes from the buffer.
+        expected=peak/(.98*.94*.96)*(1+c['auxiliary_fraction'])/c['buffer']['efficiency']
+        self.assertAlmostEqual(r['buffer_peak_W'],expected)
+        self.assertGreater(r['buffer_peak_W'],r['trajectory'][0]['buffer_withdrawn_W'])
+        self.assertGreaterEqual(r['buffer_available_W']+1e-6,expected)
+        refined=evaluate(self.m,c,step_s=7.5)
+        self.assertEqual(r['buffer_peak_W'],refined['buffer_peak_W'])
+
     def test_missing_buffer_is_not_implicitly_supplied(self):
         c=load('component_cards/hydrogen_fc.json');c['buffer']['capacity_fraction']=.5
         r=evaluate(self.m,c)
