@@ -1,0 +1,9 @@
+{
+  "augmented_Jacobians": 6,
+  "exact_rational_predicates": 20594,
+  "exact_vertices": 5040,
+  "local_error_boxes": 72,
+  "physical_uncertainty_or_nonlinear_inverse_certificate": false,
+  "scope": "All saved local Jacobians,inverse equations and authored geometry-box vertices;no empirical or continuum uncertainty certificate.",
+  "status": "PASS"
+}

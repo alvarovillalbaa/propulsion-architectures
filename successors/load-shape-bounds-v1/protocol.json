@@ -1,0 +1,31 @@
+{
+  "version": "ae03/load-shape-bounds/1.0.0",
+  "question": "At fixed prescribed per-blade force and root moment,what sharp tip-displacement range remains over every nonnegative spanwise load density,with or without a finite authored density cap?",
+  "source": "successors/spanwise-blade-v1/results/diagnostic.json;all eight authored cases;no new measurement",
+  "cases": ["uniform", "outward_triangular", "thin_outer_half", "nasa_uniform", "nasa_triangular", "nasa_inertial_only", "outside_slenderness", "outside_small_deformation"],
+  "cap_ratios_relative_to_mean_aerodynamic_load": ["1", "3/2", "2", "4", "unbounded"],
+  "scheduled_slots": 40,
+  "source_numeric_semantics": "Exact rational interpretation of printed JSON decimals,including resolved source E/rho;not a new physical interval and not native binary64 semantics",
+  "source_body_load": "Keep source rho*A*equivalent_transverse_acceleration fixed on each section. Optimize caller-prescribed aerodynamic flap load only;no redistribution of known body loading.",
+  "operator": "Unprestressed linear Euler-Bernoulli cantilever,span x=r-r_inner,L=r_outer-r_inner;positive piecewise constant EI;no centrifugal geometric stiffness",
+  "influence": "K(s)=integral_0^s (L-x)*(s-x)/EI(x)dx;K''(s)=(L-s)/EI(s)>0 for0<=s<L",
+  "constraints": "qa>=0,integral qa=F,integral s*qa=M;finite cap qa<=kappa*F/L;ordinary integrable densities;piecewise constant extremizers permitted",
+  "finite_cap_feasibility": "ell=F/qmax<=L and ell/2<=mu=M/F<=L-ell/2;F=0 requiresM=0 and hasqa=0",
+  "finite_cap_lower": "qmax on[mu-ell/2,mu+ell/2],zero elsewhere",
+  "finite_cap_upper": "qmax on[0,a]union[b,L],where a=ell*(L-ell/2-mu)/(L-ell),b=L-ell+a;ell=L is the unique full uniform case",
+  "uncapped": "ForF>0,0<mu<L,sharp inf=F*K(mu),sup=F*mu*K(L)/L. Atomic relaxed extremizers are limits only,not ordinary-density witnesses;finite shrinking bands with exact moments prove approach.",
+  "outputs": "Every source and slot retained,including cap infeasibility,zero load and inherited outside-domain statuses. Exact load intervals,moments,kernel coefficients,aero/body/total displacement and source reproduction diagnostic. No optimizer selection or physical pass/fail.",
+  "primary": "Fraction piecewise cubic influence kernels and exact polynomial load integrals",
+  "audit": "Separate Decimal-token parser and Fraction backward force/moment plus forward slope/displacement recurrence on common cuts;independent capped interval construction;exact mass/moment/cap/domain checks. Shared written theorem and source only.",
+  "controls": "T1 exact analytic prismatic identities,convex secant signs and arbitrary finite load mixtures;T2 authored step stiffness,boundary/cap/zero-load/refusal fixtures. No empirical test.",
+  "freeze": "Local freeze before first complete40slot numerical matrix. Source cases already exposed;development controls exposed. Preserve first outcomes;successor plus deviation for any scientific correction.",
+  "limits": [
+    "Load cap and parent geometry/loading remain authored;no identified aerodynamic distribution or density bound",
+    "All parent outside-domain labels remain;bounds certify the written operator only,not physical response",
+    "Partial NASA stiffness is a serialized reference value,not specimen calibration or qualified strength",
+    "No actual rotating-blade deflection bound,stress concentration,allowable,fatigue,flutter,material ranking or rotor qualification",
+    "No new source acquisition,measured specimen,independent holdout,native model or consumer admission",
+    "No aircraft,hardware,publication,operating authority or recovered-laptop merge",
+    "Source export and fresh installation remain storage-gated"
+  ]
+}

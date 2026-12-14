@@ -1,0 +1,13 @@
+{
+  "change": "Replace unresolved continuum comparison by a new vector Rayleigh/residual/Temple proof attempt for both source operators. Add numerical flux shooting as a separate control.",
+  "postseal_corrections": [],
+  "preseal_correction": "Load scalar primitives before dependent dynamic modules to avoid a Python import cycle. No physics,inputs or tolerances changed.",
+  "schema_id": "ae03/continuum-spectrum-deviation/1",
+  "scientific_successor_of": "ae03/centrifugal-feedback/1.0.2",
+  "unchanged": [
+    "All source conditions,physics and static backgrounds",
+    "Both earlier failed feedback stages and all prior first outcomes",
+    "Material/geometry assumptions and static strain screens",
+    "No physical calibration,holdout or AE05 stress/fatigue transfer"
+  ]
+}

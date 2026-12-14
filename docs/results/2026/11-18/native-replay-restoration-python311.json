@@ -1,0 +1,120 @@
+{
+  "checks": [
+    {
+      "command": [
+        "/opt/homebrew/bin/python3.11",
+        "-B",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "tests/unit"
+      ],
+      "elapsed_s": 0.15833966601348948,
+      "returncode": 0,
+      "stderr": "............................\n----------------------------------------------------------------------\nRan 28 tests in 0.047s\n\nOK\n",
+      "stdout": ""
+    },
+    {
+      "command": [
+        "/opt/homebrew/bin/python3.11",
+        "-B",
+        "scripts/study.py",
+        "replay",
+        "pilot"
+      ],
+      "elapsed_s": 0.482290958010708,
+      "returncode": 0,
+      "stderr": "",
+      "stdout": "{\"replay\": \"pilot\", \"scheduled\": 272, \"counts\": {\"conditional\": 199, \"infeasible\": 73}, \"status\": \"PASS\"}\n"
+    },
+    {
+      "command": [
+        "/opt/homebrew/bin/python3.11",
+        "-B",
+        "scripts/study.py",
+        "replay",
+        "main"
+      ],
+      "elapsed_s": 6.790035124999122,
+      "returncode": 0,
+      "stderr": "",
+      "stdout": "{\"replay\": \"main\", \"scheduled\": 3264, \"counts\": {\"conditional\": 2240, \"infeasible\": 1024}, \"status\": \"PASS\"}\n"
+    },
+    {
+      "command": [
+        "/opt/homebrew/bin/python3.11",
+        "-B",
+        "scripts/analyze.py",
+        "main",
+        "--check"
+      ],
+      "elapsed_s": 0.4199861249944661,
+      "returncode": 0,
+      "stderr": "",
+      "stdout": "{\"stage\": \"main\", \"scheduled\": 3264, \"counts\": {\"conditional\": 2240, \"infeasible\": 1024}, \"H1\": {\"outcome\": \"supported as boundary-accounting sensitivity\", \"rank_reversal_pair_count\": 480, \"rank_reversal_case_count\": 96, \"scheduled_cases\": 96, \"denominator\": \"All sized baseline pairs, including infeasible systems; not an operational ranking\"}, \"H2\": {\"outcome\": \"not supported at the preregistered 2% threshold\", \"paired_cases\": 48, \"scheduled_cases\": 96, \"fixed_conditional_cases\": 48, \"grid_conditional_cases\": 48, \"effect\": {\"mean_percent\": 0.7805165965209286, \"interval_95_percent\": [0.0, 2.341549789562786], \"groups\": 8, \"interpretation\": \"Conditional synthetic group-resampling interval; no empirical population coverage claim\"}}, \"H3\": {\"outcome\": \"conditional taxonomy supported; empirical hypothesis inconclusive\", \"reason\": \"SAF shares engine cards by construction; no selected approved blend/engine or measured engineering-change data.\"}}\n"
+    },
+    {
+      "command": [
+        "/opt/homebrew/bin/python3.11",
+        "-B",
+        "scripts/diagnostics.py",
+        "--check"
+      ],
+      "elapsed_s": 1.952168542004074,
+      "returncode": 0,
+      "stderr": "",
+      "stdout": "{\"independent_decimal_intervals\": 30400, \"maximum_normalized_energy_residual\": 2.601391919513645e-16, \"maximum_normalized_mass_error\": 3.8604437160061516e-16, \"maximum_refinement_energy_error\": 2.4171028556421184e-05, \"physical_validation\": false, \"purpose\": \"Numerical solution verification only\"}\n"
+    },
+    {
+      "command": [
+        "/opt/homebrew/bin/python3.11",
+        "-B",
+        "scripts/export.py",
+        "--check"
+      ],
+      "elapsed_s": 0.4333025829982944,
+      "returncode": 0,
+      "stderr": "",
+      "stdout": "{\"exported_system_cards\": 5, \"FND01_result_arms\": 34, \"check\": true}\n"
+    },
+    {
+      "command": [
+        "/opt/homebrew/bin/python3.11",
+        "-B",
+        "scripts/verify.py"
+      ],
+      "elapsed_s": 0.28573029198742006,
+      "returncode": 0,
+      "stderr": "",
+      "stdout": "{\"stages\": {\"pilot\": {\"groups\": 4, \"cases\": 8, \"scheduled\": 272, \"counts\": {\"conditional\": 199, \"infeasible\": 73}}, \"main\": {\"groups\": 16, \"cases\": 96, \"scheduled\": 3264, \"counts\": {\"conditional\": 2240, \"infeasible\": 1024}}}, \"all_sizing_ledgers_accounted\": 3536, \"maximum_integrated_energy_residual\": 1.1107545858997438e-14, \"maximum_mass_sum_residual\": 2.4145766220648064e-16, \"disjoint_pilot_main\": true, \"physical_validation\": false, \"fresh_installation\": false}\n"
+    },
+    {
+      "command": [
+        "/opt/homebrew/bin/python3.11",
+        "-B",
+        "tools/analyze_delivered_coolant.py",
+        "--check"
+      ],
+      "elapsed_s": 0.1677628749894211,
+      "returncode": 0,
+      "stderr": "",
+      "stdout": "{\"status\": \"PASS\", \"condition_count\": 36, \"source_case_count\": 18, \"source_case_level_cells\": 156060, \"thermal_updates\": 312120, \"exact_rational_readback_predicates\": 3420, \"counts\": {\"requested_service_screen\": {\"FAIL\": 18, \"INDETERMINATE\": 16, \"PASS\": 2}, \"temperature_screen\": {\"FAIL\": 1, \"PASS\": 35}, \"service_and_temperature_screen\": {\"FAIL\": 19, \"INDETERMINATE\": 15, \"PASS\": 2}, \"temperature_width_diagnostic\": {\"RESOLVED\": 4, \"UNRESOLVED\": 32}, \"unmet_width_diagnostic\": {\"RESOLVED\": 36}}, \"physical_validation\": false, \"new_holdout\": false, \"interpretation\": \"Finite exposed T2 scenarios; service/temperature only; unknown full aircraft validity.\", \"CSV_scalar_endpoint_readbacks\": 1224}\n",
+      "stdout_matches_premove": true
+    },
+    {
+      "command": [
+        "/opt/homebrew/bin/python3.11",
+        "-B",
+        "successors/root-compliance-v1/analysis.py",
+        "--check"
+      ],
+      "elapsed_s": 0.2185005000064848,
+      "returncode": 0,
+      "stderr": "",
+      "stdout": "{\"version\": \"ae03/root-compliance/1.0.0\", \"freeze_sha256\": \"5dc69c01e1ced3e6158466e679906fd423d40a3a81e5bebf5705aa5fe6facf4f\", \"study_sha256\": \"14b08337156fef5216b658fdb88b769caf9476990224f470360209a93d647e83\", \"independent_sha256\": \"6e7b132b2fcd96608032f9347fb6de5aafa796c7f43c014ca1f25b104d3bb77b\", \"status\": \"PASS\", \"roots\": 7, \"stationary_cases\": 24, \"continuous_bias_thresholds\": 8, \"finite_element_mesh_solves\": 28, \"exact_rational_inertia_endpoint_counts\": 56, \"exact_static_FE_checks\": 7, \"prospective_float_inverse_checks\": 7, \"independent_dimensional_frequency_checks\": 21, \"grouped_readback_predicates\": 255, \"CSV_fields_read_back\": 531, \"finite_element_upper_frequency_relative_gap_max\": 1.568933575887409e-06, \"apparent_nu_outside_isotropic_cases\": 9, \"support_summary\": [{\"kappa_exact\": \"1/10\", \"frequency_ratio\": 0.19802239341556138, \"apparent_G_ratio\": 0.03921286829402736, \"root_log_condition\": 17.1694930445305, \"parent_log_Q_budget_status\": {\"0\": \"EXCEEDS\", \"1/100\": \"EXCEEDS\", \"1/1000\": \"EXCEEDS\"}}, {\"kappa_exact\": \"1\", \"frequency_ratio\": 0.5477053736017018, \"apparent_G_ratio\": 0.2999811762721798, \"root_log_condition\": 4.350082682766098, \"parent_log_Q_budget_status\": {\"0\": \"EXCEEDS\", \"1/100\": \"EXCEEDS\", \"1/1000\": \"EXCEEDS\"}}, {\"kappa_exact\": \"10\", \"frequency_ratio\": 0.9096469012819691, \"apparent_G_ratio\": 0.8274574850118884, \"root_log_condition\": 11.416056167157517, \"parent_log_Q_budget_status\": {\"0\": \"EXCEEDS\", \"1/100\": \"EXCEEDS\", \"1/1000\": \"EXCEEDS\"}}, {\"kappa_exact\": \"100\", \"frequency_ratio\": 0.9900998001628504, \"apparent_G_ratio\": 0.9802976142825163, \"root_log_condition\": 101.0483873362296, \"parent_log_Q_budget_status\": {\"0\": \"EXCEEDS\", \"1/100\": \"EXCEEDS\", \"1/1000\": \"EXCEEDS\"}}, {\"kappa_exact\": \"1000\", \"frequency_ratio\": 0.9990009998201832, \"apparent_G_ratio\": 0.9980029976417256, \"root_log_condition\": 1001.0049249595044, \"parent_log_Q_budget_status\": {\"0\": \"EXCEEDS\", \"1/100\": \"WITHIN\", \"1/1000\": \"EXCEEDS\"}}, {\"kappa_exact\": \"10000\", \"frequency_ratio\": 0.9999000099998222, \"apparent_G_ratio\": 0.9998000299976446, \"root_log_condition\": 10001.00049338155, \"parent_log_Q_budget_status\": {\"0\": \"EXCEEDS\", \"1/100\": \"WITHIN\", \"1/1000\": \"WITHIN\"}}, {\"kappa_exact\": \"1000000\", \"frequency_ratio\": 0.999999000001, \"apparent_G_ratio\": 0.999998000003, \"root_log_condition\": 1000001.0000049348, \"parent_log_Q_budget_status\": {\"0\": \"EXCEEDS\", \"1/100\": \"WITHIN\", \"1/1000\": \"WITHIN\"}}], \"bias_threshold_summary\": [{\"kind\": \"frequency_relative\", \"tolerance_exact\": \"1/10\", \"minimum_kappa\": 8.925855918792545}, {\"kind\": \"frequency_relative\", \"tolerance_exact\": \"1/100\", \"minimum_kappa\": 98.99185744242845}, {\"kind\": \"frequency_relative\", \"tolerance_exact\": \"1/1000\", \"minimum_kappa\": 998.9991783552985}, {\"kind\": \"apparent_G_relative\", \"tolerance_exact\": \"1/10\", \"minimum_kappa\": 18.44677521743311}, {\"kind\": \"apparent_G_relative\", \"tolerance_exact\": \"1/100\", \"minimum_kappa\": 198.49464169110675}, {\"kind\": \"apparent_G_relative\", \"tolerance_exact\": \"1/1000\", \"minimum_kappa\": 1998.4994638067872}, {\"kind\": \"log_Q_absolute\", \"tolerance_exact\": \"1/1000\", \"minimum_kappa\": 1999.499630741438}, {\"kind\": \"log_Q_absolute\", \"tolerance_exact\": \"1/100\", \"minimum_kappa\": 199.49633503751582}], \"new_measurements\": 0, \"new_untouched_holdout\": false, \"material_parameters_identified\": false, \"physical_validation\": false, \"rotor_qualification\": false, \"operating_authority\": \"none\", \"prospective_static_readouts_are_model_generated\": true, \"native_full_replay_verified\": false, \"native_limit\": \"Original pilot/main replay and full verifier refuse an already-existing unfrozen analysis helper. All 23 original bindings are unchanged; no guard bypass or helper relocation.\"}\n"
+    }
+  ],
+  "source_export_or_fresh_installation": "NOT_EXECUTED_storage_guard_failed",
+  "status": "PASS"
+}

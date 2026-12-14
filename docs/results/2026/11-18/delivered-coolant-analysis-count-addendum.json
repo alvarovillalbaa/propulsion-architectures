@@ -1,0 +1,10 @@
+{
+  "schema_version": "ae03-delivered-analysis-count-correction/1.0.0",
+  "original_retained": "delivered-coolant-analysis.json",
+  "canonical_analysis": "delivered-coolant-analysis-v1.0.1.json",
+  "error": "Post-capture readback metadata counted 14 grouped predicates per level/intersection record; there are 12 executed grouped predicates.",
+  "original_count": 3780,
+  "corrected_count": 3420,
+  "science_and_csv_changed": false,
+  "frozen_protocol_inputs_code_or_outcomes_changed": false
+}

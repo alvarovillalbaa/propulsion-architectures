@@ -1,0 +1,54 @@
+{
+  "alternative_semantics": "Prescribed per-blade load/spin alternatives for the same hypothetical straight beam, not additive loads or independently measured specimens.",
+  "card_sha256": "619cde67a6eb511deab250d7f9a4db67cfd083349fb5445e8c1f15d66d760db6",
+  "cases": [
+    {
+      "case_id": "nasa6061-uniform-rpm0",
+      "load_shape": "uniform",
+      "rpm": "0",
+      "total_force_N": "50"
+    },
+    {
+      "case_id": "nasa6061-uniform-rpm1500",
+      "load_shape": "uniform",
+      "rpm": "1500",
+      "total_force_N": "50"
+    },
+    {
+      "case_id": "nasa6061-uniform-rpm3000",
+      "load_shape": "uniform",
+      "rpm": "3000",
+      "total_force_N": "50"
+    },
+    {
+      "case_id": "nasa6061-outward_triangular-rpm0",
+      "load_shape": "outward_triangular",
+      "rpm": "0",
+      "total_force_N": "50"
+    },
+    {
+      "case_id": "nasa6061-outward_triangular-rpm1500",
+      "load_shape": "outward_triangular",
+      "rpm": "1500",
+      "total_force_N": "50"
+    },
+    {
+      "case_id": "nasa6061-outward_triangular-rpm3000",
+      "load_shape": "outward_triangular",
+      "rpm": "3000",
+      "total_force_N": "50"
+    }
+  ],
+  "elements": [
+    16,
+    32,
+    64
+  ],
+  "independent_holdout": false,
+  "new_measurements": 0,
+  "scheduled_cases": 6,
+  "scheduled_primary_solves": 18,
+  "schema": "ae03-centrifugal-stiffening-matrix/1.0.0",
+  "source_contract_sha256": "6d79dc9310a64023a1805f16e5cde6e36847dcd9cc086a4c040cb37e7b65376e",
+  "study_id": "AE03-centrifugal-stiffening-v1"
+}

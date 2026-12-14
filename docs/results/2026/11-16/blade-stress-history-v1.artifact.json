@@ -1,0 +1,23 @@
+{
+  "schema_version": "0.1.0",
+  "artifact_id": "ae03-blade-stress-history-v1-handoff",
+  "project_id": "AE-03",
+  "artifact_type": "AuthoredFixedMaterialPointStressHistoryHandoff",
+  "producer_version": "nominal-blade-stress-history/1.0.0",
+  "payload_path": "successors/blade-stress-history-v1/results/handoff/manifest.json",
+  "payload_sha256": "67ec4b9c4d5c6ff07221118db2ef584fa22598c5fbbfdd4e26c4ab72ed9c6dcf",
+  "payload_schema": "urn:ae03:blade-history-handoff:1.0.0",
+  "evidence_class": "synthetic_fixture",
+  "units": {"time": "s", "normal_stress": "Pa", "flap_scale": "dimensionless", "temperature": "K", "rotation": "rpm"},
+  "provenance": {
+    "created_at": "2026-11-16T22:27:11Z",
+    "producer_revision": "sha256:328a4a06aecc0146d8f251e43c6c2c3a43ca1dfd07089ea03045064739c05675",
+    "parent_artifact_ids": [],
+    "source_refs": ["successors/blade-stress-history-v1/freeze.json", "successors/blade-stress-history-v1/matrix.json", "successors/blade-stress-history-v1/protocol.json", "successors/spanwise-blade-v1/README.md"]
+  },
+  "limitations": [
+    "Post-capture interchange metadata for6 authored quasi-static software fixtures, not a new preregistration or physical observation.",
+    "One fixed signed nominal material surface; prescribed loads, geometry, partial density/modulus and dynamics assumptions do not establish actual rotor loads or local notch history.",
+    "No qualified strength/fatigue curve, physical Miner damage, remaining life, maintenance authority or rotor/aircraft qualification. Hashes do not authenticate provenance declarations."
+  ]
+}

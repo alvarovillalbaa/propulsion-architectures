@@ -1,0 +1,111 @@
+{
+  "receipt_id": "ae03-nasa6061-reference-v1-local-verification",
+  "recorded_date": "2026-11-16",
+  "status": "PASS_WITH_EXPLICIT_PROOF_LIMITS",
+  "scope": "Sourced partial reference parameterization, numerical conversion/interpolation checks and denied strength promotion",
+  "owning_successor": "successors/nasa6061-reference-v1",
+  "runtime_versions": {"python3.12": "3.12.14", "python3.11": "3.11.16"},
+  "checks": [
+    {
+      "command": "PYTHONPATH=successors/nasa6061-reference-v1/src python3.12 -m unittest discover -s successors/nasa6061-reference-v1/tests",
+      "exit_code": 0,
+      "test_methods": 7,
+      "status": "PASS"
+    },
+    {
+      "command": "PYTHONPATH=successors/nasa6061-reference-v1/src python3.11 -m unittest discover -s successors/nasa6061-reference-v1/tests",
+      "exit_code": 0,
+      "test_methods": 7,
+      "status": "PASS"
+    },
+    {
+      "command": "python3.12 successors/nasa6061-reference-v1/assess.py --check",
+      "exit_code": 0,
+      "temperature_checks": 3,
+      "comparison": "Exact complete assessment equality against the retained first result",
+      "status": "PASS"
+    },
+    {
+      "command": "python3.11 successors/nasa6061-reference-v1/assess.py --check",
+      "exit_code": 0,
+      "temperature_checks": 3,
+      "comparison": "Exact complete assessment equality against the same retained first result",
+      "status": "PASS"
+    },
+    {
+      "command": "PYTHONPATH=src python3.12 -m unittest discover -s tests/unit",
+      "exit_code": 0,
+      "test_methods": 28,
+      "status": "PASS"
+    },
+    {
+      "command": "PYTHONPATH=src python3.12 scripts/verify.py",
+      "exit_code": 0,
+      "all_sizing_ledgers_accounted": 3536,
+      "pilot_scheduled": 272,
+      "main_scheduled": 3264,
+      "maximum_integrated_energy_residual": 1.1107545858997438e-14,
+      "maximum_mass_sum_residual": 2.4145766220648064e-16,
+      "frozen_source_bindings": "exact_match",
+      "status": "PASS"
+    },
+    {"command": "git diff --check", "exit_code": 0, "status": "PASS"}
+  ],
+  "test_proof": [
+    "Independent Decimal conversion of original English-unit knots, using an independently formed exact pound-force conversion",
+    "Authored midpoint interpolation, exact exported temperature boundaries and rejected extrapolation",
+    "Nonfinite, boolean, malformed and oversized-integer input rejection",
+    "Qualified allowable and complete propeller card remain null",
+    "The actual propeller-material-v1 consumer rejects the partial card because yield strength is unknown",
+    "Record hashes change with input, and returned metadata cannot mutate subsequent adapter results",
+    "Alloy 6061 and temper T6 follow the inspected table while product form, direction and lot remain unknown"
+  ],
+  "current_state_readback": {
+    "assessment_source_bindings_rechecked": true,
+    "assessment_temperature_checks": 3,
+    "first_assessment_or_bound_source_edited_for_receipt": false,
+    "numerical_suites_or_assessments_repeated_for_receipt": false,
+    "tracked_diff_paths_at_readback": ["README.md"],
+    "new_successor_is_outside_frozen_source_globs": true
+  },
+  "source_sha256": {
+    "successors/nasa6061-reference-v1/parameters.json": "0e523cabe19f9cbf2a11ab87769b0e610bf633a41410127f5fc1f9ac05f699ef",
+    "successors/nasa6061-reference-v1/src/nasa6061_reference.py": "6a80927a7b519aaa6f7127ea5210cc160b451ffc23b4740e651f357742192d51",
+    "successors/nasa6061-reference-v1/tests/test_reference.py": "d2786fd58c7d772281a708903b49ab88cc6964c976cdaa59a96799961d65c2e0",
+    "successors/nasa6061-reference-v1/assess.py": "27cb04bb1f8d071ec1e50874a45c8adad3fa0cb9aa82ad633d70df81f3ef48cd",
+    "successors/nasa6061-reference-v1/assessment-protocol.json": "3f3b0842863234651ec5547a88ef37e4bb018f86bd42ddc7397b681a193d1e79",
+    "successors/nasa6061-reference-v1/results/reference-assessment.json": "7a37fd12456f6f028c14001ce35def82c4c64ceef2323dcc06ce1785c06aea32",
+    "successors/nasa6061-reference-v1/README.md": "46ba7e42c5e07a2845954c78c675f326e40efd4d090a162af32f519593a25be2",
+    "successors/nasa6061-reference-v1/transcription-audit.md": "f26b7079317ce80d36abacf3c9f04ecb71a13262f7637a340100bf7a15bc589d"
+  },
+  "source_inspection": {
+    "document_id": "19760006409",
+    "metadata_url": "https://ntrs.nasa.gov/citations/19760006409",
+    "pdf_url": "https://ntrs.nasa.gov/api/citations/19760006409/downloads/19760006409.pdf",
+    "pdf_sha256": "d2902fdc3da952453e0eeb2822095a2df3011578f8234f38f89784f87ec8e318",
+    "pdf_bytes": 1834490,
+    "transcription": "Visually inspected Table 1, printed page 14 / PDF page 19; original English-unit values only",
+    "reuse_notice_scope": "NTRS public-use notice for this report; no blanket license for unrelated datasets",
+    "temporary_pdf_removed": true,
+    "temporary_render_removed": true,
+    "temporary_absence_read_back": true,
+    "source_document_or_table_image_distributed_in_repository": false
+  },
+  "proof_limits": {
+    "reference_domain_F": [0, 100],
+    "interpolation": "Authored linear interpolation, not a validated law supplied by the report",
+    "evidence_class": "sourced_report_parameterization",
+    "new_measurements": 0,
+    "independent_holdout": false,
+    "measurement_uncertainty": null,
+    "interpolation_prediction_uncertainty": null,
+    "qualified_allowable_stress_Pa": null,
+    "complete_propeller_material_card": null,
+    "ready_for_full_propeller_screen": false,
+    "physical_validation": false,
+    "fresh_installation": false,
+    "hosted_ci": false,
+    "github_publication": false,
+    "flight_authority": "none"
+  }
+}

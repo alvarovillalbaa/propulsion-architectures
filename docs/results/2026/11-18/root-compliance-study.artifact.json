@@ -1,0 +1,38 @@
+{
+  "artifact_id": "ae03-root-compliance-study",
+  "artifact_type": "RootComplianceStationaryStudy",
+  "evidence_class": "derived",
+  "limitations": [
+    "Stationary one-dimensional uniform Saint-Venant rod with positive massless root spring; no spinning rotor, root inertia, restrained warping or damping.",
+    "Seven support ratios and three source nu cases are authored or exposed inputs. Frequency and static readouts are model-generated, not physical observations.",
+    "One modal frequency admits a support/material ambiguity family. Prospective uniqueness assumes independently known inertia and geometry; high condition numbers limit practical inference.",
+    "Directed roots and exact rational FE inertia certify the declared model arithmetic. Shared source and rod assumptions do not provide empirical material or rotor validation.",
+    "Legacy pilot/main replay and full verifier retain source-inventory refusals from a pre-existing additive helper; no gate bypass or prior-file relocation.",
+    "No operating authority, fresh installation, new current-source export, publication or recovered-laptop merge."
+  ],
+  "payload_path": "successors/root-compliance-v1/results/study.json",
+  "payload_schema": "urn:ae03:root-compliance:study:1.0.0",
+  "payload_sha256": "14b08337156fef5216b658fdb88b769caf9476990224f470360209a93d647e83",
+  "producer_version": "1.0.0",
+  "project_id": "AE-03",
+  "provenance": {
+    "created_at": "2026-11-18T17:41:36.944555+00:00",
+    "parent_artifact_ids": [],
+    "producer_revision": "sha256:5dc69c01e1ced3e6158466e679906fd423d40a3a81e5bebf5705aa5fe6facf4f",
+    "source_refs": [
+      "urn:sha256:5a7cbd8e1d041f8ae8d32c065f40f0e781b2c562c4de478a9d8713ebaf5487ff",
+      "urn:sha256:51a050e16a1e14291f1a0a947c3c4228d75f8378af46cc9e1197b298fed7a84a",
+      "successors/root-compliance-v1/reference.md"
+    ]
+  },
+  "schema_version": "0.1.0",
+  "units": {
+    "G": "Pa",
+    "J_and_Ip": "m4",
+    "compliance": "rad/(N m)",
+    "frequency": "Hz",
+    "length": "m",
+    "root_stiffness": "N m/rad",
+    "support_ratio": "dimensionless"
+  }
+}

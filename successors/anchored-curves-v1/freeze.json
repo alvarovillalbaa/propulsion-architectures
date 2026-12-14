@@ -1,0 +1,18 @@
+{
+  "before_first_complete_matrix": true,
+  "external_preregistration": false,
+  "files_sha256": {
+    "README.md": "3e61d07dd81260c8cc3fa7b557c43af38d088ec55dd6304febd5696928b53ccd",
+    "anchor_audit.py": "167cd6be64557226fac60904569a246063271429f86f4063ea4c2a920dd1793c",
+    "anchor_model.py": "5d07af46fd84c3ece4090ae76cba3b0148b33517e1f8a98bfc782f7f4e2c14c2",
+    "anchor_records.py": "be9de5b0c8d5bb2ca0de1564e4ef80a3c9db7b1e15d1ba1c148d0de098aba42e",
+    "audit.py": "9255b03f27c92d8c71f68bc5aa0b1b9e3de050a304c45bf9440cf35354ee28d6",
+    "protocol.json": "2a32a3b9bbcbb376bd25c66b9dbe5374dc976a1eddcef60479cc3829ff88adc3",
+    "reference.md": "5466baa0ff0fb17958f9f01f4a2ff018cafd59f392d3124abd2bbf9d26397b60",
+    "source-binding.json": "08f91c2708fca653485a1f1fa174d6009171bcd38b680af456ff660e8dede315",
+    "study.py": "dcbeb1e5c2fe41a7cdf59e77887bfd00aba85169c79885a7f2772d1d9381a86b",
+    "tests/unit/test_anchor.py": "8e435d4929e3426a8fe15737db1de983c1c678569697e45e494ea0e8714d0034"
+  },
+  "recorded_at": "2026-11-19T21:25:05.341336+00:00",
+  "version": "ae03/anchored-curves/1.0.0"
+}

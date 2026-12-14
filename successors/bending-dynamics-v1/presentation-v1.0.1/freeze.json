@@ -1,0 +1,10 @@
+{
+  "exposed_original_outputs": true,
+  "files_sha256": {
+    "README.md": "0184c9bf6d074ce1e1a2a649bdf0304ac4a12781fff65ecd05edaf57bb292cc5",
+    "correct.py": "cc1a36981b85005edcd27b152aedc1812da0b26d13ee5eecf0992ea6fda89ae6",
+    "parent-binding.json": "b4d684855777dc04a79d408721e8f3540f3ca77636ef2eb1bf1819a861f294c0",
+    "protocol.json": "ef9eddaf3ba127e11c0b2d894009a010d26e90c82321335833981d6de1332581"
+  },
+  "version": "ae03/bending-dynamics/presentation/1.0.1"
+}

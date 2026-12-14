@@ -1,0 +1,7 @@
+{
+  "version":"ae03/bending-dynamics/presentation/1.0.1",
+  "question":"Correct the six-decimal upper-frequency display in the operator table and analysis view without changing any exact bound or decision.",
+  "rule":"For every operator,ceil(the exact rational upper root bracket endpoint*10^6)/10^6. Preserve all columns and canonical exact fields;emit a new operator CSVand presentation report. Do not overwrite original analyzer,analysis,CSV,FNDor frozen science.",
+  "exposure":"The standalone source reader detected the inward display at operator0after complete first capture. This is an explicit post-capture presentation correction,not new confirmation or model tuning.",
+  "limits":{"physical_validation":false,"new_measurements":0,"exact_model_outputs_changed":false,"operating_authority":"none"}
+}

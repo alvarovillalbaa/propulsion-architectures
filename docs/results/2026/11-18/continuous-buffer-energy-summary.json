@@ -1,0 +1,62 @@
+{
+  "buffer_resource_counts": {
+    "indeterminate": 8,
+    "insufficient_under_model": 9,
+    "sufficient_for_buffer_resources_under_model": 1
+  },
+  "cases_with_legacy_energy_outside_at_least_one_interval": 15,
+  "energy_width_counts": {
+    "RESOLVED": 17,
+    "UNRESOLVED": 1
+  },
+  "exact_rational_readback_predicates": 558,
+  "independent_audit": {
+    "case_count": 18,
+    "endpoint_containment_checks": 1980,
+    "evidence_class": "synthetic_fixture",
+    "exact_rational_local_cells": 156060,
+    "freeze_sha256": "f3812689d47e297063207426b76cce231ab46d563bdff9465702794212c9864f",
+    "global_aircraft_feasibility": "unknown",
+    "interval_containment_checks": 990,
+    "level_rows": 72,
+    "new_measurements": 0,
+    "operating_authority": "none",
+    "physical_validation": false,
+    "primary_numeric_code_imported_by_reference": false,
+    "reference_accumulation_precision": 80,
+    "shared_derivation_and_source_parser": true,
+    "source_contract_sha256": "aa59f5555b9474033028ce4070826c1d778adbb2c70ec49ce9b0b44726d842c4",
+    "status": "PASS",
+    "study_sha256": "6f812fb66aa786ce0c3cea20b17e73f373aa5d0ac4e59998ff87b6f3ebd085a9",
+    "version": "ae03/continuous-buffer-energy/1.0.1"
+  },
+  "legacy_relation_counts": {
+    "buffer_withdrawn_J": {
+      "below_interval": 6,
+      "overlaps_interval_with_guard": 12
+    },
+    "carrier_withdrawn_J": {
+      "above_interval": 10,
+      "below_interval": 3,
+      "overlaps_interval_with_guard": 5
+    },
+    "converter_input_J": {
+      "above_interval": 10,
+      "below_interval": 3,
+      "overlaps_interval_with_guard": 5
+    },
+    "heat_J": {
+      "above_interval": 4,
+      "below_interval": 2,
+      "overlaps_interval_with_guard": 12
+    }
+  },
+  "recorded_cases": 18,
+  "status": "PASS",
+  "unresolved_width_cases": [
+    [
+      "reversal_60s",
+      1.0
+    ]
+  ]
+}

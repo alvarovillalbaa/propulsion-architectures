@@ -1,0 +1,6 @@
+{
+  "freeze_sha256": "a0dc95de17fa547ed58e394e0920425b3b276d8aad35ade0a1fd7c730dc718ee",
+  "mode": "capture",
+  "preserve_on_failure": true,
+  "study_sha256": "5b0a3c861d3594f9874c04ed3e13ece27a0be2bbd108a54f2b0ddb797ea1ff87"
+}

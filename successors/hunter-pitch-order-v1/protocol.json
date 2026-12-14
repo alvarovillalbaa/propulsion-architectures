@@ -1,0 +1,8 @@
+{
+  "study": "ae03/hunter-pitch-order/1.0.0",
+  "parent_receipt_sha256": "3e4ddda6c613af978de61d0cd0f500f4172659793c6fdfb6a152737baf067ece",
+  "frequency_halfwidths_Hz": ["0", "0.005"],
+  "modes": [1, 2],
+  "question": "What is the smallest uniform absolute or relative frequency discrepancy any pitch-independent nondecreasing function of reported speed can achieve?",
+  "scope": "Published speed coordinates are fixed. The 5 mHz scenario is display rounding only. It does not specify instrument accuracy."
+}

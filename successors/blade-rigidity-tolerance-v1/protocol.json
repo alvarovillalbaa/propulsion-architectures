@@ -1,0 +1,12 @@
+{
+  "study": "ae03/blade-rigidity-tolerance/1.0.0",
+  "spin_receipt_sha256": "60f6b22d9272ddd1cae4bcb748707558498a999c8d143d606052195e979324f5",
+  "speed_range_rpm": [0, 3000],
+  "fraction_scale": 1000000,
+  "witness_search_ceiling_ppm": 10000,
+  "maximum_band_refinement_depth": 6,
+  "hypothesis": "Independent bending rigidity variation within a common pointwise symmetric interval preserves the parent's first flap order up to a finite tolerance. Bracket this tolerance using an all-speed strict order certificate and a single strict-reversal witness.",
+  "parameters": "Hold the line densities, mass moments, geometry and centrifugal tensions fixed. The variation applies only to positive flexural rigidity. Test the slow profile at 1+e and the fast profile at 1-e for each adjacent pair. A single speed and constant rigidity corners may witness reversal.",
+  "search": "Search on integer parts per million between zero and the stated ceiling, checking both start cases. Independently tighten the highest fully certified and lowest witnessed search endpoints. At each evaluated tolerance, first seek reversal at the parent point roles, then check each parent band. On a band that fails the order bound, seek reversal at both ends and the midpoint; otherwise halve the band, using a fine-degree corner trial at each child midpoint. Keep the search outcomes and all decisive cover and witness rows. An unresolved band is not an inversion.",
+  "scope": "Authored clamped-free Euler-Bernoulli beam. Three fixed-moment mass profiles. First undamped flap frequency and steady centrifugal tension. No physical lot tolerance, resonance exclusion, stress or qualification inference."
+}

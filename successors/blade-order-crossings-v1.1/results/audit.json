@@ -1,0 +1,10 @@
+{
+  "freeze_sha256": "ed96c060b638494da371b9521227674cee1962a21f6ffc74d24d99e1fab8e8be",
+  "new_secant_points": 16,
+  "paths_verified": 6,
+  "point_signs_checked": 51,
+  "status": "PASS",
+  "study_sha256": "3a9e82a358971dcb894bc5dd3a886b1608a86bcbb3c532df072077793ee3777b",
+  "target_width_reached": 5,
+  "unique_paths": 6
+}

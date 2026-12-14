@@ -1,0 +1,235 @@
+{
+  "complete_denominator": {
+    "consumer_completed": 36,
+    "consumer_failed": 0,
+    "consumer_scheduled": 36,
+    "failed_comparisons": 0,
+    "first_capture_attempts": 1,
+    "passed_comparisons": 36,
+    "producer_completed": 18,
+    "producer_fit_boundary_failed": 0,
+    "producer_scheduled": 18,
+    "propagated_producer_failed_rows": 0,
+    "scheduled_comparisons": 36,
+    "unavailable_comparisons": 0
+  },
+  "consumer_source_preservation": {
+    "code_protocol_stage_readme_edits_after_freeze": 0,
+    "external_science_files_verified": 15,
+    "external_science_hashes": {
+      "docs/research/2026/2026-11-17/pressure-conditioning-boundary-v1.md": "8eb95d33a82354abf7ab7769352ef41d53136eb21ebb469bc04f9386b076d199",
+      "experiments/main-v2-protocol.json": "58392e5e27f71ac810fe9808061629f756264d8827ed8570efdfee42f789936d",
+      "successors/thermochemical-chain-v1/artifact.json": "f712b2ab0406380543e6e9b2089db793711fa2728f92c638f1de0d194159cb9d",
+      "successors/thermochemical-chain-v1/freeze.json": "f5239a7165dde22943cf2d581c2f0a2e74661c2808d15bc153b77c57588397f9",
+      "successors/thermochemical-chain-v1/inputs/en02-standard-thermodynamics-v1/ideal_gas-oxygen-external.json": "095aba5efdba25945d83532b440ff62f407a53d0d01ae7cf57af65a1c6181b78",
+      "successors/thermochemical-chain-v1/inputs/en02-standard-thermodynamics-v1/ideal_gas-oxygen-onboard.json": "c67754acfd50df802f8fdb6f8d0a61b3e33e5d0cdad26fa00b73bbd889891189",
+      "successors/thermochemical-chain-v1/inputs/en02-standard-thermodynamics-v1/liquid-oxygen-external.json": "bbc63d7813ba0f82a522e6ee71911bb3059146243b8a985d64f5f87bd047d7c2",
+      "successors/thermochemical-chain-v1/inputs/en02-standard-thermodynamics-v1/liquid-oxygen-onboard.json": "dbcd4a0fd605a22b46227bef1a6d4385f916901dfc8e722a64455399a9d19c5f",
+      "successors/thermochemical-chain-v1/inputs/producer-bindings.json": "c35bd4bc34667d00cd4200011bc520e89852244e1a08294e5d81c0294161dce5",
+      "successors/thermochemical-chain-v1/inputs/producer-provenance.json": "d35277c9d8ccbe21a552b5ef9cd9a0aaa5c7949bbbee2166b893bdd1d22f9f11",
+      "successors/thermochemical-chain-v1/protocol.json": "1276fdb4efe005ea52a010c27a3012c9728a3157d79899d9a0379b69487a7a7c",
+      "successors/thermochemical-chain-v1/results/study.json": "898c2b9dd44b4b46bd98f093e15f720e623e010d324dc3c0fe430a716498afed",
+      "successors/thermochemical-chain-v1/study.py": "16eea81ce5c54476efbab14209e6a34df5af1334fe9322647334510963cc633c",
+      "successors/thermochemical-chain-v1/test_chain.py": "62ee5837f4afacf14371a11730b8eeab4bb4e5fa06a1f011d74cf67901e094f3",
+      "successors/thermochemical-chain-v1/thermochemical_chain.py": "f0a98895e8e26f9d03a9d797520416bd019057bf4c2777c5ed29a59742c79a19"
+    },
+    "frozen_source_hashes": {
+      "README.md": "b1a942750c60ec33a6fc6d3906e5a51502f6d9659e137e2da1030a95169684ea",
+      "development-checks.json": "4cc45d31a52cf9db791b63e748c5ef00f1f2ed192885f20ad4bc5a359f197c2d",
+      "examples/T500-reference.unit.json": "e9d29581153024ca43b2fa49250f457db690913e41790ebea075bc87314dad48",
+      "examples/T700-all_high.unit.json": "d8ede6449c1bed6263003509482475064fea9956764b4b609f711b4f5bd64dfc",
+      "input-contract.json": "711189baf5990e17e8e0686b1036666696e59f99fcf30aec74296659a6c30eff",
+      "pressure_conditioning.py": "2a3da0b98138c3c9fa54cda32deeb66549e360d1856630490d3c33033d6dbd99",
+      "protocol.json": "d2c420cb2896bce72cc30ca4926d143316ad60fa132e8819c0f66e2e1df38d98",
+      "schema.json": "c9ccb2ff5113608e8f2e5d8e2452798c3749d27ddb19f92c6a26cd7a8188b26a",
+      "study.py": "e9fb279d56341d33acb3b79d62f74df85279fed068f7035ca8c104d0c17f457f",
+      "test_conditioning.py": "c598a4bfd85b8df154a956be4aeadaf8c248176ef18d525aaeb1bb4d2b24bda0",
+      "test_study.py": "bb0e52943615199efefe70e2c19d83352ff15624a95ffcf78da4ba7a3c093789"
+    },
+    "source_files_verified": 11
+  },
+  "coordinated_registration": {
+    "bytes": 1507,
+    "path": "docs/results/2026/11-17/gas-pressure-coordinated-registration.json",
+    "raw_sha256": "beaba7c295751229d000154b1afff54a71be953e2ca4a9829f5cc0599a6002bd"
+  },
+  "entrypoint": [
+    "PYTHONDONTWRITEBYTECODE=1",
+    "python3.12",
+    "successors/pressure-conditioning-v1/study.py",
+    "check",
+    "--expected-input-seal-sha256",
+    "dd6230c0e159c4f8e89d1cb19d196c553bc585809c2c59057293a9eb7afff2a0"
+  ],
+  "first_evidence": {
+    "freeze.json": {
+      "bytes": 3515,
+      "path": "propulsion-architectures/successors/pressure-conditioning-v1/freeze.json",
+      "raw_sha256": "90b715d47615a123a98302da17c4bf741f7afae139ee8178661d3a31d78def43"
+    },
+    "input-seal.json": {
+      "bytes": 10182,
+      "path": "propulsion-architectures/successors/pressure-conditioning-v1/input-seal.json",
+      "raw_sha256": "dd6230c0e159c4f8e89d1cb19d196c553bc585809c2c59057293a9eb7afff2a0"
+    },
+    "results/first-capture.json": {
+      "bytes": 1046,
+      "path": "propulsion-architectures/successors/pressure-conditioning-v1/results/first-capture.json",
+      "raw_sha256": "bffb30187ec0e8cfa8674eb39b6758bf5042852216fe4cdcbf35cf3e795d9df2"
+    },
+    "results/first-registration.json": {
+      "bytes": 826,
+      "path": "propulsion-architectures/successors/pressure-conditioning-v1/results/first-registration.json",
+      "raw_sha256": "28ab408bb60e08287cc672727fe8c2f64b16634eff18684b2cfc11b8f605e487"
+    },
+    "results/study.json": {
+      "bytes": 332537,
+      "path": "propulsion-architectures/successors/pressure-conditioning-v1/results/study.json",
+      "raw_sha256": "904ee45b76a007936a0f9a3ed86954ef5ace464bfe058fefd551e44160d7c1aa"
+    },
+    "results/study.json.artifact.json": {
+      "bytes": 2447,
+      "path": "propulsion-architectures/successors/pressure-conditioning-v1/results/study.json.artifact.json",
+      "raw_sha256": "f87c3fca92e8188ffe562b6c63982dcaa30e5c33e4e4903dea84c1d57704410e"
+    }
+  },
+  "format_and_interchange": {
+    "actual_parent_artifact_ids_checked": 18,
+    "consumer_FND01_artifacts_checked": 1,
+    "consumer_result_domain_schemas_checked": 36,
+    "environment": "Existing compatible read-only validator; no install/dependency/environment change; format checks are separate from numeric science.",
+    "report": {
+      "bytes": 2635,
+      "path": "propulsion-architectures/docs/results/2026/11-17/gas-pressure-interchange-verification.json",
+      "raw_sha256": "fb9f4ecbea1e0d01a0760f2a47f3fe4025869662ddad7011da736c9d9ec4b92f"
+    }
+  },
+  "independent_capture_reconstruction": {
+    "arithmetic_support": "1e-50",
+    "comparisons": 5513,
+    "errors": [],
+    "first_command": {
+      "bytes": 2560,
+      "path": "propulsion-architectures/docs/results/2026/11-17/gas-pressure-independent-capture-v1-first-command.json",
+      "raw_sha256": "e7398e70836ea6e0759ef0200c6a950e4a967dd1eb8a5a3f1d7d3ccab49adf74"
+    },
+    "maximum_absolute_difference": "1.3720905324e-64",
+    "project_implementation_imports": false,
+    "report": {
+      "bytes": 1142,
+      "path": "propulsion-architectures/docs/results/2026/11-17/gas-pressure-independent-capture-v1.json",
+      "raw_sha256": "cc55cf9319c2e137eaab8f0684d6fe854e123a07bd391531a75449bef14af5fa"
+    },
+    "scientific_matrix_reruns": 0
+  },
+  "physical_interpretation": {
+    "aircraft_feasibility": "unknown",
+    "control_authority": "none",
+    "efficiency_boundary": "eta_c=eta_e=.8 is an authored isothermal work-loss sensitivity, not a measured/isentropic compressor or expander map. Signed expansion work and heat retained; complete water return leg included.",
+    "enthalpy_reference": "Shomate fixed298 datum and own H2O fit anchor\u2212241826.4J/mol; elemental sensible enthalpy retained. Common500..1000K, O2upper at700 and H2lower through1000.",
+    "new_independent_confirmatory_units": 0,
+    "new_measurements": 0,
+    "physical_uncertainty_model": null,
+    "qualified_device_performance": null,
+    "temperature_comparison": "Each T has a different shared-temperature bath and hot-feed reference; no free heating or environmental-exergy/cross-temperature operating advantage is established.",
+    "theorem": "For matched sameT,1bar reactant/product endpoints, Wnet_reversible=Wstandard. Authored directional work losses L reduce net work to Wstandard-L and generate entropy L/T. Pressure cancellation is a state-function identity, not an empirical pressure benefit."
+  },
+  "pre_freeze_checks": {
+    "development_record": {
+      "bytes": 9398,
+      "path": "propulsion-architectures/successors/pressure-conditioning-v1/development-checks.json",
+      "raw_sha256": "4cc45d31a52cf9db791b63e748c5ef00f1f2ed192885f20ad4bc5a359f197c2d"
+    },
+    "focused_tests": {
+      "python3.11": 19,
+      "python3.12": 19
+    },
+    "independent_exposed_unit_comparisons": 566,
+    "original_accounted_sizing_ledgers": 3536,
+    "original_exact_main_replay": 3264,
+    "original_exact_pilot_replay": 272,
+    "original_main_analysis_check": "PASS; original negative/inconclusive findings preserved",
+    "original_unit_tests": 28,
+    "retained_development_failures": "Two initial harness errors plus one original-unit import failure from omitted PYTHONPATH=src, all retained with corrected follow-up passes. Metadata gate review changes occurred before source freeze; no first-main failure or postcapture tuning.",
+    "reuse_boundary": "Original checks ran in this current work phase and source hashes remain unchanged; no duplicate broad original-suite execution after new-driver-only refinements or after capture."
+  },
+  "producer_receipt": {
+    "bytes": 10644,
+    "path": "storage-density/successors/gas-thermodynamics-v1/results/receipt.json",
+    "raw_sha256": "bfcba605a938abad4f4a0142b18fcf5caad9def54d5f644fd7bed7af7aaf0f8c"
+  },
+  "producer_source_freeze": {
+    "bytes": 20717,
+    "path": "storage-density/successors/gas-thermodynamics-v1/freeze.json",
+    "raw_sha256": "76d8ffc88a7c5f430545ab65192a67ee38e3513abbd842d69417ac5fbca80fc2"
+  },
+  "project_id": "AE-03",
+  "recorded_at_utc": "2026-11-17T01:40:37.161510Z",
+  "replay": {
+    "bytes": 6165,
+    "path": "propulsion-architectures/docs/results/2026/11-17/pressure-conditioning-v1-replay.json",
+    "raw_sha256": "fc856e465466759c99757400e54c066e201c7452aa54671ce62fe9136eded64b"
+  },
+  "results_summary": [
+    {
+      "authored_eta08_conditioning_loss_J_mol": {
+        "maximum": "5504.11783323456971935064329563520745856730975427525236190961652860386",
+        "minimum": "0"
+      },
+      "gross_pressure_change_from_standard_J_mol": {
+        "maximum": "9572.3788404079473380011187750177521018561908770004388902775939627892",
+        "minimum": "-9572.3788404079473380011187750177521018561908770004388902775939627894"
+      },
+      "maximum_absolute_net_work_plus_loss_minus_standard_J_mol": "1E-64",
+      "standard_reversible_work_J_mol": "219050.8619937267078509788988900756938957663176389250570146836529867764",
+      "temperature_K": "500"
+    },
+    {
+      "authored_eta08_conditioning_loss_J_mol": {
+        "maximum": "7705.764966528397607090900613889290441994233655985353306673463140045401",
+        "minimum": "0"
+      },
+      "gross_pressure_change_from_standard_J_mol": {
+        "maximum": "13401.3303765711262732015662850248529425986672278006144463886315479051",
+        "minimum": "-13401.3303765711262732015662850248529425986672278006144463886315479050"
+      },
+      "maximum_absolute_net_work_plus_loss_minus_standard_J_mol": "1E-64",
+      "standard_reversible_work_J_mol": "208812.4658824139850607986409846381647800663203361713015852022599996913",
+      "temperature_K": "700"
+    },
+    {
+      "authored_eta08_conditioning_loss_J_mol": {
+        "maximum": "11008.23566646913943870128659127041491713461950855050472381923305720772",
+        "minimum": "0"
+      },
+      "gross_pressure_change_from_standard_J_mol": {
+        "maximum": "19144.7576808158946760022375500355042037123817540008777805551879255786",
+        "minimum": "-19144.7576808158946760022375500355042037123817540008777805551879255786"
+      },
+      "maximum_absolute_net_work_plus_loss_minus_standard_J_mol": "1E-64",
+      "standard_reversible_work_J_mol": "192590.3967916666666666666666666666666666666666666666666666666666666666",
+      "temperature_K": "1000"
+    }
+  ],
+  "schema_version": "ae03/pressure-conditioning-verification/1.0.0",
+  "scope": "Independently admitted sourced ideal-gas reference quantities and authored same-temperature isothermal pressure-conditioning work losses; exact frozen36-case capture and replay, no device/hardware/aircraft or environmental-exergy validation.",
+  "status": "PASS_EXPLORATORY_REFERENCE_ACCOUNTING",
+  "storage_and_cleanup": {
+    "cleanup_boundary": "Only owned exact-hash unit JSON outputs removed after reviewer safe-to-clean acknowledgement; canonical independent review and exact raw/reproducible source pins remain. No fresh-install, copied-source/gitless or hardware proof.",
+    "dependency_changes": 0,
+    "gate": {
+      "bytes": 756,
+      "path": "docs/results/2026/11-17/gas-thermodynamics-storage-gate.json",
+      "raw_sha256": "d192b0c558e3ae24cfe71a7cca82b6e2761d202ab40fa7df2252853bcc4012ab"
+    },
+    "new_environments": 0,
+    "selected_unit_data_bytes": 13700,
+    "selected_unit_data_fixture_copies": 2,
+    "source_exports_or_code_closure_copies": 0,
+    "storage_reserve_passed": false,
+    "temporary_directory_absent": true,
+    "temporary_unit_review_bytes_removed": 35253,
+    "temporary_unit_review_outputs_cleaned": 4
+  },
+  "whitespace": "git diff --check PASS; all11 new frozen files individually checked with git diff --no-index --check before freeze; postcapture additions are owner docs only."
+}

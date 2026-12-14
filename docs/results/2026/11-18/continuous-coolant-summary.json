@@ -1,0 +1,70 @@
+{
+  "condition_count": 36,
+  "counts": {
+    "inherited_buffer_resource_assessment": {
+      "indeterminate": 16,
+      "insufficient_under_model": 18,
+      "sufficient_for_buffer_resources_under_model": 2
+    },
+    "legacy_temperature_relation": {
+      "above_interval": 2,
+      "below_interval": 21,
+      "overlaps_interval_with_guard": 13
+    },
+    "resource_and_temperature_screen": {
+      "FAIL": 19,
+      "INDETERMINATE": 15,
+      "PASS": 2
+    },
+    "temperature_screen": {
+      "FAIL": 1,
+      "PASS": 35
+    },
+    "width_diagnostic": {
+      "RESOLVED": 15,
+      "UNRESOLVED": 21
+    }
+  },
+  "global_aircraft_feasibility": "unknown",
+  "maximum_temperature_width_K": "0.271479692700829949243456135541095744398124027315788228416",
+  "new_measurements": 0,
+  "partition_level_condition_rows": 144,
+  "physical_validation": false,
+  "schema_version": "continuous-coolant-summary/1.0.0",
+  "source_dispatch_cases": 18,
+  "study_sha256": "f329c7f7bb53eec5202a0d9dc033181b03893981ebcbb276dbf7fabb8f74fb15",
+  "thermal_failure_conditions": [
+    {
+      "ambient_condition": "hot_320K",
+      "bounds": {
+        "coolant_input_J": [
+          "39489409.4475811575331622266115534474052069615521816109691349",
+          "39543619.6616434177930849257679870484357133653345113859966626"
+        ],
+        "final_temperature_K": [
+          "355.551303651447838886387897309438610104806719855262170222121",
+          "355.553752581305274304500847623957735031688336576372987384327"
+        ],
+        "maximum_temperature_K": [
+          "355.551303651447838886387897309438610104806719855262170222121",
+          "355.553752581305274304500847623957735031688336576372987384327"
+        ],
+        "rejected_heat_J": [
+          "31287130.7835621856312949204065299993003574780775868605427805",
+          "31340775.9886639797252839664894393045126286946642141849974064"
+        ],
+        "thermal_change_J": [
+          "8202278.66401897190186730620502344810484948347459475040923172",
+          "8202843.67297943806780095927854774392308467067029720101608261"
+        ],
+        "thermal_ledger_residual_J": [
+          "-54210.21406226025992269915643360103050640378232977504435411",
+          "54210.21406226025992269915643360103050640378232977504465038"
+        ]
+      },
+      "fc_fraction": 1.0,
+      "inherited_buffer_resource_assessment": "indeterminate",
+      "profile_id": "constant_300s"
+    }
+  ]
+}

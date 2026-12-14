@@ -1,0 +1,18 @@
+{
+  "before_first_complete_matrix": true,
+  "external_preregistration": false,
+  "files_sha256": {
+    "audit.py": "cdec5ab73a407e9ad373904dbcd68899a150aa613961f520af037f611513a50e",
+    "kernel.py": "27b4cb2acd5c4640521f068b63b6fbdd910add5a9e08c1412714b10f13d2a34e",
+    "protocol.json": "7bbb6a81c8b02d4dda13953ab0aa32de48c4460be9b10468e3a7eff53c427fea",
+    "record.py": "668283120f17509972f0806e78654fd2e7553a66019f5e981c12e32f427a593d",
+    "reference.md": "83dcfee127f05d8da3f34baf178ee3620a08ce62ce8bbf843e699db8304f3992",
+    "source-binding.json": "f7a568e19e55df9bdc46fc6f16318c7b369a9ab45f80343800c6effb4b1b0ac5",
+    "source.py": "4dcfb598919cabaa9538a38791722a730c3fafc10be7e96ffc1f01c8f9edcae9",
+    "study.py": "ae1dee48cf0cd017a9a417a31e724525dc63898bde6a9d70f85d4c746889bb3e",
+    "tests/unit/test_kelvin.py": "98a2ca1766345d119d9fa6147ae47bbfd155cdb43b5566283c8ed33e84e7f96e"
+  },
+  "recorded_at": "2026-11-21T23:47:36.679338+00:00",
+  "source_outcomes_already_exposed": true,
+  "version": "ae03/kelvin-bending/1.0.0"
+}

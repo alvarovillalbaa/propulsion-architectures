@@ -1,0 +1,14 @@
+{
+  "study": "ae03/blade-shared-rigidity/1.0.0",
+  "parent_receipt_sha256": "20c7cb14b4fe5c438fd2762a5184d1db583941888fb226cab25c53127e7449bc",
+  "common_rigidity_factor": ["9/10", "11/10"],
+  "differential_shape": "For each blade EI(r) = A EI0 (1 + d(r)). A is common across the compared blades. Each d(r) varies independently in [-e,e].",
+  "spring_alpha": ["1/4", "1", "4", "16", "64"],
+  "speed_range_rpm": [0, 3000],
+  "fraction_scale": 1000000,
+  "first_cover_offset_units": 8,
+  "max_tolerance_units": 5000,
+  "maximum_rectangle_depth": 12,
+  "endpoint": "Search the authored zero-speed points for a strict reversal. Attempt a continuous cover 8 ppm below the reversal and double that separation when necessary. Retain the resulting interval without assuming the witness is the global critical corner.",
+  "audit": "Independently integrate the decisive trials in local coordinates, check every rectangle corner and cover the full common-factor and speed rectangle."
+}

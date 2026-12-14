@@ -1,0 +1,24 @@
+{
+  "source_id":"NASA-CR-189212:Table4",
+  "document_id":"19930005610",
+  "title":"SAPNEW: Parallel Finite Element Code for Thin Shell Structures on the Alliant FX-80",
+  "authors":["Manohar P. Kamat","Brian C. Watson"],
+  "publication_date":"1992-11-01",
+  "metadata_url":"https://ntrs.nasa.gov/citations/19930005610",
+  "body_url":"https://ntrs.nasa.gov/api/citations/19930005610/downloads/19930005610.pdf",
+  "locator":"Table4,printed page11,zero-based PDFpage12;notes1-3",
+  "access_date":"2026-11-20",
+  "evidence_class":"normalized_published_numerical_benchmark_tokens",
+  "E_psi":"10000000",
+  "I_in4":"0.000333",
+  "mass_slug_per_in":"0.000303",
+  "length_in":"20",
+  "cross_section_in":["0.2","0.5"],
+  "rows":[
+    {"rpm":0,"analytic_Hz":["16.07","100.68","281.91"],"SAPNEW_Hz":["16.12","100.82","282.05"],"printed_error_percent":["0.35","0.14","0.05"]},
+    {"rpm":1000,"analytic_Hz":["24.20","109.26","290.57"],"SAPNEW_Hz":["23.79","108.78","289.99"],"printed_error_percent":["-1.71","-0.44","-0.20"]}
+  ],
+  "method_notes":{"SAPNEW_elements":20,"element_kind":"rectangular shell","rotating_analytic_nonrotating_modes":6},
+  "source_inspection":{"official_metadata_read":true,"official_PDF_text_extraction_read":true,"binary_body_retained_or_hashed":false,"visual_screenshot":"ATTEMPT_FAILED_web_cache_miss","independent_transcription_review":"PENDING","rights_metadata":"Work of the US Gov. Public Use Permitted.","rights_independent_review":"PENDING"},
+  "interpretation":{"root_offset_not_explicit_in_selected_table":true,"zero_offset_authored_for_comparison":true,"printed_input_tokens_held_exact":true,"I_not_replaced_by_rectangular_geometry_value":true,"two_decimal_half_digit_boxes_are_printing_sensitivity_only":true,"modes2_and3_retained_but_not_newly_modelled":true,"empirical_measurement_or_physical_validation":false}
+}

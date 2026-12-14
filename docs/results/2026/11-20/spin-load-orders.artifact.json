@@ -1,0 +1,37 @@
+{
+  "artifact_id": "AE-03:spin-load-order:1.0.0:orders",
+  "artifact_type": "ConditionalStaticCentrifugalLoadOrder",
+  "evidence_class": "derived",
+  "limitations": [
+    "Written theorem for static straight radial tensile beam;positive piecewise EI and continuous nonincreasing N for convex influence. No formal proof checker.",
+    "Same eight authored source cases and40load classes;three outside-domain source cases remain. No new spinning optimal endpoint values are evaluated.",
+    "Six old continuum references and786stored interval comparisons are reused;sampled signs illustrate the theorem without proving it. Zero new continuum solves or physical measurements.",
+    "An exact ordinary-density increasing-tension counterexample limits the convexity claim. Nonnegative N alone is insufficient.",
+    "Pointwise slope/deflection and root bending order do not order interior or combined axial/bending stress or establish physical qualification.",
+    "Source geometry,radial loading,material/metrology and cap identification remain unsupported for actual rotor use. No native/consumer,aircraft,hardware,publication or operating authority.",
+    "Earlier results/failures are immutable;source export/fresh installation storage-gated;recovered laptop data unmerged."
+  ],
+  "payload_path": "docs/results/2026/11-20/spin-load-orders.csv",
+  "payload_schema": "ae03/spin-load-order/orders/1.0.0",
+  "payload_sha256": "5a80238ba0e7e3d394f87f3894b793351e7125b60efa4218604718433d6744f2",
+  "producer_version": "sha256:db9ed1c61685d7022c23266e1d790a5f8918359d1f6f1d659f39ece506fa5169",
+  "project_id": "AE-03",
+  "provenance": {
+    "created_at": "2026-11-20T10:35:01.924938+00:00",
+    "parent_artifact_ids": [],
+    "producer_revision": "sha256:db9ed1c61685d7022c23266e1d790a5f8918359d1f6f1d659f39ece506fa5169",
+    "source_refs": [
+      "urn:sha256:760a57c71d5d0c735420a478dac323aefb335bff93a45fc933aa1d965b9f92d4"
+    ]
+  },
+  "schema_version": "0.1.0",
+  "units": {
+    "deflection": "m",
+    "length": "m",
+    "rigidity": "N*m2",
+    "root_moment": "N*m",
+    "rotation": "rpm",
+    "slope": "rad",
+    "tension": "N"
+  }
+}

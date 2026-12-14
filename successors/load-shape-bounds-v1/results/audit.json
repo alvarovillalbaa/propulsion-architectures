@@ -1,0 +1,23 @@
+{
+  "formal_proof_checker": false,
+  "freeze_sha256": "a0dc95de17fa547ed58e394e0920425b3b276d8aad35ade0a1fd7c730dc718ee",
+  "independent_cubic_identity_points": 36,
+  "independent_displacement_endpoints": 152,
+  "independent_finite_density_approaches": 21,
+  "independent_recurrence_cells": 300,
+  "independent_slots": 40,
+  "independent_sources": 8,
+  "physical_validation": false,
+  "primary_model_or_source_parser_imported": false,
+  "shared_written_theorem_and_source": true,
+  "status": "PASS",
+  "status_counts": {
+    "ATTAINED_DISTINCT_EXTREMA": 19,
+    "ATTAINED_UNIQUE_LOAD": 7,
+    "INFEASIBLE_CAP_MOMENTS": 2,
+    "SHARP_UNATTAINED_DENSITY_LIMITS": 7,
+    "UNIQUE_ZERO_LOAD": 5
+  },
+  "study_sha256": "5b0a3c861d3594f9874c04ed3e13ece27a0be2bbd108a54f2b0ddb797ea1ff87",
+  "version": "ae03/load-shape-bounds/1.0.0"
+}

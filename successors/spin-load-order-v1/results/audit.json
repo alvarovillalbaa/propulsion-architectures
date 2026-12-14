@@ -1,0 +1,19 @@
+{
+  "counterexample_Boole_integrals": 3,
+  "formal_proof_checker": false,
+  "freeze_sha256": "db9ed1c61685d7022c23266e1d790a5f8918359d1f6f1d659f39ece506fa5169",
+  "integer_interval_order_comparisons": 786,
+  "order_status_counts": {
+    "EXACT_EQUALITY": 12,
+    "STRICT_ORDER": 774
+  },
+  "physical_validation": false,
+  "primary_science_or_source_parser_imported": false,
+  "quadratic_identity_points": 27,
+  "shared_written_theorem_sources_and_IO": true,
+  "source_load_classes": 40,
+  "source_prestress_cells": 9,
+  "status": "PASS",
+  "study_sha256": "4b25a6732680b1efbe035e11feedc7bada5c7d9b03d2b7414529651539516296",
+  "version": "ae03/spin-load-order/1.0.0"
+}

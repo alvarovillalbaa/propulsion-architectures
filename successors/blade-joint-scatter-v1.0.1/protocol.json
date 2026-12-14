@@ -1,0 +1,7 @@
+{
+  "study": "ae03/blade-joint-scatter/1.0.1",
+  "parent_freeze_sha256": "eebe2e40984f1f32a61906e22b1e7c8959b3c1a089531223ea5a517a5ee24cbf",
+  "deviation": "The isolated 1.0.0 replay exhausted 1,800 seconds on the 1,792 N m/rad spring. Expand the exact residual polynomial directly and retain each spring as a separate artifact before assembling the study. Keep the first 1.0.0 attempt and its eventual result independently auditable.",
+  "preserved": "Same three profiles, five spring constants and all three material allowances. Reuse the frozen search, discretization depths, trial generator, adverse corners and exact continuous gap test. Integer rounding only occurs in the inherited creation of a trial, before that trial is certified.",
+  "verification": "Compare every component of the direct residual with the old exact integration and interpolation for frozen stationary and rotating trials. Independently reintegrate the decisive result and check the continuous covers. When the original run becomes available, compare all scientific result fields with the same cohort. Report comparative reproducibility only after that comparison."
+}

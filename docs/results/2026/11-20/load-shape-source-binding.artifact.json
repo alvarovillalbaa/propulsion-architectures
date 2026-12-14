@@ -1,0 +1,37 @@
+{
+  "artifact_id": "AE-03:load-shape-bounds:1.0.0:source-binding",
+  "artifact_type": "ConditionalBeamLoadShapeBounds",
+  "evidence_class": "derived",
+  "limitations": [
+    "All eight exposed authored spanwise cases and40cap slots retained;no new observation or independent specimen.",
+    "Exact decimal reinterpretation of serialized geometry and partial source stiffness,not native binary64 identity or calibrated material interval.",
+    "Finite load-density caps are authored. Fixed body loading is preserved;only prescribed aerodynamic load varies at fixed force/root moment.",
+    "Capped extremizers are attained;uncapped density infimum/supremum are not attained by ordinary distributed loads. Atomic witnesses are relaxed measures only.",
+    "Three inherited outside-domain cases remain. Bounds apply to the unprestressed linear beam operator,not actual rotating blades,qualified stress,fatigue or aircraft.",
+    "Separate parsing and equilibrium/curvature audit shares written theory and source;no formal proof checker,physical validation,native/consumer admission,hardware,publication or operating authority.",
+    "Earlier failures/outcomes remain immutable. Source export/fresh installation storage-gated;recovered laptop data not inspected or merged."
+  ],
+  "payload_path": "successors/load-shape-bounds-v1/source-binding.json",
+  "payload_schema": "ae03/load-shape-bounds/source-binding/1.0.0",
+  "payload_sha256": "1ce6964aeaabd82a02bef82db748fcd5459106b7d8f2eb674d34c8b00088456b",
+  "producer_version": "sha256:a0dc95de17fa547ed58e394e0920425b3b276d8aad35ade0a1fd7c730dc718ee",
+  "project_id": "AE-03",
+  "provenance": {
+    "created_at": "2026-11-20T10:17:11.718928+00:00",
+    "parent_artifact_ids": [],
+    "producer_revision": "sha256:a0dc95de17fa547ed58e394e0920425b3b276d8aad35ade0a1fd7c730dc718ee",
+    "source_refs": [
+      "urn:sha256:1ce6964aeaabd82a02bef82db748fcd5459106b7d8f2eb674d34c8b00088456b"
+    ]
+  },
+  "schema_version": "0.1.0",
+  "units": {
+    "cap_ratio": "1",
+    "force": "N",
+    "length": "m",
+    "line_load": "N/m",
+    "rigidity": "N*m2",
+    "root_moment": "N*m",
+    "tip_displacement": "m"
+  }
+}

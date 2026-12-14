@@ -1,0 +1,61 @@
+{
+  "accessed_on": "2026-11-19",
+  "dataset_id": "AE-03:geometry-source:1.0.1:uiuc_10x7sf",
+  "evidence_class": "derived",
+  "limitations": [
+    "Published geometry tables were exposed before local analysis; no untouched holdout or new physical measurement.",
+    "UIUC is approximately digitized; APC declares manufacturer geometry conventions and simulation metadata. No specimen,lot,revision or angle-datum correspondence is authenticated.",
+    "Exact interpolant moments and discrepancy allowances are not true-geometry uncertainty,design-change attribution,aerodynamic loads,material properties or qualification.",
+    "Raw source redistribution rights remain unresolved. FND validates structure and retained bytes,not physical truth or publication rights."
+  ],
+  "parent_dataset_ids": [],
+  "payload": {
+    "artifact_id": "AE-03:geometry-source:1.0.1:raw-uiuc_10x7sf",
+    "hash_scope": "payload",
+    "locator": "successors/geometry-source-v1/raw/uiuc_10x7sf.txt",
+    "sha256": "72be27087e93389dbcb5e1feba0adae28d373671d4697e2290abf48154d97672"
+  },
+  "project_id": "AE-03",
+  "rights": {
+    "allowed_uses": [],
+    "basis": "Public source access and attribution; explicit redistribution permission not established. Local analysis only.",
+    "redistribution": "requires_review",
+    "status": "unresolved"
+  },
+  "row_count": 18,
+  "schema_version": "0.1.0",
+  "sensitivity": "public_nonpersonal",
+  "source_url": "https://m-selig.ae.illinois.edu/props/volume-1/data/apcsf_10x7_geom.txt",
+  "source_version": "Exact raw SHA256 72be27087e93389dbcb5e1feba0adae28d373671d4697e2290abf48154d97672",
+  "split_policy": {
+    "deduplication_policy": "All original rows and source-line IDs retained; ordered stations required,no numerical row omission",
+    "grouping_key": "Whole published geometry file and nominal propeller label; not independent specimen IDs",
+    "holdout_access_policy": "All selected source tables were exposed before this descriptive local registration; no holdout or fitting split",
+    "time_policy": "Radial coordinate is spatial,not experiment chronology; APC simulation date is retained,not assumed specimen age"
+  },
+  "splits": [
+    {
+      "name": "source_all",
+      "record_ids": [
+        "uiuc_10x7sf:line:2",
+        "uiuc_10x7sf:line:3",
+        "uiuc_10x7sf:line:4",
+        "uiuc_10x7sf:line:5",
+        "uiuc_10x7sf:line:6",
+        "uiuc_10x7sf:line:7",
+        "uiuc_10x7sf:line:8",
+        "uiuc_10x7sf:line:9",
+        "uiuc_10x7sf:line:10",
+        "uiuc_10x7sf:line:11",
+        "uiuc_10x7sf:line:12",
+        "uiuc_10x7sf:line:13",
+        "uiuc_10x7sf:line:14",
+        "uiuc_10x7sf:line:15",
+        "uiuc_10x7sf:line:16",
+        "uiuc_10x7sf:line:17",
+        "uiuc_10x7sf:line:18",
+        "uiuc_10x7sf:line:19"
+      ]
+    }
+  ]
+}

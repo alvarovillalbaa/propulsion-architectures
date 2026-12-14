@@ -1,0 +1,18 @@
+{
+  "record_type": "retained_storage_preflight_failure",
+  "recorded_date": "2026-11-16",
+  "command": "python3 STORAGE_GUARD preflight --need-gib 0.001",
+  "estimated_bounded_source_need_GiB": 0.001,
+  "exit_code": 2,
+  "stdout": "Free: 3.6 GiB; required including reserve: 30.0 GiB",
+  "free_GiB_displayed": 3.6,
+  "required_including_reserve_GiB_displayed": 30.0,
+  "approximate_displayed_shortfall_GiB": 26.4,
+  "policy": "Existing user storage policy plus current task instruction: no source-export copies while reserve fails.",
+  "source_export_execution": "not_run_storage_gate",
+  "source_files_copied": 0,
+  "archive_extraction_performed": false,
+  "storage_cleanup_or_override_performed": false,
+  "scope": "Retained rounded preflight display, not a current free-space monitor or byte-exact disk measurement.",
+  "next_verification": "Repeat the preflight after capacity is resolved, then execute the exact source closure in a bounded gitless network-denied directory and write a new receipt without overwriting this failure."
+}

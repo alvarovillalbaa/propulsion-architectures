@@ -1,0 +1,7 @@
+{
+  "study": "ae03/hunter-relative-gain/1.0.1",
+  "parent_freeze_sha256": "3ca391886851c5a4a936af5c7a52e2825130ed437e8505a676677a7836637cfe",
+  "parent_study_sha256": "7ed2204ba81eb14f7d4daf6e9a6e195fe558d0747a74c24213f8cfd8ac196d11",
+  "parent_audit_failure_sha256": "ab18c58fc2e03b30c75cb0d0871588589e17ecf7ad8dc6f33e43da0be2ad8d23",
+  "correction": "Rescale each 40 degree row's existing rational right-hand side, including at fractional rpm, without interpreting a speed from a diagnostic label. The source rows, offset boxes, lower-bound calculations and independent shape audit are inherited."
+}

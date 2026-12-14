@@ -1,0 +1,60 @@
+{
+  "study": "ae03/blade-balanced-modes/1.0.0",
+  "status": "PASS",
+  "freeze_sha256": "e2b8ab03e9283b2ae675e0c00960007acb67891c56e7375c11ba172be9c93183",
+  "source": {
+    "parent_owner_receipt_sha256": "edd1d583e8f5655e04b95ac03e0a087a45030786724b05654aefa0774020ecc7",
+    "parent_stationary_load_study_sha256": "162f3b7450d13191975c42031d06e540396c58f9569fd7a1fc3454ff75a454b2",
+    "parent_witness_zero_based_level": 3,
+    "spanwise_beam_fixture_sha256": "de4732013df2974bd174298fa6aa55333eee02bdf934ecccdadc078a7e204170",
+    "uniform_cantilever_reference": "https://ocw.mit.edu/courses/2-002-mechanics-and-materials-ii-spring-2004/9aebe9fc6669d928aa716a5033cc9c9f_lab_1_s04.pdf",
+    "evidence_class": "authored sensitivity"
+  },
+  "primary": {
+    "matched_profiles": 3,
+    "mass_kg": "2187/6250",
+    "centroid_radius_m": "11/40",
+    "polar_inertia_kg_m2": "80919/2500000",
+    "stationary_continuum_frequency_hz": {
+      "outboard_force_witness": [22.184112, 22.186568],
+      "uniform": [22.246984, 22.249462],
+      "complement": [22.309494, 22.311992]
+    },
+    "complementary_profile_spread_hz": [0.122926, 0.127880],
+    "certified_order_constant_spin_rpm": [0, 73],
+    "smaller_sufficient_open_upper_endpoint_rpm": [73.666783, 73.666784]
+  },
+  "checks": {
+    "capture_python": "3.12.14",
+    "focused_units_each_runtime": 5,
+    "independently_reconstructed_stationary_enclosures": 6,
+    "independently_checked_steady_spin_margins": 2,
+    "exact_si_moment_controls": 9,
+    "uniform_analytic_root_contained_on_both_meshes": true,
+    "native_unit_tests": 28,
+    "native_disjoint_v2_sizing_ledgers": 3536,
+    "native_v2_pilot_main_replay_analysis_export": "PASS",
+    "native_independent_diagnostic_intervals": 30400,
+    "native_source_archive_commands": 11,
+    "native_source_archive_preserved_receipt_sha256": "3bad79fbde6cb465afa90fb438653ca8d68ed4fe5b971d7749804d57ca44c3ec",
+    "study_gitless": {
+      "replay_python": "3.11.16",
+      "independent_audit_python": "3.12.14",
+      "files": 18,
+      "logical_bytes": 85958,
+      "sha256_manifest_sha256": "9ee8c437d24f455ae0d3ae9bffdb08899b0b862a6e272adcdae06a6b7b9f9bcc",
+      "source_and_staged_digests_agree": true,
+      "byte_identical_replay": true,
+      "denial_probes": ["socket creation", "DNS", "original checkout read", "file write", "directory creation"],
+      "tamper_refusals": ["wrong freeze pin", "wrong study pin", "changed parent result", "changed first attempt", "invalid Ritz bound with recomputed study pin"]
+    },
+    "git_diff_check": "PASS"
+  },
+  "files_sha256": {
+    "successors/blade-balanced-modes-v1/freeze.json": "e2b8ab03e9283b2ae675e0c00960007acb67891c56e7375c11ba172be9c93183",
+    "successors/blade-balanced-modes-v1/results/first-attempt.json": "68fded927ac470f446f755f32cde601bac36f72115eaca5c415d571f0dcaa797",
+    "successors/blade-balanced-modes-v1/results/study.json": "80b5f7319e943872bee72b446d874b2fc1f92757033e2b3dd362525bb7c2605e",
+    "docs/results/2026/11-27/blade-balanced-modes-findings.md": "191a048d6692fc896a7a77c5a3ad06adf5568b4350652e2ea52b315d0fd9e5e8"
+  },
+  "scope": "First undamped continuous flap frequency for three fixed moment-matched line densities and one authored prismatic Euler-Bernoulli beam. The steady-spin comparison is sufficient over the stated interval. Mass-profile extrema, the ordering at the fixture's 1500 rpm, material measurements, attachments and rotor qualification remain open."
+}

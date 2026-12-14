@@ -1,0 +1,20 @@
+{
+  "version":"ae03/finite-cycle/1.0.0",
+  "question":"When do finite whole-forcing-cycle RMS windows inherit accepted long-time beam budget conclusions?",
+  "registration":"Freeze before the complete936window/2808budget/468threshold matrix. All older sources,outcomes and authored analytic controls exposed;no holdout or external preregistration.",
+  "forcing_cycles":[1,2,5,10,100,1000],
+  "relative_RMS_budgets":["1/100","1/20","1/10"],
+  "scalar_bits":128,
+  "primary_pi":{"identity":"pi=4*(atan(1/2)+atan(1/3))","alternating_terms":96},
+  "audit_pi":{"identity":"pi=16*atan(1/5)-4*atan(1/239)","alternating_terms":96},
+  "cohort":{"views":26,"queries":156,"windows":936,"budget_roles":2808,"threshold_roles":468,"conditional_queries":42},
+  "window":"T_N=2*pi*N/nu for positive declared nu. The integral covers whole mathematical forcing cycles from onset. This uses certified true pi,not the older finite pi_token. Preserve the parent's declared rational nu^2 and spin operator exactly. No exact RPM-period cancellation is substituted for the mathematical period.",
+  "model":"Same undamped clamped fixed-spin beam,zero incremental initial displacement/velocity and q(x)sin(nu*t). For positive nu below the certified continuum first mode,write P=||g-y0||_K/||y0||_K,S=nu||g||_M/||y0||_K and alpha=nu/sqrt(lambda1). Parent P,S and long-time L enclosures are accepted evidence.",
+  "convergence":"For every integer N>=1,abs(R_N^2-L^2)<=C/N,where C=(P*S/2+4*alpha*P^2/(1-alpha^2))/(2*pi). Robust certified upper replaces P,S by accepted upper endpoints,lambda1 by its accepted continuum lower bound and pi by a lower endpoint. This is an energy-norm RMSratio over a whole forcing window,not an instantaneous relative error,trajectory peak or material failure measure.",
+  "classification":"Use exact rational squared intervals[max(0,L_lower^2-C_upper/N),L_upper^2+C_upper/N]. Upper<=budget^2 certifies;lower>budget^2 refutes;otherwise unresolved. Outward square-root displays do not control decisions. All missing,zero-frequency,zero-pattern and above-certified-mode roles remain distinct.",
+  "threshold":"For each old budget role,find the smallest positive integer N whose registered squared enclosure guarantees the same parent conclusion for every integer n>=N. A strict parent margin is required. These are sufficient certificate thresholds,not actual minimum physical durations. Verify N and N-1 with exact inequalities. Parent budget gaps stay unresolved at every N under this enclosure.",
+  "evidence":"Reuse pinned source norms/eigenvalue intervals in place. No old Ritz,state,mass,residual or continuum proof is globally rerun. Primary isqrt/atan(1/2)+atan(1/3)/closed-form integer thresholds are checked by separate Newton/Machin arithmetic and integer-search thresholds. Source IO,Fraction,model and written theorem remain shared.",
+  "units":{"relative_RMS":"1","squared_relative_RMS":"1","convergence_coefficient":"1","forcing_cycles":"1","window_duration":"s","forcing_squared_frequency":"1/s2","continuum_squared_frequency":"1/s2"},
+  "limits":{"physical_validation":false,"new_measurements":0,"new_empirical_source_bodies":0,"new_beam_solve":false,"old_source_norms_and_spectral_bounds_reused":true,"exact_finite_transient_computed":false,"actual_minimum_duration_identified":false,"arbitrary_noninteger_or_shifted_windows":false,"physical_forcing_initial_state_damping_identified":false,"physical_rotor_spinup":false,"stress_material_life_or_aeroelasticity":false,"old_source_domains_reclassified":false,"native_or_consumer_admission":false,"formal_proof_checker":false,"operating_authority":"none"},
+  "maximum_new_evidence_bytes":25165824
+}

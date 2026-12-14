@@ -1,0 +1,10 @@
+{
+  "study": "ae03/blade-speed-correlation/1.0.0",
+  "reading_receipt_sha256": "0cd194b20fe3d665bd2a645120310dcac4dc2059926b2149f1f1b93dfdc06ab9",
+  "absolute_width_millirpm": [1000, 10000, 100000],
+  "maximum_pair_separation_millirpm": [0, 100, 1000, 10000],
+  "secant_pad_rpm": 25,
+  "halfwidth_resolution_Hz": "1/20000",
+  "maximum_splits_per_gap": 16,
+  "scope": "Keep the exact six zero-mismatch attaining triples. All three speeds lie in their common clipped absolute band and have maximum pair separation at most d. Keep calibrated gain and additive reading conventions."
+}

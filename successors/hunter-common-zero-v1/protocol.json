@@ -1,0 +1,15 @@
+{
+  "study": "ae03/hunter-common-zero/1.0.0",
+  "curvature_verification_sha256": "2f78526336a747503ea3514549589dca6e0d0bd171fe39edd7738d5c7e0a314a",
+  "shared_pitch_verification_sha256": "a132d1207bd53b146c1f88555d38f65e5b8207796e99afa3ca017857aeda92c2",
+  "frequency_halfwidth_Hz": "1/200",
+  "independent_speed_halfwidth_rpm": ["0", "1/2"],
+  "active_pitch_deg": 20,
+  "active_triplet_rpm": [4513, 6016, 6983],
+  "reported_common_speed_allowances_rpm": [0, 25, 50, 100, 250, 500],
+  "shared_pitch_speed_offset_box_rpm": [-100, 100],
+  "shared_pitch_frequency_offset_box_Hz": [-15, 15],
+  "shared_pitch_speed_partition_rpm": 1,
+  "angular_witness": {"higher_speed_pitch_deg": 0, "higher_speed_printed_rpm": 1567, "lower_speed_pitch_deg": 40, "lower_speed_printed_rpm": 1506},
+  "expected_first_mode_rows": 14
+}

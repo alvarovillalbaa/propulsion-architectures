@@ -1,0 +1,17 @@
+{
+  "schema_version":"blade-identifiability-development/1",
+  "performed_before_seal_and_registered_source_evaluation":true,
+  "registered_source_card_derivatives_evaluated_in_development":false,
+  "parent_crossing_outcomes_exposed":true,
+  "pseudo_card":{"span_m":"0.39","thickness_m":"0.009","root_radius_m":"0.07","chord_m":"0.032","E_Pa":"72000000000","rho_kg_m3":"2600","nu":"1/3","shear_factor":"5/6","FE_elements":8,"polynomial_order":6},
+  "coverage":["Exact2x2 inverse,attained error-box vertices andtwo structural null directions","Exact modulus/shear-factor ambiguity","Pseudo-FE weak residual and energy derivative","Independent pseudo-polynomial Richardson derivative","Rank-deficiency refusal,private precision,strict JSON and18/18/216 counts"],
+  "retained_preseal_failures":[
+    "Pseudo card initially omitted required null strength and numerical criteria fields;fixture completed.",
+    "New fixed-shift inverse iteration initially used M*x,leaving a9.59e-19 vector residual floor at1e-18 shift separation.Corrected RHS to H_h*x while retaining total-mass normalization and all thresholds."
+  ],
+  "failure_receipt":"Owner docs/results/2026/11-17/blade-identifiability-development-events.json",
+  "final_preseal_runtime_tests":{"3.12":{"tests":9,"failures":0},"3.11":{"tests":9,"failures":0}},
+  "sources_read":{"Harvey1993":"NASA-hosted thesis extracted section3.2.5 only,no numerical source-data import or full-thesis visual audit","Ogi_et_al1999":"NIST publication abstract only,no copper measurements transferred"},
+  "new_dependencies_or_environments":0,
+  "empirical_validation":false
+}

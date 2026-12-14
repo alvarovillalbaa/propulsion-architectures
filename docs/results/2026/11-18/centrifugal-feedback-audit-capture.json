@@ -1,0 +1,26 @@
+{
+  "audit_sha256": "18f43e7bc330b325f5b7224fc896450df1a5a666da5e817d798e4f4829ac72f1",
+  "audit_status": "FAIL",
+  "checks": 3980,
+  "continuous_equilibria_enclosed": 26,
+  "errors": [
+    "independent_unexpanded_Gauss_matrix",
+    "independent_unexpanded_Gauss_matrix",
+    "independent_unexpanded_Gauss_matrix",
+    "independent_unexpanded_Gauss_matrix",
+    "independent_unexpanded_Gauss_matrix",
+    "independent_unexpanded_Gauss_matrix",
+    "independent_unexpanded_Gauss_matrix",
+    "independent_unexpanded_Gauss_matrix",
+    "independent_unexpanded_Gauss_matrix",
+    "independent_unexpanded_Gauss_matrix"
+  ],
+  "exact_integer_inertia_evaluations": 1188,
+  "exit_code": 1,
+  "finite_root_enclosures": 540,
+  "runtime": "3.12.14",
+  "seconds": 89.139,
+  "status": "FAIL",
+  "stderr": "0.25 0 0 verified\n0.25 0 1/4 verified\n0.25 0 1/2 verified\n0.25 1200 0 verified\n0.25 1200 1/4 verified\n0.25 1200 1/2 verified\n0.25 6000 0 verified\n0.25 6000 1/4 verified\n0.25 6000 1/2 verified\n0.25 12000 0 ['independent_unexpanded_Gauss_matrix']\n0.25 12000 1/4 ['independent_unexpanded_Gauss_matrix']\n0.25 12000 1/2 ['independent_unexpanded_Gauss_matrix']\n1/3 0 0 verified\n1/3 0 1/4 verified\n1/3 0 1/2 verified\n1/3 1200 0 verified\n1/3 1200 1/4 verified\n1/3 1200 1/2 verified\n1/3 6000 0 verified\n1/3 6000 1/4 verified\n1/3 6000 1/2 verified\n1/3 12000 0 ['independent_unexpanded_Gauss_matrix']\n1/3 12000 1/4 ['independent_unexpanded_Gauss_matrix']\n1/3 12000 1/2 ['independent_unexpanded_Gauss_matrix']\n0.4 0 0 verified\n0.4 0 1/4 verified\n0.4 0 1/2 verified\n0.4 1200 0 verified\n0.4 1200 1/4 verified\n0.4 1200 1/2 verified\n0.4 6000 0 verified\n0.4 6000 1/4 ['independent_unexpanded_Gauss_matrix']\n0.4 6000 1/2 verified\n0.4 12000 0 ['independent_unexpanded_Gauss_matrix']\n0.4 12000 1/4 ['independent_unexpanded_Gauss_matrix']\n0.4 12000 1/2 ['independent_unexpanded_Gauss_matrix']\n",
+  "stdout": "18f43e7bc330b325f5b7224fc896450df1a5a666da5e817d798e4f4829ac72f1\n"
+}

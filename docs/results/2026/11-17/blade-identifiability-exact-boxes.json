@@ -1,0 +1,9 @@
+{
+  "exact_rational_predicates": 1568,
+  "exact_vertices": 216,
+  "linearized_boxes": 54,
+  "physical_uncertainty_or_continuum_enclosure": false,
+  "saved_numerical_Jacobian_pairs": 18,
+  "scope": "Exact relations of serialized finite numerical sensitivities and local inverse matrices only.",
+  "status": "PASS"
+}

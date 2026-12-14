@@ -1,0 +1,35 @@
+{
+  "artifact_id": "ae03-torsion-observation-v1",
+  "artifact_type": "NonrotatingTorsionObservationInformation",
+  "evidence_class": "derived",
+  "limitations": [
+    "A designed nonrotating1D torsion observable,not coupled spinning rotor data or a measured test.",
+    "Known-Q material-information gain is conditional;free torsion factor restores a structural ambiguity and common material scale remains unobservable.",
+    "Q budgets are authored torsion-specific scenarios;parent flap geometry stays fixed,no full correlated geometry calibration.",
+    "Exact local boxes and model section bounds are not physical confidence intervals or material/operation qualification.",
+    "FND validates raw integrity only."
+  ],
+  "payload_path": "successors/torsion-observation-v1/results/study.json",
+  "payload_schema": "ae03/torsion-observation/1.0.0",
+  "payload_sha256": "51a050e16a1e14291f1a0a947c3c4228d75f8378af46cc9e1197b298fed7a84a",
+  "producer_version": "1.0.0",
+  "project_id": "AE-03",
+  "provenance": {
+    "created_at": "2026-11-17T22:21:32.228735+00:00",
+    "parent_artifact_ids": [
+      "ae03-blade-identifiability-v1"
+    ],
+    "producer_revision": "sha256:afc50310c87b63fb3ab7870a02c70b02bde566e8a338989a39676fce7298e8c5",
+    "source_refs": [
+      "urn:sha256:93ef4cacfcd80e3c956c66611fded6369687fe58a33e3d9cac30de24b55d698c",
+      "urn:sha256:d21c53e6691ed2ee2b547893b88a14083fb1b4503d90186f40e58185ff4633df"
+    ]
+  },
+  "schema_version": "0.1.0",
+  "units": {
+    "Q": "1/m^2",
+    "frequency": "Hz",
+    "log_errors": "dimensionless",
+    "section_constant": "m^4"
+  }
+}

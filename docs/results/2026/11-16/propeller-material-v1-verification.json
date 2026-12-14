@@ -1,0 +1,58 @@
+{
+  "checks": [
+    {
+      "command": "PYTHONPATH=successors/propeller-material-v1/src python3.12 -m unittest discover -s successors/propeller-material-v1/tests",
+      "exit_code": 0,
+      "tests": 10
+    },
+    {
+      "command": "PYTHONPATH=src python3.12 -m unittest discover -s tests/unit",
+      "exit_code": 0,
+      "tests": 28
+    },
+    {
+      "command": "python3.12 successors/propeller-material-v1/study.py --check",
+      "exact_census_reproduction": true,
+      "exit_code": 0
+    },
+    {
+      "command": "PYTHONPATH=successors/propeller-material-v1/src python3.12 -m propeller_materials successors/propeller-material-v1/examples/screen.json",
+      "exit_code": 0
+    },
+    {
+      "command": "PYTHONPATH=src python3.12 scripts/verify.py",
+      "exit_code": 0,
+      "frozen_source_bindings": "unchanged",
+      "maximum_integrated_energy_residual": 1.1107545858997438e-14,
+      "maximum_mass_sum_residual": 2.4145766220648064e-16,
+      "sizing_ledgers_accounted": 3536
+    }
+  ],
+  "independent_review": "Primary equations, combined stress maximization, domain and evidence semantics reviewed; oversized-integer rejection corrected before first census. Material temperature equals fluid temperature explicitly.",
+  "limits": [
+    "No measured material properties or real material ranking",
+    "Ideal full disk omits hub, swirl, profile and tip losses; specified thrust remains input",
+    "Nominal isotropic uniform-prism static mechanics; no fatigue, torsion, retention, dynamics or centrifugal stiffness",
+    "Assembly mass incomplete and physical feasibility unestablished",
+    "New code and tests outside unchanged original freeze globs",
+    "No installation, Git publication, empirical experiment, hosted CI or hardware authority"
+  ],
+  "model_version": "propeller-material-screen/1.0.0",
+  "recorded_at_utc": "2026-11-16T19:08:38.710078+00:00",
+  "scheduled_cases": 54,
+  "source_sha256": {
+    "successors/propeller-material-v1/README.md": "2b2bb83c84fda1ad3fec3e7f98e4255eec887dc07ffe37608e2c6ecd4664ff93",
+    "successors/propeller-material-v1/examples/screen.json": "806ed107a6fba256c237d15b1a3d71dd1dfb4daa5677e4050aebb9390306aa92",
+    "successors/propeller-material-v1/protocol.json": "0f79ebc430490826dc503cb3c7d6007ad6791a467c0db0e06c39639e349c2f2f",
+    "successors/propeller-material-v1/results/census.json": "a00e26335306c597e6b7515bb3d73e82094c72dd7e8143a516fced81b87e399b",
+    "successors/propeller-material-v1/src/propeller_materials.py": "3f0134d78908d0456b065743def6ec03094d85979dc7ff99769a6a593cc37de9",
+    "successors/propeller-material-v1/study.py": "0df40389c94b8940a9b2eb5c7e0a6efd78a2d0274e924334948f1837aaaa5e36",
+    "successors/propeller-material-v1/tests/test_materials.py": "6578c08f280f7024dd5ade630762c369010a8e3aebccbecca263d9a3f21da478"
+  },
+  "stage": "authored_analytic_sensitivity",
+  "status_counts": {
+    "fails_declared_screen": 10,
+    "outside_model_domain": 24,
+    "passes_declared_screen": 20
+  }
+}

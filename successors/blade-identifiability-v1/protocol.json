@@ -1,0 +1,29 @@
+{
+  "version":"ae03/blade-identifiability/1.0.0",
+  "question":"Which material groups can the exposed2P/3P crossing frequencies distinguish,and how much do their local inverse sensitivities amplify authored log-RPM errors?",
+  "registration":"All parent shear-model inputs and crossings are exposed.Freeze new derivative,rank,error-box and finite-difference analyses before registered evaluation.No physical observations or measured identification are claimed.",
+  "poisson_ratios":["0.25","1/3","0.4"],
+  "harmonics":[2,3],
+  "FE_elements":[32,64,128],
+  "reference_orders":[12,18,24],
+  "shear_factor":"5/6",
+  "authored_log_RPM_error_budgets":["0.000001","0.00001","0.0001"],
+  "conditional_nu_absolute_linear_error_target":"0.01",
+  "counts":"18 FE derivative reconstructions=3nu*2h*3meshes;18 independent polynomial spectra=3nu*2h*3orders;9 inverse pairs per basis.3 budgets*4 corners*18pairs=216 exact linearized error-box vertices.Reference finite differences at centralnu/order24 only:2harmonics*2steps*2signs=8 additional spectra.",
+  "primary":"Decimal90.Reconstruct simple modes from frozen FE crossing kappa with6 banded inverse iterations at shift kappa*(1-1e-18),using H_h*x as right-hand side.Normalize in total mass.Rayleigh quotient and weak residual retained.Log-RPM sensitivity to log(sigma) is weighted_shear/(2*elastic),sigma=kappa_s*G*A*L^2/(E*I).Save the complete mode vector and exact rational version of the computed decimal sensitivity.",
+  "independent":"Exact rational s*shifted-Legendre displacement/rotation forms,elastic-metric whitening and full dense Jacobi spectrum at Decimal110.Recover first positive crossing and eigenvector,then evaluate its shear-energy derivative.Separate log-sigma perturbations at0.001/0.0005 give centered frequency derivatives and Richardson extrapolation.No primary derivative/vector is supplied to this route.",
+  "finite_difference_log_sigma_steps":["0.001","0.0005"],
+  "groups":"At fixed geometry,the observable depends on E/rho and sigma proportional to kappa_s*G/E.Group log Jacobian rows are(1/2,s_h).Full rows for log(E,G,rho,kappa_s) are(1/2-s_h,s_h,-1/2,s_h).Exact structural null directions(1,1,1,0) and(0,1,0,-1) hold for every frequency in the stated model.",
+  "error_boxes":"Exact Fraction inverse of each saved numerical2x2 group Jacobian.Propagate all four vertices of independent +/-epsilon log-frequency boxes;row absolute-sums give exact linearized worst-case radii.Conditional nu conversion uses dnu=-(1+nu)*dlog(G/E),only if isotropy and known fixed kappa_s are assumed.No nonlinear inverse or confidence region.",
+  "similarity_controls":"At each authorednu,scale E,G,rho together by1/2 and2:dimensionless matrices and RPM unchanged.Scale E,G by4 at fixedrho:RPM doubles.Scale rho by4 at fixedE,G:RPM halves.Also exchange nu1/3,kappa_s5/6 with nu1/4,kappa_s25/32:identical kappa_s*G/E and exact sigma.No transformed card is measured material evidence.",
+  "gates":{"complete_case_coverage_no_failures":true,"primary_weak_residual_max":"1e-40","reference_weak_residual_max":"1e-45","primary_parent_kappa_scaled_gap_max":"1e-24","FE64_reference24_sensitivity_absolute_gap_max":"1e-9","FE128_reference24_sensitivity_absolute_gap_max":"1e-10","reference18_24_sensitivity_absolute_gap_max":"1e-12","Richardson_reference24_sensitivity_absolute_gap_max":"1e-13","fine_pair_condition_scaled_gap_max":"1e-4","exact_null_vectors_and_error_box_algebra":true},
+  "forgeries":["sensitivity_changed","energy_fraction_changed","null_direction_forged","error_box_radius_changed","case_omitted","material_identification_claimed"],
+  "limits":[
+    "No E,G,rho,kappa_s,nu,damping or force is identified from measurements.",
+    "Only local parameter-group conditioning at fixed known geometry;mode assignment,geometry errors,model-form discrepancy and nonlinear inversion are absent.",
+    "Exact rational boxes concern saved numerical Jacobians,not continuum sensitivity enclosures or physical confidence intervals.",
+    "Inferring nu further assumes isotropy and independently known kappa_s;its source5/6 value remains authored.",
+    "No continuum crossing-count theorem,qualified strength,fatigue or rotor-operation authority follows.",
+    "No new environment,dependency,source-export or fresh-install acceptance under failing Storage Guard."
+  ]
+}

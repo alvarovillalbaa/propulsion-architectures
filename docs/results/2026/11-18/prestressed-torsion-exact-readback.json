@@ -1,0 +1,11 @@
+{
+  "authored_strain_screen_counts": {
+    "FAIL": 9,
+    "INDETERMINATE": 0,
+    "PASS": 27
+  },
+  "cases": 36,
+  "exact_rational_predicates": 488,
+  "scope": "Exact section variance,trial norms,continuous residual/Temple algebra,squared frequency endpoints,root witness/mean-extension bounds and matched parent ratios. Trig regeneration is separate audit replay;no physical uncertainty.",
+  "status": "PASS"
+}

@@ -1,0 +1,15 @@
+{
+  "files": {
+    "README.md": "bcce67ce143b588ea8b1079b7ef9ae8f37b4552e67b335b9241a321a4fde7713",
+    "audit.py": "5a080ebe5c8999af02950e92afa05a78e4ebeb9ce50790a9cc54c6c8e6cb80a2",
+    "development.json": "e226f8f047b0a5a4e5771c8c68be932d644955c8994c9f7d8ce1218e25987377",
+    "engine.py": "83c5ce6cb31be36cafa30fc45feb64ef5dd52ed0846e12b56dc61a4b7c4051a1",
+    "independent.py": "f24c8be83c9ab54e9d8e0214b37078859edc37d908a56f61657f600a228f636e",
+    "protocol.json": "940c4c88e1cc8e893f3a130b601fd9fab54afe3518895d4dae6521f1cc0b7e59",
+    "reference.md": "f98814a93c73c7f5206809946174e071a7f4528cded92ece1eb6fafb29306f32",
+    "source-contract.json": "88d2e87cb5aae9635c6befbe273bd80b86a293e86dcead096e09458df531c71f",
+    "study.py": "e56000c7f5f8ba4d199521041c50f2093ea7fcbc56779d65f1b85ee172104a0e",
+    "tests/unit/test_shear.py": "692ed21507c931fdbd248d4972e7889e71d140d5c397bb85eee593f1fb13127e"
+  },
+  "version": "ae03/blade-shear/1.0.0"
+}

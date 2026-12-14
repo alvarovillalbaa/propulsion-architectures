@@ -1,0 +1,124 @@
+{
+  "files": {
+    "successors/centrifugal-stiffening-v1/README.md": {
+      "bytes": 2001,
+      "sha256": "ce13c0a40d399930be569f1b8bf1ce09ac95eaa038f53bd141a72a43c55ef42b"
+    },
+    "successors/centrifugal-stiffening-v1/card.json": {
+      "bytes": 721,
+      "sha256": "619cde67a6eb511deab250d7f9a4db67cfd083349fb5445e8c1f15d66d760db6"
+    },
+    "successors/centrifugal-stiffening-v1/freeze.json": {
+      "bytes": 1499,
+      "sha256": "2b81a2ae6928639bff3b3349ad85dd5aba363d17c57777a5812d3afbfe079fe5"
+    },
+    "successors/centrifugal-stiffening-v1/independent_check.py": {
+      "bytes": 67374,
+      "sha256": "2945da7ecd89a68bc564173f9a52b1648fb9fb149a5989d9169477582feba3ae"
+    },
+    "successors/centrifugal-stiffening-v1/matrix.json": {
+      "bytes": 1517,
+      "sha256": "e648b09a0612f37dc2fa868ad3cca7e787ca95d95594a53f2e1048d3ad997244"
+    },
+    "successors/centrifugal-stiffening-v1/mechanics.py": {
+      "bytes": 14822,
+      "sha256": "cdf4fe0b4c08d2ed129bc7f22bf033133bac2b0e5c36ae21e9b073ad963236a5"
+    },
+    "successors/centrifugal-stiffening-v1/protocol.json": {
+      "bytes": 7629,
+      "sha256": "b8bb45615f7d420db819e789ac602effd9dfaf7aae9232747fadb49ef57caaab"
+    },
+    "successors/centrifugal-stiffening-v1/reference.md": {
+      "bytes": 8126,
+      "sha256": "8afc6aec60fc2ca3948006e45fa335ef3a68b3890992c93470ca534addfe384c"
+    },
+    "successors/centrifugal-stiffening-v1/results/independent.json": {
+      "bytes": 490690,
+      "sha256": "ff4aa681496d02674722dff18b5905a30c1c82759804fd55328f5ecd55495dad"
+    },
+    "successors/centrifugal-stiffening-v1/results/study.json": {
+      "bytes": 979348,
+      "sha256": "85df5f0cd3e9a675ff2901f5f0fea9e948458d050ca4e9c1c14e4f287fb71029"
+    },
+    "successors/centrifugal-stiffening-v1/results/study.json.artifact.json": {
+      "bytes": 1320,
+      "sha256": "3709d081f476823aaa0801ac51d4c983cff27b3186c6360be6ce52961acb4e0f"
+    },
+    "successors/centrifugal-stiffening-v1/source-contract.json": {
+      "bytes": 3561,
+      "sha256": "6d79dc9310a64023a1805f16e5cde6e36847dcd9cc086a4c040cb37e7b65376e"
+    },
+    "successors/centrifugal-stiffening-v1/study.py": {
+      "bytes": 34443,
+      "sha256": "44e80d368a74c712a9446e20eea13df89ccfaad613068a6306fb88213904b62c"
+    },
+    "successors/centrifugal-stiffening-v1/tests/test_mechanics.py": {
+      "bytes": 11464,
+      "sha256": "966f509ff904f5d0aa307df3f7cfbb5adf0388777408695d98c20ea6160a0ce8"
+    },
+    "successors/nasa6061-reference-v1/parameters.json": {
+      "bytes": 3304,
+      "sha256": "0e523cabe19f9cbf2a11ab87769b0e610bf633a41410127f5fc1f9ac05f699ef"
+    },
+    "successors/nasa6061-reference-v1/src/nasa6061_reference.py": {
+      "bytes": 5327,
+      "sha256": "6a80927a7b519aaa6f7127ea5210cc160b451ffc23b4740e651f357742192d51"
+    },
+    "successors/propeller-material-v1/examples/screen.json": {
+      "bytes": 1584,
+      "sha256": "806ed107a6fba256c237d15b1a3d71dd1dfb4daa5677e4050aebb9390306aa92"
+    },
+    "successors/propeller-material-v1/src/propeller_materials.py": {
+      "bytes": 12613,
+      "sha256": "3f0134d78908d0456b065743def6ec03094d85979dc7ff99769a6a593cc37de9"
+    },
+    "successors/spanwise-blade-v1/README.md": {
+      "bytes": 9027,
+      "sha256": "de2c85a278e3ab354c19e13830c47e501fe0b8bbacba8809b1b3c1c0d8f9f6ae"
+    },
+    "successors/spanwise-blade-v1/examples/beam.json": {
+      "bytes": 1607,
+      "sha256": "de4732013df2974bd174298fa6aa55333eee02bdf934ecccdadc078a7e204170"
+    },
+    "successors/spanwise-blade-v1/fixtures.py": {
+      "bytes": 2226,
+      "sha256": "11ea3be6403d55d08f1fe36c1b64a05f970e16bacb210c40386620eb194e0eb4"
+    },
+    "successors/spanwise-blade-v1/freeze.json": {
+      "bytes": 1872,
+      "sha256": "e3d22eef2994c3953573565d554069a2393ed4b5cb9fd4643d0c0eafbfde8fdb"
+    },
+    "successors/spanwise-blade-v1/protocol.json": {
+      "bytes": 2464,
+      "sha256": "4ea218fa34c9d6c29a21067eea9fcaba906a9c81ea587415ec1ec0b7079dbea8"
+    },
+    "successors/spanwise-blade-v1/results/diagnostic.json": {
+      "bytes": 100369,
+      "sha256": "297174b0865c34e286290d36a748fa7e5caab1421f5ed7a9611c4f0f6a815bcd"
+    },
+    "successors/spanwise-blade-v1/source-audit.md": {
+      "bytes": 3292,
+      "sha256": "176f4c71cb1fdfddaf28013254710b8486002b719067bff22fdb2725baaaf53c"
+    },
+    "successors/spanwise-blade-v1/source_manifest.py": {
+      "bytes": 2696,
+      "sha256": "6ab3c20f7fe22f14726e37811da226ac89c1175f238e0598e036675c5619e945"
+    },
+    "successors/spanwise-blade-v1/src/spanwise_blade.py": {
+      "bytes": 18229,
+      "sha256": "e2e80f65eff60f1245895fb49c6ebb19618f0592e2c1696732ade6288f2ed7fb"
+    },
+    "successors/spanwise-blade-v1/study.py": {
+      "bytes": 5022,
+      "sha256": "9c54150b7943aa9008de46f6f9b1d516c15b17b642b1ac3253e091af2a7ff5b8"
+    },
+    "successors/spanwise-blade-v1/tests/test_spanwise.py": {
+      "bytes": 16897,
+      "sha256": "9c828c14ac5285dc6433961308b010f2824819209818111243f5e1201a60a98a"
+    }
+  },
+  "model_change": "Unloaded infinitesimal modal dynamics with translational mass and centrifugal prestress; parent50N load shapes not reused as modal-amplitude cases.",
+  "provenance": "Recorded partial NASA density/modulus with preserved interpolation/isotropic/temperature assumptions, no qualified strength or measured modal data.",
+  "schema_id": "ae03/blade-modal-source-contract/1.0.0",
+  "source_card_sha256": "619cde67a6eb511deab250d7f9a4db67cfd083349fb5445e8c1f15d66d760db6"
+}

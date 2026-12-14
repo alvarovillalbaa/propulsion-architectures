@@ -1,0 +1,27 @@
+{
+  "checks": [
+    {
+      "exit_code": 0,
+      "runtime": "3.12.14",
+      "seconds": 8.541,
+      "stderr": "........................\n----------------------------------------------------------------------\nRan 24 tests in 8.399s\n\nOK\n",
+      "stdout": ""
+    },
+    {
+      "exit_code": 0,
+      "runtime": "3.11.16",
+      "seconds": 8.474,
+      "stderr": "........................\n----------------------------------------------------------------------\nRan 24 tests in 8.320s\n\nOK\n",
+      "stdout": ""
+    }
+  ],
+  "new_dependencies_or_environments": 0,
+  "preseal_test_failures": [],
+  "registered_case_fresh_evaluations_before_freeze": 0,
+  "source_export_or_fresh_install": false,
+  "stage": "preseal",
+  "status": "PASS",
+  "tests_per_runtime": 24,
+  "tiers": "T1 exact section/reduced-energy identities and monotone inverse residuals;T2 distinct dimensionless/dimensional rod controls,independent BVP,spectral bounds and false-promotion refusal.",
+  "version": "ae03/prestressed-torsion/1.0.0"
+}

@@ -1,0 +1,21 @@
+{
+  "before_first_complete_matrix": true,
+  "external_preregistration": false,
+  "files_sha256": {
+    "README.md": "d0b7df4fcc8f3e680fe5742d6bfcb91d700453796be8a0f8dd25df375d029ed7",
+    "audit.py": "32f673659ef0b31957ba6290ce84839521f01a92bc703c2354431080a21c0fb8",
+    "derivation.md": "2f54fbf3a1cca246ab154cd37999922d3706e5da8e5cdb7fcfcad759e93f818f",
+    "deviation.md": "648d5833ed8f63b33782546ff380bc177a5ea842a5a6f2c7bf5472bc4558ec7a",
+    "inputs.py": "cd20e2a3a6a45b4e07d7212cf4b800552d7b7073d7c8f4b92adbc0d6132e569e",
+    "kernel.py": "432e062bc6555bc6da3821342e98c04161e6b1ca2913b1d7d5545194c1c6576e",
+    "protocol.json": "61f0cc0b0c85b5056838f3fd931c5fe344d3c312296c59fb5bd4afd654f24dc1",
+    "record.py": "cd06c797cae5d7231d201171fa3ca991086e15f655031dcfe3eafd25541e5733",
+    "source-binding.json": "fd3181a87c53a013985b318f1ae1b70bda537862d437d75bfbc8193fec5e878d",
+    "source-table.json": "4ea77dabd8f5e525cdc482930f82aa0470748cb021cd80a0f81d6eca515771ac",
+    "study.py": "91c882299876446218409c29d519080455093832132b3d273e84fe53376493c2",
+    "tests/unit/test_dynamics.py": "829a76a5c595b5e582ae2eec3bbd89ee4d7ec716ade5bce86e85b1a2542d921a"
+  },
+  "old_source_outcomes_exposed": true,
+  "recorded_at": "2026-11-20T16:32:20.823322+00:00",
+  "version": "ae03/bending-dynamics/1.0.0"
+}

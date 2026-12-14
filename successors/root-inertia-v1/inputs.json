@@ -1,0 +1,8 @@
+{
+  "support_ratios_exact": ["1/10", "1", "10", "100", "1000", "10000", "1000000"],
+  "root_inertia_ratios_exact": ["0", "1/16", "1/4", "1", "4"],
+  "alternative_support_factors_exact": ["101/100", "51/50"],
+  "poisson_diagnostics_exact": ["1/4", "1/3", "2/5"],
+  "interpretation": "kappa=K*L/(GJ),mu=Jroot/(rho*Ip*L). The known rod geometry and polar mass are held fixed. New mu values and small alternative support steps are authored sensitivities,not metrology or hardware specifications. No dimensional frequency/material fit is performed.",
+  "readouts": "Static tip compliance and the lowest positive eigenfrequency are generated from the same declared model. The two alternative triples demonstrate local nonuniqueness;they are not a worst-case physical uncertainty range."
+}

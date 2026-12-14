@@ -1,0 +1,37 @@
+{
+  "distinct_fixture_inputs": {
+    "E_Pa": "70000000000",
+    "FE_elements": [
+      4,
+      8
+    ],
+    "chord_m": "0.03",
+    "forced_rpm": "720",
+    "lambda0_fixture": "12",
+    "polynomial_orders": [
+      4,
+      12
+    ],
+    "rho_kg_m3": "2700",
+    "root_cap_rpm": "2400",
+    "root_radius_m": "0.06",
+    "span_m": "0.3",
+    "thickness_m": "0.004",
+    "zeta_ref": "0.03"
+  },
+  "empirical_validation": false,
+  "independent_kinematics_fixture": "Four-point symmetric-section quadrature of explicit3D internal velocities,comparing exact rotational kinetic expression. Float trigonometry only in this development fixture.",
+  "performed_before_seal_and_registered_capture": true,
+  "registered_matrix_used_for_development": false,
+  "runtime_tests": {
+    "3.11": {
+      "failures": 0,
+      "tests": 12
+    },
+    "3.12": {
+      "failures": 0,
+      "tests": 12
+    }
+  },
+  "schema_version": "rayleigh-development/1"
+}

@@ -1,0 +1,14 @@
+{
+  "at_least_one": 4,
+  "freeze_sha256": "8c4e25e9b26105ecbeed9d14867dd353a4986df6259d40edfecf552a39e3bedf",
+  "local_form_integrations": 402,
+  "parent_reversals_recovered": 3,
+  "paths_verified": 6,
+  "physical_parameter_corners": 402,
+  "secant_spectral_points": 56,
+  "signed_cells": 201,
+  "status": "PASS",
+  "study_sha256": "bdf858c89956ad354c088acce18e560ca5d5a325d8af8f8dcc4ab1b5e59cb974",
+  "terminal_cells": 6,
+  "unique": 2
+}

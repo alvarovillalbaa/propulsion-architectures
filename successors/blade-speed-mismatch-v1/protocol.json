@@ -1,0 +1,14 @@
+{
+  "study": "ae03/blade-speed-mismatch/1.0.0",
+  "calibration_receipt_sha256": "c91d7f992d45d465d598000e06777bda073ab3e307a73c4668b47ca6f413149c",
+  "width_scale_per_rpm": 1000,
+  "maximum_width_units": 120000,
+  "target_bracket_units": 50,
+  "maximum_queries": 18,
+  "diagonal_bisections": 18,
+  "middle_tile_budget": 96,
+  "middle_depth_budget": 18,
+  "primary": "At each of the six inherited calibrated upper witnesses, hold nominal speed, batch bending scale and independent material and root scatter caps fixed. Enclose the maximum speed half-width for which fixed choices of all three blades yield full reversal for every combination of independently realized speeds. Clip each actual-speed interval to 0 to 3000 rpm. Preserve the inherited additive and gain uncertainties.",
+  "method": "Use the high-stiffness outboard blade and low-stiffness complement. At each tested speed width, compare the obstructive speed endpoints for each adjacent pair. Find one middle-blade choice on a stiffness diagonal or inside the middle parameter cover. A necessary outer inequality or a complete monotone middle cover proves exclusion. Preserve unsigned queries and certify final endpoints independently.",
+  "scope": "Conditional first-flap result in the inherited continuous beam. These are inverse speed-mismatch tolerances at the prior witnesses. The common setpoint, bending scale and scatter caps can affect the tolerances."
+}

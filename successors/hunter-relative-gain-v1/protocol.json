@@ -1,0 +1,25 @@
+{
+  "study": "ae03/hunter-relative-gain/1.0.0",
+  "common_zero_receipt_sha256": "896790143948ef20a67f7576e1233ec8a6235db05073dba167c1017a85840413",
+  "sin_lower": {"20": "0.342020", "40": "0.642787"},
+  "slope_certificate_bins": 4,
+  "arms": {
+    "printed": {
+      "independent_speed_halfwidth_rpm": "0",
+      "bound": "interpolation",
+      "comparator_pitch_rpm": [40, 2530],
+      "two_readings_pitch_rpm": [[0, 1567], [0, 2609]]
+    },
+    "display": {
+      "independent_speed_halfwidth_rpm": "1/2",
+      "bound": "left_extrapolation",
+      "comparator_pitch_rpm": [0, 3583],
+      "two_readings_pitch_rpm": [[40, 4503], [40, 6007]]
+    }
+  },
+  "witness_speed_moves_in_halfwidths": {
+    "0": {"1567": 1, "2609": 1, "3583": 1, "4486": 1},
+    "40": {"1506": -1, "2530": -1, "4503": -1, "6007": 1}
+  },
+  "lineage": "Exact exploratory optimizations using the earlier rational sine enclosures indicated different active angular comparisons in the two speed arms. The frozen study proves the global bound from those comparisons and tests all readings with the 40-degree limit kept symbolic. Common additive offset boxes and frequency display intervals are inherited."
+}

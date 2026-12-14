@@ -1,0 +1,19 @@
+{
+  "files": {
+    "experiments/main-v2-protocol.json": "58392e5e27f71ac810fe9808061629f756264d8827ed8570efdfee42f789936d",
+    "successors/thermochemical-chain-v1/inputs/en02-standard-thermodynamics-v1/ideal_gas-oxygen-external.json": "095aba5efdba25945d83532b440ff62f407a53d0d01ae7cf57af65a1c6181b78",
+    "successors/thermochemical-chain-v1/inputs/en02-standard-thermodynamics-v1/ideal_gas-oxygen-onboard.json": "c67754acfd50df802f8fdb6f8d0a61b3e33e5d0cdad26fa00b73bbd889891189",
+    "successors/thermochemical-chain-v1/inputs/en02-standard-thermodynamics-v1/liquid-oxygen-external.json": "bbc63d7813ba0f82a522e6ee71911bb3059146243b8a985d64f5f87bd047d7c2",
+    "successors/thermochemical-chain-v1/inputs/en02-standard-thermodynamics-v1/liquid-oxygen-onboard.json": "dbcd4a0fd605a22b46227bef1a6d4385f916901dfc8e722a64455399a9d19c5f",
+    "successors/thermochemical-chain-v1/inputs/producer-bindings.json": "c35bd4bc34667d00cd4200011bc520e89852244e1a08294e5d81c0294161dce5",
+    "successors/thermochemical-chain-v1/inputs/producer-provenance.json": "d35277c9d8ccbe21a552b5ef9cd9a0aaa5c7949bbbee2166b893bdd1d22f9f11",
+    "successors/thermochemical-chain-v1/protocol.json": "1276fdb4efe005ea52a010c27a3012c9728a3157d79899d9a0379b69487a7a7c",
+    "successors/thermochemical-chain-v1/study.py": "16eea81ce5c54476efbab14209e6a34df5af1334fe9322647334510963cc633c",
+    "successors/thermochemical-chain-v1/test_chain.py": "62ee5837f4afacf14371a11730b8eeab4bb4e5fa06a1f011d74cf67901e094f3",
+    "successors/thermochemical-chain-v1/thermochemical_chain.py": "f0a98895e8e26f9d03a9d797520416bd019057bf4c2777c5ed29a59742c79a19"
+  },
+  "protocol_id": "ae03-thermochemical-chain-v1",
+  "recorded_on": "2026-11-16",
+  "registration": "Local exclusive source/input hash seal before first72case scientific study; analytic fixtures and source values were already inspected; no independent confirmatory or committed registration claim.",
+  "source_change_policy": "Preserve first source/input/results and create a successor version after capture."
+}

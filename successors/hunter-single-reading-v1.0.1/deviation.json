@@ -1,0 +1,8 @@
+{
+  "study": "ae03/hunter-single-reading/1.0.1",
+  "parent_freeze_sha256": "88fd280d55b42a369a76c6e61756f4fe29b089577721cda0bd6d766371e0c7bc",
+  "failed_attempt_marker_sha256": "88c8988e1a043de5a0af5c5700cfab9ace5ee4ca6d52c663ef610952b1b28275",
+  "failed_result_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "observed_failure": "TypeError: Object of type Fraction is not JSON serializable",
+  "change": "Use the frozen computation and audit without modification. Serialize rational values as exact numerator/denominator strings before opening the corrected result file. The original freeze, first-attempt marker and empty result are retained."
+}

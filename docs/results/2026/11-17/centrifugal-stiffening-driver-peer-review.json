@@ -1,0 +1,84 @@
+{
+  "execution_boundary": {
+    "ancestor_code_imports": 0,
+    "driver_mock_suite_calls": 0,
+    "mechanics_calls": 0,
+    "registered_cases_solved": 0,
+    "review_method": "Read current driver and source-contract/card text; hash current files only.",
+    "source_files_edited": false
+  },
+  "findings": [],
+  "proof_limits": [
+    "Static control-flow review, not a fresh execution/race/serialization test. Existing owner tests were not rerun.",
+    "Trusted source seals and local provenance are not external authenticity or physical validation.",
+    "No registered outcomes exist or are claimed by this review."
+  ],
+  "recorded_at_utc": "2026-11-17T07:21:23.785333+00:00",
+  "review": [
+    {
+      "boundary": "18 primary attempts and6 comparisons",
+      "evidence": "build_study loops all six admitted cases and16/32/64 meshes, retains returned result before validation, catches per-attempt failures, and constructs six unavailable/descriptive/available comparison records without dropping failed slots. Numeric summary operands are validated before comparison generation.",
+      "source_lines": [
+        269,
+        276,
+        289,
+        335
+      ]
+    },
+    {
+      "boundary": "atomic first ownership before code execution",
+      "evidence": "main validates source bytes and data, then acquire_claim opens capture-claim.json with xb; only after it succeeds does main call load_core and build_study. A competing claim cannot overwrite the winner.",
+      "source_lines": [
+        185,
+        522,
+        527
+      ]
+    },
+    {
+      "boundary": "15-file parent and material data binding",
+      "evidence": "source_inputs checks bounded confined raw files against the complete parent freeze closure, parent diagnostic/freeze link, full nasa_uniform/nasa_triangular row digests, resolved material digest, exact recorded density/E renderings, temperature, null allowables and matched single-section geometry. Ancestor code is read but never imported.",
+      "source_lines": [
+        105,
+        123,
+        130,
+        136,
+        139,
+        143,
+        151
+      ]
+    },
+    {
+      "boundary": "numeric support distinct from authored physical domain",
+      "evidence": "Outside-domain computed rows remain in the denominator and outside_domain_mesh_outcomes. Failed numerical gates force comparisons to descriptive-only or unavailable. complete_primary_assessment refers to primary arithmetic and preserves independent_continuum_assessment separate_pending; it supplies no strength or rotor pass.",
+      "source_lines": [
+        281,
+        317,
+        334,
+        346,
+        353
+      ]
+    },
+    {
+      "boundary": "serialization target/absolute failure and unknown retry",
+      "evidence": "A complete2MiB-target breach retains the first full result and returns1. An absolute4MiB breach retains an explicit diagnostic with all_primary_results_retained=false. Capture rejects any existing claim/result/failure; check requires the full result and no failure before core loading, then checks claim bindings and exact bytes. No automatic restart or overwrite is admitted.",
+      "source_lines": [
+        361,
+        512,
+        514,
+        526,
+        529,
+        537,
+        549
+      ]
+    }
+  ],
+  "reviewed_files_sha256": {
+    "card.json": "619cde67a6eb511deab250d7f9a4db67cfd083349fb5445e8c1f15d66d760db6",
+    "mechanics.py": "cdf4fe0b4c08d2ed129bc7f22bf033133bac2b0e5c36ae21e9b073ad963236a5",
+    "source-contract.json": "6d79dc9310a64023a1805f16e5cde6e36847dcd9cc086a4c040cb37e7b65376e",
+    "study.py": "44e80d368a74c712a9446e20eea13df89ccfaad613068a6306fb88213904b62c",
+    "tests/test_mechanics.py": "966f509ff904f5d0aa307df3f7cfbb5adf0388777408695d98c20ea6160a0ce8"
+  },
+  "schema": "ae03-centrifugal-driver-peer-review/1.0.0",
+  "status": "STATIC_REVIEW_PASS_NO_BLOCKING_FINDING"
+}

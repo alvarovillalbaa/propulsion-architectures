@@ -1,0 +1,10 @@
+{
+  "correction": "Bootstrap from the scalar axial-upstream module,assign primitives,then load the dependent dynamic modules. No physics,inputs or tolerances changed.",
+  "error": "ImportError: cannot import solver from partially initialized upstream module",
+  "exit_code": 1,
+  "registered_cases_executed": 0,
+  "runtime": "3.12.14",
+  "source_sha256": "9c5d2bf693729ceada57e3da9b51b81c2db5d2ab103a29bc8c692602fefb70a8",
+  "stage": "preseal_import",
+  "status": "FAIL"
+}

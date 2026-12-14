@@ -1,0 +1,18 @@
+{
+  "before_first_complete_matrix": true,
+  "external_preregistration": false,
+  "files_sha256": {
+    "audit.py": "089c5e581ed34379f8e180dc0ccefff6ae502a1a8f606b94838d28a4c3b28e58",
+    "kernel.py": "9f8c0d5fc88d14af326048815d60ffc1bd6bbde7746b5312ecf02a8b60332d26",
+    "protocol.json": "e56f64931df86e089dcc47d2839d4f8529f1bad924aae81513df5ab760cfcd09",
+    "record.py": "a3724352c8bed568565f03cdbec9d1b51a2bb090e35f255851af11c99fca038d",
+    "reference.md": "cab90a41f60b4c292987ae702716f999a98458bd13b478175e3dbc68d894b6e8",
+    "source-binding.json": "c48754b1138fc7f6f408477f60eaa3a84e26d9af4b106e4ce46a718bffc5f192",
+    "source.py": "26a6319c7c9d8aa0dbb96d6536ae0c8a785ef58b77031d9e6cc0c1c6f8186670",
+    "study.py": "8450a404d59ed01a08b945881c297145ab072b52e9cbeacc3575636ad6fb3c42",
+    "tests/unit/test_damping.py": "668f21886ca84ce9c4af49705803eef181a6dfe259c4c30825f6ee8d34cd8c42"
+  },
+  "recorded_at": "2026-11-21T21:49:31.765560+00:00",
+  "source_outcomes_already_exposed": true,
+  "version": "ae03/modal-damping/1.0.0"
+}

@@ -1,0 +1,76 @@
+{
+  "study": "ae03/smooth-spin/1.0.0",
+  "status": "PASS",
+  "parent": {
+    "version": "ae03/periodic-spin/1.0.0",
+    "freeze_sha256": "fd886100e823cb6c1f99fabc09846dd6f7ccfc40e3e95203eb96cfc3fe08da6c",
+    "study_sha256": "781ea91e38e801c2e13415a21e8d4f36be88f75e1ed7fed7c6b558ef710ebd96",
+    "matched_zero_ramp_polynomial_replays": 27,
+    "parent_full_switching_replay": 216,
+    "parent_full_fixed_speed_replay": 9,
+    "parent_targeted_tests": 3
+  },
+  "primary": {
+    "rpm": [1500, 3000],
+    "basis_dimension": 3,
+    "dimensionless_mass_damping": "1/4",
+    "dimensionless_ramp_duration": "1/16",
+    "one_ramp_approximate_ms": 1.44224,
+    "fixed_period_counts": {"real_growth": 4, "decay": 4, "unresolved": 1},
+    "fixed_period_parent_growth_retained": 4,
+    "fixed_period_dwell_pairs_growing_in_all_bases": 2,
+    "fixed_plateau_counts": {"real_growth": 1, "decay": 8, "unresolved": 0},
+    "fixed_plateau_parent_growth_now_decaying": 4,
+    "fixed_plateau_parent_unresolved_now_growing": 1,
+    "example": {
+      "parent_low_dwell": "1/4",
+      "parent_high_dwell": "3/16",
+      "fixed_period_multiplier_sign": -1,
+      "fixed_period_multiplier_magnitude_bounds": ["100213/65536", "400853/262144"],
+      "fixed_plateau_classification": "decay"
+    }
+  },
+  "full_study": {
+    "ramped_roles": 216,
+    "classifications": {"real_growth": 66, "decay": 147, "unresolved": 3},
+    "fixed_period_parent_three_term_growth_retained_at_each_of_four_durations": 4,
+    "dyadic_precision_bits": 160,
+    "taylor_order": 48,
+    "maximum_substeps_per_ramp": 64,
+    "independent_decimal_precision_digits": 96,
+    "independent_ramp_substeps": [16, 32],
+    "independent_audit": "Rebuilt each ramp by a second-order monomial-coordinate recurrence, compared the two meshes, and checked coefficient enclosures, spectral classification and the Liouville determinant from a shifted period origin.",
+    "targeted_unit_tests": 4
+  },
+  "gitless_source_replay": {
+    "python": "3.11.16",
+    "verified_files": 19,
+    "bytes": 595452,
+    "socket_and_dns_denial_probes_per_command": 2,
+    "commands": 9,
+    "exact_replay": true,
+    "independent_audit": true,
+    "targeted_unit_tests": 4,
+    "expected_refusals": ["wrong external pin", "changed ramp method", "changed parent numerical method", "changed parent result", "changed attempt marker", "changed smooth result"],
+    "fresh_installation": false
+  },
+  "native_regression_checks": {
+    "unit_tests": 28,
+    "pilot_rows_replayed": 272,
+    "main_rows_replayed": 3264,
+    "sizing_ledgers": 3536,
+    "analysis_readback": "PASS",
+    "decimal_intervals": 30400,
+    "export_cards": 5,
+    "export_envelopes": 34,
+    "native_gitless_source_replay_commands": 11,
+    "preserved_source_export_receipt_sha256": "3bad79fbde6cb465afa90fb438653ca8d68ed4fe5b971d7749804d57ca44c3ec"
+  },
+  "files_sha256": {
+    "successors/smooth-spin-v1/freeze.json": "45b7d3e1f210a51d8c1b2fa1174ca02244bd1a7f8ced7c60ec8ddb52e37d5eb1",
+    "successors/smooth-spin-v1/results/first-attempt.json": "49dccb1f09d20526c84c951978255e5ba48579dea7b31a2d103298054005aa32",
+    "successors/smooth-spin-v1/results/study.json": "9f6f3695cf277d29520117f816edebb1baf1daa08e14cb13c6129e323299347c",
+    "docs/results/2026/11-26/smooth-spin-findings.md": "d1819a03e5f63f20e4ececbfa6c5d736f547ca2742fa72cb4a2f5e46d7c3c319"
+  },
+  "scope": "Finite-grid, small-amplitude, out-of-plane Galerkin model with prescribed C1 squared-speed histories. Timing neighborhoods, continuum convergence, measured motion coupling and physical validation remain open."
+}

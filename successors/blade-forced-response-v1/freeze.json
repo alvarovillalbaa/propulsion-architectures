@@ -1,0 +1,15 @@
+{
+  "files": {
+    "README.md": "f36d83d31cbfb7781fa68baa7dfced6caead124d03871db8ff8fe8d4e840fdf0",
+    "audit.py": "87c589979f5aa6ae2bfb63a43421d5d3cd90879a7219e89e0c6df072a3b41c50",
+    "development.json": "2c78c7cb2bfebc2199a27e3711345fb7a24971ed586dbf126e802785d98e2b3a",
+    "protocol.json": "d41992d581fe6da96e26ede5bdc18e6e42f7d992a029b3469d1272b378548414",
+    "reference.md": "9c2eaee354c265625756605b26b79df7c186673ccb0d54a846694934a6a01505",
+    "reference.py": "33a53a0f28cdb3e47710dffc40016789e9c44dd5f30f9bf2e1cc59b1952c63b6",
+    "response.py": "d663420aeffd22d851756a47acb4fc3d942a49347779cc0481b2753824eb03fd",
+    "source-contract.json": "2bd62abeee5b7dca53f38fbd1fee1ac80a1e95a66eeb64dd2a0810053ce482ba",
+    "study.py": "bd56f8ce775bacc019e3250d455f8afa88d3ec2d02646a2c965cb66364e91a24",
+    "tests/unit/test_response.py": "ddb93a41f37f4ee02568bf5037d320feb4955420dda5b6e98712acf642ecaab5"
+  },
+  "version": "ae03/blade-forced-response/1.0.0"
+}

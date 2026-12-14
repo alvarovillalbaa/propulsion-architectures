@@ -1,0 +1,62 @@
+{
+  "parameterization_id": "nasa-cr144074-6061-t6-partial-reference/1.0.0",
+  "identity": {
+    "alloy": "6061",
+    "temper": "T6",
+    "product_form": "not_specified_for_property_table",
+    "material_direction": "not_specified",
+    "lot_or_heat": "not_specified"
+  },
+  "source": {
+    "title": "Analysis of thermal stresses and metal movement during welding",
+    "authors": ["T. Muraki", "F. M. Pattee", "K. Masubuchi"],
+    "report": "NASA-CR-144074; MIT Report 74-12",
+    "report_date": "1974-06-30",
+    "document_id": "19760006409",
+    "metadata_url": "https://ntrs.nasa.gov/citations/19760006409",
+    "pdf_url": "https://ntrs.nasa.gov/api/citations/19760006409/downloads/19760006409.pdf",
+    "pdf_sha256": "d2902fdc3da952453e0eeb2822095a2df3011578f8234f38f89784f87ec8e318",
+    "pdf_bytes": 1834490,
+    "property_locator": "Table 1; printed page 14; PDF page 19 (one-based)",
+    "context_locator": "Section 2.5 printed page 12 and Section 3.2 printed page 15",
+    "metadata_reuse_notice": "Work of the US Gov. Public Use Permitted.",
+    "metadata_checked_date": "2026-11-16"
+  },
+  "source_temperature_unit": "degF",
+  "source_property_units": {
+    "density": "lbm/in3",
+    "youngs_modulus": "million psi",
+    "reported_yield": "ksi"
+  },
+  "english_knots": [
+    {"temperature_F": "0.0", "density_lbm_in3": "0.098", "youngs_modulus_million_psi": "10.18", "reported_yield_ksi": "40.50"},
+    {"temperature_F": "100.0", "density_lbm_in3": "0.097", "youngs_modulus_million_psi": "9.94", "reported_yield_ksi": "39.80"}
+  ],
+  "conversion_definitions": {
+    "lbm_kg": "0.45359237",
+    "inch_m": "0.0254",
+    "standard_gravity_m_s2": "9.80665",
+    "temperature_K": "(temperature_F - 32) * 5 / 9 + 273.15",
+    "density_kg_m3": "density_lbm_in3 * lbm_kg / inch_m**3",
+    "stress_Pa": "stress_psi * lbm_kg * standard_gravity_m_s2 / inch_m**2",
+    "conversion_reference": "https://www.nist.gov/pml/special-publication-811/nist-guide-si-appendix-b-conversion-factors/nist-guide-si-appendix-b8"
+  },
+  "interpolation": {
+    "method": "authored_linear_between_two_reported_English_unit_knots",
+    "domain_F": [0, 100],
+    "extrapolation": "reject",
+    "provenance": "Interpolation is a new modeling choice; the report supplies the knots, not this interpolant."
+  },
+  "evidence_class": "sourced_report_parameterization",
+  "measurement_uncertainty": null,
+  "interpolation_prediction_uncertainty": null,
+  "qualified_allowable_stress_Pa": null,
+  "limitations": [
+    "Report Section 2.5 states that material properties were taken from existing data, with no elevated-temperature property measurements performed by that study.",
+    "The report context includes 0.25-inch-thick cylindrical-shell experiments, but this does not qualify a stock form, direction, lot or property-test basis for the table.",
+    "Only the English-unit values are transcribed. Inconsistent parenthetical SI labels and values in the scanned table are not used.",
+    "Reported yield is an unqualified reference input; it is not a rotor design allowable or a bound on a new specimen.",
+    "No error band, fit residual or specimen-to-specimen uncertainty is established by this extraction.",
+    "No fatigue, fracture, corrosion, manufacturing, anisotropy or blade thermal qualification is provided."
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "classification":"Prefreeze authored software development; no registered PR conditioning outcome",
+  "registered_conditioning_grid_evaluated":false,
+  "source_gate":{"upstream_raw_bindings":23,"producer_cases":18,"matched_old_ideal_rows":36,"producer_freeze_and_audit_verified":true,"producer_Python_imports":false},
+  "authored_tests_per_runtime":11,
+  "authored_tests_status":"PASS on existing Python3.12.14 and3.11.16",
+  "development_test_failures_observed":0,
+  "native_AE03_verification":{"unit_tests":28,"pilot_replayed":272,"main_replayed":3264,"sizing_ledgers_independently_accounted":3536,"independent_Decimal_intervals":30400,"maximum_normalized_integrated_energy_residual":"1.1107545858997438e-14","maximum_normalized_mass_residual":"2.4145766220648064e-16","analysis_check":"PASS main","diagnostics_check":"PASS","export_check":"PASS five cards and34 result arms","FND_envelopes":45,"linked_arm_bundles":34,"FND_tamper_denials":3,"source_export_executed":false},
+  "preservation":{"preexisting_two_owner_files_hash_bytes_string_ns_unchanged":679,"prior_workspace_raw_bindings_verified":1024},
+  "storage":{"free_GiB_observed":19.0,"required_GiB":34.0,"preflight_exit":2,"new_environments":0,"installations":0,"source_exports":0},
+  "limits":"Authored analytic and pseudo-fluid cases test arithmetic and boundaries only. Native replay preserves historical synthetic studies. No empirical/device/aircraft validation, fresh install or recovered laptop merge."
+}

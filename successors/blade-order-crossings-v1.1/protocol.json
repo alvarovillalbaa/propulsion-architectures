@@ -1,0 +1,8 @@
+{
+  "study": "ae03/blade-order-crossings/1.1.0",
+  "parent_freeze_sha256": "8c4e25e9b26105ecbeed9d14867dd353a4986df6259d40edfecf552a39e3bedf",
+  "parent_study_sha256": "bdf858c89956ad354c088acce18e560ca5d5a325d8af8f8dcc4ab1b5e59cb974",
+  "slope_offsets_rpm": [1, 2, 4],
+  "probe_fractions": ["1/2", "1/4", "3/4"],
+  "target_width_rpm": "1/100"
+}

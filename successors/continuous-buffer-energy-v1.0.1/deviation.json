@@ -1,0 +1,22 @@
+{
+  "correction": "Map the native carrier_input_J field explicitly in the comparison view; add an authored regression test.",
+  "defect": "Comparison adapter addressed native carrier_input_J as converter_input_J. The latter is the new study output name,not the native transport name.",
+  "kind": "versioned_adapter_correction",
+  "new_independent_confirmation": false,
+  "old_source_and_first_results_preserved": true,
+  "parent_first_result_sha256": "9bdd2a5a95fd6b83185ac6cc3eb4f97b7f003c874c0462146d20e812bd349ae2",
+  "parent_first_status": "FAIL",
+  "parent_retained_adapter_errors": 18,
+  "parent_version": "ae03/continuous-buffer-energy/1.0.0",
+  "post_corrected_freeze_changes": [],
+  "schema_version": "continuous-buffer-energy-deviation/1.0.1",
+  "unchanged": [
+    "enclosure.py",
+    "reference.py",
+    "inputs.json",
+    "partitions",
+    "numerical_tolerances",
+    "equations",
+    "native_card_and_reference"
+  ]
+}

@@ -1,0 +1,167 @@
+{
+  "byte_identical_replay": true,
+  "denial_probes_per_process": 6,
+  "files_sha256": {
+    "successors/advancing-propeller-v1/model.py": "3e60f5cd4499554432e60bdad4f16ec9532b7e39331eb2afa2a01094bfb22489",
+    "successors/advancing-propeller-v1/raw/apce_10x5_4005.txt": "088add9d07eae933fb0098c187c980427e5f21525239791095e0dbb4ce2780ee",
+    "successors/advancing-propeller-v1/raw/apce_10x5_6710.txt": "ac7bef0903f53c227883c68b3e44867242ae00beb27ab6c27a7d8b76ac30b8e3",
+    "successors/advancing-propeller-v1/raw/apce_10x7_4007.txt": "8ee5ffa2e516f1d296f6253468b7fddb6427895dc163a826634f6c7df375be63",
+    "successors/advancing-propeller-v1/raw/apce_10x7_6531.txt": "128215766526442a355d134534f00fccf2f9a296951c5d279e785ddf15670959",
+    "successors/advancing-propeller-v1/raw/apcsf_10x7_3008.txt": "25859530a0f9ef35ef01f299e3a131a2dd26d11dc4230678bd3bf34c91ac7e74",
+    "successors/advancing-propeller-v1/raw/apcsf_10x7_6014.txt": "b5c852c539e1552cbf4d177ed46e4f9af4e5694edf2b4ee75c8438f3ac683ded",
+    "successors/advancing-propeller-v1/results/acquisition.json": "28032b684ce649dca3841d0f530d1e1ba4a9d6bc509c4cc2c0e043c6cda57f6f",
+    "successors/curve-compatibility-v1/inputs.json": "3c34c95045da6a8a03d09718d3a2665de432b206b634dd55cdb620744a5cf088",
+    "successors/measurement-dependencies-v1/reference.md": "352307d55f36a1a815495a43280f3dd05a1f149c4c32a05220baa5833c164ef8",
+    "successors/uiuc-rotation-compatibility-v1/README.md": "d0c704173ec4f9729bb8e13508deb3652516466c2c6e5b7247e9033f224d340b",
+    "successors/uiuc-rotation-compatibility-v1/audit.py": "9371a94a655e87366d299148de51f78ba55ad53fdbe094d3028cfee4f04e1708",
+    "successors/uiuc-rotation-compatibility-v1/curves.py": "f3c98e55042069e6a05f950f335a92147dab33139b40f27c5035a376df378125",
+    "successors/uiuc-rotation-compatibility-v1/freeze.json": "238bcc074fc1a3e26e2ca720f28c1ae8053a080889f78f039f25253fe3136de8",
+    "successors/uiuc-rotation-compatibility-v1/gain.py": "bdaa59815a6fce82428a3ffda379074391a36f5a442598d0667919bb4bfc2722",
+    "successors/uiuc-rotation-compatibility-v1/protocol.json": "45780c811a84f1632aaa3f8ad92955db0ac43280be0fef58715c24a5db5761d7",
+    "successors/uiuc-rotation-compatibility-v1/results/first-attempt.json": "a6b8fa278a4ed88a687b51dcce18068dadcc087d170b48ed44e31d9e4901626d",
+    "successors/uiuc-rotation-compatibility-v1/results/study.json": "7ed19e32e6142394c469c8bd02bf403eae0a9147aa1b3aabfdb944d0dd1ae1ad",
+    "successors/uiuc-rotation-compatibility-v1/study.py": "204e4d1d6c76e2eb5dc03c7feaa05dbe54a2b05c23eb16ae228dad7c70f4c422",
+    "tools/verify_blade_domain_export.py": "acb30372c137c9aae169cde5368f4b65f2d3d4c2856b5d776aa700c134594505",
+    "tools/verify_uiuc_rotation_export.py": "b5c2406a4d9d603822bc90d6de3dbef39c6852f90b4f0590707f8b936a02fe73"
+  },
+  "freeze_sha256": "238bcc074fc1a3e26e2ca720f28c1ae8053a080889f78f039f25253fe3136de8",
+  "gitless": true,
+  "independent_audit": {
+    "pairs": {
+      "apce_10x5": {
+        "outer_J": {
+          "exclusion_intervals": 154,
+          "factor_interval": [
+            "700308983/50872320",
+            "29182339/2119680"
+          ],
+          "gain_at_upper": "68575427/65865216",
+          "upper_knots_checked": 70
+        },
+        "printed_J": {
+          "exclusion_intervals": 54,
+          "factor_interval": [
+            "15900653/1059840",
+            "763298497/50872320"
+          ],
+          "gain_at_upper": "308610555/296317952",
+          "upper_knots_checked": 38
+        }
+      },
+      "apce_10x7": {
+        "outer_J": {
+          "exclusion_intervals": 101,
+          "factor_interval": [
+            "2281657/107008",
+            "18254297/856064"
+          ],
+          "gain_at_upper": "249669381/243062272",
+          "upper_knots_checked": 78
+        },
+        "printed_J": {
+          "exclusion_intervals": 38,
+          "factor_interval": [
+            "19334855/856064",
+            "2416987/107008"
+          ],
+          "gain_at_upper": "1892141/1841664",
+          "upper_knots_checked": 42
+        }
+      },
+      "apcsf_10x7": {
+        "outer_J": {
+          "exclusion_intervals": 235,
+          "factor_interval": [
+            "499360391/23003136",
+            "998831537/46006272"
+          ],
+          "gain_at_upper": "17157749/16313856",
+          "upper_knots_checked": 116
+        },
+        "printed_J": {
+          "exclusion_intervals": 80,
+          "factor_interval": [
+            "1079461177/46006272",
+            "269892983/11501568"
+          ],
+          "gain_at_upper": "3299650225/3136886784",
+          "upper_knots_checked": 60
+        }
+      }
+    },
+    "signed_source_rows": 106,
+    "status": "PASS",
+    "study_sha256": "7ed19e32e6142394c469c8bd02bf403eae0a9147aa1b3aabfdb944d0dd1ae1ad"
+  },
+  "logical_source_bytes": 180468,
+  "native_regression": {
+    "diagnostics_reproduced": {
+      "independent_decimal_intervals": 30400,
+      "maximum_normalized_energy_residual": 2.601391919513645e-16,
+      "maximum_normalized_mass_error": 2.7001095861827147e-16,
+      "maximum_refinement_energy_error": 2.4171028556421184e-05,
+      "physical_validation": false,
+      "purpose": "Numerical solution verification only"
+    },
+    "export_check": {
+      "FND01_result_arms": 34,
+      "check": true,
+      "exported_system_cards": 5
+    },
+    "fnd01": {
+      "FND01_envelopes": 45,
+      "dependencies": {
+        "jsonschema": "4.24.0",
+        "referencing": "0.30.2"
+      },
+      "domain_cards_structural_and_semantic": 5,
+      "linked_arm_bundles": 34,
+      "schema_pins_verified": true,
+      "tamper_rejections": 3,
+      "validator_revision_note": "FND-01 released checkout, read-only; no environment installed or modified"
+    },
+    "main_analysis_reproduced": "PASS",
+    "pilot_and_main_replay": "PASS",
+    "reference_reconstruction": {
+      "all_sizing_ledgers_accounted": 3536,
+      "disjoint_pilot_main": true,
+      "fresh_installation": false,
+      "maximum_integrated_energy_residual": 1.1107545858997438e-14,
+      "maximum_mass_sum_residual": 2.4145766220648064e-16,
+      "physical_validation": false,
+      "stages": {
+        "main": {
+          "cases": 96,
+          "counts": {
+            "conditional": 2240,
+            "infeasible": 1024
+          },
+          "groups": 16,
+          "scheduled": 3264
+        },
+        "pilot": {
+          "cases": 8,
+          "counts": {
+            "conditional": 199,
+            "infeasible": 73
+          },
+          "groups": 4,
+          "scheduled": 272
+        }
+      }
+    },
+    "unit_tests_passed": 28
+  },
+  "negative_controls": {
+    "rehashed_false_gain_gap": 1,
+    "wrong_freeze_and_study_pins": 2
+  },
+  "runtimes": {
+    "audit": "Python 3.12.14",
+    "replay": "Python 3.11.16"
+  },
+  "source_files": 21,
+  "status": "PASS",
+  "study_sha256": "7ed19e32e6142394c469c8bd02bf403eae0a9147aa1b3aabfdb944d0dd1ae1ad",
+  "temporary_export_removed": true
+}

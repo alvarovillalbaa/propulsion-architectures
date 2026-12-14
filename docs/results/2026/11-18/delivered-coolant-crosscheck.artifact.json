@@ -1,0 +1,35 @@
+{
+  "artifact_id": "AE-03:delivered-coolant:crosscheck:a4b8850b94adde19ae987213fa3aed9b8604745084bcab9e1d7140e65e4515a7",
+  "artifact_type": "SharedRecurrenceArithmeticCrosscheck",
+  "evidence_class": "derived",
+  "limitations": [
+    "Exposed synthetic fixtures; no physical component,aircraft or fuel validation.",
+    "Decimal80 check shares new dispatch/inventory recurrence and rational inverse; not an independent full model implementation.",
+    "Temperature passes do not establish requested service;32 widths unresolved;no source export,fresh-install proof or operating authority."
+  ],
+  "payload_path": "successors/delivered-coolant-v1/results/crosscheck.json",
+  "payload_schema": "ae03/delivered-coolant/1.0.0",
+  "payload_sha256": "a4b8850b94adde19ae987213fa3aed9b8604745084bcab9e1d7140e65e4515a7",
+  "producer_version": "ae03/delivered-coolant/1.0.0",
+  "project_id": "AE-03",
+  "provenance": {
+    "created_at": "2026-11-18T15:05:44.608644Z",
+    "parent_artifact_ids": [
+      "AE-03:continuous-coolant:study:f329c7f7bb53eec5202a0d9dc033181b03893981ebcbb276dbf7fabb8f74fb15"
+    ],
+    "producer_revision": "706a1f20b20a37187501c6e6fcbd86d8dce1156e",
+    "source_refs": [
+      "successors/delivered-coolant-v1/freeze.json SHA256 3241229c33da7e93d28d06c7c395f297f83a7a11f8e71632b2879cddc515e890",
+      "successors/delivered-coolant-v1/source-contract.json SHA256 d30cf3feea82717dc79d9c37a81710418086b31854877b8b2141b5042d444720"
+    ]
+  },
+  "schema_version": "0.1.0",
+  "units": {
+    "capacity": "J/K",
+    "conductance": "W/K",
+    "energy": "J",
+    "power": "W",
+    "temperature": "K",
+    "time": "s"
+  }
+}

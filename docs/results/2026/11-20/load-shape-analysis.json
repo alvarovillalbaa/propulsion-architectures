@@ -1,0 +1,140 @@
+{
+  "CSV_rows": {
+    "load-shape-slots.csv": 40,
+    "load-shape-sources.csv": 8
+  },
+  "audit_sha256": "25b2f3db86a8b0ac7f1ce26969d3b46e9debbbb54470b75f073260f24570c024",
+  "bounds_scope": "written_unprestressed_operator_only",
+  "counts": {
+    "finite_density_approaches": 21,
+    "inherited_outside_domain_cases": 3,
+    "slots": 40,
+    "sources": 8,
+    "status_counts": {
+      "ATTAINED_DISTINCT_EXTREMA": 19,
+      "ATTAINED_UNIQUE_LOAD": 7,
+      "INFEASIBLE_CAP_MOMENTS": 2,
+      "SHARP_UNATTAINED_DENSITY_LIMITS": 7,
+      "UNIQUE_ZERO_LOAD": 5
+    }
+  },
+  "freeze_sha256": "a0dc95de17fa547ed58e394e0920425b3b276d8aad35ade0a1fd7c730dc718ee",
+  "new_measurements": 0,
+  "physical_deflection_bounds": false,
+  "status": "PASS",
+  "study_sha256": "5b0a3c861d3594f9874c04ed3e13ece27a0be2bbd108a54f2b0ddb797ea1ff87",
+  "uncapped_ranges": [
+    {
+      "aerodynamic_upper_over_lower_exact": "8/5",
+      "case": "uniform",
+      "inherited_domain_status": "computed_within_declared_1D_domain",
+      "limit_status": "SHARP_UNATTAINED_DENSITY_LIMITS",
+      "total_lower_mm_outward": [
+        "9.416852",
+        "9.416853"
+      ],
+      "total_upper_mm_outward": [
+        "15.066964",
+        "15.066965"
+      ]
+    },
+    {
+      "aerodynamic_upper_over_lower_exact": "9/7",
+      "case": "outward_triangular",
+      "inherited_domain_status": "computed_within_declared_1D_domain",
+      "limit_status": "SHARP_UNATTAINED_DENSITY_LIMITS",
+      "total_lower_mm_outward": [
+        "15.625000",
+        "15.625001"
+      ],
+      "total_upper_mm_outward": [
+        "20.089285",
+        "20.089286"
+      ]
+    },
+    {
+      "aerodynamic_upper_over_lower_exact": "71/5",
+      "case": "thin_outer_half",
+      "inherited_domain_status": "outside_declared_1D_domain",
+      "limit_status": "SHARP_UNATTAINED_DENSITY_LIMITS",
+      "total_lower_mm_outward": [
+        "9.416852",
+        "9.416853"
+      ],
+      "total_upper_mm_outward": [
+        "133.719308",
+        "133.719309"
+      ]
+    },
+    {
+      "aerodynamic_upper_over_lower_exact": "8/5",
+      "case": "nasa_uniform",
+      "inherited_domain_status": "computed_within_declared_1D_domain",
+      "limit_status": "SHARP_UNATTAINED_DENSITY_LIMITS",
+      "total_lower_mm_outward": [
+        "9.524020",
+        "9.524021"
+      ],
+      "total_upper_mm_outward": [
+        "15.238433",
+        "15.238434"
+      ]
+    },
+    {
+      "aerodynamic_upper_over_lower_exact": "9/7",
+      "case": "nasa_triangular",
+      "inherited_domain_status": "computed_within_declared_1D_domain",
+      "limit_status": "SHARP_UNATTAINED_DENSITY_LIMITS",
+      "total_lower_mm_outward": [
+        "15.802819",
+        "15.802820"
+      ],
+      "total_upper_mm_outward": [
+        "20.317911",
+        "20.317912"
+      ]
+    },
+    {
+      "aerodynamic_upper_over_lower_exact": null,
+      "case": "nasa_inertial_only",
+      "inherited_domain_status": "computed_within_declared_1D_domain",
+      "limit_status": "UNIQUE_ZERO_LOAD",
+      "total_lower_mm_outward": [
+        "1.664038",
+        "1.664039"
+      ],
+      "total_upper_mm_outward": [
+        "1.664038",
+        "1.664039"
+      ]
+    },
+    {
+      "aerodynamic_upper_over_lower_exact": "8/5",
+      "case": "outside_slenderness",
+      "inherited_domain_status": "outside_declared_1D_domain",
+      "limit_status": "SHARP_UNATTAINED_DENSITY_LIMITS",
+      "total_lower_mm_outward": [
+        "1.883370",
+        "1.883371"
+      ],
+      "total_upper_mm_outward": [
+        "3.013392",
+        "3.013393"
+      ]
+    },
+    {
+      "aerodynamic_upper_over_lower_exact": "8/5",
+      "case": "outside_small_deformation",
+      "inherited_domain_status": "outside_declared_1D_domain",
+      "limit_status": "SHARP_UNATTAINED_DENSITY_LIMITS",
+      "total_lower_mm_outward": [
+        "6591.796874",
+        "6591.796875"
+      ],
+      "total_upper_mm_outward": [
+        "10546.874999",
+        "10546.875000"
+      ]
+    }
+  ]
+}

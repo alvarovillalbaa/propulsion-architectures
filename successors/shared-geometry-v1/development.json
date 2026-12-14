@@ -1,0 +1,44 @@
+{
+  "coverage": [
+    "homogeneous geometry rows",
+    "chord cancellation",
+    "distinct pseudo-section Prandtl derivative containment",
+    "independent exact inverse",
+    "common-scale nu cancellation",
+    "all null vectors",
+    "extremizing witnesses",
+    "unknown profile and rank deficiency refusals"
+  ],
+  "empirical_validation": false,
+  "new_dependencies_or_environments": 0,
+  "parent_baseline_geometry_and_vectors_exposed": true,
+  "performed_before_seal_and_registered_evaluation": true,
+  "pseudo_geometry": {
+    "chord_m": "0.03",
+    "root_radius_m": "0.06",
+    "span_m": "0.7",
+    "thickness_m": "0.004"
+  },
+  "pseudo_sensitivities": [
+    "1/100",
+    "1/120"
+  ],
+  "registered_geometry_or_shifted_controls_evaluated_in_development": false,
+  "runtime_tests": [
+    {
+      "exit_code": 0,
+      "runtime": "3.12",
+      "stderr": "..........\n----------------------------------------------------------------------\nRan 10 tests in 0.012s\n\nOK\n",
+      "stdout": "",
+      "tests": 10
+    },
+    {
+      "exit_code": 0,
+      "runtime": "3.11",
+      "stderr": "..........\n----------------------------------------------------------------------\nRan 10 tests in 0.012s\n\nOK\n",
+      "stdout": "",
+      "tests": 10
+    }
+  ],
+  "schema_version": "ae03/shared-geometry-development/1"
+}

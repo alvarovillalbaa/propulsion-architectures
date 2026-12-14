@@ -1,0 +1,38 @@
+{
+  "artifact_id": "ae03-spinning-torsion-v1",
+  "artifact_type": "IsolatedCentrifugalSectionTorsion",
+  "evidence_class": "derived",
+  "limitations": [
+    "Pure torsional coordinate of a straight uniform radial centroidal rectangle at prescribed spin and root pitch. Finite-angle centrifugal section orientation with quadratic Saint-Venant elastic energy;no initial twist gradient or aerodynamic moment.",
+    "Axial extension,tension-twist coupling,nonlinear elastic rigidity,restrained warping,warping inertia,flap/lag/gyroscopic coupling,root compliance and damping are omitted. Their actual contributions are not shown negligible;this is not a complete spinning-blade model.",
+    "Contraction,profile tubes and first-frequency bounds concern the declared continuum model and admitted parent section enclosure. Derivation,new directed arithmetic and inherited section remain trusted;not an independent formal proof checker or physical validation.",
+    "All conditions and earlier outcomes exposed;no new measurement,material identification,parameter fit,metrology or physical confidence interval. Source partial NASA E/density plus authored isotropic nu is not a qualified strength or fatigue card.",
+    "Primary RK4 eigenvalues and independent BVP shooting are numerical controls. Their declared tolerances do not widen the separate continuous interval bound or establish physical accuracy.",
+    "Earlier stationary torsion,shared-geometry,failed audits and other owner results remain immutable. This producer confers no fatigue,flight,hardware,resonance-forcing or operating authority.",
+    "Storage Guard fails;bounded stdlib computation and existing read-only runtimes only. No environment,dependency,source export,fresh installation or publication.",
+    "FND checks artifact structure and raw integrity,not physical or formal mathematical validity."
+  ],
+  "payload_path": "successors/spinning-torsion-v1/results/independent.json",
+  "payload_schema": "ae03/spinning-torsion-audit/1.0.0",
+  "payload_sha256": "d7df70456ade0ab3a6a7fb33d2a16caffbd0ca6f75cf22ac08fdc93af00bb8a3",
+  "producer_version": "1.0.0",
+  "project_id": "AE-03",
+  "provenance": {
+    "created_at": "2026-11-18T02:35:27.607538+00:00",
+    "parent_artifact_ids": [
+      "ae03-torsion-observation-v1"
+    ],
+    "producer_revision": "sha256:85ea70c90f75f1ed91be6fffe14974fc0049783324e5f691c92719d39081b01a",
+    "source_refs": [
+      "urn:sha256:5614a228ccf387cbc8fc4f78f51a8ead738d9afc8bd3178d5696172dca7c4c77",
+      "urn:sha256:6549f95554e72e43c60cd066a0aa5618e08549b322a923507b2ec4ae828fbb4d"
+    ]
+  },
+  "schema_version": "0.1.0",
+  "units": {
+    "angle": "rad",
+    "eigenvalue": "dimensionless",
+    "frequency": "Hz",
+    "rotation": "RPM"
+  }
+}

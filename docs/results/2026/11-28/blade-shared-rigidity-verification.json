@@ -1,0 +1,146 @@
+{
+  "checkout_head": "706a1f20b20a37187501c6e6fcbd86d8dce1156e",
+  "checks": {
+    "AE-03_unit_tests": 28,
+    "byte_identical_replay": "c7b262902826779dc36c5552c7fa95590e5a5bc11b1f8125be5d420c15e58245",
+    "export_bytes": 3767424,
+    "export_files": 87,
+    "incorrect_pin_refusals": 2,
+    "independent_local_integrals": {
+      "corners_verified": 3257,
+      "local_reintegrations": 3262,
+      "rectangles_verified": 813,
+      "reversals_verified": 5,
+      "springs": 5
+    },
+    "isolation_probes_per_run": 5,
+    "native_FND01_compatible_environment": {
+      "default_python3_12_refusal": "jsonschema unavailable",
+      "dependency_lock_matched": false,
+      "envelopes": 45,
+      "jsonschema": "4.19.1",
+      "linked_arm_bundles": 34,
+      "referencing": "0.30.2",
+      "schema_pins_verified": true,
+      "tamper_rejections": 3
+    },
+    "native_analysis_diagnostics_export_checks": "PASS",
+    "native_head_gitless_export_python_3_11": "PASS",
+    "native_pilot_main_replay": "PASS",
+    "native_verification": "PASS",
+    "successor_unit_tests": 4,
+    "workspace_unit_tests": 23
+  },
+  "date": "2026-11-28",
+  "evidence_scope": "First-flap order in the synthetic prestressed continuum beam with inherited rotating tension, dimensioned rotational springs and authored common and differential rigidity. No material lot distribution, attachment or physical validation.",
+  "files_sha256": {
+    "docs/results/2026/11-28/blade-shared-rigidity-findings.md": "de9a3b8c2cbdb3358f8f580b1d170950a39f889723207571bf4fd703271c79b0",
+    "successors/blade-shared-rigidity-v1/README.md": "a9be967c1b4144cd0e99f90c558529ebc780609a99e066ca9fbd7ef986e0030c",
+    "successors/blade-shared-rigidity-v1/audit_shared.py": "4c38dadc64cd047395b393b0e0cab0b6d17e6aa529afb43c584eda717b5a424f",
+    "successors/blade-shared-rigidity-v1/freeze.json": "6592974fb01ae65dba4f70648388bf284c1941aa89d50e92efc91376769a3b55",
+    "successors/blade-shared-rigidity-v1/protocol.json": "ea22a464a20a7fe081f7f88a83067b68108a0a25d2ebfc3bc71da66e521e3f1d",
+    "successors/blade-shared-rigidity-v1/results/audit.json": "0167a10902f59cbe4d79160c2a54a08d7160b616fd134a627a876941de2af265",
+    "successors/blade-shared-rigidity-v1/results/export-manifest.json": "d0f7a3fb5c4a4ce63eb686f1909c78e12d93b7c4124f9c38973c983f32cd2371",
+    "successors/blade-shared-rigidity-v1/results/first-attempt.json": "37282a9434dbce1c95e46ccb8c313b9f7838308725cbb14b5fb8fffa4f0fdd13",
+    "successors/blade-shared-rigidity-v1/results/study.json": "c7b262902826779dc36c5552c7fa95590e5a5bc11b1f8125be5d420c15e58245",
+    "successors/blade-shared-rigidity-v1/run_shared.py": "54f9d7d1785d4f21c9c20c41960796487e584dd51c2484d2051203081a4e69cf",
+    "successors/blade-shared-rigidity-v1/tests/test_shared.py": "51c16601e09b004ffd98f852d40c8def036c0fac7ebd1b17a08c8e14205939ac"
+  },
+  "freeze_sha256": "6592974fb01ae65dba4f70648388bf284c1941aa89d50e92efc91376769a3b55",
+  "primary": {
+    "common_rigidity_factor": [
+      "9/10",
+      "11/10"
+    ],
+    "speed_rpm": [
+      0,
+      3000
+    ],
+    "spring_controls": [
+      {
+        "coverage_rectangles": 146,
+        "differential_tolerance_ppm": [
+          2029,
+          2037
+        ],
+        "nominal_independent_certified_fraction": "20401/10000000",
+        "proven_tolerance_reduction_ppm": "31/10",
+        "reversal_common_rigidity_factor": "11/10",
+        "reversal_pair": [
+          "uniform",
+          "complement"
+        ],
+        "reversal_rpm": "0",
+        "stiffness_N_m_per_rad": "28"
+      },
+      {
+        "coverage_rectangles": 192,
+        "differential_tolerance_ppm": [
+          2132,
+          2140
+        ],
+        "nominal_independent_certified_fraction": "2151/1000000",
+        "proven_tolerance_reduction_ppm": "11",
+        "reversal_common_rigidity_factor": "11/10",
+        "reversal_pair": [
+          "uniform",
+          "complement"
+        ],
+        "reversal_rpm": "0",
+        "stiffness_N_m_per_rad": "112"
+      },
+      {
+        "coverage_rectangles": 220,
+        "differential_tolerance_ppm": [
+          2366,
+          2374
+        ],
+        "nominal_independent_certified_fraction": "23927/10000000",
+        "proven_tolerance_reduction_ppm": "187/10",
+        "reversal_common_rigidity_factor": "11/10",
+        "reversal_pair": [
+          "uniform",
+          "complement"
+        ],
+        "reversal_rpm": "0",
+        "stiffness_N_m_per_rad": "448"
+      },
+      {
+        "coverage_rectangles": 167,
+        "differential_tolerance_ppm": [
+          2619,
+          2627
+        ],
+        "nominal_independent_certified_fraction": "26397/10000000",
+        "proven_tolerance_reduction_ppm": "127/10",
+        "reversal_common_rigidity_factor": "11/10",
+        "reversal_pair": [
+          "uniform",
+          "complement"
+        ],
+        "reversal_rpm": "0",
+        "stiffness_N_m_per_rad": "1792"
+      },
+      {
+        "coverage_rectangles": 88,
+        "differential_tolerance_ppm": [
+          2745,
+          2753
+        ],
+        "nominal_independent_certified_fraction": "27567/10000000",
+        "proven_tolerance_reduction_ppm": "37/10",
+        "reversal_common_rigidity_factor": "11/10",
+        "reversal_pair": [
+          "uniform",
+          "complement"
+        ],
+        "reversal_rpm": "0",
+        "stiffness_N_m_per_rad": "7168"
+      }
+    ]
+  },
+  "source_receipt_sha256": "20c7cb14b4fe5c438fd2762a5184d1db583941888fb226cab25c53127e7449bc",
+  "status": "PASS",
+  "study": "ae03/blade-shared-rigidity/1.0.0",
+  "study_sha256": "c7b262902826779dc36c5552c7fa95590e5a5bc11b1f8125be5d420c15e58245"
+}

@@ -1,0 +1,27 @@
+{
+  "acquisition_sha256": "9b517417beac19c2e3ec150efce281fe302c0dcc55c17a7107e1e3a3e8f6cc68",
+  "counts": {
+    "comparison_cells": 0,
+    "comparison_knots": 0,
+    "pair_statuses": {
+      "UNAVAILABLE_SOURCE": 3
+    },
+    "pairs": 3,
+    "source_rows": 54,
+    "source_statuses": {
+      "ADMITTED": 3,
+      "GRAMMAR_REFUSED": 3
+    },
+    "sources": 6
+  },
+  "exact_Boole_discrepancy_integrals": 0,
+  "exact_Boole_moment_integrals": 0,
+  "freeze_sha256": "d29ccb33b9e3303a50d728a90ba8c11469db39d552bb9b21a24511810b795fb7",
+  "physical_validation": false,
+  "primary_parser_or_model_imported": false,
+  "source_numeric_fields_checked": 162,
+  "status": "PASS",
+  "study_sha256": "be5cdc4754ae7fb65e916e2f7b8baad66bae1912851c59fdebfcb749f2c09f38",
+  "true_geometry_uncertainty_estimated": false,
+  "version": "ae03/geometry-source/1.0.0"
+}

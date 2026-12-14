@@ -1,0 +1,634 @@
+{
+  "card": {
+    "auxiliary_fraction": 0.025,
+    "buffer": {
+      "capacity_fraction": 1,
+      "density_kg_m3": 1600,
+      "efficiency": 0.96,
+      "energy_J_kg": 720000,
+      "power_W_kg": 2000,
+      "ramp_fraction_per_s": 0.01,
+      "usable_fraction": 0.8
+    },
+    "carrier": {
+      "basis": "LHV",
+      "conditions": "Hypothetical 288.15 K pack / liquid hydrocarbon at 288.15 K / LH2 at 20 K; no tank pressure model",
+      "containment_volume_fraction": 0.4,
+      "degradation_fraction": 0.08,
+      "density_kg_m3": 71,
+      "energy_J_kg": 120000000.0,
+      "storage_loss_fraction": 0.01,
+      "tank_kg_per_kg": 4,
+      "usable_fraction": 0.95
+    },
+    "chain": "hydrogen_fc",
+    "compatibility": "unknown: no engine/fuel selected; SAF represents conditional drop-in property variation, not an approval",
+    "components": {
+      "converter": {
+        "W_kg": 1200,
+        "kg_m3": 1400,
+        "rating_basis": "converter_rating",
+        "source": "Invented T2 power-density fixture v1"
+      },
+      "inverter": {
+        "W_kg": 10000,
+        "kg_m3": 1400,
+        "rating_basis": "shaft_peak",
+        "source": "Invented T2 power-density fixture v1"
+      },
+      "motor": {
+        "W_kg": 5000,
+        "kg_m3": 1400,
+        "rating_basis": "shaft_peak",
+        "source": "Invented T2 power-density fixture v1"
+      },
+      "propulsor": {
+        "W_kg": 8000,
+        "kg_m3": 1400,
+        "rating_basis": "shaft_peak",
+        "source": "Invented T2 power-density fixture v1"
+      },
+      "pumps_compressors": {
+        "W_kg": 25000,
+        "kg_m3": 1400,
+        "rating_basis": "converter_rating",
+        "source": "Invented T2 power-density fixture v1"
+      },
+      "transmission": {
+        "W_kg": 15000,
+        "kg_m3": 1400,
+        "rating_basis": "shaft_peak",
+        "source": "Invented T2 power-density fixture v1"
+      },
+      "wiring_controls": {
+        "W_kg": 20000,
+        "kg_m3": 1400,
+        "rating_basis": "shaft_peak",
+        "source": "Invented T2 power-density fixture v1"
+      }
+    },
+    "domain": {
+      "altitude_m": [
+        0,
+        8000
+      ],
+      "rotation_rad_s": [
+        100,
+        400
+      ],
+      "temperature_K": [
+        250,
+        320
+      ]
+    },
+    "efficiency_maps": {
+      "converter": {
+        "extrapolation": "reject",
+        "heldout": [
+          [
+            0.25,
+            0.52
+          ],
+          [
+            0.75,
+            0.53
+          ]
+        ],
+        "points": [
+          [
+            0,
+            0.48
+          ],
+          [
+            0.5,
+            0.56
+          ],
+          [
+            1,
+            0.5
+          ]
+        ],
+        "source": "Invented piecewise-linear T2 curve v1; held-out points test interpolation only"
+      },
+      "inverter": {
+        "extrapolation": "reject",
+        "heldout": [
+          [
+            0.25,
+            0.955
+          ],
+          [
+            0.75,
+            0.965
+          ]
+        ],
+        "points": [
+          [
+            0,
+            0.94
+          ],
+          [
+            0.5,
+            0.97
+          ],
+          [
+            1,
+            0.96
+          ]
+        ],
+        "source": "Invented piecewise-linear T2 curve v1; held-out points test interpolation only"
+      },
+      "motor": {
+        "extrapolation": "reject",
+        "heldout": [
+          [
+            0.25,
+            0.925
+          ],
+          [
+            0.75,
+            0.945
+          ]
+        ],
+        "points": [
+          [
+            0,
+            0.9
+          ],
+          [
+            0.5,
+            0.95
+          ],
+          [
+            1,
+            0.94
+          ]
+        ],
+        "source": "Invented piecewise-linear T2 curve v1; held-out points test interpolation only"
+      },
+      "propulsive": {
+        "extrapolation": "reject",
+        "heldout": [
+          [
+            0.25,
+            0.75
+          ],
+          [
+            0.75,
+            0.81
+          ]
+        ],
+        "points": [
+          [
+            0,
+            0.7
+          ],
+          [
+            0.5,
+            0.8
+          ],
+          [
+            1,
+            0.82
+          ]
+        ],
+        "source": "Invented piecewise-linear T2 curve v1; held-out points test interpolation only"
+      },
+      "transmission": {
+        "extrapolation": "reject",
+        "heldout": [
+          [
+            0.25,
+            0.975
+          ],
+          [
+            0.75,
+            0.98
+          ]
+        ],
+        "points": [
+          [
+            0,
+            0.97
+          ],
+          [
+            0.5,
+            0.98
+          ],
+          [
+            1,
+            0.98
+          ]
+        ],
+        "source": "Invented piecewise-linear T2 curve v1; held-out points test interpolation only"
+      }
+    },
+    "evidence_class": "synthetic_fixture",
+    "id": "hydrogen_fc-v1",
+    "limitations": [
+      "No physical maps, certification, fuel approval or aircraft installation validation.",
+      "Power-density scaling is hypothetical within declared 5 MW shaft domain."
+    ],
+    "provenance": {
+      "date": "2026-11-04",
+      "parameter_status": "All component numerical values invented; no calibrated data",
+      "source": "AE-03 owned hypothetical T2 fixture v1"
+    },
+    "ratings": {
+      "continuous_fraction": 0.9,
+      "maximum_W": 5000000.0,
+      "reference_peak_W": 100000.0,
+      "transient_seconds": 300
+    },
+    "schema_version": 1,
+    "thermal": {
+      "capacity_J_kg_K": 3000,
+      "coolant_fraction": 1,
+      "density_kg_m3": 650,
+      "design_delta_K": 45,
+      "maximum_K": 355,
+      "rejection_W_kg": 2500,
+      "sizing_fraction": 1
+    },
+    "uncertainty": {
+      "scope": "Parameter sensitivity, no empirical confidence",
+      "type": "correlated bounded synthetic draws"
+    },
+    "units": {
+      "altitude": "m",
+      "energy": "J",
+      "mass": "kg",
+      "power": "W",
+      "rotation": "rad/s",
+      "temperature": "K",
+      "time": "s",
+      "volume": "m3"
+    }
+  },
+  "evidence_class": "synthetic_fixture",
+  "native_source": "examples/optimize-buffer.json",
+  "native_source_sha256": "6f6ae7704d7e2bdd6313805e294379d55fba09dc5fa70a0208c3e27e8d9ff1c4",
+  "profiles": [
+    {
+      "mission": {
+        "evidence_class": "synthetic_fixture",
+        "family": "light",
+        "id": "light-reference-v1",
+        "limitations": [
+          "Source-anchored synthetic demand envelope; no measured profile or aerodynamic mass feedback.",
+          "Reserve is a flown 900 s scenario, not a regulatory reserve requirement.",
+          "Equal task is prescribed shaft profile and payload; global aircraft feasibility unknown."
+        ],
+        "payload_kg": 240,
+        "range_m": 200000,
+        "schema_version": 1,
+        "segments": [
+          {
+            "altitude_m": 0,
+            "duration_s": 120,
+            "reserve": false,
+            "rotation_rad_s": 250,
+            "shaft_W": [
+              120000,
+              120000
+            ],
+            "temperature_K": 288.15
+          },
+          {
+            "altitude_m": 1500,
+            "duration_s": 480,
+            "reserve": false,
+            "rotation_rad_s": 240,
+            "shaft_W": [
+              102000.0,
+              78000.0
+            ],
+            "temperature_K": 283.15
+          },
+          {
+            "altitude_m": 2438.4,
+            "duration_s": 2601.088711691166,
+            "reserve": false,
+            "rotation_rad_s": 220,
+            "shaft_W": [
+              72000.0,
+              72000.0
+            ],
+            "temperature_K": 273.15
+          },
+          {
+            "altitude_m": 1000,
+            "duration_s": 300,
+            "reserve": false,
+            "rotation_rad_s": 200,
+            "shaft_W": [
+              42000.0,
+              24000.0
+            ],
+            "temperature_K": 288.15
+          },
+          {
+            "altitude_m": 1000,
+            "duration_s": 900,
+            "reserve": true,
+            "rotation_rad_s": 220,
+            "shaft_W": [
+              66000.0,
+              66000.0
+            ],
+            "temperature_K": 288.15
+          }
+        ],
+        "source": {
+          "assumptions": "Prescribed shaft profile, segment times/fractions, reserves, limits and light payload are research choices; no actual flight trajectory or aircraft replacement sizing",
+          "reference": "NASA X-57 Mod IV overview",
+          "reference_facts": "two 60 kW cruise motors; 172 mph cruise",
+          "source_id": "NASA-X57"
+        },
+        "system_mass_limit_kg": 650,
+        "system_volume_limit_m3": 1.5,
+        "units": {
+          "altitude": "m",
+          "energy": "J",
+          "mass": "kg",
+          "power": "W",
+          "rotation": "rad/s",
+          "temperature": "K",
+          "time": "s",
+          "volume": "m3"
+        }
+      },
+      "profile_id": "native_light",
+      "provenance": "Native example mission preserved without changing any field."
+    },
+    {
+      "mission": {
+        "evidence_class": "synthetic_fixture",
+        "family": "diagnostic",
+        "id": "continuous-buffer-falling_30s",
+        "limitations": [
+          "Invented dispatch diagnostic; no flight trajectory,aircraft task or physical reserve requirement.",
+          "Global aircraft,thermal and installation feasibility remain unqualified."
+        ],
+        "payload_kg": 1.0,
+        "range_m": 1.0,
+        "schema_version": 1,
+        "segments": [
+          {
+            "altitude_m": 0,
+            "duration_s": 30,
+            "reserve": true,
+            "rotation_rad_s": 250,
+            "shaft_W": [
+              120000,
+              60000
+            ],
+            "temperature_K": 288.15
+          }
+        ],
+        "source": {
+          "assumptions": "Diagnostic shaft histories; range/payload are schema placeholders. Last segment carries required reserve marker only; no transport or operational reserve comparison.",
+          "reference": "Authored transient control on existing T2 component card",
+          "reference_facts": "No measured flight or new external reference facts",
+          "source_id": "AE03-AUTHORED-DISPATCH"
+        },
+        "system_mass_limit_kg": 650,
+        "system_volume_limit_m3": 1.5,
+        "units": {
+          "altitude": "m",
+          "energy": "J",
+          "mass": "kg",
+          "power": "W",
+          "rotation": "rad/s",
+          "temperature": "K",
+          "time": "s",
+          "volume": "m3"
+        }
+      },
+      "profile_id": "falling_30s",
+      "provenance": "Authored T2 ramp/step; no measured or independent confirmation."
+    },
+    {
+      "mission": {
+        "evidence_class": "synthetic_fixture",
+        "family": "diagnostic",
+        "id": "continuous-buffer-rising_30s",
+        "limitations": [
+          "Invented dispatch diagnostic; no flight trajectory,aircraft task or physical reserve requirement.",
+          "Global aircraft,thermal and installation feasibility remain unqualified."
+        ],
+        "payload_kg": 1.0,
+        "range_m": 1.0,
+        "schema_version": 1,
+        "segments": [
+          {
+            "altitude_m": 0,
+            "duration_s": 30,
+            "reserve": true,
+            "rotation_rad_s": 250,
+            "shaft_W": [
+              60000,
+              120000
+            ],
+            "temperature_K": 288.15
+          }
+        ],
+        "source": {
+          "assumptions": "Diagnostic shaft histories; range/payload are schema placeholders. Last segment carries required reserve marker only; no transport or operational reserve comparison.",
+          "reference": "Authored transient control on existing T2 component card",
+          "reference_facts": "No measured flight or new external reference facts",
+          "source_id": "AE03-AUTHORED-DISPATCH"
+        },
+        "system_mass_limit_kg": 650,
+        "system_volume_limit_m3": 1.5,
+        "units": {
+          "altitude": "m",
+          "energy": "J",
+          "mass": "kg",
+          "power": "W",
+          "rotation": "rad/s",
+          "temperature": "K",
+          "time": "s",
+          "volume": "m3"
+        }
+      },
+      "profile_id": "rising_30s",
+      "provenance": "Authored T2 ramp/step; no measured or independent confirmation."
+    },
+    {
+      "mission": {
+        "evidence_class": "synthetic_fixture",
+        "family": "diagnostic",
+        "id": "continuous-buffer-reversal_60s",
+        "limitations": [
+          "Invented dispatch diagnostic; no flight trajectory,aircraft task or physical reserve requirement.",
+          "Global aircraft,thermal and installation feasibility remain unqualified."
+        ],
+        "payload_kg": 1.0,
+        "range_m": 1.0,
+        "schema_version": 1,
+        "segments": [
+          {
+            "altitude_m": 0,
+            "duration_s": 30,
+            "reserve": false,
+            "rotation_rad_s": 250,
+            "shaft_W": [
+              120000,
+              30000
+            ],
+            "temperature_K": 288.15
+          },
+          {
+            "altitude_m": 0,
+            "duration_s": 30,
+            "reserve": true,
+            "rotation_rad_s": 250,
+            "shaft_W": [
+              30000,
+              120000
+            ],
+            "temperature_K": 288.15
+          }
+        ],
+        "source": {
+          "assumptions": "Diagnostic shaft histories; range/payload are schema placeholders. Last segment carries required reserve marker only; no transport or operational reserve comparison.",
+          "reference": "Authored transient control on existing T2 component card",
+          "reference_facts": "No measured flight or new external reference facts",
+          "source_id": "AE03-AUTHORED-DISPATCH"
+        },
+        "system_mass_limit_kg": 650,
+        "system_volume_limit_m3": 1.5,
+        "units": {
+          "altitude": "m",
+          "energy": "J",
+          "mass": "kg",
+          "power": "W",
+          "rotation": "rad/s",
+          "temperature": "K",
+          "time": "s",
+          "volume": "m3"
+        }
+      },
+      "profile_id": "reversal_60s",
+      "provenance": "Authored T2 ramp/step; no measured or independent confirmation."
+    },
+    {
+      "mission": {
+        "evidence_class": "synthetic_fixture",
+        "family": "diagnostic",
+        "id": "continuous-buffer-steps_45s",
+        "limitations": [
+          "Invented dispatch diagnostic; no flight trajectory,aircraft task or physical reserve requirement.",
+          "Global aircraft,thermal and installation feasibility remain unqualified."
+        ],
+        "payload_kg": 1.0,
+        "range_m": 1.0,
+        "schema_version": 1,
+        "segments": [
+          {
+            "altitude_m": 0,
+            "duration_s": 15,
+            "reserve": false,
+            "rotation_rad_s": 250,
+            "shaft_W": [
+              120000,
+              120000
+            ],
+            "temperature_K": 288.15
+          },
+          {
+            "altitude_m": 0,
+            "duration_s": 15,
+            "reserve": false,
+            "rotation_rad_s": 250,
+            "shaft_W": [
+              30000,
+              30000
+            ],
+            "temperature_K": 288.15
+          },
+          {
+            "altitude_m": 0,
+            "duration_s": 15,
+            "reserve": true,
+            "rotation_rad_s": 250,
+            "shaft_W": [
+              120000,
+              120000
+            ],
+            "temperature_K": 288.15
+          }
+        ],
+        "source": {
+          "assumptions": "Diagnostic shaft histories; range/payload are schema placeholders. Last segment carries required reserve marker only; no transport or operational reserve comparison.",
+          "reference": "Authored transient control on existing T2 component card",
+          "reference_facts": "No measured flight or new external reference facts",
+          "source_id": "AE03-AUTHORED-DISPATCH"
+        },
+        "system_mass_limit_kg": 650,
+        "system_volume_limit_m3": 1.5,
+        "units": {
+          "altitude": "m",
+          "energy": "J",
+          "mass": "kg",
+          "power": "W",
+          "rotation": "rad/s",
+          "temperature": "K",
+          "time": "s",
+          "volume": "m3"
+        }
+      },
+      "profile_id": "steps_45s",
+      "provenance": "Authored T2 ramp/step; no measured or independent confirmation."
+    },
+    {
+      "mission": {
+        "evidence_class": "synthetic_fixture",
+        "family": "diagnostic",
+        "id": "continuous-buffer-constant_300s",
+        "limitations": [
+          "Invented dispatch diagnostic; no flight trajectory,aircraft task or physical reserve requirement.",
+          "Global aircraft,thermal and installation feasibility remain unqualified."
+        ],
+        "payload_kg": 1.0,
+        "range_m": 1.0,
+        "schema_version": 1,
+        "segments": [
+          {
+            "altitude_m": 0,
+            "duration_s": 300,
+            "reserve": true,
+            "rotation_rad_s": 250,
+            "shaft_W": [
+              120000,
+              120000
+            ],
+            "temperature_K": 288.15
+          }
+        ],
+        "source": {
+          "assumptions": "Diagnostic shaft histories; range/payload are schema placeholders. Last segment carries required reserve marker only; no transport or operational reserve comparison.",
+          "reference": "Authored transient control on existing T2 component card",
+          "reference_facts": "No measured flight or new external reference facts",
+          "source_id": "AE03-AUTHORED-DISPATCH"
+        },
+        "system_mass_limit_kg": 650,
+        "system_volume_limit_m3": 1.5,
+        "units": {
+          "altitude": "m",
+          "energy": "J",
+          "mass": "kg",
+          "power": "W",
+          "rotation": "rad/s",
+          "temperature": "K",
+          "time": "s",
+          "volume": "m3"
+        }
+      },
+      "profile_id": "constant_300s",
+      "provenance": "Authored T2 ramp/step; no measured or independent confirmation."
+    }
+  ],
+  "schema_version": "continuous-buffer-inputs/1.0.0"
+}

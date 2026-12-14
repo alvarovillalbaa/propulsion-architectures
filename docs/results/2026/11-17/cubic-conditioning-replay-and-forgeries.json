@@ -1,0 +1,130 @@
+{
+  "exact_complete_report_replays": {
+    "Python3.11.16": [
+      "primary",
+      "independent"
+    ],
+    "Python3.12.14": [
+      "primary",
+      "independent"
+    ]
+  },
+  "first_audit_sha256": "5095a5ab945faea21f4db16f134c121fe496e026a2b3286f481c3ec904ae38c6",
+  "first_sources_and_results_preserved": {
+    "README.md": {
+      "bytes": 2033,
+      "mtime_ns": "1794937343992506804",
+      "sha256": "7c5c996878c1a54347a3dc7ec04af29b6ae67db0ed619fa86b2544763f0ac323"
+    },
+    "conditioning.py": {
+      "bytes": 6461,
+      "mtime_ns": "1794937196653725582",
+      "sha256": "90c7328b30e68d48de47a6e0f9ff1047484c566179b3163797a5e2dd6e1709fb"
+    },
+    "development.json": {
+      "bytes": 1476,
+      "mtime_ns": "1794937494918204799",
+      "sha256": "f5eff0423eb93c2230ab1580887cd18ed3a4afa6729da8b899e0f6ee170c1d1e"
+    },
+    "freeze.json": {
+      "bytes": 897,
+      "mtime_ns": "1794937495309848130",
+      "sha256": "98bbed017ba854eef69d34a1015777f33de1ec4d7f57f6fe048754638388269d"
+    },
+    "independent.py": {
+      "bytes": 12571,
+      "mtime_ns": "1794937494881888329",
+      "sha256": "661f106703d9c874a508f17b05ad48eaa1c3ae5f2903d2b3000b5d8bf0673bad"
+    },
+    "protocol.json": {
+      "bytes": 4696,
+      "mtime_ns": "1794937343957040988",
+      "sha256": "0afd6e4677138528ea3a06951643f565a9b27c4bf18a55d163a60063f6ddf096"
+    },
+    "reference.md": {
+      "bytes": 3275,
+      "mtime_ns": "1794937343975067975",
+      "sha256": "c198cd58aab48c9b072b14d8cd16d0f6231a3dbe32c03d85d562bc901b1b46b8"
+    },
+    "results/first-attempt.json": {
+      "bytes": 170,
+      "mtime_ns": "1794937507213651719",
+      "sha256": "2a182caa90945923216a5a46cf513641938d108decd1fd32e8f2dfffe4b96712"
+    },
+    "results/first-audit-attempt.json": {
+      "bytes": 176,
+      "mtime_ns": "1794937515846923331",
+      "sha256": "f65a2fef41af05593b05846c5b9881b3e08ea217dcdbc013e825e68f3b4ddf7c"
+    },
+    "results/independent.json": {
+      "bytes": 3326,
+      "mtime_ns": "1794937516290169035",
+      "sha256": "5095a5ab945faea21f4db16f134c121fe496e026a2b3286f481c3ec904ae38c6"
+    },
+    "results/study.json": {
+      "bytes": 166546,
+      "mtime_ns": "1794937507228436962",
+      "sha256": "fb9218c1ce057095b8d36530ba8a2fb209f51c82f2cac066232f27a86d332985"
+    },
+    "source-contract.json": {
+      "bytes": 5601,
+      "mtime_ns": "1794937377954665161",
+      "sha256": "bdc4008535a010695b56b37a18a9ca0897ead6b628f979b0051aced599b9359d"
+    },
+    "study.py": {
+      "bytes": 9750,
+      "mtime_ns": "1794937494900788095",
+      "sha256": "37115b270ba2033eb6dd490278a9ac79bed1185104864b2dd8c9a12dc6ed2907"
+    },
+    "tests/unit/test_conditioning.py": {
+      "bytes": 6126,
+      "mtime_ns": "1794937343939016459",
+      "sha256": "ec3ecb52a938f8e43f8b9869653b1bed4a02d8123163b7e9ae7132e2bda52496"
+    }
+  },
+  "first_study_sha256": "fb9218c1ce057095b8d36530ba8a2fb209f51c82f2cac066232f27a86d332985",
+  "forgeries": [
+    {
+      "case": "expansion_work_sign_flipped",
+      "denied": true,
+      "reason": [
+        "T500-water_high-reversible/H2O_g/actual_work_on_J"
+      ]
+    },
+    {
+      "case": "real_gas_enthalpy_omitted_from_heat",
+      "denied": true,
+      "reason": [
+        "T500-water_high-reversible/H2O_g/heat_into_stream_J"
+      ]
+    },
+    {
+      "case": "net_plus_1_heat_minus_1_first_law_preserved",
+      "denied": true,
+      "reason": [
+        "T500-reference-reversible/total_heat_rejected_J",
+        "T500-reference-reversible/net_available_work_J"
+      ]
+    },
+    {
+      "case": "old_ideal_comparison_exact_plus_1",
+      "denied": true,
+      "reason": [
+        "T500-reference-reversible/net_PR_minus_old_ideal_J"
+      ]
+    },
+    {
+      "case": "empirical_header_forged",
+      "denied": true,
+      "reason": "report evidence boundary differs"
+    },
+    {
+      "case": "scheduled_row_omitted",
+      "denied": true,
+      "reason": "scheduled denominator differs"
+    }
+  ],
+  "frozen_local_files": 9,
+  "scientific_source_or_first_result_overwritten": false,
+  "status": "PASS"
+}

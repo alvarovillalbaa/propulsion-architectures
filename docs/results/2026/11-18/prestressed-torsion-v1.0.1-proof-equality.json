@@ -1,0 +1,16 @@
+{
+  "corrected_audit_sha256": "672618898bea39fc40e5b5572927985bb4848a71685aac05899545f60b819633",
+  "interpretation": "Version1.0.1 repairs replay portability without adding scientific confirmation or altering any per-case numerical/continuous-proof result.",
+  "old_audit_sha256": "ff88ddd136375102d80a711ba3d61a1d866b3da6088d3d4545dcd74ef6b2e67d",
+  "original_and_corrected_audit_checks": [
+    764,
+    764
+  ],
+  "reference_cases_identical": 36,
+  "screen_counts_unchanged": {
+    "FAIL": 9,
+    "INDETERMINATE": 0,
+    "PASS": 27
+  },
+  "status": "PASS"
+}
