@@ -4,6 +4,11 @@
 > **Project family:** [Engineering Research](https://github.com/alvarovillalbaa#engineering-research) · **Area:** Aerospace
 <!-- project-family:end -->
 
+## Field studies
+
+- [AE-03-E · Battery range versus drive mass](studies/AE-03-E/README.md)
+- [AE-03-H2 · Is hydrogen limited by installation volume?](studies/AE-03-H2/README.md)
+
 Last updated: 2026-12-03
 
 Sharing the first two Hunter bending modes across all pitches requires
