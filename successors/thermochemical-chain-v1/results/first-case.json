@@ -1,0 +1,39 @@
+{
+  "case_id": "one_kWh_shaft/liquid/onboard/0/LHV",
+  "conditions": {
+    "activities": "unity",
+    "feed_state": "standard_gases",
+    "heat_sink_temperature_K": "298.15",
+    "standard_pressure_Pa": "100000",
+    "temperature_K": "298.15"
+  },
+  "drive_efficiency": "0.95",
+  "efficiency": {
+    "basis": "LHV",
+    "value": "0.5"
+  },
+  "oxygen_supply": "onboard",
+  "producer_payload_sha256": {
+    "ideal_gas-oxygen-external": "2ef6280e4bcec7570286259fb34ab44b045f572a60cd80c393f0fe447644e28b",
+    "ideal_gas-oxygen-onboard": "25435fb210e15637dfd3a42f0545b2be95fbbeeef04209b150967e1aaa72bacd",
+    "liquid-oxygen-external": "c2d00efeeb617f92548d3573a83ece89b19f5d524665360acbec9a0d01ae0def",
+    "liquid-oxygen-onboard": "f61499e9e5568ee46c6d611e40f163f999958282f493d64dc8506b1b8ec6510e"
+  },
+  "product_retained_fraction": "0",
+  "schema_version": "ae03/thermochemical-chain/1.0.0",
+  "segments": [
+    {
+      "auxiliary_power_W": [
+        "0",
+        "0"
+      ],
+      "duration_s": "3600",
+      "segment_id": "steady",
+      "shaft_power_W": [
+        "1000",
+        "1000"
+      ]
+    }
+  ],
+  "water_product_phase": "liquid"
+}

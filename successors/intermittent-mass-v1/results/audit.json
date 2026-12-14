@@ -1,0 +1,14 @@
+{
+  "freeze_sha256": "d3be0e151e7d75af6500209695901c0dac802c4fd7c49849a6440425b3182688",
+  "paired_scenario_checks": 102,
+  "periodic_analytic_propagator_checks": 918,
+  "periodic_checks_are_diagnostics": true,
+  "scenario_target_checks": 468,
+  "smallest_sampled_retained_energy_margin": "0.001080948811",
+  "status": "PASS",
+  "target_classes": {
+    "mass_only_no_damping": 78,
+    "mass_only_positive": 234,
+    "nonzero_material_viscosity": 624
+  }
+}

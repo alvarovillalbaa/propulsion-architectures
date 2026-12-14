@@ -1,0 +1,18 @@
+{
+  "body": {
+    "bytes": 11389,
+    "path": "raw/apc_10x7sf.txt",
+    "sha256": "cc75952f66dcea63432dd54511420140801633a18a2e72c75d371a630ee9826a"
+  },
+  "curl_returncode": 0,
+  "headers": {
+    "content-type": "text/plain; charset=utf-8",
+    "date": "Thu, 19 Nov 2026 06:32:01 GMT",
+    "last-modified": "Mon, 17 Aug 2026 16:03:13 GMT"
+  },
+  "http_status": 200,
+  "id": "apc_10x7sf",
+  "recorded_at": "2026-11-19T06:32:09.789683+00:00",
+  "status": "ACQUIRED",
+  "url": "https://www.apcprop.com/propeller-technical-data-files/10x7SF-PERF.PE0"
+}

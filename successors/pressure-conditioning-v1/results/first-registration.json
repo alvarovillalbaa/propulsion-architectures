@@ -1,0 +1,19 @@
+{
+  "command": [
+    "python3.12",
+    "-B",
+    "successors/pressure-conditioning-v1/study.py",
+    "register",
+    "--producer-receipt",
+    "../storage-density/successors/gas-thermodynamics-v1/results/receipt.json",
+    "--expected-producer-receipt-sha256",
+    "bfcba605a938abad4f4a0142b18fcf5caad9def54d5f644fd7bed7af7aaf0f8c"
+  ],
+  "consumer_freeze_raw_sha256": "90b715d47615a123a98302da17c4bf741f7afae139ee8178661d3a31d78def43",
+  "exit_code": 0,
+  "inputseal_and_first36_absent_before_registration": true,
+  "started_at": "2026-11-17T01:34:55.611868+00:00",
+  "stderr": "",
+  "stdout": "{\"producer_diagnostic_failed\":0,\"producer_failed\":0,\"raw_sha256\":\"dd6230c0e159c4f8e89d1cb19d196c553bc585809c2c59057293a9eb7afff2a0\",\"status\":\"INPUTS_REGISTERED\"}\n",
+  "working_directory": "propulsion-architectures"
+}

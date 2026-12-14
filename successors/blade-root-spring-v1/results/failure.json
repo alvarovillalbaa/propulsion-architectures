@@ -1,0 +1,12 @@
+{
+  "study": "ae03/blade-root-spring/1.0.0",
+  "status": "FAILED_AFTER_EXCLUSIVE_ATTEMPT",
+  "capture_python": "3.12.14",
+  "freeze_sha256": "5769d206caaaea9994d7d4d17105ec6ce0e78f004af3653bf35d33e43dfd2758",
+  "first_attempt_sha256": "74e0724d2f88efb25cd0be9d67e437fc8c47b81487403cff73108352ac192cdb",
+  "error": "KeyError: 0",
+  "location": "run_root.py solve, clamped_frequency_microHz lookup",
+  "observed_cause": "The parent preserved rational rpm coordinates as strings. The frozen runner indexed the resulting map with an integer rpm.",
+  "scientific_report_written": false,
+  "successor": "ae03/blade-root-spring/1.0.1"
+}
