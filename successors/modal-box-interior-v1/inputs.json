@@ -1,0 +1,13 @@
+{
+  "parent_freeze_sha256": "e9d6322187c8f89899923390ca82a9f9f06035324ea9ebce63db0bec15756771",
+  "parent_study_sha256": "62de6c9b4eccc5181be571180a69790c03af1d0fd5f9469132ef64e116dfd805",
+  "parent_audit_sha256": "4344906d765cea34bf2546aab78cfba5dad016d193c8dbf89e5aadec8ecbce7e",
+  "parent_boxes": 70,
+  "parent_vertices": 560,
+  "source_cases": 35,
+  "counterexample_endpoint_kappas": ["1","10"],
+  "counterexample_source_mu": "0",
+  "counterexample_dyadic_bits": 32,
+  "counterexample_definition": "Use normalized q2=1,constant c=Ttest and p endpoints1/R0(k=1),1/R0(k=10). Define Ttest as the mean of the dyadic ceiling of Tcritical_upper and dyadic floor of the smaller endpoint-T_lower. Strict unimodality guarantees an open gap. This is an authored one-dimensional readout box,not physical observations or one of the70source boxes.",
+  "registration_scope": "All70exposed boxes,including all five previously unqualified interiors. No new readout perturbation size,source root or corner status is chosen or changed. Counterexample definition and numerical budget freeze before complete successor capture."
+}

@@ -1,0 +1,12 @@
+{
+  "version": "ae03/axial-torsion/1.0.0",
+  "parent": "ae03/prestressed-torsion/1.0.1",
+  "change": "Restore axial kinetic energy before eliminating the linearized axial coordinate. Use the full two-field Hessian and a separate continuum first-frequency ratio bound. Compare finite full inertia to each finite massless Schur pencil,with scalar analytic-elimination projection kept explicit.",
+  "reused_static_states": 36,
+  "new_static_solves": 0,
+  "new_physical_observations": 0,
+  "old_sources_first_outputs_and_failures_modified": false,
+  "reference_load_feedback_or_full_rotor_physics_added": false,
+  "strain_screen_rejections_promoted": false,
+  "first_outputs_exclusive": true
+}

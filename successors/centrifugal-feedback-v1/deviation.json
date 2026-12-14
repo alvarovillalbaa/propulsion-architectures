@@ -1,0 +1,12 @@
+{
+  "changed": "Replace reference centrifugal dead load by the displaced-radius radial potential. Resolve36 coupled static states and retain its negative axial tangent. New continuum contraction/positivity and finite-matrix comparisons have separate claims.",
+  "postseal_corrections": [],
+  "preseal_corrections": [
+    "I(1)/co replaces unsupported scalar reflected division.",
+    "Parse exact rational serialized proof strings with Fraction before numerical fixture comparison."
+  ],
+  "prior_failures_preserved": true,
+  "schema_id": "ae03/centrifugal-feedback-deviation/1",
+  "scientific_successor_of": "ae03/axial-torsion/1.0.0",
+  "unchanged": "Geometry,partial E/density,authored nu/spin/root-pitch conditions,source section interval and prior first outcomes. No new observation,fit,holdout or AE05 calibration."
+}

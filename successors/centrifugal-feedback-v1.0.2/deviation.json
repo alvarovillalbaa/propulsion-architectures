@@ -1,0 +1,17 @@
+{
+  "correction": "Replace literal cross-resolution matrix equality and forced finite ratio1 by analytic continuum root inclusion in both exact finite enclosures,check chi>1,and retain finite ratio uncertainty.",
+  "diagnostic_path": "../../docs/results/2026/11-18/centrifugal-feedback-zero-spin-diagnostic.json",
+  "diagnostic_sha256": "b6e8e900721b99b7c27d55cadf9cc9d1f3a418db0c13681521e215fe633edfc7",
+  "new_holdout_or_confirmation": false,
+  "original_v1_first_audit_status": "FAIL",
+  "reason": "v1.0.1 passes the independent matrix-agreement gates but fails27 literal matrix parity checks across9 zero-spin cases after quadrature changes serialization roundoff.",
+  "schema_id": "ae03/centrifugal-feedback-deviation/1.0.2",
+  "scientific_successor_of": "ae03/centrifugal-feedback/1.0.1",
+  "unchanged": [
+    "All36 source conditions,physical parameters,static profiles and Hessian",
+    "Primary Simpson2048 and referenceGauss512",
+    "Every numerical tolerance and root radius",
+    "Continuous static residual/positivity formulas and prior first outputs"
+  ],
+  "v1_0_1_first_audit_status": "FAIL"
+}

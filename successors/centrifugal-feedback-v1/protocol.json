@@ -1,0 +1,60 @@
+{
+  "authored_strain_threshold": "1/200",
+  "basis_orders": [
+    4,
+    8,
+    12
+  ],
+  "failure_policy": "Retain every first result and refusal. No dropped cases,retries,case replacement or tolerance widening. Postseal corrections require a successor.",
+  "independent_matrix_relative_tolerance": "1e-7",
+  "independent_static_absolute_tolerance": "2e-6",
+  "limits": [
+    "Displaced-radius radial centrifugal load with reference mass and the inherited small-normal-strain sectional law;not exact finite-strain or full rotor mechanics.",
+    "Two-component contraction proves unique equilibrium only in the admitted continuous rectangle. Shared directed scalar arithmetic,section and derivation remain trusted;no formal proof checker.",
+    "Continuous Young/Poincare positivity and one-sine upper bounds are broad first-frequency enclosures;finite resolved parent contrasts do not establish resolved continuum shifts.",
+    "Exact integer inertia certifies only serialized finite pencils,excluding quadrature,static-background and spatial errors. Independent RK4 and Gauss routes are numerical controls.",
+    "All36 source conditions are exposed and reused;no new observation,fit,holdout,metrology,material or physical mode identification.",
+    "Authored static strain threshold is not yield,allowable,dynamic stress amplitude,safety or operating qualification. Earlier static failures and all first outcomes remain immutable.",
+    "No restrained warping/inertia,flap/lag/aeroelastic coupling,damping,forced amplitudes,qualified strength/fatigue or flight/control authority. AE05 receives no new calibration.",
+    "Failed Storage Guard permits bounded stdlib and existing read-only runtimes only. No installations,exports,fresh-installation proof,branches,commits,pushes,PRs or physical operation."
+  ],
+  "matrix_eigenvalue_relative_radius": "1e-8",
+  "maximum_report_bytes": 4194304,
+  "maximum_static_iterations": 80,
+  "new_fits": 0,
+  "new_holdout_claim": false,
+  "new_physical_observations": 0,
+  "poisson_ratios": [
+    "0.25",
+    "1/3",
+    "0.4"
+  ],
+  "primary_Simpson_cells": 512,
+  "proof_midpoint_cells": 2048,
+  "question": "Effect of retaining radial extension in centrifugal static force and its consistent axial tangent term at the36 inherited conditions.",
+  "reference_Gauss_cells": 512,
+  "reference_RK4_cells": 512,
+  "root_pitch_over_pi": [
+    "0",
+    "1/4",
+    "1/2"
+  ],
+  "rotation_RPM": [
+    "0",
+    "1200",
+    "6000",
+    "12000"
+  ],
+  "schema_id": "ae03/centrifugal-feedback-protocol/1.0.0",
+  "source_cases_exposed": true,
+  "static_iteration_tolerance": "1e-14",
+  "static_meshes": [
+    128,
+    256
+  ],
+  "uniform_extension_error_cap": "1e-6",
+  "uniform_pitch_error_cap_rad": "1e-5",
+  "vector_norm_tolerance": "1e-11",
+  "vector_residual_norm_tolerance": "1e-6",
+  "version": "ae03/centrifugal-feedback/1.0.0"
+}

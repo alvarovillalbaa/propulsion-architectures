@@ -1,0 +1,19 @@
+{
+  "controls_receipt": "docs/results/2026/11-18/continuous-buffer-energy-v1.0.1-authored.json",
+  "controls_receipt_sha256": "fd6b91916329c1925e93d23238bd78a4cce010dfab5d90f23581135bea8fed8b",
+  "data_tier": "T2 authored controls plus boundary-name regression",
+  "identical_parent_kernel_and_input_sha256": {
+    "enclosure.py": "661d04d13c32f9e36e05ae2bc9cad64433a928650b30cb90b87b6d16d5e24ec3",
+    "inputs.json": "7c84e42bf3a53919926260494959d194185085ed66e5be5e59f9252eba7abc29",
+    "reference.py": "c0262800f65d21617ccb7958a869a80cd50f57aabd74a50856e08f0a40638464"
+  },
+  "original_failure": "18retained KeyError:converter_input_J records in frozen v1; native key is carrier_input_J. No original result replaced.",
+  "physical_outcome_independence": "Same equations,data,partitions and thresholds; no independent confirmation.",
+  "runtime_versions": [
+    "Python3.12.14",
+    "Python3.11.16"
+  ],
+  "schema_version": "continuous-buffer-energy-development/1.0.1",
+  "status": "PASS_AUTHORED_CONTROLS_BEFORE_CORRECTED_CAPTURE",
+  "unit_controls_per_runtime": 13
+}

@@ -1,0 +1,11 @@
+{
+  "version": "ae03/root-compliance-source-audit/1.0.0",
+  "accessed_on": "2026-11-18",
+  "method_context": [
+    {"url": "https://ntrs.nasa.gov/citations/19760019064", "read": "Official metadata and abstract of NASA-TM-X-73112 only.", "used": "Context for a root torsional spring representing pitch-link flexibility.", "full_report_read_or_model_reproduced": false},
+    {"url": "https://www.acadlore.com/article/ATAMS/2025_3_1/atams030105", "read": "Selected torsion-bar boundary definitions, equation 41 and nearby explanatory text.", "used": "Massless free-end spring equation as a mathematical cross-reference; our rod equation is independently derived.", "tables_or_physical_data_imported": false}
+  ],
+  "inputs": "Existing owner source card, exact 128-term J/frequency enclosures and three authored nu cases; pinned directed interval arithmetic.",
+  "physical_support_stiffness_acquired": false,
+  "new_physical_observations": 0
+}

@@ -1,0 +1,20 @@
+{
+  "before_first_selected_data_GET_and_numeric_capture": true,
+  "files_sha256": {
+    "README.md": "44f4796a3b47b0e8a81e5bbd3fc4dfeb43e5ca2ba65dafeef71c03cfafb288c7",
+    "audit.py": "252e37f1409a9b79208ba33bc68619320067ef85836ac728d03ed40e50889fb9",
+    "model.py": "78786b828842c1dcfaf67dbb50a0274fe5810a29c6656e0ee6ec1f5e4156d706",
+    "protocol.json": "244f17a3500fe201f6ceb8e1c1cb97fc80f9882d8b61bba063b55d60af5a73ee",
+    "record.py": "1000680349d763d4bff7404ae1c9f7fb4c1564a7078acc6cbf1e361dfe0adae5",
+    "reference.md": "a08589209f460da41714d7cc1a4fe3e725c123041a4cb242840c8f5d428328ae",
+    "requests.json": "e64e69fcd36f0e1f5f92efd1355f874676dd4fd21ad2c96e340356dea3db0a66",
+    "source-binding.json": "5849a0fe4862df8e20fb0e3459c9ebb69e43e75cea8a973a18d1b63453c61724",
+    "source-review.json": "fef0eaf9be1c02d2e43d282d217432dfedb7944141f3321fc40969f4c1e550ce",
+    "study.py": "bbd176930612e557dc0bc0a963d84a1b5a00804b4412f5a3d28ec1265762ffdf",
+    "tests/test_static.py": "bbfa05a805c765c791429d7e3a68c3775ef22752c33f22ddadaab6ade1d0ed48",
+    "transfer.py": "501be750a84009278a72bad1488ae9d88d262150bb19acaf9c785728fdcb496a"
+  },
+  "recorded_at": "2026-11-19T05:32:20.755458+00:00",
+  "source_index_and_prior_published_trends_exposed": true,
+  "version": "ae03/uiuc-static/1.0.0"
+}

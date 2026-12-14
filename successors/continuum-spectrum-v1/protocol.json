@@ -1,0 +1,54 @@
+{
+  "cases_already_exposed": true,
+  "control_RK4_cells": [
+    512,
+    1024
+  ],
+  "endpoint_conditions": "Both trial fields vanish at root and have derivative0 at tip,so they belong to the continuous operator domain.",
+  "failure_policy": "Retain every first outcome,failed proof or unresolved contrast;no case removal,retries or tolerance widening. Postseal corrections require a successor.",
+  "limits": [
+    "Only the inherited two-field reference-dead-load and displaced-radius operators are studied;source geometry,partial E/density and authored isotropic nu remain uncalibrated.",
+    "All source equilibria and finite eigenvectors are exposed and reused as proof inputs/trial generators,not new observations,static solves,fits or holdout confirmation.",
+    "Continuous enclosures use source static errors,global coefficient derivative bounds,aligned midpoint error,residual cell bounds and a second-eigenvalue lower bound. Derivation and shared directed scalar/section kernels remain trusted;no independent formal checker.",
+    "Only first continuum eigenfrequencies are enclosed. No higher-mode count,full rotor stability or physical model accuracy is inferred.",
+    "Independent flux shooting uses nominal interpolated backgrounds and floating RK4;its root/refinement checks are numerical controls,not mathematical error bounds or physical calibration.",
+    "The inherited27 static passes and9 failures retain their authored small-strain meaning;none admits a physical vibration amplitude,material allowable,strength or fatigue life.",
+    "No new warp restraint/inertia,flap/lag/gyroscopic/aeroelastic coupling,root compliance,damping,forced response,material identification,AE05 stress-history calibration or flight/control authority.",
+    "Failed Storage Guard permits bounded stdlib work and existing read-only runtimes only;no installation,source export,fresh-install proof,branch,commit,push,PR,deployment or physical operation."
+  ],
+  "maximum_report_bytes": 2097152,
+  "models": [
+    "reference",
+    "feedback"
+  ],
+  "new_holdout_or_confirmation": false,
+  "new_physical_observations": 0,
+  "numerical_control_relative_tolerance": "1e-9",
+  "poisson_ratios": [
+    "0.25",
+    "1/3",
+    "0.4"
+  ],
+  "proof_midpoint_cells": [
+    512,
+    1024
+  ],
+  "question": "Which first-frequency feedback/reference contrasts resolve for the continuous two-field operators once static,quadrature and trial-residual errors are bounded?",
+  "root_pitch_over_pi": [
+    "0",
+    "1/4",
+    "1/2"
+  ],
+  "rotation_RPM": [
+    "0",
+    "1200",
+    "6000",
+    "12000"
+  ],
+  "schema_id": "ae03/continuum-spectrum-protocol/1.0.0",
+  "source_equilibrium_solves": 0,
+  "source_trials": "Highest retained12-per-field finite eigenvector,parsed as exact rational coefficients;only a trial generator,not a continuum eigenvector claim.",
+  "trial_order_per_field": 12,
+  "version": "ae03/continuum-spectrum/1.0.0",
+  "zero_spin": "Analytic continuum identity with chi>1;no claim of identical finite serialization."
+}

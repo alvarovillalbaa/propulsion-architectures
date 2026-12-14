@@ -1,0 +1,11 @@
+{
+  "tier": "T2_authored_mathematical_fixture",
+  "shape": "LIPSCHITZ",
+  "L": "1",
+  "points": [
+    {"id": "toy:left", "x": "0", "a": "-1/2", "b": "1/2", "lower": "0", "upper": "0"},
+    {"id": "toy:middle", "x": "1", "a": "1/2", "b": "3/2", "lower": "2", "upper": "2"},
+    {"id": "toy:right", "x": "2", "a": "3/2", "b": "5/2", "lower": "0", "upper": "0"}
+  ],
+  "purpose": "Every pair independently permits zero extra allowance at L=1, but the middle coordinate cannot maximize both adjacent separations simultaneously. The sharp joint allowance is1/4. No source observation or physical coordinate is represented."
+}

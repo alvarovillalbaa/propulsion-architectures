@@ -1,0 +1,34 @@
+{
+  "scope": "Retrieved HTTPS bytes and local selected-page review,not publisher-side digest authentication or redistribution rights.",
+  "source_body_bytes": 4491786,
+  "sources": [
+    {
+      "bytes": 4242699,
+      "id": "methods2011",
+      "path": "source/methods2011.pdf",
+      "sha256": "5552e04e318602d4c71d94d12805d357280f0f49c0121b080bbd642c39f10667",
+      "url": "https://m-selig.ae.illinois.edu/pubs/BrandtSelig-2011-AIAA-2011-1255-LRN-Propellers.pdf"
+    },
+    {
+      "bytes": 80925,
+      "id": "fixture2015",
+      "path": "source/fixture2015.pdf",
+      "sha256": "bfb35b34ab20699a72dc881162e9036ecb57576bed90d10c936d9e5f163266a6",
+      "url": "https://m-selig.ae.illinois.edu/props/volume-1/uiuc-props-wind-tunnel-correction-new.pdf"
+    },
+    {
+      "bytes": 162189,
+      "id": "volume1",
+      "path": "source/volume1.html",
+      "sha256": "1e69eee6b300ad71ec17f6caae15022c6c3b655edf3533d0461496b39c73dc9d",
+      "url": "https://m-selig.ae.illinois.edu/props/volume-1/propDB-volume-1.html"
+    },
+    {
+      "bytes": 5973,
+      "id": "release_notes",
+      "path": "source/release_notes.html",
+      "sha256": "9c03f444b79e9aa0aad048494e1e2b40ff17b481c840e23a3c2571cc53e46227",
+      "url": "https://m-selig.ae.illinois.edu/props/volume-1/releaseNotes.html"
+    }
+  ]
+}

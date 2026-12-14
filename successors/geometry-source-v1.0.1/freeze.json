@@ -1,0 +1,15 @@
+{
+  "before_first_corrected_comparison": true,
+  "files_sha256": {
+    "README.md": "3994219328791e928c8b703f67beae821226fcf17fcef6e92b08cfeb38439e1c",
+    "common.py": "24502b6ca90a03016b8b7dfd24d2170a5ecb2618d19fc1c65bb8a3dcac9eed76",
+    "protocol.json": "27287e2e4b1778d151fd7527f604209e043f3ee546faf8ca322832ad3485829f",
+    "run.py": "70c161976befc9ec79074394595705acc74197724a284db7d0144816a5c1f0b4",
+    "source-binding.json": "992a3520ad061777385008a8511a2643d95e2d08d459e987d06c05b6147e8be1",
+    "tests/test_separator.py": "67c5a29c4132d657209c2baac7569689fed33488ae201c0f77a0a9c00b95fb02",
+    "views.py": "2bad8286a2c63dc6a20a50e4ec0fbc92fa3458322b12af0d74725be6d5e146e3"
+  },
+  "recorded_at": "2026-11-19T06:35:38.455526+00:00",
+  "source_exposed": true,
+  "version": "ae03/geometry-source/1.0.1"
+}

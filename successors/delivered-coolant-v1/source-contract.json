@@ -1,0 +1,257 @@
+{
+  "files": {
+    "docs/references/model.md": {
+      "bytes": 7790,
+      "sha256": "df56a4619f54ac3fb94b8b33b26b34d45b87a36fde278433594a863f645b049d"
+    },
+    "docs/results/2026/11-16/ramp-envelope-verification.md": {
+      "bytes": 2169,
+      "sha256": "f6a48efe989cf9ea0985d36715e6e7071ddea033730a7dcb6fc8f62d089a4eea"
+    },
+    "docs/results/2026/11-18/continuous-buffer-energy-first-capture-command.json": {
+      "bytes": 913,
+      "sha256": "f156552cea6b7a08146fd7d2243d8af28b0e43b1de0853331d93f3cfc510f88b"
+    },
+    "docs/sources/AE-03-propulsion-architectures.md": {
+      "bytes": 12070,
+      "sha256": "3f1d4ae7f795f0d3ca92d574ca9ae9169f11b9f5d428c48eafc2cc877f973d1d"
+    },
+    "examples/optimize-buffer.json": {
+      "bytes": 8424,
+      "sha256": "6f6ae7704d7e2bdd6313805e294379d55fba09dc5fa70a0208c3e27e8d9ff1c4"
+    },
+    "experiments/main-v2-protocol.json": {
+      "bytes": 6078,
+      "sha256": "58392e5e27f71ac810fe9808061629f756264d8827ed8570efdfee42f789936d"
+    },
+    "src/propulsion_architectures/__init__.py": {
+      "bytes": 262,
+      "sha256": "b54c23450b8b57f0e6acf50950d00178ce2706f4b319b737f50e9fafbe38d723"
+    },
+    "src/propulsion_architectures/model.py": {
+      "bytes": 19933,
+      "sha256": "3c39f179b797551acdca998a048a5ee07edcc1a5ecbc5b97997b8ab10437eb75"
+    },
+    "successors/continuous-buffer-energy-v1.0.1/README.md": {
+      "bytes": 2644,
+      "sha256": "d01853e26a4e76daba1da6952cd940140ce0706e6614d89ecc125be76692ad34"
+    },
+    "successors/continuous-buffer-energy-v1.0.1/development.json": {
+      "bytes": 1072,
+      "sha256": "b21dd86632c71f183b9790bd8ed682bf7a21cc1ea0f46a26e40d870f17fc315a"
+    },
+    "successors/continuous-buffer-energy-v1.0.1/deviation.json": {
+      "bytes": 931,
+      "sha256": "ac68cac0ce6a50d328b32631449b6acfa73c64308575ef8e28cbc1bdd7e4643b"
+    },
+    "successors/continuous-buffer-energy-v1.0.1/enclosure.py": {
+      "bytes": 6043,
+      "sha256": "661d04d13c32f9e36e05ae2bc9cad64433a928650b30cb90b87b6d16d5e24ec3"
+    },
+    "successors/continuous-buffer-energy-v1.0.1/freeze.json": {
+      "bytes": 985,
+      "sha256": "f3812689d47e297063207426b76cce231ab46d563bdff9465702794212c9864f"
+    },
+    "successors/continuous-buffer-energy-v1.0.1/inputs.json": {
+      "bytes": 18228,
+      "sha256": "7c84e42bf3a53919926260494959d194185085ed66e5be5e59f9252eba7abc29"
+    },
+    "successors/continuous-buffer-energy-v1.0.1/protocol.json": {
+      "bytes": 2722,
+      "sha256": "5b3681a7677b12aa7b81c04c52cd2dee2746e776223fa16ecff81fe0a8aa1862"
+    },
+    "successors/continuous-buffer-energy-v1.0.1/reference.md": {
+      "bytes": 5862,
+      "sha256": "ef62fa20acced5c53b04bbdae26d672cd5f250cfebc89e2a81ae64ebd6770b08"
+    },
+    "successors/continuous-buffer-energy-v1.0.1/reference.py": {
+      "bytes": 3801,
+      "sha256": "c0262800f65d21617ccb7958a869a80cd50f57aabd74a50856e08f0a40638464"
+    },
+    "successors/continuous-buffer-energy-v1.0.1/results/first-audit-attempt.json": {
+      "bytes": 184,
+      "sha256": "ed44ccc63b7c3e236f5c47bc74e255f6991b9bcf964acb73cc20e8274a5d2418"
+    },
+    "successors/continuous-buffer-energy-v1.0.1/results/first-capture-attempt.json": {
+      "bytes": 124,
+      "sha256": "06debb5a4de293f8edda1f56586b0c012e476d1cf27a777875073a3f624e6351"
+    },
+    "successors/continuous-buffer-energy-v1.0.1/results/independent.artifact.json": {
+      "bytes": 1929,
+      "sha256": "1f96d0349d152a9371c694f84b1758ee7375194843b77207f47554e744c356bc"
+    },
+    "successors/continuous-buffer-energy-v1.0.1/results/independent.json": {
+      "bytes": 747,
+      "sha256": "315e305ffb375389723e7f3873908bb4b03217efa8580c5fb53fbb7ed4302fd4"
+    },
+    "successors/continuous-buffer-energy-v1.0.1/results/study.artifact.json": {
+      "bytes": 1814,
+      "sha256": "78c38bf041d444172bac42145b86183f7b9b2e1eb16bbda45f6c5c4f05d039ce"
+    },
+    "successors/continuous-buffer-energy-v1.0.1/results/study.json": {
+      "bytes": 183253,
+      "sha256": "6f812fb66aa786ce0c3cea20b17e73f373aa5d0ac4e59998ff87b6f3ebd085a9"
+    },
+    "successors/continuous-buffer-energy-v1.0.1/source-contract.json": {
+      "bytes": 4552,
+      "sha256": "aa59f5555b9474033028ce4070826c1d778adbb2c70ec49ce9b0b44726d842c4"
+    },
+    "successors/continuous-buffer-energy-v1.0.1/study.py": {
+      "bytes": 11083,
+      "sha256": "08db199d99ff32277e86189e6979cb727e05ddda777c57f17295f72d6cc16c7c"
+    },
+    "successors/continuous-buffer-energy-v1.0.1/tests/unit/test_enclosure.py": {
+      "bytes": 6332,
+      "sha256": "e018b64922de6aca9a498669ade990c4612e90d8c5efaf26281ecd0f96fae89b"
+    },
+    "successors/continuous-buffer-energy-v1/README.md": {
+      "bytes": 2301,
+      "sha256": "2f32f5b60a478566e23e77c2e5993e0e58cc269083eddc617b57a2ca918ae722"
+    },
+    "successors/continuous-buffer-energy-v1/development.json": {
+      "bytes": 1187,
+      "sha256": "0744a9417dc88104ecd451ba8a2699352263b7c2c960e1f43e12e239ebeddc26"
+    },
+    "successors/continuous-buffer-energy-v1/deviation.json": {
+      "bytes": 907,
+      "sha256": "6dbcf73cc8a5efa70fc181b04d743274d416784be06134da1e48affd9a85b21b"
+    },
+    "successors/continuous-buffer-energy-v1/enclosure.py": {
+      "bytes": 6043,
+      "sha256": "661d04d13c32f9e36e05ae2bc9cad64433a928650b30cb90b87b6d16d5e24ec3"
+    },
+    "successors/continuous-buffer-energy-v1/freeze.json": {
+      "bytes": 985,
+      "sha256": "a2bfabb4412d9d8a1756c1e3587c0e0d5589152d8c73fb5a39b8370dc52a0fc8"
+    },
+    "successors/continuous-buffer-energy-v1/inputs.json": {
+      "bytes": 18228,
+      "sha256": "7c84e42bf3a53919926260494959d194185085ed66e5be5e59f9252eba7abc29"
+    },
+    "successors/continuous-buffer-energy-v1/protocol.json": {
+      "bytes": 2581,
+      "sha256": "931571aa405379d4c3b24c4fe9af07b26d53d665fdb951d1b7ef3de96d954313"
+    },
+    "successors/continuous-buffer-energy-v1/reference.md": {
+      "bytes": 5862,
+      "sha256": "ef62fa20acced5c53b04bbdae26d672cd5f250cfebc89e2a81ae64ebd6770b08"
+    },
+    "successors/continuous-buffer-energy-v1/reference.py": {
+      "bytes": 3801,
+      "sha256": "c0262800f65d21617ccb7958a869a80cd50f57aabd74a50856e08f0a40638464"
+    },
+    "successors/continuous-buffer-energy-v1/results/first-capture-attempt.json": {
+      "bytes": 124,
+      "sha256": "a91ad5c235da1ed05ad92cd3cd4578b2207ab158f549b93585888908183ac0ba"
+    },
+    "successors/continuous-buffer-energy-v1/results/study.json": {
+      "bytes": 2594,
+      "sha256": "9bdd2a5a95fd6b83185ac6cc3eb4f97b7f003c874c0462146d20e812bd349ae2"
+    },
+    "successors/continuous-buffer-energy-v1/source-contract.json": {
+      "bytes": 1884,
+      "sha256": "6c25980a56905694e2b89fa8a88b94411684a54c3334e912b6fe4b6576c1f848"
+    },
+    "successors/continuous-buffer-energy-v1/study.py": {
+      "bytes": 11032,
+      "sha256": "6263c8ffb5f5379c02d5e4fc9ef62613535f77a147c38738978eb202d60f6755"
+    },
+    "successors/continuous-buffer-energy-v1/tests/unit/test_enclosure.py": {
+      "bytes": 5658,
+      "sha256": "4c532aba14d316414a7852775fdb29dd9c7c5e58d2a269a4ba5da18646eaa4e9"
+    },
+    "successors/continuous-coolant-v1/README.md": {
+      "bytes": 2127,
+      "sha256": "bd123b9581b73b39c595aefa27cdf873454e0b169635098353be3985783682f3"
+    },
+    "successors/continuous-coolant-v1/development.json": {
+      "bytes": 1201,
+      "sha256": "6df764d80b1a34882fc9897089050d6c5562482cbb07b05ca0b2e1f999f19214"
+    },
+    "successors/continuous-coolant-v1/deviation.json": {
+      "bytes": 1080,
+      "sha256": "a6a51d7a165b611dca4668991df58c42da28704bfaee8da7b0c72751dd2c39f7"
+    },
+    "successors/continuous-coolant-v1/freeze.json": {
+      "bytes": 975,
+      "sha256": "311344ce9e0a2e0d50e9603e6a39efafd8b330a40ce9176d6776c4b3c4917715"
+    },
+    "successors/continuous-coolant-v1/inputs.json": {
+      "bytes": 1699,
+      "sha256": "4d3bae0a83df98ab8b8d98d2e8fd65e4d87dd5eff439344878c4ea34147f0cce"
+    },
+    "successors/continuous-coolant-v1/protocol.json": {
+      "bytes": 2724,
+      "sha256": "f30772d7039155f9f50d49330f16914963291b015a80283cb14404c795afc369"
+    },
+    "successors/continuous-coolant-v1/reference.md": {
+      "bytes": 5348,
+      "sha256": "74ae6e3d605b56b4af5063e9f928f654aeaa65142ef199e375db21dcabdff6e0"
+    },
+    "successors/continuous-coolant-v1/reference.py": {
+      "bytes": 5361,
+      "sha256": "f8a9f0f4a7e8680c5d730ab6d0f818e68610d717b4eeb3eb4b088090d09a1b9a"
+    },
+    "successors/continuous-coolant-v1/results/first-audit-attempt.json": {
+      "bytes": 184,
+      "sha256": "fa77c6ed3f1bb0da9cce8aa69e650c37533b024d6f93f3385ce6a9f77d3735a5"
+    },
+    "successors/continuous-coolant-v1/results/first-capture-attempt.json": {
+      "bytes": 124,
+      "sha256": "6c94ce87df9110b904cf711305399443a7093a24cf18d6537e53bee98e362378"
+    },
+    "successors/continuous-coolant-v1/results/independent.artifact.json": {
+      "bytes": 1653,
+      "sha256": "94d9fee8550df46aed4a9154edfe93ee8c2d76359616b850f467ded7d1fceeb4"
+    },
+    "successors/continuous-coolant-v1/results/independent.json": {
+      "bytes": 781,
+      "sha256": "a8717a180f968e00353501a4c5aee7a94bc2c50f5c202f3b99bdb1356b3430ce"
+    },
+    "successors/continuous-coolant-v1/results/study.artifact.json": {
+      "bytes": 1639,
+      "sha256": "55a33b7ec0155430936cf07a80939cc7d208576486615159dda0f1fec2ba5932"
+    },
+    "successors/continuous-coolant-v1/results/study.json": {
+      "bytes": 191486,
+      "sha256": "f329c7f7bb53eec5202a0d9dc033181b03893981ebcbb276dbf7fabb8f74fb15"
+    },
+    "successors/continuous-coolant-v1/source-contract.json": {
+      "bytes": 7989,
+      "sha256": "172232dd910e74fa0c51759c03094c1952644ba893815728da6359d163c2d91b"
+    },
+    "successors/continuous-coolant-v1/study.py": {
+      "bytes": 13155,
+      "sha256": "9fc7ae2e28fabff34f1acb27a9fe54dca0a03375e07fd2b231f71c036bebca05"
+    },
+    "successors/continuous-coolant-v1/tests/unit/test_thermal.py": {
+      "bytes": 3641,
+      "sha256": "009eebf7ee43d88180a2b9bfd7f549a86b57ea5ae210fa95effb378bd2be5b69"
+    },
+    "successors/continuous-coolant-v1/thermal.py": {
+      "bytes": 5494,
+      "sha256": "e87d2ec815d272f53a988dd61ce3ff5dc632b7ed04380658b3ca71c5de38ccf1"
+    },
+    "successors/ramp-envelope-v1/README.md": {
+      "bytes": 5767,
+      "sha256": "d59f7518a4bd8eebe0fb2fa2801bf4ef21a088d963853d2bae0ca97bc2e7028b"
+    },
+    "successors/ramp-envelope-v1/diagnose.py": {
+      "bytes": 3272,
+      "sha256": "b1c1c0680ea7e95929bf5af05ca15171ffa731833398d9bd3f580524999abbaa"
+    },
+    "successors/ramp-envelope-v1/src/propulsion_ramp_envelope/__init__.py": {
+      "bytes": 7636,
+      "sha256": "47816fed934ddde6e5fa6f36531190336a25497e9a8cee3dfd53096f90eb4ead"
+    },
+    "successors/ramp-envelope-v1/src/propulsion_ramp_envelope/__main__.py": {
+      "bytes": 748,
+      "sha256": "f443bbbccdfe9290b06bc56d685d0498168e4b5b10fd7c606a21674985128ba9"
+    },
+    "successors/ramp-envelope-v1/tests/test_envelope.py": {
+      "bytes": 7812,
+      "sha256": "6d9440a775e32c29c0e95b9274a6320a8739a811849e47ac62bfbd08739a60b5"
+    }
+  },
+  "schema_version": "ae03-delivered-sources/1.0.0"
+}

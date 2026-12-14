@@ -1,0 +1,21 @@
+{
+  "version":"ae03/blade-rayleigh/1.0.0",
+  "question":"How do kinematically consistent sectional rotary inertia and its spin term change inherited2P/3P crossings and matched forced flap responses, compared with Euler-Bernoulli and an incomplete rotary-mass-only ablation?",
+  "registration":"Parent critical and forced-response outcomes are already exposed. New Rayleigh and mass-only results are frozen before first registered computation; reused conditions are a paired model comparison, not independent empirical confirmation.",
+  "harmonics":[1,2,3],
+  "max_rpm":"3000",
+  "elements":[16,32,64],
+  "independent_orders":[12,18,24],
+  "root_variants":["full_rayleigh","rotary_mass_only"],
+  "response_full_conditions":"All60 parent force/damping/speed/shape conditions, with identical physical RPM and alpha.",
+  "response_mass_only_conditions":"The12 parent center-speed conditions only, one for each2P/3P,three reference damping ratios,two spatial force shapes.",
+  "counts":{"FE_root_cases":18,"independent_root_spectra":18,"unit_force_cases":72,"FE_forced_solves":216,"independent_forced_solves":216,"derived_force_alternatives":144},
+  "model":"tau=I/(A L^2)=thickness^2/(12 L^2),S_ij=integral H_i' H_j' ds. Full Rayleigh M_total=M+tau*S, K=Kb+kappa*(G-tau*S). Mass-only ablation retains M_total but omits negative kappa*tau*S. Parent centrifugal axial resultant,unloaded transverse base,288.15K geometry/material,decimal-pi and authored force/damping remain unchanged. Damping is alpha*M_total with identical parent alpha,not a recalibrated zero-spin modal ratio.",
+  "root_plan":"No expected counts prescribed. Count all positive critical parameters up to the cap via Kb-kappa*[h^2*M-G+(h^2+flag)*tau*S]; independent bending-whitened complete reciprocal spectrum. Retain failures,repeated-pole ambiguity or boundary ambiguity. Prior Euler-Bernoulli continuum count theorem does not transfer to this model.",
+  "field_bounds":"Exact rational polynomial expansions of serialized FE64 vectors and polynomial24 Ritz coefficients, without intermediate coefficient quantization. Complex Bernstein-control modulus upper bounds and quarter-point lower bounds. Integer square-root outward enclosures and final36-place outward rounding cover exact source geometry and fixed-pi centrifugal DC. Lower total-strain bound conservatively omits DC. Approximation criteria only,not strength allowables.",
+  "gates":{"complete_cases_and_no_failures":true,"FE_reference_root_RPM_gap_max":"1e-7","root_ref18_24_gap_max":"1e-12","root_FE_weak_residual_max":"1e-25","root_reference_weak_residual_max":"1e-45","forced_weak_energy_power_gap_max":"1e-35","forced_FE64_reference24_probe_and_form_gap_max":"1e-5","forced_FE32_FE64_probe_gap_max":"1e-5","forced_reference18_24_probe_gap_max":"1e-12","runtimes_byte_replay":["3.12","3.11"]},
+  "forgeries":["root_RPM_changed","rotary_energy_zeroed","spin_energy_sign_reversed","regime_flag_changed","case_removed","continuum_theorem_transferred_true"],
+  "first_capture_policy":"Exclusive first primary/audit claims. Freeze all9 local source/protocol/test files and raw upstream closure before registered outcomes. Preserve first results and any failures; corrections require successor and deviation.",
+  "bounds":{"primary_report_max_bytes":4194304,"independent_report_max_bytes":4194304},
+  "limits":["Rayleigh remains shear-free and infinitesimal; no general rotor model","No physical identification of forcing,damping,material uncertainty or qualified allowable","No lag,torsion,precone,warping,aeroelasticity,axial-extension dynamics,nonlinear saturation,spin sweep or fatigue qualification","Finite-basis root/response evidence and exact reported-field bounds do not certify continuum errors or empirical accuracy"]
+}

@@ -1,0 +1,730 @@
+{
+  "authenticity_boundary": "These reviewed local source/data pins do not authenticate arbitrary caller payloads. Public intake additionally requires an externally trusted raw SHA. Actual first-output pins are registered only after both computational freezes.",
+  "case_order": [
+    "T500-reference",
+    "T500-all_low",
+    "T500-all_high",
+    "T500-hydrogen_high",
+    "T500-oxygen_high",
+    "T500-water_high",
+    "T700-reference",
+    "T700-all_low",
+    "T700-all_high",
+    "T700-hydrogen_high",
+    "T700-oxygen_high",
+    "T700-water_high",
+    "T1000-reference",
+    "T1000-all_low",
+    "T1000-all_high",
+    "T1000-hydrogen_high",
+    "T1000-oxygen_high",
+    "T1000-water_high"
+  ],
+  "contract_version": "ae03/pressure-conditioning-input/1.0.0",
+  "domain_proof": {
+    "path": "docs/research/2026/2026-11-17/pressure-conditioning-boundary-v1.md",
+    "raw_sha256": "8eb95d33a82354abf7ab7769352ef41d53136eb21ebb469bc04f9386b076d199"
+  },
+  "fixture_manifest_sha256": "24d9def1d3966afc0fa365bfd4510bd6efa83a86dea5e51c08448adcc299f7b5",
+  "fixture_pins": [
+    {
+      "bytes": 6523,
+      "case_id": "T500-reference",
+      "path": "examples/T500-reference.unit.json",
+      "payload_id": "bbb923bf0c60453f590bf96a762125eb92b48a02436b56859f2d23942560b330",
+      "raw_sha256": "e9d29581153024ca43b2fa49250f457db690913e41790ebea075bc87314dad48"
+    },
+    {
+      "bytes": 7177,
+      "case_id": "T700-all_high",
+      "path": "examples/T700-all_high.unit.json",
+      "payload_id": "e8c7da7bfa03c8a0989023c7bf3560ee889c5c015593c1f2008bdb1a7f54b472",
+      "raw_sha256": "d8ede6449c1bed6263003509482475064fea9956764b4b609f711b4f5bd64dfc"
+    }
+  ],
+  "producer_owner_relative_path": "../../../storage-density/successors/gas-thermodynamics-v1",
+  "producer_protocol_sha256": "bdc957d61488718bb3e48bf7b23ad834fec38fc4aae2be2f5de3fb54af15b9a6",
+  "producer_schema_sha256": "38975ea29e33e47c53c62da77135ea3c8c50f5a5863b98ebcf52425358a95d6f",
+  "producer_source": {
+    "dataset_id": "nist-webbook-shomate-h2-o2-h2ogas-500-1000K-v1",
+    "implementation_sha256": "c859428df77d5fccc6bcbe887b8fd2346e99d93f893505db5ee1450b4de12b6b",
+    "reference_card_sha256": "b7572fcab0ab06146c669eac1f6fd7bdfbb74d172fc54546f2e048381052379e"
+  },
+  "reference_card": {
+    "branch_selection": "H2 uses its298-1000 branch including1000. O2 uses100-700 strictly below700 and700-2000 at700 and above. H2Ogas uses500-1700. The supported common domain remains500-1000 inclusive; no coefficient shifting or extrapolation.",
+    "constants": {
+      "F_C_mol": "96485.3321233100184",
+      "N_A_mol_inv": "602214076000000000000000",
+      "R_J_mol_K": "8.31446261815324",
+      "electron_mol": "2",
+      "elementary_charge_C": "0.0000000000000000001602176634",
+      "k_B_J_K": "0.00000000000000000000001380649"
+    },
+    "constants_source_url": "https://physics.nist.gov/cuu/Constants/Table/allascii.txt",
+    "dataset_id": "nist-webbook-shomate-h2-o2-h2ogas-500-1000K-v1",
+    "dataset_version": "Selected NIST Chemistry WebBook SRD69 Shomate records attributed to Chase1998; H2 October2001 and O2 January2009 refits; accessed2026-11-17",
+    "enthalpy_reference_convention": "h_reference_298=1000*Shomate H coefficient; h(T)=h_reference_298+1000*published H_increment. This fixed298 reference is not a formation enthalpy atT; elemental sensible enthalpies are not reset tozero. No rounded CODATA/Chase row or prior JANAF reference replaces the fit H parameter.",
+    "gas_model": "pure_ideal_gas_reservoirs",
+    "mass_convention": "NIST WebBook H2/O2 identity-header molar masses2.01588/31.99880g/mol; H2O mass18.01528g/mol derived by exact stoichiometric closure. Bookkeeping convention, not isotopic/metrology precision; no independently rounded18.0153 water mass or installed density.",
+    "mass_source_urls": [
+      "https://webbook.nist.gov/cgi/cbook.cgi?ID=C1333740&Type=JANAFG&Table=on",
+      "https://webbook.nist.gov/cgi/cbook.cgi?ID=C7782447&Type=JANAFG&Table=on"
+    ],
+    "pressure_domain_Pa": {
+      "maximum": "1000000",
+      "minimum": "10000"
+    },
+    "reference_pressure_source": "NIST WebBook gas entropy is labeled S_gas,1bar; WebBook guide gas-phase thermochemistry section; standard-state pressure100000Pa also listed by NIST CODATA.",
+    "reference_pressure_source_urls": [
+      "https://webbook.nist.gov/chemistry/guide/",
+      "https://webbook.nist.gov/cgi/cbook.cgi?Name=water&cTG=on",
+      "https://physics.nist.gov/cuu/Constants/Table/allascii.txt"
+    ],
+    "rights_note": "Selected factual coefficient/constant transcriptions with primary-source citations; no bulk database/page copy or blanket public-domain/open-license claim. NIST SRD compilation copyright remains with its owner.",
+    "shomate_convention": "t=T/1000; Cp=A+B*t+C*t^2+D*t^3+E/t^2 in J/(mol K); published H_increment=A*t+B*t^2/2+C*t^3/3+D*t^4/4-E/t+F-H in kJ/mol; s_standard=A*ln(t)+B*t+C*t^2/2+D*t^3/3-E/(2*t^2)+G in J/(mol K)",
+    "source_access_notes": "Canonical Type=JANAFG&Table=on pages and NIST constants listing inspected. Mask=1&Units=SI WebBook requests returned tool internal errors. IUPAC Nernst primary search-index contents inspected at https://goldbook.iupac.org/terms/view/09068; direct request returned403 and was not bypassed. No FEASST constants authority claimed.",
+    "species": {
+      "H2O_g": {
+        "atoms": {
+          "H": "2",
+          "O": "1"
+        },
+        "branches": [
+          {
+            "branch_id": "H2O-500-1700",
+            "coefficients": {
+              "A": "30.09200",
+              "B": "6.832514",
+              "C": "6.793435",
+              "D": "-2.534480",
+              "E": "0.082139",
+              "F": "-250.8810",
+              "G": "223.3967",
+              "H": "-241.8264"
+            },
+            "reference": "Chase1998; data reviewedMarch1979",
+            "source_url": "https://webbook.nist.gov/cgi/cbook.cgi?ID=C7732185&Type=JANAFG&Table=on",
+            "temperature_max_K": "1700",
+            "temperature_min_K": "500"
+          }
+        ],
+        "molar_mass_g_mol": "18.01528",
+        "moles_per_mol_reaction": "1",
+        "phase": "ideal_gas",
+        "stoichiometric_coefficient": "1"
+      },
+      "H2_g": {
+        "atoms": {
+          "H": "2"
+        },
+        "branches": [
+          {
+            "branch_id": "H2-298-1000",
+            "coefficients": {
+              "A": "33.066178",
+              "B": "-11.363417",
+              "C": "11.432816",
+              "D": "-2.772874",
+              "E": "-0.158558",
+              "F": "-9.980797",
+              "G": "172.707974",
+              "H": "0.0"
+            },
+            "reference": "Chase1998; data reviewedMarch1977; parameter refitOctober2001",
+            "source_url": "https://webbook.nist.gov/cgi/cbook.cgi?ID=C1333740&Type=JANAFG&Table=on",
+            "temperature_max_K": "1000",
+            "temperature_min_K": "298"
+          }
+        ],
+        "molar_mass_g_mol": "2.01588",
+        "moles_per_mol_reaction": "1",
+        "phase": "ideal_gas",
+        "stoichiometric_coefficient": "-1"
+      },
+      "O2_g": {
+        "atoms": {
+          "O": "2"
+        },
+        "branches": [
+          {
+            "branch_id": "O2-100-700",
+            "coefficients": {
+              "A": "31.32234",
+              "B": "-20.23531",
+              "C": "57.86644",
+              "D": "-36.50624",
+              "E": "-0.007374",
+              "F": "-8.903471",
+              "G": "246.7945",
+              "H": "0.0"
+            },
+            "reference": "Chase1998; data reviewedMarch1977; parameter refitJanuary2009",
+            "source_url": "https://webbook.nist.gov/cgi/cbook.cgi?ID=C7782447&Type=JANAFG&Table=on",
+            "temperature_max_K": "700",
+            "temperature_min_K": "100"
+          },
+          {
+            "branch_id": "O2-700-2000",
+            "coefficients": {
+              "A": "30.03235",
+              "B": "8.772972",
+              "C": "-3.988133",
+              "D": "0.788313",
+              "E": "-0.741599",
+              "F": "-11.32468",
+              "G": "236.1663",
+              "H": "0.0"
+            },
+            "reference": "Chase1998; data reviewedMarch1977; parameter refitJanuary2009",
+            "source_url": "https://webbook.nist.gov/cgi/cbook.cgi?ID=C7782447&Type=JANAFG&Table=on",
+            "temperature_max_K": "2000",
+            "temperature_min_K": "700"
+          }
+        ],
+        "molar_mass_g_mol": "31.99880",
+        "moles_per_mol_reaction": "0.5",
+        "phase": "ideal_gas",
+        "stoichiometric_coefficient": "-0.5"
+      }
+    },
+    "standard_pressure_Pa": "100000",
+    "temperature_domain_K": {
+      "maximum": "1000",
+      "minimum": "500"
+    },
+    "uncertainty_status": "central_fit_values_only_no_uncertainty_model; arithmetic precision and fit-knot differences are not measurement uncertainty",
+    "units": {
+      "molar_energy": "J/mol",
+      "molar_entropy": "J/(mol K)",
+      "molar_mass": "g/mol",
+      "pressure": "Pa",
+      "temperature": "K",
+      "voltage": "V"
+    }
+  },
+  "requests": {
+    "T1000-all_high": {
+      "case_id": "T1000-all_high",
+      "conditions": {
+        "gas_model": "pure_ideal_gas_reservoirs",
+        "species_pressures_Pa": {
+          "H2O_g": "1000000",
+          "H2_g": "1000000",
+          "O2_g": "1000000"
+        },
+        "standard_pressure_Pa": "100000",
+        "temperature_K": "1000",
+        "water_product_phase": "ideal_gas"
+      },
+      "reaction_basis": {
+        "H2O_produced_mol": "1",
+        "H2_consumed_mol": "1",
+        "O2_consumed_mol": "0.5",
+        "electron_mol": "2"
+      },
+      "schema_version": "en02/gas-thermodynamics/1.0.0",
+      "units": {
+        "molar_energy": "J/mol",
+        "molar_entropy": "J/(mol K)",
+        "molar_mass": "g/mol",
+        "pressure": "Pa",
+        "temperature": "K",
+        "voltage": "V"
+      }
+    },
+    "T1000-all_low": {
+      "case_id": "T1000-all_low",
+      "conditions": {
+        "gas_model": "pure_ideal_gas_reservoirs",
+        "species_pressures_Pa": {
+          "H2O_g": "10000",
+          "H2_g": "10000",
+          "O2_g": "10000"
+        },
+        "standard_pressure_Pa": "100000",
+        "temperature_K": "1000",
+        "water_product_phase": "ideal_gas"
+      },
+      "reaction_basis": {
+        "H2O_produced_mol": "1",
+        "H2_consumed_mol": "1",
+        "O2_consumed_mol": "0.5",
+        "electron_mol": "2"
+      },
+      "schema_version": "en02/gas-thermodynamics/1.0.0",
+      "units": {
+        "molar_energy": "J/mol",
+        "molar_entropy": "J/(mol K)",
+        "molar_mass": "g/mol",
+        "pressure": "Pa",
+        "temperature": "K",
+        "voltage": "V"
+      }
+    },
+    "T1000-hydrogen_high": {
+      "case_id": "T1000-hydrogen_high",
+      "conditions": {
+        "gas_model": "pure_ideal_gas_reservoirs",
+        "species_pressures_Pa": {
+          "H2O_g": "100000",
+          "H2_g": "1000000",
+          "O2_g": "100000"
+        },
+        "standard_pressure_Pa": "100000",
+        "temperature_K": "1000",
+        "water_product_phase": "ideal_gas"
+      },
+      "reaction_basis": {
+        "H2O_produced_mol": "1",
+        "H2_consumed_mol": "1",
+        "O2_consumed_mol": "0.5",
+        "electron_mol": "2"
+      },
+      "schema_version": "en02/gas-thermodynamics/1.0.0",
+      "units": {
+        "molar_energy": "J/mol",
+        "molar_entropy": "J/(mol K)",
+        "molar_mass": "g/mol",
+        "pressure": "Pa",
+        "temperature": "K",
+        "voltage": "V"
+      }
+    },
+    "T1000-oxygen_high": {
+      "case_id": "T1000-oxygen_high",
+      "conditions": {
+        "gas_model": "pure_ideal_gas_reservoirs",
+        "species_pressures_Pa": {
+          "H2O_g": "100000",
+          "H2_g": "100000",
+          "O2_g": "1000000"
+        },
+        "standard_pressure_Pa": "100000",
+        "temperature_K": "1000",
+        "water_product_phase": "ideal_gas"
+      },
+      "reaction_basis": {
+        "H2O_produced_mol": "1",
+        "H2_consumed_mol": "1",
+        "O2_consumed_mol": "0.5",
+        "electron_mol": "2"
+      },
+      "schema_version": "en02/gas-thermodynamics/1.0.0",
+      "units": {
+        "molar_energy": "J/mol",
+        "molar_entropy": "J/(mol K)",
+        "molar_mass": "g/mol",
+        "pressure": "Pa",
+        "temperature": "K",
+        "voltage": "V"
+      }
+    },
+    "T1000-reference": {
+      "case_id": "T1000-reference",
+      "conditions": {
+        "gas_model": "pure_ideal_gas_reservoirs",
+        "species_pressures_Pa": {
+          "H2O_g": "100000",
+          "H2_g": "100000",
+          "O2_g": "100000"
+        },
+        "standard_pressure_Pa": "100000",
+        "temperature_K": "1000",
+        "water_product_phase": "ideal_gas"
+      },
+      "reaction_basis": {
+        "H2O_produced_mol": "1",
+        "H2_consumed_mol": "1",
+        "O2_consumed_mol": "0.5",
+        "electron_mol": "2"
+      },
+      "schema_version": "en02/gas-thermodynamics/1.0.0",
+      "units": {
+        "molar_energy": "J/mol",
+        "molar_entropy": "J/(mol K)",
+        "molar_mass": "g/mol",
+        "pressure": "Pa",
+        "temperature": "K",
+        "voltage": "V"
+      }
+    },
+    "T1000-water_high": {
+      "case_id": "T1000-water_high",
+      "conditions": {
+        "gas_model": "pure_ideal_gas_reservoirs",
+        "species_pressures_Pa": {
+          "H2O_g": "1000000",
+          "H2_g": "100000",
+          "O2_g": "100000"
+        },
+        "standard_pressure_Pa": "100000",
+        "temperature_K": "1000",
+        "water_product_phase": "ideal_gas"
+      },
+      "reaction_basis": {
+        "H2O_produced_mol": "1",
+        "H2_consumed_mol": "1",
+        "O2_consumed_mol": "0.5",
+        "electron_mol": "2"
+      },
+      "schema_version": "en02/gas-thermodynamics/1.0.0",
+      "units": {
+        "molar_energy": "J/mol",
+        "molar_entropy": "J/(mol K)",
+        "molar_mass": "g/mol",
+        "pressure": "Pa",
+        "temperature": "K",
+        "voltage": "V"
+      }
+    },
+    "T500-all_high": {
+      "case_id": "T500-all_high",
+      "conditions": {
+        "gas_model": "pure_ideal_gas_reservoirs",
+        "species_pressures_Pa": {
+          "H2O_g": "1000000",
+          "H2_g": "1000000",
+          "O2_g": "1000000"
+        },
+        "standard_pressure_Pa": "100000",
+        "temperature_K": "500",
+        "water_product_phase": "ideal_gas"
+      },
+      "reaction_basis": {
+        "H2O_produced_mol": "1",
+        "H2_consumed_mol": "1",
+        "O2_consumed_mol": "0.5",
+        "electron_mol": "2"
+      },
+      "schema_version": "en02/gas-thermodynamics/1.0.0",
+      "units": {
+        "molar_energy": "J/mol",
+        "molar_entropy": "J/(mol K)",
+        "molar_mass": "g/mol",
+        "pressure": "Pa",
+        "temperature": "K",
+        "voltage": "V"
+      }
+    },
+    "T500-all_low": {
+      "case_id": "T500-all_low",
+      "conditions": {
+        "gas_model": "pure_ideal_gas_reservoirs",
+        "species_pressures_Pa": {
+          "H2O_g": "10000",
+          "H2_g": "10000",
+          "O2_g": "10000"
+        },
+        "standard_pressure_Pa": "100000",
+        "temperature_K": "500",
+        "water_product_phase": "ideal_gas"
+      },
+      "reaction_basis": {
+        "H2O_produced_mol": "1",
+        "H2_consumed_mol": "1",
+        "O2_consumed_mol": "0.5",
+        "electron_mol": "2"
+      },
+      "schema_version": "en02/gas-thermodynamics/1.0.0",
+      "units": {
+        "molar_energy": "J/mol",
+        "molar_entropy": "J/(mol K)",
+        "molar_mass": "g/mol",
+        "pressure": "Pa",
+        "temperature": "K",
+        "voltage": "V"
+      }
+    },
+    "T500-hydrogen_high": {
+      "case_id": "T500-hydrogen_high",
+      "conditions": {
+        "gas_model": "pure_ideal_gas_reservoirs",
+        "species_pressures_Pa": {
+          "H2O_g": "100000",
+          "H2_g": "1000000",
+          "O2_g": "100000"
+        },
+        "standard_pressure_Pa": "100000",
+        "temperature_K": "500",
+        "water_product_phase": "ideal_gas"
+      },
+      "reaction_basis": {
+        "H2O_produced_mol": "1",
+        "H2_consumed_mol": "1",
+        "O2_consumed_mol": "0.5",
+        "electron_mol": "2"
+      },
+      "schema_version": "en02/gas-thermodynamics/1.0.0",
+      "units": {
+        "molar_energy": "J/mol",
+        "molar_entropy": "J/(mol K)",
+        "molar_mass": "g/mol",
+        "pressure": "Pa",
+        "temperature": "K",
+        "voltage": "V"
+      }
+    },
+    "T500-oxygen_high": {
+      "case_id": "T500-oxygen_high",
+      "conditions": {
+        "gas_model": "pure_ideal_gas_reservoirs",
+        "species_pressures_Pa": {
+          "H2O_g": "100000",
+          "H2_g": "100000",
+          "O2_g": "1000000"
+        },
+        "standard_pressure_Pa": "100000",
+        "temperature_K": "500",
+        "water_product_phase": "ideal_gas"
+      },
+      "reaction_basis": {
+        "H2O_produced_mol": "1",
+        "H2_consumed_mol": "1",
+        "O2_consumed_mol": "0.5",
+        "electron_mol": "2"
+      },
+      "schema_version": "en02/gas-thermodynamics/1.0.0",
+      "units": {
+        "molar_energy": "J/mol",
+        "molar_entropy": "J/(mol K)",
+        "molar_mass": "g/mol",
+        "pressure": "Pa",
+        "temperature": "K",
+        "voltage": "V"
+      }
+    },
+    "T500-reference": {
+      "case_id": "T500-reference",
+      "conditions": {
+        "gas_model": "pure_ideal_gas_reservoirs",
+        "species_pressures_Pa": {
+          "H2O_g": "100000",
+          "H2_g": "100000",
+          "O2_g": "100000"
+        },
+        "standard_pressure_Pa": "100000",
+        "temperature_K": "500",
+        "water_product_phase": "ideal_gas"
+      },
+      "reaction_basis": {
+        "H2O_produced_mol": "1",
+        "H2_consumed_mol": "1",
+        "O2_consumed_mol": "0.5",
+        "electron_mol": "2"
+      },
+      "schema_version": "en02/gas-thermodynamics/1.0.0",
+      "units": {
+        "molar_energy": "J/mol",
+        "molar_entropy": "J/(mol K)",
+        "molar_mass": "g/mol",
+        "pressure": "Pa",
+        "temperature": "K",
+        "voltage": "V"
+      }
+    },
+    "T500-water_high": {
+      "case_id": "T500-water_high",
+      "conditions": {
+        "gas_model": "pure_ideal_gas_reservoirs",
+        "species_pressures_Pa": {
+          "H2O_g": "1000000",
+          "H2_g": "100000",
+          "O2_g": "100000"
+        },
+        "standard_pressure_Pa": "100000",
+        "temperature_K": "500",
+        "water_product_phase": "ideal_gas"
+      },
+      "reaction_basis": {
+        "H2O_produced_mol": "1",
+        "H2_consumed_mol": "1",
+        "O2_consumed_mol": "0.5",
+        "electron_mol": "2"
+      },
+      "schema_version": "en02/gas-thermodynamics/1.0.0",
+      "units": {
+        "molar_energy": "J/mol",
+        "molar_entropy": "J/(mol K)",
+        "molar_mass": "g/mol",
+        "pressure": "Pa",
+        "temperature": "K",
+        "voltage": "V"
+      }
+    },
+    "T700-all_high": {
+      "case_id": "T700-all_high",
+      "conditions": {
+        "gas_model": "pure_ideal_gas_reservoirs",
+        "species_pressures_Pa": {
+          "H2O_g": "1000000",
+          "H2_g": "1000000",
+          "O2_g": "1000000"
+        },
+        "standard_pressure_Pa": "100000",
+        "temperature_K": "700",
+        "water_product_phase": "ideal_gas"
+      },
+      "reaction_basis": {
+        "H2O_produced_mol": "1",
+        "H2_consumed_mol": "1",
+        "O2_consumed_mol": "0.5",
+        "electron_mol": "2"
+      },
+      "schema_version": "en02/gas-thermodynamics/1.0.0",
+      "units": {
+        "molar_energy": "J/mol",
+        "molar_entropy": "J/(mol K)",
+        "molar_mass": "g/mol",
+        "pressure": "Pa",
+        "temperature": "K",
+        "voltage": "V"
+      }
+    },
+    "T700-all_low": {
+      "case_id": "T700-all_low",
+      "conditions": {
+        "gas_model": "pure_ideal_gas_reservoirs",
+        "species_pressures_Pa": {
+          "H2O_g": "10000",
+          "H2_g": "10000",
+          "O2_g": "10000"
+        },
+        "standard_pressure_Pa": "100000",
+        "temperature_K": "700",
+        "water_product_phase": "ideal_gas"
+      },
+      "reaction_basis": {
+        "H2O_produced_mol": "1",
+        "H2_consumed_mol": "1",
+        "O2_consumed_mol": "0.5",
+        "electron_mol": "2"
+      },
+      "schema_version": "en02/gas-thermodynamics/1.0.0",
+      "units": {
+        "molar_energy": "J/mol",
+        "molar_entropy": "J/(mol K)",
+        "molar_mass": "g/mol",
+        "pressure": "Pa",
+        "temperature": "K",
+        "voltage": "V"
+      }
+    },
+    "T700-hydrogen_high": {
+      "case_id": "T700-hydrogen_high",
+      "conditions": {
+        "gas_model": "pure_ideal_gas_reservoirs",
+        "species_pressures_Pa": {
+          "H2O_g": "100000",
+          "H2_g": "1000000",
+          "O2_g": "100000"
+        },
+        "standard_pressure_Pa": "100000",
+        "temperature_K": "700",
+        "water_product_phase": "ideal_gas"
+      },
+      "reaction_basis": {
+        "H2O_produced_mol": "1",
+        "H2_consumed_mol": "1",
+        "O2_consumed_mol": "0.5",
+        "electron_mol": "2"
+      },
+      "schema_version": "en02/gas-thermodynamics/1.0.0",
+      "units": {
+        "molar_energy": "J/mol",
+        "molar_entropy": "J/(mol K)",
+        "molar_mass": "g/mol",
+        "pressure": "Pa",
+        "temperature": "K",
+        "voltage": "V"
+      }
+    },
+    "T700-oxygen_high": {
+      "case_id": "T700-oxygen_high",
+      "conditions": {
+        "gas_model": "pure_ideal_gas_reservoirs",
+        "species_pressures_Pa": {
+          "H2O_g": "100000",
+          "H2_g": "100000",
+          "O2_g": "1000000"
+        },
+        "standard_pressure_Pa": "100000",
+        "temperature_K": "700",
+        "water_product_phase": "ideal_gas"
+      },
+      "reaction_basis": {
+        "H2O_produced_mol": "1",
+        "H2_consumed_mol": "1",
+        "O2_consumed_mol": "0.5",
+        "electron_mol": "2"
+      },
+      "schema_version": "en02/gas-thermodynamics/1.0.0",
+      "units": {
+        "molar_energy": "J/mol",
+        "molar_entropy": "J/(mol K)",
+        "molar_mass": "g/mol",
+        "pressure": "Pa",
+        "temperature": "K",
+        "voltage": "V"
+      }
+    },
+    "T700-reference": {
+      "case_id": "T700-reference",
+      "conditions": {
+        "gas_model": "pure_ideal_gas_reservoirs",
+        "species_pressures_Pa": {
+          "H2O_g": "100000",
+          "H2_g": "100000",
+          "O2_g": "100000"
+        },
+        "standard_pressure_Pa": "100000",
+        "temperature_K": "700",
+        "water_product_phase": "ideal_gas"
+      },
+      "reaction_basis": {
+        "H2O_produced_mol": "1",
+        "H2_consumed_mol": "1",
+        "O2_consumed_mol": "0.5",
+        "electron_mol": "2"
+      },
+      "schema_version": "en02/gas-thermodynamics/1.0.0",
+      "units": {
+        "molar_energy": "J/mol",
+        "molar_entropy": "J/(mol K)",
+        "molar_mass": "g/mol",
+        "pressure": "Pa",
+        "temperature": "K",
+        "voltage": "V"
+      }
+    },
+    "T700-water_high": {
+      "case_id": "T700-water_high",
+      "conditions": {
+        "gas_model": "pure_ideal_gas_reservoirs",
+        "species_pressures_Pa": {
+          "H2O_g": "1000000",
+          "H2_g": "100000",
+          "O2_g": "100000"
+        },
+        "standard_pressure_Pa": "100000",
+        "temperature_K": "700",
+        "water_product_phase": "ideal_gas"
+      },
+      "reaction_basis": {
+        "H2O_produced_mol": "1",
+        "H2_consumed_mol": "1",
+        "O2_consumed_mol": "0.5",
+        "electron_mol": "2"
+      },
+      "schema_version": "en02/gas-thermodynamics/1.0.0",
+      "units": {
+        "molar_energy": "J/mol",
+        "molar_entropy": "J/(mol K)",
+        "molar_mass": "g/mol",
+        "pressure": "Pa",
+        "temperature": "K",
+        "voltage": "V"
+      }
+    }
+  },
+  "scheduled_producer_cases": 18
+}

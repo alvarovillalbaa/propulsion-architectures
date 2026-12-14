@@ -1,0 +1,15 @@
+{
+  "study": "ae03/blade-clock-calibration/1.0.0",
+  "resolved_receipt_sha256": "0b50197dc82ca1a1ed2bc19fca7f008f74476a77579d23ba34b16771fe4c56dd",
+  "gain_error_fraction": "1/20000",
+  "gain_modes": ["shared", "independent"],
+  "target_bracket_ppm": 384,
+  "initial_upper_increments_ppm": [0, 1000, 5000, 15000, 40000, 100000],
+  "maximum_queries_per_case": 20,
+  "maximum_cells_per_query": 256,
+  "maximum_additional_depth_per_tile": 9,
+  "primary": "At the inherited independent 0.01 Hz additive error, compare the least root stiffness half-width for robust full first-flap reversal under a common or independent fractional gain error of plus or minus 50 ppm. Allow any common additive offset. Retain the three spring/material cases and the continuous common speed and bending-scale domains.",
+  "certificate": "Use calibrated adjacent inequalities and their joint interval condition on the outer pair. For independent gains the outer condition is the low-gain-squared higher frequency minus high-gain-squared lower frequency greater than four times the additive error. Certify lower exclusions with complete outer-margin covers and simultaneous attainments from the outer and two adjacent corner inequalities.",
+  "search": "Seed both models from the verified additive-only cover and witness. Check registered increments above the old upper bound and refine with preserved unsigned outcomes. Report the proven difference between the two threshold brackets.",
+  "scope": "Conditional metrology sensitivity of three authored continuous centrifugally prestressed beam cases. The gain and additive bounds are modeled stress inputs. The result is a statement about preserved ordering under deterministic observation errors."
+}

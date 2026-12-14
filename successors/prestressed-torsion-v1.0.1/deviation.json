@@ -1,0 +1,15 @@
+{
+  "version": "ae03/prestressed-torsion/1.0.1",
+  "parent": "ae03/prestressed-torsion/1.0.0",
+  "fault": "The original scientific audit passes36 cases,but Python3.11 byte replay fails in serialized trial-projection coefficients because built-in float sum changed between Python3.11 and3.12.",
+  "correction": "Replace only sum(terms) by math.fsum(terms) in numerical sine projection. Keep physics,case grid,profiles,spectral shooting,independent audit and every numerical/admission tolerance unchanged.",
+  "original_freeze_sha256": "81e75d6a78cb56693a3337c7163809ae77ecfba88a2f9cdec043af8718a40eb7",
+  "original_study_sha256": "77a235eea8696fd215d4c92527b48285d7501190def6d6d41c674cc9c6c8ca76",
+  "original_audit_sha256": "ff88ddd136375102d80a711ba3d61a1d866b3da6088d3d4545dcd74ef6b2e67d",
+  "source": "https://docs.python.org/3.12/library/functions.html#sum",
+  "old_scientific_files_modified": false,
+  "inputs_or_tolerances_changed": false,
+  "reused_cases_are_independent_confirmation": false,
+  "new_physical_observations": 0,
+  "first_outputs_exclusive": true
+}

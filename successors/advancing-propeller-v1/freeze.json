@@ -1,0 +1,21 @@
+{
+  "before_local_acquisition_and_full_processing": true,
+  "before_source_exposure": false,
+  "external_preregistration": false,
+  "files_sha256": {
+    "README.md": "ae139ffa64bd5e6f0340e186cffc2f485a55e65999d261818dc3df156f611eba",
+    "acquire.py": "68b9d379cf97a837519defa88cedbfaa01ff126287e1e4f69521ff2d1c2c03e3",
+    "audit.py": "db66530d00878301f4783f6c004b103cf5ae65013cd59791c6e7f988f0a90496",
+    "model.py": "3e60f5cd4499554432e60bdad4f16ec9532b7e39331eb2afa2a01094bfb22489",
+    "protocol.json": "2351bbd8c010554eb7e32b501e243aa5c26095ec68ae6c890ef3d8a7365062d8",
+    "record.py": "a131796f96c26408831e2f48821fee0741c1e96a2daf3ec254b4bac2e0dc2cbd",
+    "reference.md": "0dde0f1e86ea1a06ab6fb004f14940091fdfe1652912086a0e146a3af5122ffe",
+    "requests.json": "aeb1071e3c46b88ea2c82e003debca66a54076e26cec896e23fb06e28dfe997f",
+    "source-binding.json": "9424a01cf26414b75eab19d30350118f13370c5c43f3d311b3c98a481badf947",
+    "source-review.json": "c09dfe1f828a02a73bf18bee9c8c77fcfca74b4714c836fb7116d180e7d32db8",
+    "study.py": "142b9cc9ff4e72c9c399be0bcabf2a01308576a3da27f5000278e0365e3640e3",
+    "tests/test_advancing.py": "40e622e5d2d040ea1520945bdaef1ff95cc92931f9a8b3f245fbff8a9d6bc87f"
+  },
+  "recorded_at": "2026-11-19T07:41:01.760353+00:00",
+  "version": "ae03/advancing-propeller/1.0.0"
+}

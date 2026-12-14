@@ -1,0 +1,14 @@
+{
+  "study": "ae03/blade-balanced-mass/1.0.0",
+  "spanwise_receipt_sha256": "ab6ae5d7d86c54d10c54de3e20d8fe524f03c8c723783c7564456ac2ad16ca34",
+  "spanwise_freeze_sha256": "e3d22eef2994c3953573565d554069a2393ed4b5cb9fd4643d0c0eafbfde8fdb",
+  "uniform_nonstructural_mass_over_structural_mass": "1/5",
+  "peak_nonstructural_line_density_over_uniform": 2,
+  "stations_normalized_span": ["0", "1/4", "1/2", "3/4", "1"],
+  "moment_arms": {"mass_and_balance": 2, "also_polar_inertia": 3},
+  "nominal_uniform_bins": 12,
+  "maximum_adaptations": 4,
+  "adaptive_coordinate_ticks": 65536,
+  "root_bisection_steps": 48,
+  "primary": "Compare the spread in nominal section centrifugal force and mass-proportional bending moment at fixed total mass and static balance, before and after fixing polar inertia. Retain exact root and tip controls, attained profiles and continuous inequalities for the complete allowed density class."
+}

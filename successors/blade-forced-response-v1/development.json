@@ -1,0 +1,38 @@
+{
+  "distinct_fixture_inputs": {
+    "E_Pa": "70000000000",
+    "FE_elements": [
+      8
+    ],
+    "canonical_lambda0_fixture": "12",
+    "chord_m": "0.03",
+    "polynomial_orders": [
+      4,
+      12
+    ],
+    "rho_kg_m3": "2700",
+    "root_radius_m": "0.06",
+    "rpm": [
+      "0",
+      "720"
+    ],
+    "span_m": "0.3",
+    "thickness_m": "0.004",
+    "zeta_ref": "0.03"
+  },
+  "performed_before_seal_and_registered_response": true,
+  "production_window_solutions_used_for_development": false,
+  "registered_cases_not_yet_captured": true,
+  "runtimes": {
+    "3.11.16": {
+      "failures": 0,
+      "tests": 11
+    },
+    "3.12.14": {
+      "failures": 0,
+      "tests": 11
+    }
+  },
+  "schema_version": "forced-development/1",
+  "tests_are": "Authored numerical fixtures, no held-out empirical observations"
+}

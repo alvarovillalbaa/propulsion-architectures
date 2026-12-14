@@ -1,0 +1,24 @@
+{
+  "producer_project": "EN-02",
+  "producer_schema_version": "en02/standard-thermodynamics/1.0.0",
+  "origin": "storage-density/successors/standard-thermodynamics-v1/results; relative workspace provenance only, not a runtime dependency",
+  "copy_scope": "Four selected immutable scientific payloads only; no source/dependency/history export",
+  "payloads": {
+    "ideal_gas-oxygen-external.json": {
+      "raw_sha256": "095aba5efdba25945d83532b440ff62f407a53d0d01ae7cf57af65a1c6181b78",
+      "bytes": 4811
+    },
+    "ideal_gas-oxygen-onboard.json": {
+      "raw_sha256": "c67754acfd50df802f8fdb6f8d0a61b3e33e5d0cdad26fa00b73bbd889891189",
+      "bytes": 4802
+    },
+    "liquid-oxygen-external.json": {
+      "raw_sha256": "bbc63d7813ba0f82a522e6ee71911bb3059146243b8a985d64f5f87bd047d7c2",
+      "bytes": 4805
+    },
+    "liquid-oxygen-onboard.json": {
+      "raw_sha256": "dbcd4a0fd605a22b46227bef1a6d4385f916901dfc8e722a64455399a9d19c5f",
+      "bytes": 4796
+    }
+  }
+}

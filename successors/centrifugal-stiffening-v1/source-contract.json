@@ -1,0 +1,39 @@
+{
+  "card_sha256": "619cde67a6eb511deab250d7f9a4db67cfd083349fb5445e8c1f15d66d760db6",
+  "control_authority": "none",
+  "load_normalization_change": "Newcase force is exactly50Nperblade, split as uniform F/L or outwardtriangular2Fx/L\u00b2. Parent endpoint floats are rounded binary values whose integrated intent is50N; parity is a declared numerical comparison, not exact byte/value identity.",
+  "material_canonical_sha256": "000e1b84d14e77b0ef9cf7aeb70d4e1ff3265ede6894d5992fa53f8715a6fd3d",
+  "material_row_case": "nasa_uniform",
+  "parent_files_sha256": {
+    "successors/nasa6061-reference-v1/parameters.json": "0e523cabe19f9cbf2a11ab87769b0e610bf633a41410127f5fc1f9ac05f699ef",
+    "successors/nasa6061-reference-v1/src/nasa6061_reference.py": "6a80927a7b519aaa6f7127ea5210cc160b451ffc23b4740e651f357742192d51",
+    "successors/propeller-material-v1/examples/screen.json": "806ed107a6fba256c237d15b1a3d71dd1dfb4daa5677e4050aebb9390306aa92",
+    "successors/propeller-material-v1/src/propeller_materials.py": "3f0134d78908d0456b065743def6ec03094d85979dc7ff99769a6a593cc37de9",
+    "successors/spanwise-blade-v1/README.md": "de2c85a278e3ab354c19e13830c47e501fe0b8bbacba8809b1b3c1c0d8f9f6ae",
+    "successors/spanwise-blade-v1/examples/beam.json": "de4732013df2974bd174298fa6aa55333eee02bdf934ecccdadc078a7e204170",
+    "successors/spanwise-blade-v1/fixtures.py": "11ea3be6403d55d08f1fe36c1b64a05f970e16bacb210c40386620eb194e0eb4",
+    "successors/spanwise-blade-v1/freeze.json": "e3d22eef2994c3953573565d554069a2393ed4b5cb9fd4643d0c0eafbfde8fdb",
+    "successors/spanwise-blade-v1/protocol.json": "4ea218fa34c9d6c29a21067eea9fcaba906a9c81ea587415ec1ec0b7079dbea8",
+    "successors/spanwise-blade-v1/results/diagnostic.json": "297174b0865c34e286290d36a748fa7e5caab1421f5ed7a9611c4f0f6a815bcd",
+    "successors/spanwise-blade-v1/source-audit.md": "176f4c71cb1fdfddaf28013254710b8486002b719067bff22fdb2725baaaf53c",
+    "successors/spanwise-blade-v1/source_manifest.py": "6ab3c20f7fe22f14726e37811da226ac89c1175f238e0598e036675c5619e945",
+    "successors/spanwise-blade-v1/src/spanwise_blade.py": "e2e80f65eff60f1245895fb49c6ebb19618f0592e2c1696732ade6288f2ed7fb",
+    "successors/spanwise-blade-v1/study.py": "9c54150b7943aa9008de46f6f9b1d516c15b17b642b1ac3253e091af2a7ff5b8",
+    "successors/spanwise-blade-v1/tests/test_spanwise.py": "9c828c14ac5285dc6433961308b010f2824819209818111243f5e1201a60a98a"
+  },
+  "parent_freeze_path": "successors/spanwise-blade-v1/freeze.json",
+  "parent_stage": "successors/spanwise-blade-v1",
+  "parent_study_path": "successors/spanwise-blade-v1/results/diagnostic.json",
+  "schema": "ae03-centrifugal-source-contract/1.0.0",
+  "source_limits": [
+    "NASA material values are the recorded decimal renderings of ancestor binary64 density/modulus, with their original report/interpolation limits.",
+    "No qualified strength, uncertainty band, specimen evidence, life, aerodynamic loading or rotor assembly follows.",
+    "Only the two parent unprestressed NASA geometries/loads are matched; the other source alternatives are preserved, not extended here."
+  ],
+  "source_model_change": "Centrifugal axial force already entered nominal stress in the parent but was excluded from compliance. Add its geometric stiffness term; preserve all old code/outcomes.",
+  "source_parent_case_sha256": {
+    "nasa_triangular": "ff39d0ea58744c822767fbfb191f708273247198b64e711464fe158759465c00",
+    "nasa_uniform": "bede043a07adea6700f74d6f59f6b290e7c55f030c3f20a0096a6f400cadbd86"
+  },
+  "study_id": "AE03-centrifugal-stiffening-v1"
+}

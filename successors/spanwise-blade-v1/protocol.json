@@ -1,0 +1,28 @@
+{
+  "protocol_id": "ae03-spanwise-blade-v1-exploratory",
+  "stage": "authored_nominal_static_mechanics_extension",
+  "model_version": "spanwise-blade-mechanics/1.0.0",
+  "question": "At the same prescribed per-blade force, how do spanwise load distribution and sectional mass/stiffness alter nominal stress locations and unprestressed compliance?",
+  "selection": "Eight authored mechanism/domain demonstrations selected during model construction; no preregistered confirmatory effect, independent holdout, specimen population or empirical ranking.",
+  "slots": [
+    {"case": "uniform", "expected_status": "computed_within_declared_1D_domain"},
+    {"case": "outward_triangular", "expected_status": "computed_within_declared_1D_domain"},
+    {"case": "thin_outer_half", "expected_status": "outside_declared_1D_domain"},
+    {"case": "nasa_uniform", "expected_status": "computed_within_declared_1D_domain"},
+    {"case": "nasa_triangular", "expected_status": "computed_within_declared_1D_domain"},
+    {"case": "nasa_inertial_only", "expected_status": "computed_within_declared_1D_domain"},
+    {"case": "outside_slenderness", "expected_status": "outside_declared_1D_domain"},
+    {"case": "outside_small_deformation", "expected_status": "outside_declared_1D_domain"}
+  ],
+  "verification_identities": {"outward_triangular_root_moment_ratio": "4/3", "outward_triangular_tip_deflection_ratio": "22/15", "quarter_thickness_outer_half_bending_at_join_vs_root": "4", "quarter_thickness_outer_half_tip_deflection_ratio": "79/16", "manufactured_reciprocal_work": "13/180"},
+  "pre_freeze_design_refinements": ["Add a geometric normal-strain applicability check so a pure centrifugal load with zero flap deflection cannot evade the undeformed-geometry limit.", "Evaluate the unchanged pinned NASA producer in a fully specified private Decimal context; inherit no caller traps/rounding/exponent limits."],
+  "failure_policy": "Retain every registered slot and outside-domain outcome; malformed registered inputs abort rather than silently shrinking the denominator.",
+  "strength_assessment": "not_available",
+  "actual_aerodynamic_loading": "not_solved",
+  "centrifugal_stiffening": "not_modeled",
+  "independent_holdout": false,
+  "new_measurements": 0,
+  "physical_feasibility": "not_established",
+  "flight_authority": "none",
+  "immutability": "Source manifest and first outcome are written exclusively; preserve both and create a successor for later corrections."
+}

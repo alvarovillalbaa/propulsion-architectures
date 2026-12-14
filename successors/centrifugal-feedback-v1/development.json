@@ -1,0 +1,39 @@
+{
+  "checks": [
+    {
+      "exit_code": 0,
+      "fixture_sha256": "27292ad1c1a8805abee073948ea834f1568d7ce7913d8b8672a5a41035b1284d",
+      "runtime": "3.12.14",
+      "seconds": 2.663,
+      "stderr": "......................\n----------------------------------------------------------------------\nRan 22 tests in 2.476s\n\nOK\n",
+      "stdout": ""
+    },
+    {
+      "exit_code": 0,
+      "fixture_sha256": "27292ad1c1a8805abee073948ea834f1568d7ce7913d8b8672a5a41035b1284d",
+      "runtime": "3.11.16",
+      "seconds": 2.632,
+      "stderr": "......................\n----------------------------------------------------------------------\nRan 22 tests in 2.442s\n\nOK\n",
+      "stdout": ""
+    }
+  ],
+  "distinct_fixture_cross_runtime_bytes_identical": true,
+  "fixture": "Two-field rod kappa.03 eta.1 chi13 d.001 b.02 root.2 beta.4;not registered blade input.",
+  "new_dependencies_or_environments": 0,
+  "new_physical_observations": 0,
+  "preseal_test_failures": [
+    {
+      "path": "../../docs/results/2026/11-18/centrifugal-feedback-development-failure-01.json",
+      "sha256": "0ea467571f72c98681e866fb4805f2e45db735bdef02912c0d9a8d6e2b8fa2db"
+    },
+    {
+      "path": "../../docs/results/2026/11-18/centrifugal-feedback-development-failure-02.json",
+      "sha256": "88ca93d0166157f273fd6c83b4931d808dc02bb8c137c7f7a8849f012547e586"
+    }
+  ],
+  "registered_blade_cases_evaluated_before_freeze": 0,
+  "stage": "preseal",
+  "status": "PASS",
+  "tests_per_runtime": 22,
+  "version": "ae03/centrifugal-feedback/1.0.0"
+}

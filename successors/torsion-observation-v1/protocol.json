@@ -1,0 +1,27 @@
+{
+  "version":"ae03/torsion-observation/1.0.0",
+  "question":"Does an additional nonrotating torsional frequency separate G/rho from the shear-correction ambiguity,and how do section/model-factor errors limit the material-information gain?",
+  "registration":"All parent2P/3P sensitivities,condition numbers and derivatives are exposed inputs.New section calculations,torsional predictions and augmented inverse/error analyses are frozen before registered evaluation.No measurements or fitted properties.",
+  "poisson_ratios":["0.25","1/3","0.4"],
+  "source_sensitivity_spaces":["FE128","polynomial24"],
+  "Saint_Venant_series_terms":[32,64,128],
+  "Prandtl_Fourier_orders":[32,64,128],
+  "authored_log_frequency_budgets":["0.000001","0.00001","0.0001"],
+  "authored_log_Q_budgets":["0","0.001","0.01"],
+  "counts":"3 shared primary section enclosures,3 shared independent Prandtl enclosures,9 torsional frequency enclosures=3nu*3series truncations.6 augmented designs=3nu*2parent spaces;9 error boxes each=54 boxes.Each design has3*(8+16+16)=120 vertices,total720. Q=J/(Ip*L^2).Parent8 shifted crossing spectra are exposed derivative controls,not new eigen solves.",
+  "mechanics":"Uniform nonrotating isotropic prismatic rectangle.1D Saint-Venant torsion with root angle fixed and tip torque zero:f1=(1/(4L))*sqrt(G*J/(rho*Ip)).Ip=ct(c^2+t^2)/12.Independent torsional observable is separate from spinning flap data;no coupled spinning torsion,aeroelasticity or restrained-warping dynamics.",
+  "primary_section":"Rectangular tanh series J=ct^3/3*[1-192t/(pi^5*c)*sum_odd tanh(n*pi*c/(2t))/n^5].Positive omitted sum bounded by1/n0^5+1/(8*n0^4).Decimal90 outward input conversion,exp next-neighbor bounds and directed rational arithmetic retain full endpoint strings. Exact Machin alternating sums enclose pi within inherited point+[0,1e-49].",
+  "independent_section":"Prandtl -Laplacian(psi)=2,psi zero on rectangle;J=2integral psi.Positive odd-odd double Fourier sum.Direct Decimal90 lower/upper partial sums and rational tail bound2*(1/n0^4+1/(6*n0^3))*(1+1/r^2),r=c/t.Coefficient256*c^3*t/pi^6.Three growing truncations;no shared tanh series.",
+  "inverse":"Groups a=ln(E/rho),c=ln(G/rho),k=ln(kappa_s).Flap rows(1/2-s_h,s_h,s_h);torsion row(0,1/2,0) when Q known.Primary closed rational inverse;independent exact Gauss-Jordan. Unknown logQ adds torsion derivative1/2,restoring a material/geometry null direction.Common E/G/rho scaling remains unobservable in every design.",
+  "uncertainty_experiment":"Independent +/-epsilon errors on3 logged frequencies,plus +/-gamma on logQ. Exact input box propagation through saved numerical Jacobians:8vertices when gamma0,16otherwise.Conditional isotropic dnu=(1+nu)*(da-dc). All budgets authored;Q budgets aggregate geometry and omitted torsion physics,not measured intervals or validated model discrepancy.",
+  "gates":{"complete_registered_matrix":true,"primary128_relative_J_enclosure_width_max":"1e-10","independent128_relative_J_enclosure_width_max":"2e-6","primary_and_independent_section_enclosures_intersect":true,"section_enclosures_nested_under_refinement":true,"exact_Jacobian_inverse_nulls_and_attained_box_radii":true,"independent_condition_scaled_gap_max":"1e-35","parent_Richardson_derivative_gap_max":"1e-13"},
+  "limits":[
+    "Additional frequency is a model-designed nonrotating observable,not a measured test or coupled rotor prediction.",
+    "Saint-Venant section is solved within its stated model;restrained warping,warping inertia,clamp compliance and3D dynamic corrections remain unvalidated.",
+    "Information improvement assumes known Q;free geometry/model factor restores a structural ambiguity. Authored Q budgets are not empirical uncertainty.",
+    "Parent flap geometry remains fixed;Q perturbations model a torsion-specific factor,not correlated geometry-error propagation through all three observables.",
+    "Exact boxes concern local numerical Jacobians,not nonlinear inverses,material confidence intervals or identified E/G/rho/nu.",
+    "Absolute common material scale remains unobservable without independent density or modulus evidence.",
+    "No material allowable,fatigue,flight or operating qualification;no source export/fresh installation under failed storage reserve."
+  ]
+}

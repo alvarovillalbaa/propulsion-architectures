@@ -1,0 +1,15 @@
+{
+  "study": "ae03/hunter-joint-angle/1.0.0",
+  "shared_pitch_verification_sha256": "a132d1207bd53b146c1f88555d38f65e5b8207796e99afa3ca017857aeda92c2",
+  "pitch_deg": [0, 20, 40],
+  "frequency_width_Hz": "1/200",
+  "speed_width_rpm": "1/2",
+  "sin_lower": {"20": "0.342020143325", "40": "0.642787609686"},
+  "sin_upper": {"20": "0.342020143326", "40": "0.642787609687"},
+  "active_readings": [[40, 2, 1484], [20, 1, 1568], [20, 2, 1576], [20, 2, 2561], [20, 1, 4513]],
+  "speed_corner_signs": [1, -1, -1, 1, 1],
+  "corner_selection_provenance": "Five active readings identified by the printed-speed dual during preliminary analysis of the same campaign. The final speed-window bound is derived analytically and verified across the complete box.",
+  "squared_frequency_objective_offset": 100000,
+  "reported_measured_rows": 23,
+  "reference_source": "NASA TN D-6064, Table 2"
+}

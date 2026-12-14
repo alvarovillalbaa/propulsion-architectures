@@ -1,0 +1,31 @@
+{
+  "checks": [
+    {
+      "exit_code": 0,
+      "runtime": "3.12.14",
+      "seconds": 3.601,
+      "stderr": "........................\n----------------------------------------------------------------------\nRan 24 tests in 3.440s\n\nOK\n",
+      "stdout": ""
+    },
+    {
+      "exit_code": 0,
+      "runtime": "3.11.16",
+      "seconds": 4.474,
+      "stderr": "........................\n----------------------------------------------------------------------\nRan 24 tests in 4.234s\n\nOK\n",
+      "stdout": ""
+    }
+  ],
+  "fixture": "Original distinct rod,order12 quadrature control and zero-spin analytic root inclusion at both512/2048 quadratures;not registered blade input.",
+  "new_dependencies_or_environments": 0,
+  "new_physical_observations": 0,
+  "original_preseal_failures_preserved": [
+    "../../docs/results/2026/11-18/centrifugal-feedback-development-failure-01.json",
+    "../../docs/results/2026/11-18/centrifugal-feedback-development-failure-02.json"
+  ],
+  "registered_corrected_cases_evaluated_before_freeze": 0,
+  "source_cases_already_exposed": true,
+  "stage": "preseal",
+  "status": "PASS",
+  "tests_per_runtime": 24,
+  "version": "ae03/centrifugal-feedback/1.0.2"
+}

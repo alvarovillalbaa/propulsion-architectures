@@ -1,0 +1,27 @@
+{
+  "checks": [
+    {
+      "exit_code": 0,
+      "runtime": "3.12.14",
+      "seconds": 6.616,
+      "stderr": "......................\n----------------------------------------------------------------------\nRan 22 tests in 6.373s\n\nOK\n",
+      "stdout": ""
+    },
+    {
+      "exit_code": 0,
+      "runtime": "3.11.16",
+      "seconds": 6.523,
+      "stderr": "......................\n----------------------------------------------------------------------\nRan 22 tests in 6.290s\n\nOK\n",
+      "stdout": ""
+    }
+  ],
+  "new_dependencies_or_environments": 0,
+  "preseal_test_failures": [],
+  "registered_case_fresh_evaluations_before_freeze": 0,
+  "source_export_or_fresh_install": false,
+  "stage": "preseal",
+  "status": "PASS",
+  "tests_per_runtime": 22,
+  "tiers": "T1 exact rational Green operator,interval/trigonometric identities;T2 distinct dimensionless and dimensional rod fixtures,independent BVP control and failed-scope/readback controls.",
+  "version": "ae03/spinning-torsion/1.0.0"
+}

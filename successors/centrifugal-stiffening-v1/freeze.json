@@ -1,0 +1,24 @@
+{
+  "created_at": "2026-11-17T07:32:26.670412+00:00",
+  "files": {
+    "README.md": "ce13c0a40d399930be569f1b8bf1ce09ac95eaa038f53bd141a72a43c55ef42b",
+    "card.json": "619cde67a6eb511deab250d7f9a4db67cfd083349fb5445e8c1f15d66d760db6",
+    "independent_check.py": "2945da7ecd89a68bc564173f9a52b1648fb9fb149a5989d9169477582feba3ae",
+    "matrix.json": "e648b09a0612f37dc2fa868ad3cca7e787ca95d95594a53f2e1048d3ad997244",
+    "mechanics.py": "cdf4fe0b4c08d2ed129bc7f22bf033133bac2b0e5c36ae21e9b073ad963236a5",
+    "protocol.json": "b8bb45615f7d420db819e789ac602effd9dfaf7aae9232747fadb49ef57caaab",
+    "reference.md": "8afc6aec60fc2ca3948006e45fa335ef3a68b3890992c93470ca534addfe384c",
+    "source-contract.json": "6d79dc9310a64023a1805f16e5cde6e36847dcd9cc086a4c040cb37e7b65376e",
+    "study.py": "44e80d368a74c712a9446e20eea13df89ccfaad613068a6306fb88213904b62c",
+    "tests/test_mechanics.py": "966f509ff904f5d0aa307df3f7cfbb5adf0388777408695d98c20ea6160a0ce8"
+  },
+  "first_capture_claim_absent": true,
+  "first_registered_study_absent": true,
+  "flight_authority": "none",
+  "new_measurements": 0,
+  "registered_cases_solved_before_seal": 0,
+  "registration": "Exploratory source-bound mechanism study. Analytic direction, zero-speed source outcomes and separately authored tests are known before sealing. No blind or empirical confirmation.",
+  "schema": "ae03-centrifugal-stiffening-freeze/1.0.0",
+  "source_export": "pending_storage_reserve",
+  "study_id": "AE03-centrifugal-stiffening-v1"
+}

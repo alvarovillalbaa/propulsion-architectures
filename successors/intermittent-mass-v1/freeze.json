@@ -1,0 +1,16 @@
+{
+  "before_first_complete_matrix": true,
+  "files_sha256": {
+    "README.md": "eec76b82dcac541fb777908fc11f3927258a418e84e3a0efc6aa429900259f4b",
+    "audit.py": "214e016e748ffe90e2708314e020af3eada57df693a7e8dcf994bcdbd4d8a6dd",
+    "protocol.json": "5fc2cfed3efa91a9edce3cfa3d6c7cac88528f7095402568c4570962bbbd915c",
+    "reference.md": "2c16798c2c3fc043e0ce57e1a38dc39aa8255e30ddc15953dc2d0a2e5c4c471c",
+    "run.py": "9515837daf2aa576c6610d7f7cb49492f522ee59541dcf57147da3078f44bfd6"
+  },
+  "parent_files_sha256": {
+    "successors/variable-damping-v1/results/study.json": "781240a2146dec227c4d88b20a6fc75e2928a357bd50612abe0deaf0407ab0b3"
+  },
+  "recorded_at": "2026-11-24T21:51:57.678000+00:00",
+  "source_outcomes_exposed": true,
+  "version": "ae03/intermittent-mass/1.0.0"
+}

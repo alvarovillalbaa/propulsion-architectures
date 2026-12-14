@@ -1,0 +1,13 @@
+{
+  "study": "ae03/hunter-first-mode-curvature/1.0.0",
+  "parent_receipt_sha256": "3e4ddda6c613af978de61d0cd0f500f4172659793c6fdfb6a152737baf067ece",
+  "observed_counts_by_pitch_deg": {"0": 5, "20": 5, "40": 4},
+  "reading_windows": [
+    {"frequency_halfwidth_Hz": "0", "speed_halfwidth_rpm": "0"},
+    {"frequency_halfwidth_Hz": "0.005", "speed_halfwidth_rpm": "0"},
+    {"frequency_halfwidth_Hz": "0.005", "speed_halfwidth_rpm": "0.5"}
+  ],
+  "speed_only_frequency_halfwidth_Hz": "0.005",
+  "question": "Can the lowest squared frequency at each fixed pitch be concave in speed squared, and how much additional discrepancy is required where it cannot?",
+  "scope": "Use all published experimental first-mode rows. Each observed frequency and speed may vary independently within its declared window. The windows are display sensitivities, with no calibrated error model. Calculated rest rows and higher modes are outside the shape test."
+}

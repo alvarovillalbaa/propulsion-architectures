@@ -1,0 +1,28 @@
+{
+  "version": "ae03/modal-damping/1.0.0",
+  "question": "What sharp uniform particular-response error from static equilibrium is certified over complete authored mass-damping rate intervals below the accepted beam's first mode?",
+  "registration": "Before first complete new matrix. All source cards,old frequencies,numerical benchmark and later undamped outcomes exposed. No independent data or external preregistration.",
+  "cohort": {"source_views":26,"operator_speed_pairs":17,"source_queries":156,"query_card_roles":624,"budget_roles":1872},
+  "damping_cards": [
+    {"id":"undamped","alpha_interval_s_minus1":["0","0"]},
+    {"id":"rate_0p1_to_1","alpha_interval_s_minus1":["1/10","1"]},
+    {"id":"rate_1_to_10","alpha_interval_s_minus1":["1","10"]},
+    {"id":"rate_10_to_100","alpha_interval_s_minus1":["10","100"]}
+  ],
+  "relative_energy_error_budgets": ["1/100","1/20","1/10"],
+  "model": "Same fixed-spin positive radial beam,mass form M,stiffness K and source domains. Add C=alpha*M with a common nonnegative scalar rate alpha in1/s,held fixed over modes/speed/forcing for each hypothetical system. The interval gives a family of such systems,not a time-varying rate or independently chosen modal damping ratios. Only steady complex harmonic particular response is compared with static equilibrium;no onset,settling or physical damping identification.",
+  "spectral_theorem": "For lambda>nu2>=0,the squared modal relative error is F(lambda,nu2,alpha)=(nu2^2+alpha^2*nu2)/((lambda-nu2)^2+alpha^2*nu2). At fixed alpha it decreases with lambda above nu2,so the sharp uniform K-energy error over every nonzero spatial load is sqrt(F(lambda1,nu2,alpha)),attained by first-mode forcing. This is a worst-load norm,not the error of any retained aerodynamic load.",
+  "continuous_rate_theorem": "Derivative in alpha^2 has sign nu2*lambda*(lambda-2*nu2). Thus both max and min over a closed rate interval occur at its endpoints,including a constant function at lambda=2nu2. The min and max endpoint envelopes decrease with lambda. Evaluate each at the accepted upper/lower lambda1 endpoints to obtain exact best/worst squared-error brackets over the entire rate family. No damping grid stands in for the continuum interval.",
+  "decisions": "Proven subcritical only when nu2<source continuum lower. Robust upper<=budget^2 certifies all rates/all spatial loads. Best lower>budget^2 refutes the uniform load budget at every rate. Otherwise worst lower>budget^2 refutes it at some rate. Remaining cases are unresolved. Preserve NOT_BELOW_FIRST_MODE when nu2>=upper and SEPARATION_UNRESOLVED when lower<=nu2<upper;positive damping does not admit them without a separate spectral analysis.",
+  "qualitative_effect": "At nu2=0 retain the old exact static-frequency identity,not a zero-sine RMS claim. At positive frequency,lower>2nu2 proves every positive damping rate increases the uniform static-approximation error relative to zero rate;upper<2nu2 proves it decreases it. Equality is exact only when the source spectral interval is the singleton2nu2;other crossings remain sign-unresolved. These are conditional phasor statements,not material or operating conclusions.",
+  "audit": "No primary kernel/study import. Independently normalize x=nu2/lambda,h=alpha^2*nu2/lambda^2 and calculate(x^2+h)/((1-x)^2+h). Rebuild every interval,domain,decision and all468exact undamped parent parities. Reuse accepted spectral/Ritz proof artifacts in place,without a new beam/eigen solve. Source,Fraction and written theory remain shared.",
+  "unit_roles": {"damping_rate":"1/s","squared_frequency":"1/s2","squared_relative_energy_norm_error":"1","relative_energy_norm_error_budget":"1","rotation":"rpm"},
+  "limits": [
+    "All26views,17operator/speed pairs and authored damping cards reuse old source cases and numerical benchmark tokens;they are not independent physical observations or identified material properties.",
+    "C=alpha*M is a hypothetical mass-proportional viscous operator. No Kelvin-Voigt bending damping,frequency-dependent loss,nonproportional modal coupling,gyroscopic/aerodynamic feedback,physical damping or stability qualification.",
+    "Only the steady particular phasor's uniform K-energy error from static equilibrium. A uniform refutation is an existential spatial-load statement,not failure of every load or an inherited aerodynamic pattern. No initial transient,settling time,spinup,stress,fatigue or life result.",
+    "Parent continuum eigenvalue enclosures and finite model pi token are reused. No exact eigenvalue,new beam solve,source-domain reclassification,printed-source correction or physical uncertainty inferred.",
+    "No native/consumer admission,new source measurement,hardware,operating authority,publication or recovered-laptop merge. Fresh source export/install remain storage-gated."
+  ],
+  "failure_policy": "Exclusive first scientific outcomes;retain every624row/1872decision,old domain exclusions,negative findings and failures. A scientific change after freeze requires a successor and deviation."
+}

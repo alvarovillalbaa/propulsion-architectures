@@ -1,0 +1,112 @@
+{
+  "version": "ae03/variable-damping/1.0.0",
+  "question": "What uniform homogeneous-energy decay holds for every bounded measurable damping history in each old fixed-spin parameter rectangle,without derivative or dwell-time restrictions?",
+  "registration": "Exploratory source extension before the first complete variable-damping matrix. All old constant-parameter energy,steady and onset outcomes exposed. No independent confirmation,external preregistration or novelty claim.",
+  "cohort": {
+    "source_views": 26,
+    "operator_speed_pairs": 17,
+    "parameter_rectangles": 12,
+    "operator_families": 204,
+    "view_parameter_roles": 312,
+    "energy_target_roles": 936,
+    "lyapunov_candidates": 561,
+    "candidate_target_certificates": 1683,
+    "source_kelvin_rows_retained": 1872,
+    "source_kelvin_decisions_retained": 5616
+  },
+  "mass_cards": [
+    {
+      "id": "undamped",
+      "alpha_interval_s_minus1": [
+        "0",
+        "0"
+      ]
+    },
+    {
+      "id": "rate_0p1_to_1",
+      "alpha_interval_s_minus1": [
+        "1/10",
+        "1"
+      ]
+    },
+    {
+      "id": "rate_1_to_10",
+      "alpha_interval_s_minus1": [
+        "1",
+        "10"
+      ]
+    },
+    {
+      "id": "rate_10_to_100",
+      "alpha_interval_s_minus1": [
+        "10",
+        "100"
+      ]
+    }
+  ],
+  "material_cards": [
+    {
+      "id": "no_material_viscosity",
+      "tau_interval_s": [
+        "0",
+        "0"
+      ]
+    },
+    {
+      "id": "tau_1e_minus5_to_1e_minus3",
+      "tau_interval_s": [
+        "1/100000",
+        "1/1000"
+      ]
+    },
+    {
+      "id": "tau_1e_minus3_to_1e_minus2",
+      "tau_interval_s": [
+        "1/1000",
+        "1/100"
+      ]
+    }
+  ],
+  "lyapunov_mixes": [
+    "1/8",
+    "1/4",
+    "1/2"
+  ],
+  "energy_fraction_powers": [
+    1,
+    10,
+    20
+  ],
+  "model": "Fixed M,K0,Omega and K=K0+Omega^2 G. M u_tt+C(t)u_t+K u=0,C(t)=alpha(t)M+tau(t)K0. Alpha,tau are arbitrary bounded measurable functions of time inside the entire old closed rectangle. All finite-energy homogeneous initial states;no derivative,dwell-time,monotonicity or probability assumptions. No varying spin or stiffness.",
+  "common_form": "Use time-independent Cmin=alpha_min M+tau_min K0 and D(t)=C(t)-Cmin>=0. E=[M(v,v)+K(u,u)]/2,Xref=Re M(u,v)+Cmin(u,u)/2. Then Eprime=-C(t)(v,v),Xrefprime=M(v,v)-K(u,u)-Re D(t)(u,v),without Cprime. Classical/Galerkin identities extend through the fixed-form weighted-damping energy closure.",
+  "form_constants": "Reuse pinned L,L0,eta and beta=max(L0,(1-eta)L),d=alpha_min+tau_min beta. Cmin<=cref K,cref=alpha_min/L+tau_min. D<=h K,h=(alpha_max-alpha_min)/L+(tau_max-tau_min). Zeta=max(relative alpha spread,relative tau spread),with0for an identically zero component,gives D<=zeta C(t),so |D(u,v)|^2<=q K(u,u)C(t)(v,v),q=zeta*h. No commuting forms or common modes.",
+  "certificate": "Let l be the80bit lower root of L,epsilon=theta*min(l,4d/(4+dq)),a=1-epsilon/l,U=1+epsilon/l+epsilon*cref. The scalar two-form dissipation bound has mu=d-sqrt(R),R=(d-2epsilon)^2+epsilon^2*d*q. Rationalize mu=N/[d+sqrt(R)],N=4d epsilon-(4+dq)epsilon^2>0. An outward radical upper gives mulow>0. Check both diagonal margins and determinant exactly. Then aE<=F<=UE and Fprime<=-mulow E,so E(t)<=min(1,P exp(-rt))E0,P=U/a,r=mulow/U,for every admitted history.",
+  "constant_limit": "At zero rectangle width q=0,epsilon=theta*min(l,d),sqrt(R)=d-2epsilon and mu=2epsilon exactly. Recover old constant-parameter a,U,P,r and candidate horizons. Authored point-card controls check this algebra;positive source rectangles have nonzero width.",
+  "horizons": "For target2^-n let k be the smallest nonnegative integer with P<=2^k,m=k+n and T=m/r. Since exp(1)>2,for every real t>=T,E(t)/E(0)<2^-n for nonzero initial energy. Select the least of the three registered sufficient T values,breaking ties by mix order. No logarithm approximation,time grid,eigenmode cutoff or actual minimum settling claim. Zero initial energy stays zero. Energy fraction is not amplitude fraction or relative steady-error budget.",
+  "undamped": "If d=0 the admitted class contains the identically undamped history,which conserves every nonzero initial energy. No uniform finite horizon below one is possible. This is not failure of every other history or instability.",
+  "root_bits": 80,
+  "audit": "No new primary kernel/study import. Separate112bit binary root checks to the same80bit outer report,expanded discriminant and equivalent determinant polynomial,looped binary-prefactor ceilings and independent minimum/tie selection. Rebuild204families,561witnesses,1683candidate horizons and936view-target joins. Pure scalar root caches may be reused. Source operator/geometry bounds are pinned premises,not new quadrature/eigenvalue solves. Fraction,I/O,source data,metadata and written energy proof shared.",
+  "units": {
+    "mass_rate": "1/s",
+    "bending_viscosity_time": "s",
+    "squared_frequency": "1/s2",
+    "energy_prefactor": "1",
+    "energy_rate": "1/s",
+    "horizon": "s",
+    "relative_total_transient_energy": "1",
+    "rotation": "rpm",
+    "damping_spread_to_stiffness": "s",
+    "relative_damping_spread": "1",
+    "cross_form_product": "s"
+  },
+  "limits": [
+    "Same authored beam coefficients and hypothetical damping intervals. Arbitrary histories are a model sensitivity,not identified temperature-dependent material loss,calibrated uncertainty or new physical data.",
+    "Homogeneous energy,or differences with identical forcing and damping histories only. No transfer of the old fixed periodic phasor,onset amplitude or steady-error guarantees to arbitrary time-varying damping.",
+    "Fixed geometry,spin,mass and stiffness. No spinup,thermoelastic energy changes,aerodynamic feedback,pointwise stress,fatigue,gyroelastic stability or rotor qualification.",
+    "Sufficient energy-fraction horizons,minimized only over three declared common Lyapunov witnesses. No sharp semigroup rate,actual first-entry time,optimal physical settling or amplitude-fraction claim.",
+    "Weighted finite-energy closure of the stated nonautonomous linear form model;no formal proof assistant,independent human proof review or empirical validation. Source spectral and geometry estimates remain shared accepted premises.",
+    "All old26views,1872Kelvin rows,5616decisions,source-domain labels,numerical discrepancies,failures and first outcomes remain unchanged.",
+    "No new measurement,empirical source body,native/consumer admission,hardware,operating authority,publication,installation,source-tree copy or recovered-laptop merge. Fresh export/install remains storage-gated."
+  ],
+  "failure_policy": "Exclusive first attempts and outcomes. Preserve every negative/absent role. Any frozen mathematical or input change requires a successor and deviation record."
+}

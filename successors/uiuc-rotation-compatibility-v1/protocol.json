@@ -1,0 +1,17 @@
+{
+  "study": "ae03/uiuc-rotation-compatibility/1.0.0",
+  "source_sha256": {
+    "successors/curve-compatibility-v1/inputs.json": "3c34c95045da6a8a03d09718d3a2665de432b206b634dd55cdb620744a5cf088",
+    "successors/advancing-propeller-v1/results/acquisition.json": "28032b684ce649dca3841d0f530d1e1ba4a9d6bc509c4cc2c0e043c6cda57f6f",
+    "successors/advancing-propeller-v1/model.py": "3e60f5cd4499554432e60bdad4f16ec9532b7e39331eb2afa2a01094bfb22489",
+    "successors/measurement-dependencies-v1/reference.md": "352307d55f36a1a815495a43280f3dd05a1f149c4c32a05220baa5833c164ef8"
+  },
+  "rotation_multiplier": ["0.9", "1.1"],
+  "expected_numeric_rows": 106,
+  "factor_bisections": 16,
+  "max_split_depth": 39,
+  "max_cells": 4000,
+  "measurement_model": "Scale only the higher-RPM run's post-reduction rotation relative to the reference run. Corrected velocity, thrust, torque, density and diameter stay fixed. Enlarge both coefficient half-last-decimal widths by one common nonnegative factor. In the outer comparison allow individual J values inside their original half-last-decimal boxes, with no scaling of those horizontal widths before the rotation transformation.",
+  "domain": "Each pair uses one fixed positive J strip contained in both runs for every permitted J reading and every rotation multiplier. Preserve all signed source rows. Printed eta has no independent role.",
+  "lineage": "A floating-point gain walk on fixed printed coordinates and exact development probes informed the bounded search. The final proof uses rational gain intervals and an independent quadratic audit."
+}

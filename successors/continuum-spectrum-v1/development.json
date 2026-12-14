@@ -1,0 +1,33 @@
+{
+  "checks": [
+    {
+      "exit_code": 0,
+      "runtime": "3.12.14",
+      "seconds": 6.106,
+      "stderr": "..................\n----------------------------------------------------------------------\nRan 18 tests in 5.963s\n\nOK\n",
+      "stdout": ""
+    },
+    {
+      "exit_code": 0,
+      "runtime": "3.11.16",
+      "seconds": 6.061,
+      "stderr": "..................\n----------------------------------------------------------------------\nRan 18 tests in 5.884s\n\nOK\n",
+      "stdout": ""
+    }
+  ],
+  "fixture": "Exact two-level Temple identity,constant coupled rod,manufactured variable-coefficient sine eigenfunction,flux shooting and analytic zero-spin controls;not registered blade data.",
+  "new_dependencies_or_environments": 0,
+  "new_physical_observations": 0,
+  "preseal_failures": [
+    {
+      "path": "../../docs/results/2026/11-18/continuum-spectrum-development-failure-01.json",
+      "sha256": "18f9b9cbc2acb34806c1540297b123f0bc31059e7672d0c7d6744658141b7d9f"
+    }
+  ],
+  "registered_continuum_cases_evaluated_before_freeze": 0,
+  "source_static_cases_and_finite_contrasts_already_exposed": true,
+  "stage": "preseal",
+  "status": "PASS",
+  "tests_per_runtime": 18,
+  "version": "ae03/continuum-spectrum/1.0.0"
+}

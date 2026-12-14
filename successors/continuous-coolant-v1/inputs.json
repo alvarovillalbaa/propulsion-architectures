@@ -1,0 +1,48 @@
+{
+  "coefficient_interpretation": "Exact executed binary64 coefficients from native operation order;not exact real design coefficients or measurement.",
+  "conditions": [
+    "source_ambient",
+    "hot_320K"
+  ],
+  "cooling_design": {
+    "constant_300s": {
+      "capacity_J_K": 230716.67763398407,
+      "conductance_W_K": 4272.531067296001,
+      "cooling_mass_kg": 76.90555921132803,
+      "cooling_rating_W": 192263.89802832005
+    },
+    "falling_30s": {
+      "capacity_J_K": 230716.67763398407,
+      "conductance_W_K": 4272.531067296001,
+      "cooling_mass_kg": 76.90555921132803,
+      "cooling_rating_W": 192263.89802832005
+    },
+    "native_light": {
+      "capacity_J_K": 230716.67763398407,
+      "conductance_W_K": 4272.531067296001,
+      "cooling_mass_kg": 76.90555921132803,
+      "cooling_rating_W": 192263.89802832005
+    },
+    "reversal_60s": {
+      "capacity_J_K": 230716.67763398407,
+      "conductance_W_K": 4272.531067296001,
+      "cooling_mass_kg": 76.90555921132803,
+      "cooling_rating_W": 192263.89802832005
+    },
+    "rising_30s": {
+      "capacity_J_K": 230716.67763398407,
+      "conductance_W_K": 4272.531067296001,
+      "cooling_mass_kg": 76.90555921132803,
+      "cooling_rating_W": 192263.89802832005
+    },
+    "steps_45s": {
+      "capacity_J_K": 230716.67763398407,
+      "conductance_W_K": 4272.531067296001,
+      "cooling_mass_kg": 76.90555921132803,
+      "cooling_rating_W": 192263.89802832005
+    }
+  },
+  "producer_inputs_sha256": "7c84e42bf3a53919926260494959d194185085ed66e5be5e59f9252eba7abc29",
+  "producer_study_sha256": "6f812fb66aa786ce0c3cea20b17e73f373aa5d0ac4e59998ff87b6f3ebd085a9",
+  "schema_version": "ae03-coolant-inputs/1.0.0"
+}

@@ -1,0 +1,15 @@
+{
+  "tier": "T2_authored_joint_channel_geometry",
+  "shape_families": ["LIPSCHITZ", "NONINCREASING_LIPSCHITZ"],
+  "L": "1",
+  "points": [
+    {"id": "toy:left", "x": "0", "a": "0", "b": "0", "channels": {"CT": ["3/2", "3/2"], "CP": ["3/2", "3/2"]}},
+    {"id": "toy:middle", "x": "1", "a": "1/2", "b": "3/2", "channels": {"CT": ["0", "0"], "CP": ["3/2", "3/2"]}},
+    {"id": "toy:right", "x": "2", "a": "2", "b": "2", "channels": {"CT": ["0", "0"], "CP": ["0", "0"]}}
+  ],
+  "independent_zero_allowance_witnesses": {
+    "CT": {"coordinates": ["0", "3/2", "2"], "values": ["3/2", "0", "0"]},
+    "CP": {"coordinates": ["0", "1/2", "2"], "values": ["3/2", "3/2", "0"]}
+  },
+  "purpose": "Each channel separately has exact optimum0 with a different middle coordinate. A shared middle coordinate requires epsilon>=1/4; CT supplies one separation and CP the next. This is authored mathematics,not an additional physical observation."
+}

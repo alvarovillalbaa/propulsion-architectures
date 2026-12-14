@@ -1,0 +1,21 @@
+{
+  "external_preregistration": false,
+  "files_sha256": {
+    "README.md": "37d38074e3e8e0cbb1902dd5516ceb5f82de8d4570bea0e27a93e1e32140497e",
+    "audit.py": "86dd49e1dd2833b286e4edcdc6280aa0fa8528c34075a53c79fbfc8d2829ad2f",
+    "common.py": "24f371c0027a21b25dce40c7033ef872d5c6384225aacf8c6bb84216f9252ac2",
+    "finite_elements.py": "82741b7b9f996ed0eba6b9c73f31a4629bcfe3a98af87c334b237abed4e2935e",
+    "inputs.json": "c8cbdbffafe609dd1127530e3f37f6ebf599ac9d887f0ff6f9a1a8bddd65b7b4",
+    "kernel.py": "fd63a3f0cf428d8179259b2a5193ec21487030b37f5b931e6399d06de61e9360",
+    "numeric.py": "a1d6a2e2759f05901425d7d7f1aea0073d80096dcde74a34d8192e714a525672",
+    "protocol.json": "5218187958fd056e30595f55859550ed0c1cd624a23fe38ac2b6ddbd0de8f392",
+    "reference.md": "1c63902e15c62a532fcf31f20266a00e02c2d964244d4cbc77fe1237041e35e6",
+    "source-binding.json": "88049368ec07579f7851d90ae69447ce8a4ffad9f7aea28c2bd3736037fa80d7",
+    "source-review.json": "b79661ba6720043e6a575a22018313fa58f2adf7d42e8a7285eb87ad7dec11e5",
+    "study.py": "f3fd5014285b28b78d625058048f4f7f66b4e135c74095bd0e7665ec184a5e67",
+    "tests/test_root_inertia.py": "0f00fa051c02e94d31e05cd770dd07eed07cdf0f51530e1f24c5542bc878c065"
+  },
+  "local_freeze_before_first_new_matrix": true,
+  "recorded_at": "2026-11-19T01:51:47.668003+00:00",
+  "version": "ae03/root-inertia/1.0.0"
+}

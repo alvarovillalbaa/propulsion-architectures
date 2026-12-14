@@ -1,0 +1,25 @@
+{
+  "binding_version": "ae03/thermochemical-input-pin/1.0.0",
+  "dataset_id": "nist-janaf-fourth-edition-298.15K-v1",
+  "mass_convention": "NIST WebBook H2/O2 identity-header molecular weights interpreted as g/mol; water molar mass derived by exact stoichiometric closure, not independently rounded WebBook water mass. Bookkeeping convention, not isotope/metrology precision.",
+  "mass_source_urls": [
+    "https://webbook.nist.gov/cgi/cbook.cgi?ID=C1333740&Mask=1",
+    "https://webbook.nist.gov/cgi/cbook.cgi?ID=C7782447&Mask=1"
+  ],
+  "producer_code_sha256": "4efcfda54707625ecceed19d1586bc4c44456b5799604a75f41b36410ff06d63",
+  "producer_payload_canonical_sha256": {
+    "ideal_gas-oxygen-external": "2ef6280e4bcec7570286259fb34ab44b045f572a60cd80c393f0fe447644e28b",
+    "ideal_gas-oxygen-onboard": "25435fb210e15637dfd3a42f0545b2be95fbbeeef04209b150967e1aaa72bacd",
+    "liquid-oxygen-external": "c2d00efeeb617f92548d3573a83ece89b19f5d524665360acbec9a0d01ae0def",
+    "liquid-oxygen-onboard": "f61499e9e5568ee46c6d611e40f163f999958282f493d64dc8506b1b8ec6510e"
+  },
+  "producer_schema_version": "en02/standard-thermodynamics/1.0.0",
+  "provenance_scope": "Four immutable producer outputs copied as data; no producer package import or actual device/instrument authentication.",
+  "source_transcription_sha256": "73905059084b61a8cd8efb12e612a6d01ab31200f50094316b8f25df2cbdbc19",
+  "source_urls": [
+    "https://janaf.nist.gov/tables/H-050.html",
+    "https://janaf.nist.gov/tables/H-063.html",
+    "https://janaf.nist.gov/tables/H-064.html",
+    "https://janaf.nist.gov/tables/O-029.html"
+  ]
+}

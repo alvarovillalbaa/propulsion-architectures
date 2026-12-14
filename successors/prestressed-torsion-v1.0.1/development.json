@@ -1,0 +1,30 @@
+{
+  "checks": [
+    {
+      "exit_code": 0,
+      "fixture_sha256": "afd1b9ba37e3d04cf36b02a516e14bd22ad83066dc7b7797f557bde10f9cdea4",
+      "runtime": "3.12.14",
+      "seconds": 9.683,
+      "stderr": "........................\n----------------------------------------------------------------------\nRan 24 tests in 9.444s\n\nOK\n",
+      "stdout": ""
+    },
+    {
+      "exit_code": 0,
+      "fixture_sha256": "afd1b9ba37e3d04cf36b02a516e14bd22ad83066dc7b7797f557bde10f9cdea4",
+      "runtime": "3.11.16",
+      "seconds": 9.601,
+      "stderr": "........................\n----------------------------------------------------------------------\nRan 24 tests in 9.356s\n\nOK\n",
+      "stdout": ""
+    }
+  ],
+  "distinct_fixture_cross_runtime_bytes_identical": true,
+  "fixture": "Authored eta.17,pitchpi/6,ratio1.2,root.3,cubic.09,N32,scale1;not registered blade input.",
+  "new_dependencies_or_environments": 0,
+  "preseal_test_failures": [],
+  "registered_cases_freshly_evaluated_before_successor_freeze": 0,
+  "source_conditions_and_v1_outcomes_already_exposed": true,
+  "stage": "preseal",
+  "status": "PASS",
+  "tests_per_runtime": 24,
+  "version": "ae03/prestressed-torsion/1.0.1"
+}

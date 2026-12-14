@@ -1,0 +1,21 @@
+{
+  "before_first_complete_280score_matrix": true,
+  "development_controls_exposed": true,
+  "external_preregistration": false,
+  "files_sha256": {
+    "README.md": "f9462cf89318bcc69f7e570e336b8072ef9bc29ec1095dd6fe7e18ace25b2a9f",
+    "analytic.py": "0914a3f5424ee8e599f96975f2168b4a8075938e606d753305ff1ff0e0ec53cb",
+    "audit.py": "6330af2b7a4048980de52f91659ae6f142115349a4e3e23bd6360bb42e707a00",
+    "derivation.md": "97f271747fec03b786c3e0ec1943faf4ec06fbf36c51b5b8166f9851a8b7d0a6",
+    "protocol.json": "37a8fb27e2b9f052d1bec54f49bc00d26afd196450109d999db19e61056404e6",
+    "record.py": "a6cc567c9d470f4c9e32c64881f7771df7e0189bcfbb386edbf1ddb57097ddb6",
+    "solver.py": "55357c7db63fca57d4851635a073471857b3a4ef15b2f4607ceb8259a4998e5c",
+    "source-binding.json": "bb7f80af308576f29f11f5938816bff9d53a95a19c40577e9607671765efb55a",
+    "study.py": "48984d002a46f743ac79c4e11dd7cb8fbd76507a5d150075893145bd45774a3b",
+    "tests/README.md": "65db7c255806c5cd30aa53d2c9a94f9752d526f3a60b7cb82384808957e135ce",
+    "tests/unit/test_layers.py": "d8f749a5373d1acb2ab0de131610dd2e94f9d438963c30b2ed75bacb62c3211f"
+  },
+  "recorded_at": "2026-11-20T10:55:36.326722+00:00",
+  "source_authored_cases_already_exposed": 8,
+  "version": "ae03/rotating-extrema/1.0.0"
+}

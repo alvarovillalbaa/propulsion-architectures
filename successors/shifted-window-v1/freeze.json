@@ -1,0 +1,19 @@
+{
+  "before_first_complete_matrix": true,
+  "external_preregistration": false,
+  "files_sha256": {
+    "README.md": "d226de686203813b2bdf6c110796f1c4cf8085ac27aad169ffc39db7e2b746ea",
+    "audit.py": "5e3e824be789a66b0c8c5d5c9e9f3097085395e201064cba4ceff232c64a6742",
+    "derivation.md": "396941f0141a4145244e86e6a271cb769af651d466e9d805a17f81772651d927",
+    "kernel.py": "ebb2f96e73ee9e7d95cca5cdb6d1d004809b9675e91666f259f234b736a48810",
+    "protocol.json": "8b76f679146454a1a0c96197175592fc8b69c4567daa172d9f36c598013bd2e7",
+    "record.py": "fdc3fc53b1810b396478758acd219e48fb79386b480c0ec833920657a018d0fe",
+    "source-binding.json": "a5d882b2de055a43dd4014fc63afc3ec5bae0051f45ba24dda5b18f37a22586a",
+    "source-review.md": "254ca360573de9b7cfe33b9e3e10c37a41ec829e4c4bc95fbd81dcc6c9af6707",
+    "study.py": "8c8dd54c4b9dc2781a5909d939df1741d0e2dc0f400acabba7a826f65dfb90d1",
+    "tests/unit/test_shifted.py": "225688a0de8833d5d925a45499cb9219be79103c7f43d31b209bb9055982d4c7"
+  },
+  "parent_outcomes_and_authored_controls_exposed": true,
+  "recorded_at": "2026-11-21T13:17:47.739709+00:00",
+  "version": "ae03/shifted-window/1.0.0"
+}

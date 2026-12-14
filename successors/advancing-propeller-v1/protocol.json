@@ -1,0 +1,16 @@
+{
+  "version": "ae03/advancing-propeller/1.0.0",
+  "question": "What do six published advancing propeller sweeps imply about shaft-to-propulsive efficiency, printed-number consistency, ideal disk power and maxima of declared coefficient interpolants?",
+  "classification": "Source-exposed descriptive analysis of published experimental coefficients; numerical certification of representations, not new measurements or calibrated physical bounds.",
+  "acquisition": {"exact_direct_GETs": 6, "max_bytes_each": 65536, "max_seconds_each": 45, "redirects": 0, "automatic_retries": 0, "fallbacks": 0, "retain_every_terminal_outcome": true},
+  "processing": {"columns": ["J", "CT", "CP", "eta"], "number_grammar": "signed fixed-point decimal, no exponent", "max_rows_each": 512, "strictly_increasing_J": true, "all_signed_rows_retained": true},
+  "definitions": {"J": "V/(nD)", "CT": "T/(rho*n^2*D^4)", "CP": "Pshaft/(rho*n^3*D^5)", "eta": "J*CT/CP", "all_reported_quantity_units": "1", "n": "revolutions per second, not radians per second"},
+  "printed_consistency": "Independent half-last-decimal closed boxes, intersection of recomputed eta range with printed eta box; only a conditional rounding hypothesis, not measurement uncertainty, independence or metrology.",
+  "ideal_disk": "For J>=0,CT>0,CP>0 only: CPideal=CT*(J+sqrt(J^2+8*CT/pi))/2. Enclose pi via alternating Machin series and sqrt by integer arithmetic; classify printed-point power gap without claiming calibrated physical violation or loss attribution.",
+  "interpolation": "Piecewise affine CT(J),CP(J), restricted to nonnegative thrust and strictly positive CP. Split at exact CT=0. No extrapolation, smoothing, interpolation of published eta, or physical accuracy bound. Exclude cells with any nonpositive CP from maxima and report them.",
+  "maximum": "Compare every admitted endpoint and each interior maximum. For CT=aJ+b,CP=cJ+d, derivative numerator D=acJ^2+2adJ+bd and D'=2aCP. At a<0 a unique maximum exists iff D(left)>0>D(right); bisect to width<=2^-48. At a>=0 endpoints suffice. Retain ties and boundary maxima; do not infer physical optimum beyond support.",
+  "independent_audit": "Separate Decimal parsing and Decimal100 arithmetic; Gauss-Legendre pi; closed quadratic stationary points including degeneracies; independently clipped supports and global candidate extrema. Recheck exact bisection signs and all row fields. Shared definitions/selection declared.",
+  "proof_limits": ["No physical uncertainty or specimen identity", "No Reynolds attribution from unmatched runs", "No geometry or material card admission", "No aircraft mission or installed-system efficiency", "No untouched holdout", "No operating authority"],
+  "source_export_and_installation": "Not executed while Storage Guard reserve fails. Existing standard-library runtimes only.",
+  "freeze_policy": "Freeze scientific sources before local acquisition/full processing. Preserve first reports; any scientific correction requires successor plus deviation. Source bodies are separately bound by acquisition hash."
+}

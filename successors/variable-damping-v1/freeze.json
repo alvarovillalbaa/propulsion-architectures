@@ -1,0 +1,18 @@
+{
+  "before_first_complete_matrix": true,
+  "external_preregistration": false,
+  "files_sha256": {
+    "audit.py": "53a3f2bc56c71aecb2743beee31612d3289d3a75cf62b0ffae4754a233f85f3c",
+    "independent.py": "d2b895f190132e227f5a70c3370ca7acd91897c296b237ed5f6eb510f71f7054",
+    "kernel.py": "e0b9c0a92c3ca534122fcb251e163a915bd78c75d576b8018e264deb63bccb8a",
+    "protocol.json": "d0246d6e84caae6d1d67d429560da5a7ba2ccf54dfb9574e376a48ca752120c5",
+    "record.py": "e971fe49dd6002d6d0e779c8055b7b05e45ab111b1cacb4e17a119efc53fce25",
+    "reference.md": "c2d1d2f5f039090665ab68e082f00ed2d0cfc477e01f2287007c1c34f7893bb5",
+    "source-binding.json": "4872887aba671e31338be30dc764b972dcce6f412679adca00a31243ef1d2752",
+    "study.py": "d7440c54faa54962b6180c24941daf1cd27f600089cdc09dd9711c556494a3b6",
+    "tests/unit/test_variable_damping.py": "daef4cfae6174ccec2886acc78b7dd99b34a019111ba5dad090df50e826c741c"
+  },
+  "recorded_at": "2026-11-22T12:30:22.877380+00:00",
+  "source_outcomes_already_exposed": true,
+  "version": "ae03/variable-damping/1.0.0"
+}

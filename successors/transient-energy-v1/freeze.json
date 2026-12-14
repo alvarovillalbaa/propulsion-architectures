@@ -1,0 +1,19 @@
+{
+  "before_first_complete_matrix": true,
+  "external_preregistration": false,
+  "files_sha256": {
+    "audit.py": "05f9d13298259ed262a58f7cd46c93c72b09aa440bf3731814af7c6e9e789eea",
+    "independent.py": "0b5dc28bde2699c10727ed8af49818fe83e0492ce6e786a5af61b24c152eb409",
+    "kernel.py": "479b6abb1cf8a054da4331f610ce0539b91a91e6e5102bb9905e9b58ef90cc37",
+    "protocol.json": "fb606b3c5f282ead6b91ebe252f501f836d61380b9c8bb87523f792892c3aea2",
+    "record.py": "125c4cad52615126495df640e7b9bdc235d1052f31c612944093298a00483042",
+    "reference.md": "74d60e0d40332d32c4fc40a6b55cb4a2aff202645b01fefa892f7def4dcf02a0",
+    "source-binding.json": "02e8747b451c93436b52b78a898549a6093e6d02c88d43d327e1ffef1f04ed74",
+    "source.py": "837bebe48fc9dd046162245faa0d895431390c0ea582f5e6e5484469e2b63c4c",
+    "study.py": "42a7db7ce9ca11524bd9c3f3df1488dd7f0ab39c00a696ef3a9f04dd1354d826",
+    "tests/unit/test_transient_energy.py": "16356f24ebc108bcaf79e8db9d5d53a4e37e3b6ba4f6c5105cf9b0aababb2a51"
+  },
+  "recorded_at": "2026-11-22T10:25:39.831537+00:00",
+  "source_outcomes_already_exposed": true,
+  "version": "ae03/transient-energy/1.0.0"
+}

@@ -1,0 +1,10 @@
+{
+  "study": "ae03/hunter-joint-speed-window/1.0.0",
+  "parent_receipt_sha256": "fd7d77dc2bf927a9af68dcfd62bf989e8280ca94efdf64f52c8761aec2c33444",
+  "frequency_halfwidth_Hz": "0.005",
+  "independent_speed_halfwidth_rpm": "0.5",
+  "primary": "At each Hunter pitch, bound the minimum common relative frequency discrepancy when each native reading may independently shift within its speed and frequency display allowances. Test whether the joint two-mode shape restriction at zero pitch still excludes the readings.",
+  "construction": "Use the verified printed-speed witness to bound ordinate ranges at any better fit. Propagate raw observed bounds through the first-mode chords, then through trace bounds at the measured second-mode rows. Enclose interpolation weights over the squared speed intervals. Use every ordered triple to derive a rational LP relaxation. For a feasible counterpart, start at the printed speeds and make at most two ordered sweeps through the lower and upper speed endpoints, accepting a change only when it improves the exact fixed-speed fit.",
+  "controls": "Verify interval interpolation and extrapolation bounds from literal corner formulae. Check each positive dual weight against a valid relaxed constraint. Check the original measured windows, modal ordering and both concavity inequalities at every knot of the attainable witness.",
+  "scope": "The first two measured bending modes are assumed to be the two lowest in a single symmetric affine-in-speed-squared model at fixed pitch. The speed and frequency windows are sensitivities at printed resolution. This test preserves the distinction between necessary shape and a fitted physical model."
+}

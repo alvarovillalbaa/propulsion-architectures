@@ -1,0 +1,19 @@
+{
+  "before_first_complete_matrix": true,
+  "external_preregistration": false,
+  "files_sha256": {
+    "README.md": "48779401339f0ffa06b202329c56204652b99fb1824dafae893a12832baadaba",
+    "audit.py": "0a103384df472446f96be21a4df1154612356e8000f49ed24dd464819515a8ff",
+    "inputs.json": "d18044a135869aebd136a2cfe6e5c4ba5ebe9d455d104b46132c4423417d8eea",
+    "model.py": "c1fb95e32e35e10d6b7b0166796d8c6a7994f291d3ba897682ca42d3702f25ad",
+    "protocol.json": "9e7b2e72cbdd344cd436d1d704c805d7de9fac240520b7bf8dde4c2d890d56d7",
+    "record.py": "061c61ef6d43221fd9096e0040b8033ec133557dc3d6b80e5db9310180db3614",
+    "reference.md": "743fbb0a049fe3d31afd30082b082c9a70e39fc33da27bc613a5eea164cc17c3",
+    "source-binding.json": "ace2f8773289eb4ab2f115228a630b05ca0f14e4733e89ba0407d1291289bfcf",
+    "source-review.json": "f18bb06dfaba937e059620ea6127ff24b86974bb9f137c307d969bfca4d341a7",
+    "study.py": "82a6db65595d3eb2a20898fa42872476088faddff35e425219eebf03dbca902a",
+    "tests/test_two_mode.py": "6c8d309d2bf84b923bfbab96feec94b30f03527f88b6f73073eb16765c8a948d"
+  },
+  "recorded_at": "2026-11-19T10:23:04.177504+00:00",
+  "version": "ae03/two-mode-inference/1.0.0"
+}
