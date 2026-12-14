@@ -1,0 +1,18 @@
+{
+  "audit_sha256": "ff88ddd136375102d80a711ba3d61a1d866b3da6088d3d4545dcd74ef6b2e67d",
+  "audit_status": "PASS",
+  "authored_strain_screen_counts": {
+    "FAIL": 9,
+    "INDETERMINATE": 0,
+    "PASS": 27
+  },
+  "checks": 764,
+  "enclosed_model_cases": 36,
+  "errors": [],
+  "exit_code": 0,
+  "runtime": "3.12.14",
+  "seconds": 69.103,
+  "status": "PASS",
+  "stderr": "0.25 0 0 PASS errors 0\n0.25 0 1/4 PASS errors 0\n0.25 0 1/2 PASS errors 0\n0.25 1200 0 PASS errors 0\n0.25 1200 1/4 PASS errors 0\n0.25 1200 1/2 PASS errors 0\n0.25 6000 0 PASS errors 0\n0.25 6000 1/4 PASS errors 0\n0.25 6000 1/2 PASS errors 0\n0.25 12000 0 FAIL errors 0\n0.25 12000 1/4 FAIL errors 0\n0.25 12000 1/2 FAIL errors 0\n1/3 0 0 PASS errors 0\n1/3 0 1/4 PASS errors 0\n1/3 0 1/2 PASS errors 0\n1/3 1200 0 PASS errors 0\n1/3 1200 1/4 PASS errors 0\n1/3 1200 1/2 PASS errors 0\n1/3 6000 0 PASS errors 0\n1/3 6000 1/4 PASS errors 0\n1/3 6000 1/2 PASS errors 0\n1/3 12000 0 FAIL errors 0\n1/3 12000 1/4 FAIL errors 0\n1/3 12000 1/2 FAIL errors 0\n0.4 0 0 PASS errors 0\n0.4 0 1/4 PASS errors 0\n0.4 0 1/2 PASS errors 0\n0.4 1200 0 PASS errors 0\n0.4 1200 1/4 PASS errors 0\n0.4 1200 1/2 PASS errors 0\n0.4 6000 0 PASS errors 0\n0.4 6000 1/4 PASS errors 0\n0.4 6000 1/2 PASS errors 0\n0.4 12000 0 FAIL errors 0\n0.4 12000 1/4 FAIL errors 0\n0.4 12000 1/2 FAIL errors 0\n",
+  "stdout": "ff88ddd136375102d80a711ba3d61a1d866b3da6088d3d4545dcd74ef6b2e67d\n"
+}

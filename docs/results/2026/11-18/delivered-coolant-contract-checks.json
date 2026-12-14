@@ -1,0 +1,59 @@
+{
+  "status": "PASS",
+  "new_FND01_artifacts": [
+    {
+      "path": "docs/results/2026/11-18/delivered-coolant-study.artifact.json",
+      "sha256": "e763392e6387afab43b5eae2819345c9efe9b5bb98ed498583a0fc5d3f6100bb",
+      "payload": "successors/delivered-coolant-v1/results/study.json"
+    },
+    {
+      "path": "docs/results/2026/11-18/delivered-coolant-crosscheck.artifact.json",
+      "sha256": "86836a5690121a88f0c88b8cfbafb14a2fa3158a546aebf9e649724b871a3ebf",
+      "payload": "successors/delivered-coolant-v1/results/crosscheck.json"
+    },
+    {
+      "path": "docs/results/2026/11-18/delivered-coolant-freeze.artifact.json",
+      "sha256": "0eb96e6f1af75220b0f05ea8f812493e60917df9c92183cce0f3c8a5e0e021e5",
+      "payload": "successors/delivered-coolant-v1/freeze.json"
+    },
+    {
+      "path": "docs/results/2026/11-18/delivered-coolant-source.artifact.json",
+      "sha256": "01cc29508c8e94c86839186974ff34883b8aa26ac672359e1f4f9547484f0792",
+      "payload": "successors/delivered-coolant-v1/source-contract.json"
+    },
+    {
+      "path": "docs/results/2026/11-18/delivered-coolant-analysis.artifact.json",
+      "sha256": "fb2e1c2688fb919de6d4be868821397f012f553b4ff613645d4bfb9d823121b4",
+      "payload": "docs/results/2026/11-18/delivered-coolant-analysis-v1.0.1.json"
+    },
+    {
+      "path": "docs/results/2026/11-18/delivered-coolant-table.artifact.json",
+      "sha256": "757c822e9eafebbfb871464ad82222e409c8fc0d9c3dc5d3789d6c190b67b802",
+      "payload": "docs/results/2026/11-18/delivered-coolant.csv"
+    }
+  ],
+  "tamper_rejections": [
+    {
+      "case": "hash",
+      "rejected": true,
+      "codes": [
+        "payload.digest"
+      ]
+    },
+    {
+      "case": "escape",
+      "rejected": true,
+      "codes": [
+        "path.unauthorized"
+      ]
+    },
+    {
+      "case": "version",
+      "rejected": true,
+      "codes": [
+        "schema.const"
+      ]
+    }
+  ],
+  "no_environment_installed": true
+}

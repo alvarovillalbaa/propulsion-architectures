@@ -1,0 +1,32 @@
+{
+  "checker_sha256": "2314cb6ae105176b2a03fb7dd21f40f17d04bda40b688da652177f41df8e9139",
+  "comparisons": 174,
+  "development": {
+    "classification": "Manufactured identities and nonregistered600K oracles, not the18case main matrix",
+    "new_physical_observations": 0,
+    "oxygen700_upper_minus_lower": {
+      "cp": "0.000679941653061224489795918367346938775510204081632653061224489795918367346939",
+      "h": "-1.714022032142857142857142857142857142857142857142857142857142857142857142858",
+      "s": "-0.00344613072833856410471648140299123799228645637122392301144161878011217340066"
+    },
+    "private_context_hostile_caller": "PASS"
+  },
+  "errors": [],
+  "maximum_absolute_difference": "8.160693637E-65",
+  "numerical_support": "1E-50",
+  "producer_inputs": [
+    {
+      "case_id": "T500-reference",
+      "name": "T500-reference.unit.json",
+      "raw_sha256": "e9d29581153024ca43b2fa49250f457db690913e41790ebea075bc87314dad48"
+    },
+    {
+      "case_id": "T700-all_high",
+      "name": "T700-all_high.unit.json",
+      "raw_sha256": "d8ede6449c1bed6263003509482475064fea9956764b4b609f711b4f5bd64dfc"
+    }
+  ],
+  "reference_sha256": "b7572fcab0ab06146c669eac1f6fd7bdfbb74d172fc54546f2e048381052379e",
+  "result": "PASS",
+  "scope": "Data-only independent reference arithmetic; no producer/consumer imports, main matrix execution, physical validity or rights grant."
+}

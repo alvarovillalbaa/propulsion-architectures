@@ -1,0 +1,16 @@
+{
+  "derivation_verified_by_proof_assistant": false,
+  "directed_squared_RPM_bounds_checked": 4,
+  "independent_rational_source_formula_readback": true,
+  "numeric_frozen_report_continuum_certificate_flag_unchanged": true,
+  "numerical_case_counts_matching_separate_theorem": 9,
+  "polynomial_spectra_counts_matching_separate_theorem": 9,
+  "proof_sha256": "4c4703659e606af4fa3be263224f26cb213e1cfd0f2032e9d18744efe357fd2a",
+  "status": "PASS",
+  "theorem_authored_tests_per_runtime": 5,
+  "theorem_exact_report_replays": [
+    "Python3.12.14",
+    "Python3.11.16"
+  ],
+  "timing": "Postcapture analytic derivation, not new empirical confirmation."
+}

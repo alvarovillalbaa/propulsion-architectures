@@ -1,0 +1,41 @@
+{
+  "status": "PASS",
+  "checks": [
+    {
+      "command": [
+        "/opt/homebrew/bin/python3.11",
+        "-B",
+        "successors/continuous-coolant-v1/study.py",
+        "replay",
+        "--freeze-sha256",
+        "311344ce9e0a2e0d50e9603e6a39efafd8b330a40ce9176d6776c4b3c4917715",
+        "--study-sha256",
+        "f329c7f7bb53eec5202a0d9dc033181b03893981ebcbb276dbf7fabb8f74fb15",
+        "--audit-sha256",
+        "a8717a180f968e00353501a4c5aee7a94bc2c50f5c202f3b99bdb1356b3430ce"
+      ],
+      "exit_code": 0,
+      "elapsed_s": 21.107483291998506,
+      "stdout": "{\"profile_completed\": \"native_light\", \"conditions_retained\": 6}\n{\"profile_completed\": \"falling_30s\", \"conditions_retained\": 12}\n{\"profile_completed\": \"rising_30s\", \"conditions_retained\": 18}\n{\"profile_completed\": \"reversal_60s\", \"conditions_retained\": 24}\n{\"profile_completed\": \"steps_45s\", \"conditions_retained\": 30}\n{\"profile_completed\": \"constant_300s\", \"conditions_retained\": 36}\n{\"status\": \"PASS\", \"file\": \"study.json\", \"sha256\": \"f329c7f7bb53eec5202a0d9dc033181b03893981ebcbb276dbf7fabb8f74fb15\"}\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "/opt/homebrew/bin/python3.11",
+        "-B",
+        "successors/continuous-coolant-v1/study.py",
+        "audit-replay",
+        "--freeze-sha256",
+        "311344ce9e0a2e0d50e9603e6a39efafd8b330a40ce9176d6776c4b3c4917715",
+        "--study-sha256",
+        "f329c7f7bb53eec5202a0d9dc033181b03893981ebcbb276dbf7fabb8f74fb15",
+        "--audit-sha256",
+        "a8717a180f968e00353501a4c5aee7a94bc2c50f5c202f3b99bdb1356b3430ce"
+      ],
+      "exit_code": 0,
+      "elapsed_s": 47.475688041995454,
+      "stdout": "{\"profile_audited\": \"native_light\", \"interval_containments\": 180}\n{\"profile_audited\": \"falling_30s\", \"interval_containments\": 360}\n{\"profile_audited\": \"rising_30s\", \"interval_containments\": 540}\n{\"profile_audited\": \"reversal_60s\", \"interval_containments\": 720}\n{\"profile_audited\": \"steps_45s\", \"interval_containments\": 900}\n{\"profile_audited\": \"constant_300s\", \"interval_containments\": 1080}\n{\"status\": \"PASS\", \"file\": \"independent.json\", \"sha256\": \"a8717a180f968e00353501a4c5aee7a94bc2c50f5c202f3b99bdb1356b3430ce\"}\n",
+      "stderr": ""
+    }
+  ]
+}

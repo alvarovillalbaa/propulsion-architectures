@@ -1,0 +1,70 @@
+{
+  "files": {
+    "README.md": {
+      "bytes": 1851,
+      "mtime_ns": "1795174074510695940",
+      "sha256": "1ea8d2c20b4e30d15101b92f944524abc684441351a62cc7cad603ad930fa850"
+    },
+    "audit.py": {
+      "bytes": 14000,
+      "mtime_ns": "1795173943719296460",
+      "sha256": "f8991328c40fd64f1538351594776e4e8ffe5d98affee086622b6a93d9dfa254"
+    },
+    "derivation.md": {
+      "bytes": 4187,
+      "mtime_ns": "1795174074473846770",
+      "sha256": "ae99fc57baee8644ce2934a5b451314e6d4fb0c917ea7a73a23e891ccb2329cc"
+    },
+    "deviation.md": {
+      "bytes": 1066,
+      "mtime_ns": "1795174074492134561",
+      "sha256": "89ee159b1d1f021783d0f8720491427f89c3dc60a3fc53afa4e927fafa17e1d2"
+    },
+    "freeze.json": {
+      "bytes": 1366,
+      "mtime_ns": "1795174123286986253",
+      "sha256": "fb7512e9001ef6f166ac7468e59dc6d70c17cb11710b4c90008c909589516113"
+    },
+    "geometry.py": {
+      "bytes": 973,
+      "mtime_ns": "1795173683988834231",
+      "sha256": "c55e4f5cb24d6cde5c20972b248ed0cddbd13e53b92b259fb133ac00edf896bd"
+    },
+    "inherited.py": {
+      "bytes": 1409,
+      "mtime_ns": "1795173771897643607",
+      "sha256": "2d4233427ad7ff89e24438a92319b08dffc4fb3b549c701f34a6f572861eff5c"
+    },
+    "protocol.json": {
+      "bytes": 5104,
+      "mtime_ns": "1795173684082523243",
+      "sha256": "53b29d6ccb2f0ae98857a5ae1aa585a1bc7f4bbd0731c88b030098a14dcf8968"
+    },
+    "record.py": {
+      "bytes": 3028,
+      "mtime_ns": "1795173683798701954",
+      "sha256": "083a20abfd9e593731d232ca9c9b6b9ec9fe51cf8b3cc1344f7a81565cafb66a"
+    },
+    "source-binding.json": {
+      "bytes": 242741,
+      "mtime_ns": "1795174123284914804",
+      "sha256": "1903b88a8fe85717b3fe5a7c5816db910c1b33c048058775cedb25a301154e04"
+    },
+    "study.py": {
+      "bytes": 10425,
+      "mtime_ns": "1795173771933028620",
+      "sha256": "38bc066c45336a70afa1669856ba758ea2644225b55651622055f14fa61bbb73"
+    },
+    "tests/README.md": {
+      "bytes": 557,
+      "mtime_ns": "1795174074393328613",
+      "sha256": "2e59dbda2765507fb60b8eeece4f59ce44580e138c831adea8132986e9e16f5c"
+    },
+    "tests/unit/test_refinement.py": {
+      "bytes": 4264,
+      "mtime_ns": "1795174074453495529",
+      "sha256": "f1aa042d870bad9c7e7f339a4bec052ecb6078e73ec831ecb0a9f09143a58e2b"
+    }
+  },
+  "freeze_sha256": "fb7512e9001ef6f166ac7468e59dc6d70c17cb11710b4c90008c909589516113"
+}

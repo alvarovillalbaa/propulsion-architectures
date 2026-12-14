@@ -1,0 +1,12 @@
+{
+  "coercivity_scope": "Using S<=Kb/2,G>=0,the full model K>=guard*Kb throughout0..3000RPM at recorded parameters. No forced-response error or continuum root-count theorem follows.",
+  "control_authority": "none",
+  "empirical_validation": false,
+  "errors": [],
+  "exact_full_model_coercivity_lower_multiplier": "276741550238134732465415406749078395692453196862597837310734192494407657584794087572118220418940043476046743646193104117/276849326446965080000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+  "fields_checked": 144,
+  "finite_field_predicates": 1728,
+  "independent_sha256": "b3c23f7726a24ac8ed4171824200f6a31569118716d417012e9e84da8affc1e6",
+  "primary_sha256": "5485cc82bd35eeb6fcc79f32f45411dd2db96c6e9bf4f11272211e334e5f944a",
+  "status": "PASS"
+}

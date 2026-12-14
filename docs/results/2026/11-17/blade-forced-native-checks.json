@@ -1,0 +1,124 @@
+{
+  "checks": [
+    {
+      "command": [
+        "python3.12",
+        "-B",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "tests/unit"
+      ],
+      "exit_code": 0,
+      "seconds": 0.12,
+      "stderr": "............................\n----------------------------------------------------------------------\nRan 28 tests in 0.027s\n\nOK\n",
+      "stdout": ""
+    },
+    {
+      "command": [
+        "python3.12",
+        "-B",
+        "scripts/verify.py"
+      ],
+      "exit_code": 0,
+      "seconds": 0.179,
+      "stderr": "",
+      "stdout": "{\"stages\": {\"pilot\": {\"groups\": 4, \"cases\": 8, \"scheduled\": 272, \"counts\": {\"conditional\": 199, \"infeasible\": 73}}, \"main\": {\"groups\": 16, \"cases\": 96, \"scheduled\": 3264, \"counts\": {\"conditional\": 2240, \"infeasible\": 1024}}}, \"all_sizing_ledgers_accounted\": 3536, \"maximum_integrated_energy_residual\": 1.1107545858997438e-14, \"maximum_mass_sum_residual\": 2.4145766220648064e-16, \"disjoint_pilot_main\": true, \"physical_validation\": false, \"fresh_installation\": false}\n"
+    },
+    {
+      "command": [
+        "python3.12",
+        "-B",
+        "scripts/study.py",
+        "replay",
+        "pilot"
+      ],
+      "exit_code": 0,
+      "seconds": 0.298,
+      "stderr": "",
+      "stdout": "{\"replay\": \"pilot\", \"scheduled\": 272, \"counts\": {\"conditional\": 199, \"infeasible\": 73}, \"status\": \"PASS\"}\n"
+    },
+    {
+      "command": [
+        "python3.12",
+        "-B",
+        "scripts/study.py",
+        "replay",
+        "main"
+      ],
+      "exit_code": 0,
+      "seconds": 2.509,
+      "stderr": "",
+      "stdout": "{\"replay\": \"main\", \"scheduled\": 3264, \"counts\": {\"conditional\": 2240, \"infeasible\": 1024}, \"status\": \"PASS\"}\n"
+    },
+    {
+      "command": [
+        "python3.12",
+        "-B",
+        "scripts/analyze.py",
+        "main",
+        "--check"
+      ],
+      "exit_code": 0,
+      "seconds": 0.187,
+      "stderr": "",
+      "stdout": "{\"stage\": \"main\", \"scheduled\": 3264, \"counts\": {\"conditional\": 2240, \"infeasible\": 1024}, \"H1\": {\"outcome\": \"supported as boundary-accounting sensitivity\", \"rank_reversal_pair_count\": 480, \"rank_reversal_case_count\": 96, \"scheduled_cases\": 96, \"denominator\": \"All sized baseline pairs, including infeasible systems; not an operational ranking\"}, \"H2\": {\"outcome\": \"not supported at the preregistered 2% threshold\", \"paired_cases\": 48, \"scheduled_cases\": 96, \"fixed_conditional_cases\": 48, \"grid_conditional_cases\": 48, \"effect\": {\"mean_percent\": 0.7805165965209286, \"interval_95_percent\": [0.0, 2.341549789562786], \"groups\": 8, \"interpretation\": \"Conditional synthetic group-resampling interval; no empirical population coverage claim\"}}, \"H3\": {\"outcome\": \"conditional taxonomy supported; empirical hypothesis inconclusive\", \"reason\": \"SAF shares engine cards by construction; no selected approved blend/engine or measured engineering-change data.\"}}\n"
+    },
+    {
+      "command": [
+        "python3.12",
+        "-B",
+        "scripts/diagnostics.py",
+        "--check"
+      ],
+      "exit_code": 0,
+      "seconds": 0.846,
+      "stderr": "",
+      "stdout": "{\"independent_decimal_intervals\": 30400, \"maximum_normalized_energy_residual\": 2.601391919513645e-16, \"maximum_normalized_mass_error\": 2.7001095861827147e-16, \"maximum_refinement_energy_error\": 2.4171028556421184e-05, \"physical_validation\": false, \"purpose\": \"Numerical solution verification only\"}\n"
+    },
+    {
+      "command": [
+        "python3.12",
+        "-B",
+        "scripts/export.py",
+        "--check"
+      ],
+      "exit_code": 0,
+      "seconds": 0.209,
+      "stderr": "",
+      "stdout": "{\"exported_system_cards\": 5, \"FND01_result_arms\": 34, \"check\": true}\n"
+    },
+    {
+      "command": [
+        "python3.12",
+        "-B",
+        "scripts/check_contracts.py",
+        "--contracts-repo",
+        "../research-contracts"
+      ],
+      "exit_code": 0,
+      "seconds": 0.726,
+      "stderr": "",
+      "stdout": "{\"FND01_envelopes\": 45, \"linked_arm_bundles\": 34, \"tamper_rejections\": 3, \"domain_cards_structural_and_semantic\": 5, \"dependencies\": {\"jsonschema\": \"4.24.0\", \"referencing\": \"0.30.2\"}, \"validator_revision_note\": \"FND-01 released checkout, read-only; no environment installed or modified\", \"schema_pins_verified\": true}\n"
+    },
+    {
+      "command": [
+        "python3.12",
+        "-B",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "successors/blade-forced-response-v1/tests/unit"
+      ],
+      "exit_code": 0,
+      "seconds": 0.112,
+      "stderr": "...........\n----------------------------------------------------------------------\nRan 11 tests in 0.060s\n\nOK\n",
+      "stdout": ""
+    }
+  ],
+  "runtime": "existing Python3.12",
+  "source_export": "Deferred; Storage Guard fails. No installation or source-export acceptance claimed.",
+  "status": "PASS"
+}

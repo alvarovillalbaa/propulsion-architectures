@@ -1,0 +1,138 @@
+{
+  "analysis_timing": "Exploratory correction after legacy main-v2 outcomes; no preregistered claim",
+  "counterexample": {
+    "card": "component_cards/hydrogen_fc.json",
+    "duration_s": 30,
+    "initial_fc_W": 0,
+    "shaft_W": [
+      120000,
+      60000
+    ]
+  },
+  "evidence_class": "authored_numerical_fixture",
+  "historical_study_conclusions": "not_reissued",
+  "id": "ae03-ramp-envelope-v1-exploratory-diagnostic",
+  "physical_validation": false,
+  "refinement": [
+    {
+      "buffer_peak_lower_bound_W": 144880.09299464468,
+      "buffer_peak_upper_bound_W": 144880.09299464468,
+      "input_binding": {
+        "calculation_sha256": "dab9636f98edf66e7fc5555f100e5c24873e40a5b02dc00af891d16378dc117d",
+        "canonicalization": "UTF-8 Python JSON; sorted keys; compact separators; ASCII escapes; no NaN",
+        "card_sha256": "dc630d0cea87614b15b0c5c1a227e84ee3688d661402f71365621ab2e69c790d",
+        "mission_sha256": "39b41ce9322c47dd645fc6618823b0ddca4ece050969dbf180b5386a5464b5d5",
+        "options_sha256": "7ca583177bc55ab806c2809f17e1a57379e8a84fca073468c69e7bc1babcf4f2",
+        "resolved_options": {
+          "ablation": "none",
+          "fc_fraction": 0.6,
+          "step_s": 30.0,
+          "trace": false
+        }
+      },
+      "legacy_installed_buffer_power_W": 107525.12206461665,
+      "legacy_midpoint_peak_W": 107525.12206461665,
+      "legacy_power_assessment": "insufficient",
+      "proved_power_shortfall_W": 37354.97093002804,
+      "step_s": 30.0
+    },
+    {
+      "buffer_peak_lower_bound_W": 144880.09299464468,
+      "buffer_peak_upper_bound_W": 144880.09299464468,
+      "input_binding": {
+        "calculation_sha256": "c2e61848b3fee66afe23a184eb3ae843c0e553525a2fce6dc76326c974395e8b",
+        "canonicalization": "UTF-8 Python JSON; sorted keys; compact separators; ASCII escapes; no NaN",
+        "card_sha256": "dc630d0cea87614b15b0c5c1a227e84ee3688d661402f71365621ab2e69c790d",
+        "mission_sha256": "39b41ce9322c47dd645fc6618823b0ddca4ece050969dbf180b5386a5464b5d5",
+        "options_sha256": "43d1c303339f7330d9584b6288853c5eb4561c5e606dbd4092b78b3ba7edb009",
+        "resolved_options": {
+          "ablation": "none",
+          "fc_fraction": 0.6,
+          "step_s": 15.0,
+          "trace": false
+        }
+      },
+      "legacy_installed_buffer_power_W": 126105.42167192417,
+      "legacy_midpoint_peak_W": 126105.42167192417,
+      "legacy_power_assessment": "insufficient",
+      "proved_power_shortfall_W": 18774.67132272052,
+      "step_s": 15.0
+    },
+    {
+      "buffer_peak_lower_bound_W": 144880.09299464468,
+      "buffer_peak_upper_bound_W": 144880.09299464468,
+      "input_binding": {
+        "calculation_sha256": "03ea7960fc00c7024b9ee82a019fb4878c15dbe00b11197323749e0aadb0c7df",
+        "canonicalization": "UTF-8 Python JSON; sorted keys; compact separators; ASCII escapes; no NaN",
+        "card_sha256": "dc630d0cea87614b15b0c5c1a227e84ee3688d661402f71365621ab2e69c790d",
+        "mission_sha256": "39b41ce9322c47dd645fc6618823b0ddca4ece050969dbf180b5386a5464b5d5",
+        "options_sha256": "706a9fe8a33109e93459e1e906e833bbdb0a8d6b4ec83a9af16ad815d502452f",
+        "resolved_options": {
+          "ablation": "none",
+          "fc_fraction": 0.6,
+          "step_s": 7.5,
+          "trace": false
+        }
+      },
+      "legacy_installed_buffer_power_W": 135468.31754217707,
+      "legacy_midpoint_peak_W": 135468.31754217707,
+      "legacy_power_assessment": "insufficient",
+      "proved_power_shortfall_W": 9411.775452467613,
+      "step_s": 7.5
+    },
+    {
+      "buffer_peak_lower_bound_W": 144880.09299464468,
+      "buffer_peak_upper_bound_W": 144880.09299464468,
+      "input_binding": {
+        "calculation_sha256": "99a8db90b5dbdd54e982d72492b287646e43b204f5aa7765c82eb1d58cfa484f",
+        "canonicalization": "UTF-8 Python JSON; sorted keys; compact separators; ASCII escapes; no NaN",
+        "card_sha256": "dc630d0cea87614b15b0c5c1a227e84ee3688d661402f71365621ab2e69c790d",
+        "mission_sha256": "39b41ce9322c47dd645fc6618823b0ddca4ece050969dbf180b5386a5464b5d5",
+        "options_sha256": "1c32c8543cc1a9a9aab57bdaabdecf9fefcfa43c8909e4ec83824fd8438dca59",
+        "resolved_options": {
+          "ablation": "none",
+          "fc_fraction": 0.6,
+          "step_s": 1.0,
+          "trace": false
+        }
+      },
+      "legacy_installed_buffer_power_W": 143622.355072139,
+      "legacy_midpoint_peak_W": 143622.355072139,
+      "legacy_power_assessment": "insufficient",
+      "proved_power_shortfall_W": 1257.7379225056793,
+      "step_s": 1.0
+    },
+    {
+      "buffer_peak_lower_bound_W": 144880.09299464468,
+      "buffer_peak_upper_bound_W": 144880.09299464468,
+      "input_binding": {
+        "calculation_sha256": "e741c4fc4f76f41cd054dcf80cac2499ebdbd292642c2085d268ab1c5438bbc4",
+        "canonicalization": "UTF-8 Python JSON; sorted keys; compact separators; ASCII escapes; no NaN",
+        "card_sha256": "dc630d0cea87614b15b0c5c1a227e84ee3688d661402f71365621ab2e69c790d",
+        "mission_sha256": "39b41ce9322c47dd645fc6618823b0ddca4ece050969dbf180b5386a5464b5d5",
+        "options_sha256": "321dcf38f6f8571151dce9168f8fed1e95f8790b5c3d87efabad4416641596cd",
+        "resolved_options": {
+          "ablation": "none",
+          "fc_fraction": 0.6,
+          "step_s": 0.1,
+          "trace": false
+        }
+      },
+      "legacy_installed_buffer_power_W": 144754.2798788745,
+      "legacy_midpoint_peak_W": 144754.2798788745,
+      "legacy_power_assessment": "insufficient",
+      "proved_power_shortfall_W": 125.81311577017186,
+      "step_s": 0.1
+    }
+  ],
+  "source_sha256": {
+    "component_cards/hydrogen_fc.json": "ab7edbd177718417773d2549911e6d63171e2c6bded598bd4886af1f617f90de",
+    "src/propulsion_architectures/model.py": "3c39f179b797551acdca998a048a5ee07edcc1a5ecbc5b97997b8ab10437eb75",
+    "successors/ramp-envelope-v1/diagnose.py": "b1c1c0680ea7e95929bf5af05ca15171ffa731833398d9bd3f580524999abbaa",
+    "successors/ramp-envelope-v1/src/propulsion_ramp_envelope/__init__.py": "47816fed934ddde6e5fa6f36531190336a25497e9a8cee3dfd53096f90eb4ead",
+    "successors/ramp-envelope-v1/src/propulsion_ramp_envelope/__main__.py": "f443bbbccdfe9290b06bc56d685d0498168e4b5b10fd7c606a21674985128ba9",
+    "successors/ramp-envelope-v1/tests/test_envelope.py": "6d9440a775e32c29c0e95b9274a6320a8739a811849e47ac62bfbd08739a60b5"
+  },
+  "system_energy_thermal_feasibility": "not_assessed",
+  "under_rating_fraction_at_30s": 0.25783370342955825
+}

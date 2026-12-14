@@ -1,0 +1,124 @@
+{
+  "case_rows": [
+    {
+      "nu": "0.4",
+      "readback": [
+        {
+          "Simpson_cells": 512,
+          "entry": [
+            17,
+            23
+          ],
+          "maximum_scaled_gap": 2.1744171552207092e-07,
+          "primary": -0.6551788311736659,
+          "reference": -0.6551786137319504
+        },
+        {
+          "Simpson_cells": 1024,
+          "entry": [
+            17,
+            23
+          ],
+          "maximum_scaled_gap": 2.1707344033394804e-08,
+          "primary": -0.6551786354392944,
+          "reference": -0.6551786137319504
+        },
+        {
+          "Simpson_cells": 2048,
+          "entry": [
+            17,
+            23
+          ],
+          "maximum_scaled_gap": 9.496804009856419e-09,
+          "primary": -0.6551786232287544,
+          "reference": -0.6551786137319504
+        }
+      ],
+      "root_pitch_over_pi": "0",
+      "rpm": "12000"
+    },
+    {
+      "nu": "0.4",
+      "readback": [
+        {
+          "Simpson_cells": 512,
+          "entry": [
+            11,
+            21
+          ],
+          "maximum_scaled_gap": 3.94927655689159e-07,
+          "primary": 0.8915006448003319,
+          "reference": 0.8915002498726762
+        },
+        {
+          "Simpson_cells": 1024,
+          "entry": [
+            11,
+            21
+          ],
+          "maximum_scaled_gap": 3.939984738465796e-08,
+          "primary": 0.8915002892725236,
+          "reference": 0.8915002498726762
+        },
+        {
+          "Simpson_cells": 2048,
+          "entry": [
+            11,
+            21
+          ],
+          "maximum_scaled_gap": 1.7237004490411323e-08,
+          "primary": 0.8915002671096807,
+          "reference": 0.8915002498726762
+        }
+      ],
+      "root_pitch_over_pi": "1/4",
+      "rpm": "12000"
+    },
+    {
+      "nu": "0.4",
+      "readback": [
+        {
+          "Simpson_cells": 512,
+          "entry": [
+            11,
+            21
+          ],
+          "maximum_scaled_gap": 1.0914027580299912e-07,
+          "primary": 0.06676705388614916,
+          "reference": 0.06676694474587336
+        },
+        {
+          "Simpson_cells": 1024,
+          "entry": [
+            11,
+            21
+          ],
+          "maximum_scaled_gap": 1.0888354176619153e-08,
+          "primary": 0.06676695563422753,
+          "reference": 0.06676694474587336
+        },
+        {
+          "Simpson_cells": 2048,
+          "entry": [
+            11,
+            21
+          ],
+          "maximum_scaled_gap": 4.763537106433624e-09,
+          "primary": 0.06676694950941046,
+          "reference": 0.06676694474587336
+        }
+      ],
+      "root_pitch_over_pi": "1/4",
+      "rpm": "6000"
+    }
+  ],
+  "frozen_v1_audit_status": "FAIL",
+  "frozen_v1_checks": 3980,
+  "frozen_v1_matrix_gate_failures": 10,
+  "independent_Gauss_cells_unchanged": 512,
+  "matrix_tolerance_unchanged": "1e-7",
+  "no_new_equilibrium_or_physical_observation": true,
+  "same_saved_static_profiles": true,
+  "scope": "Postfailure numerical integration diagnosis on three exposed cases;does not replace the original failed first outcome.",
+  "status": "DIAGNOSTIC"
+}

@@ -1,0 +1,62 @@
+{
+  "study": "ae03/periodic-spin/1.0.0",
+  "status": "PASS",
+  "source": {
+    "model": "successors/centrifugal-stiffening-v1",
+    "card_sha256": "619cde67a6eb511deab250d7f9a4db67cfd083349fb5445e8c1f15d66d760db6",
+    "freeze_sha256": "2b81a2ae6928639bff3b3349ad85dd5aba363d17c57777a5812d3afbfe079fe5"
+  },
+  "primary": {
+    "rpm": [1500, 3000],
+    "basis_dimension": 3,
+    "mass_damping_dimensionless": "1/4",
+    "counts": {"real_growth": 4, "decay": 4, "unresolved": 1},
+    "dwell_pairs_growing_at_all_three_dimensions": 2,
+    "example": {
+      "low_dwell": "1/4",
+      "high_dwell": "3/16",
+      "multiplier_sign": -1,
+      "magnitude_interval": ["404839/262144", "50605/32768"]
+    }
+  },
+  "replay": {
+    "switching_roles": 216,
+    "switching_counts": {"real_growth": 117, "decay": 75, "unresolved": 24},
+    "fixed_speed_controls_decaying": 9,
+    "interval_precision_bits": 160,
+    "independent_decimal_precision_digits": 96,
+    "independent_audit": "Rebuilt both phase maps in the original monomial basis, reversed the product by similarity, and checked characteristic coefficients, determinant, real multiplier brackets and Schur-Cohn classifications.",
+    "targeted_unit_tests": 3
+  },
+  "gitless_source_replay": {
+    "python": "3.11.16",
+    "verified_source_and_evidence_files": 13,
+    "bytes": 294673,
+    "socket_and_dns_denial_probes_per_command": 2,
+    "commands": 8,
+    "exact_replay": true,
+    "independent_audit": true,
+    "targeted_unit_tests": 3,
+    "expected_refusals": ["wrong external pin", "changed method", "changed parent card", "changed attempt marker", "changed study result"],
+    "fresh_installation": false
+  },
+  "native_regression_checks": {
+    "unit_tests": 28,
+    "pilot_rows_replayed": 272,
+    "main_rows_replayed": 3264,
+    "sizing_ledgers": 3536,
+    "analysis_readback": "PASS",
+    "decimal_intervals": 30400,
+    "export_cards": 5,
+    "export_envelopes": 34,
+    "gitless_source_replay_commands": 11,
+    "preserved_source_export_receipt_sha256": "3bad79fbde6cb465afa90fb438653ca8d68ed4fe5b971d7749804d57ca44c3ec"
+  },
+  "files_sha256": {
+    "successors/periodic-spin-v1/freeze.json": "fd886100e823cb6c1f99fabc09846dd6f7ccfc40e3e95203eb96cfc3fe08da6c",
+    "successors/periodic-spin-v1/results/first-attempt.json": "792d52b037a7a44b14d0a4194a1c78934591e84efb4bee360445a99d1eea342d",
+    "successors/periodic-spin-v1/results/study.json": "781ea91e38e801c2e13415a21e8d4f36be88f75e1ed7fed7c6b558ef710ebd96",
+    "docs/results/2026/11-26/periodic-spin-findings.md": "e79520e04f2b56217e17e685e9bd5920389efba9384b0d717f39f8a79b8b4c57"
+  },
+  "scope": "Small-amplitude out-of-plane bending in a synthetic finite-dimensional beam with instantaneous changes in prescribed centrifugal stiffness and continuous displacement and velocity. Smooth transitions, convergence to the continuum spectrum, and physical validation remain open."
+}

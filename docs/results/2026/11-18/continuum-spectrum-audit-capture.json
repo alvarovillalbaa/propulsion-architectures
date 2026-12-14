@@ -1,0 +1,16 @@
+{
+  "audit_sha256": "78b7d0d6fe24845db87217c6d8f79e0158ff7b98c4b1166837a79b7afe32d3c1",
+  "audit_status": "PASS",
+  "checks": 1090,
+  "continuous_first_frequency_enclosures": 72,
+  "continuous_paired_cases": 36,
+  "errors": [],
+  "exit_code": 0,
+  "independent_numerical_flux_roots": 108,
+  "recomputed_refinement_proofs": 144,
+  "runtime": "3.12.14",
+  "seconds": 544.646,
+  "status": "PASS",
+  "stderr": "0.25 0 0 verified\n0.25 0 1/4 verified\n0.25 0 1/2 verified\n0.25 1200 0 verified\n0.25 1200 1/4 verified\n0.25 1200 1/2 verified\n0.25 6000 0 verified\n0.25 6000 1/4 verified\n0.25 6000 1/2 verified\n0.25 12000 0 verified\n0.25 12000 1/4 verified\n0.25 12000 1/2 verified\n1/3 0 0 verified\n1/3 0 1/4 verified\n1/3 0 1/2 verified\n1/3 1200 0 verified\n1/3 1200 1/4 verified\n1/3 1200 1/2 verified\n1/3 6000 0 verified\n1/3 6000 1/4 verified\n1/3 6000 1/2 verified\n1/3 12000 0 verified\n1/3 12000 1/4 verified\n1/3 12000 1/2 verified\n0.4 0 0 verified\n0.4 0 1/4 verified\n0.4 0 1/2 verified\n0.4 1200 0 verified\n0.4 1200 1/4 verified\n0.4 1200 1/2 verified\n0.4 6000 0 verified\n0.4 6000 1/4 verified\n0.4 6000 1/2 verified\n0.4 12000 0 verified\n0.4 12000 1/4 verified\n0.4 12000 1/2 verified\n",
+  "stdout": "78b7d0d6fe24845db87217c6d8f79e0158ff7b98c4b1166837a79b7afe32d3c1\n"
+}

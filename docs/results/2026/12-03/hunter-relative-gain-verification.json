@@ -1,0 +1,194 @@
+{
+  "byte_identical_replay": true,
+  "capture_recovery": {
+    "initial_capture": "interrupted after writing the first-attempt marker and before writing the outcome",
+    "resumed_capture": "same freeze and first-attempt bytes, exclusive outcome creation"
+  },
+  "denial_probes_per_process": 6,
+  "files_sha256": {
+    "docs/results/2026/12-02/hunter-first-mode-curvature-verification.json": "2f78526336a747503ea3514549589dca6e0d0bd171fe39edd7738d5c7e0a314a",
+    "docs/results/2026/12-02/hunter-twisted-blade-verification.json": "3e4ddda6c613af978de61d0cd0f500f4172659793c6fdfb6a152737baf067ece",
+    "docs/results/2026/12-03/hunter-common-zero-verification.json": "896790143948ef20a67f7576e1233ec8a6235db05073dba167c1017a85840413",
+    "docs/results/2026/12-03/hunter-joint-mode-curvature-verification.json": "fd7d77dc2bf927a9af68dcfd62bf989e8280ca94efdf64f52c8761aec2c33444",
+    "docs/results/2026/12-03/hunter-joint-speed-window-verification.json": "debf1849498327f533069556d530c4e370f377a9d5225a9904b0643211dbb462",
+    "docs/results/2026/12-03/hunter-relative-gain-v1-audit-failure.json": "ab18c58fc2e03b30c75cb0d0871588589e17ecf7ad8dc6f33e43da0be2ad8d23",
+    "docs/results/2026/12-03/hunter-shared-pitch-verification.json": "a132d1207bd53b146c1f88555d38f65e5b8207796e99afa3ca017857aeda92c2",
+    "successors/blade-modes-v1/spectral.py": "da06a5668b97fa834655d05ae211bf0608071b9e7be53352ac584430a7e0351d",
+    "successors/hunter-common-zero-v1/README.md": "d181f4e17c21dfb3990ae442714d52c1a83e5d624ece205bd365d2e76bf34da0",
+    "successors/hunter-common-zero-v1/audit_common_zero.py": "4e98287ff862b65eccb2a50cb199052ac392ce51ae4786bc4b1c89dd023f725d",
+    "successors/hunter-common-zero-v1/freeze.json": "42d0679c6fe47122eb5889f20b4fb4462bf1b107b3144c92448b5225fc4ee87d",
+    "successors/hunter-common-zero-v1/protocol.json": "e5f3b9d73181fed011cea7fb7e4c4f7b6a636b8df7e1a87e6eec4c0bc5cd7049",
+    "successors/hunter-common-zero-v1/results/first-attempt.json": "67c46c22f27c8f37e4602cfa9d4d632ab9cc20f81401b2ece9fbd53b0052c54c",
+    "successors/hunter-common-zero-v1/results/study.json": "23dd5f99239203601488065ae56f889825106b26e43a78d53e1bc38e03fc4300",
+    "successors/hunter-common-zero-v1/run_common_zero.py": "7138a1f7360165eb90805d60d0f8f6eb15e2d6b01d532249ca7c3ab75b5e578d",
+    "successors/hunter-first-mode-curvature-v1/README.md": "73fc2fc52eb79648c489f19b2ab6f089ae60e1bfad6b5c1ebf2c1c2b1ecea13b",
+    "successors/hunter-first-mode-curvature-v1/audit_curvature.py": "954f7913753d94355276161ef6dd5b1ca651866ce186e30f26ebd2ea6c54425b",
+    "successors/hunter-first-mode-curvature-v1/freeze.json": "7af0f7c3e38fdfa7b2f1ca882bb4fcbb35fc422b9bccc50d09a14a621f74950f",
+    "successors/hunter-first-mode-curvature-v1/protocol.json": "5caee18b3db199d5b162ae199855122709a2066c080d2cf44846853960918582",
+    "successors/hunter-first-mode-curvature-v1/results/first-attempt.json": "c8eab8c84a0724fddfcab98f3a5c29087f181221111dfd21d6630c30afd3e7d5",
+    "successors/hunter-first-mode-curvature-v1/results/study.json": "11c33f1aebc1f1fab72936f86767afba56d793b4144b450a4a4e9220b3cf4d36",
+    "successors/hunter-first-mode-curvature-v1/run.py": "3db78cec2c5982b93d0ea17ec6bec04a5936c3e9f3c2a8e33ecf3864e2a86943",
+    "successors/hunter-joint-mode-curvature-v1/README.md": "e1ff5125c4e3ef19f4297d363490c660cafd62ff6c91ca9f4ca35c547fbf4b21",
+    "successors/hunter-joint-mode-curvature-v1/audit_joint_curvature.py": "2fa5c8de438f008b4e17565c1622942fee68a27b98a0d4427a8c32bfb8279862",
+    "successors/hunter-joint-mode-curvature-v1/freeze.json": "bee7ed8b6b7f329a97a8191d47f83704ed17b375651eb77da7efd0a5e985466e",
+    "successors/hunter-joint-mode-curvature-v1/linear.py": "5e745700f607e6611d48e69f464caca8301b78190d44fd817012410d0c07dd56",
+    "successors/hunter-joint-mode-curvature-v1/protocol.json": "914a5f7a71d6305d717c7c0afae49d8f337cb90ae327fe20d1b90e7bc01282bb",
+    "successors/hunter-joint-mode-curvature-v1/results/first-attempt.json": "d117d46f657cf78b42f19c7d4047ca6b3f494d597f5a8f21c49daf3066b799dc",
+    "successors/hunter-joint-mode-curvature-v1/results/study.json": "a8f29d4df447a2d4f46f86aad3df2baf6b7443f6044e34bf9604998a94df12ad",
+    "successors/hunter-joint-mode-curvature-v1/run_joint_curvature.py": "f1a2769c2ca6644e9dd40b5bac88fcbbd57df9043b52c9fa012f9cdd2936a636",
+    "successors/hunter-joint-speed-window-v1/README.md": "38d8c3319fca283e6a45ecbda3973fe84015141f22415eef1d1b2b18d6e0f209",
+    "successors/hunter-joint-speed-window-v1/audit_speed_window.py": "cad2fabd2960f062f4683d5dc79bd1b88ae535da6d1390abf2233e4bb40074aa",
+    "successors/hunter-joint-speed-window-v1/freeze.json": "d07c14a3d5065ae692cdb3bc5547e9c87aecdf3d8eae23df31213381fd3f4883",
+    "successors/hunter-joint-speed-window-v1/protocol.json": "0bcff3751275ba361a3ac09d47e18eea5bf439c98e1a726654a7d353541e722f",
+    "successors/hunter-joint-speed-window-v1/results/first-attempt.json": "d73acb181290baef9cfd9013ea2f48a53818fc021455b84e32a86a6f53ae9d23",
+    "successors/hunter-joint-speed-window-v1/results/study.json": "582864d8494ae148b7e0f8dda81cd66592ae1ab493bbcd7f96eb6e79c9456e74",
+    "successors/hunter-joint-speed-window-v1/run_speed_window.py": "1742c7b957060b3c3249c6c60aa1059dcc263338bd0835f92ad1f7b6c3ee37bf",
+    "successors/hunter-relative-gain-v1.0.1/README.md": "95f3096dadd52830cddb2958cad44d0eee9ca0cd9d9a6f71dd048391fb8abc6d",
+    "successors/hunter-relative-gain-v1.0.1/freeze.json": "2d2fe102f6bf1fe781c96693f6bcab5bec8c33c7ad27da6360adee5b5071f7c7",
+    "successors/hunter-relative-gain-v1.0.1/protocol.json": "2eae145d5d7eab445a08bbe165aa673f7c9dc1afb82a5f15127639972aa7eb66",
+    "successors/hunter-relative-gain-v1.0.1/results/first-attempt.json": "fe339aaf647c0cc91c6709557ef2a7c4c1402f404963d43e7507cc619640833c",
+    "successors/hunter-relative-gain-v1.0.1/results/study.json": "68f6d93a9a6da3c00d266b164b3ca5d35df511e460995314f1bd0cf8e727ba56",
+    "successors/hunter-relative-gain-v1.0.1/run_correction.py": "add5a3fe35bf52f37ba857ea2e00579d7ed79ab24935397cde8340e06142d353",
+    "successors/hunter-relative-gain-v1/README.md": "342f4db03ac273139de88a38376e977567ba6e62eab5dee38df69d8e2c63b82a",
+    "successors/hunter-relative-gain-v1/audit_gain.py": "f38effbc79d888b9bf33095babc882b27b85a4d20d0b31081db5f435aa31d22f",
+    "successors/hunter-relative-gain-v1/bounds.py": "8084f05ac18590b48a960743af4ac11b6a7c96907d105f94091a85fc95472660",
+    "successors/hunter-relative-gain-v1/freeze.json": "3ca391886851c5a4a936af5c7a52e2825130ed437e8505a676677a7836637cfe",
+    "successors/hunter-relative-gain-v1/protocol.json": "17fe30e1859b115895eb265d502399b1fd08e0f80e338dbb2ebdbe41ba08f318",
+    "successors/hunter-relative-gain-v1/results/first-attempt.json": "e6ecac1040d010fef12b31076df40080509d0002b0f30eb28fb3041064863de5",
+    "successors/hunter-relative-gain-v1/results/study.json": "7ed2204ba81eb14f7d4daf6e9a6e195fe558d0747a74c24213f8cfd8ac196d11",
+    "successors/hunter-relative-gain-v1/run_gain.py": "ccbcc31c2c419eb94714dd27bebe2aedb6084c9894f22c5e2f578be7efd80ced",
+    "successors/hunter-shared-pitch-v1.1/README.md": "6b239e86d07cba4daf30bad556797f372c8777e280c684a0084e862415797701",
+    "successors/hunter-shared-pitch-v1.1/audit_chord.py": "d47112d3e0bb773df7339568ddb32ad200c779b89a136fe8f76c8fb71e1b0212",
+    "successors/hunter-shared-pitch-v1.1/freeze.json": "0665088a3ec340a6c8c49ae12ccb7e485fb5959957e4cc03f2f8bbbb6c83c5be",
+    "successors/hunter-shared-pitch-v1.1/protocol.json": "1a61340e9bfcffd7bf98f984f9c64a7a45a3cdc1c215f630db6da799aa21ea23",
+    "successors/hunter-shared-pitch-v1.1/results/first-attempt.json": "9980b2bc117f75ead2de9a9fc016e4013305bf6ca502b2b47dac786070af8fe3",
+    "successors/hunter-shared-pitch-v1.1/results/study.json": "9145506a2af34401d6cb609fc49ac86a0d024e52153472f72cb949718c403267",
+    "successors/hunter-shared-pitch-v1.1/run_chord.py": "e46885410123c955f73f49f5d3f5d79c7e4dbb85f9c7f63fd4f4b6019f271b3f",
+    "successors/hunter-shared-pitch-v1/README.md": "949b698be96b2954955083541a2f4aaa2f24df8fd2370bf5b4ad423cad2c45b5",
+    "successors/hunter-shared-pitch-v1/audit_shared_pitch.py": "0220373582d5e03ca3c15d8e3f96a5b6c63ea2b89f96f8a19db1099afa629bc6",
+    "successors/hunter-shared-pitch-v1/freeze.json": "a62604ef983bfd174d61750e193025c0123d8054aaa537717b47556fe1be22fc",
+    "successors/hunter-shared-pitch-v1/protocol.json": "78e539f26ee93a64680af8724f42db34f13f7da2ea615ab6d5ab8a95974c77e2",
+    "successors/hunter-shared-pitch-v1/results/first-attempt.json": "c0fab13d4883aa4185fce98a02360bc8c1c6e42b7a93216e4f314cd6eeb2d48d",
+    "successors/hunter-shared-pitch-v1/results/study.json": "07c97d3016739fc520814bc24cf4dbb37dc6fca6f989b3ef2d17545efb746946",
+    "successors/hunter-shared-pitch-v1/run_shared_pitch.py": "e6a13015f63078220e5779cf44a9f1d52185b5e7ea855377ed98ea5abed0a7ad",
+    "successors/hunter-twisted-blade-v1/README.md": "8477066e90677fb1b8627e67876808ee2a0bf60bd5c5dc540804969260257d9f",
+    "successors/hunter-twisted-blade-v1/audit.py": "d4fc9d2c01d7bcf9f11ef362223d7ef5c5116991cb8a696603d08e983ea4981e",
+    "successors/hunter-twisted-blade-v1/beam.py": "b2a13b0448de4f87b39961b936fe96cbe3db17d916c8ed9c3e5f26c4cd33b8d1",
+    "successors/hunter-twisted-blade-v1/freeze.json": "1dc54838d2deae486a8e5f6e560c55129fc901612a4cfdd997ee4ce607cf8f7d",
+    "successors/hunter-twisted-blade-v1/observations.csv": "c8037451e4551a79261040ad424fb379e2d1e2cee5612093dc666c3f87ccb387",
+    "successors/hunter-twisted-blade-v1/protocol.json": "8ff2c83608eae9ae106b69795d98f52b0bc28a81236457ce1df3f108340139a5",
+    "successors/hunter-twisted-blade-v1/results/first-attempt.json": "6b53e727e039c6a0246c4d3d6d9d559ae5a1c3629714a59cbd0e5967af5417ac",
+    "successors/hunter-twisted-blade-v1/results/study.json": "0483a8fd9b0e5424f0ae56d9f3afb54cf6c0851af84bd879dfa0bb4e50c7189c",
+    "successors/hunter-twisted-blade-v1/ritz.py": "07ddfa41c8c108067b5eceed5c7b50fc429d9eee511722fa94d6c9b991f5ad4c",
+    "successors/hunter-twisted-blade-v1/run.py": "d4f467809cb43152cb8568003f968e54e322c12af2a6bae084033cae3f615f2f",
+    "successors/hunter-twisted-blade-v1/sections.csv": "920d1a5a9c70a8c95c6612cc73e400736532042162d3d50c59939fa26413c657",
+    "tools/verify_blade_domain_export.py": "acb30372c137c9aae169cde5368f4b65f2d3d4c2856b5d776aa700c134594505",
+    "tools/verify_hunter_common_zero_export.py": "fa43a10691f03b95c33b14ac4bddefcbe9232fecada7d0cdb3c0a33b8585b1e4",
+    "tools/verify_hunter_joint_curvature_export.py": "6eb31891cefa6ad46821dd5fd0e4ee540299cb949c987b7757eb4f4043b3e9f6",
+    "tools/verify_hunter_relative_gain_export.py": "f223f83358e7d249e9b4b7fc0b8d7f3386ad60a3aa2600c0716a0c9e4d63821f",
+    "tools/verify_hunter_shared_pitch_export.py": "38e1d7d4732c9467003467bbebeeb17ba1b6eadcce843c4cd17ab0d16e27a8e1",
+    "tools/verify_hunter_speed_window_export.py": "03f8fa683ad355ba72c62e74b08efd8a03c2e55bef6b0030e88e335c0f9aeba7",
+    "tools/verify_hunter_twisted_export.py": "e8c6386c8f8c5f8446c6a7717de8093724a6401b752c8959a2f162d45ec6c2c2"
+  },
+  "freeze_sha256": "2d2fe102f6bf1fe781c96693f6bcab5bec8c33c7ad27da6360adee5b5071f7c7",
+  "gitless": true,
+  "independent_audit": {
+    "arms": {
+      "display": {
+        "derivative_comparisons": 30,
+        "minimum_angle_40_multiplier": "6089991021161050968/8964045223014644875",
+        "shape_inequalities": 207,
+        "square_gain_ratio_interval": [
+          "12179982042322101936000/11523961401622275099823",
+          "48719928169288407744000/46095773894127316282133"
+        ],
+        "status": "exact_symbolic"
+      },
+      "printed": {
+        "derivative_comparisons": 30,
+        "minimum_angle_40_multiplier": "17958109031384991696711/25989994034221700360000",
+        "shape_inequalities": 207,
+        "square_gain_ratio_interval": [
+          "448952725784624792417775/417651407131732458275092",
+          "448952725784624792417775/417650757381881602732583"
+        ],
+        "status": "exact_symbolic"
+      }
+    },
+    "first_mode_readings": 14,
+    "retained_source_rows": 11,
+    "status": "PASS",
+    "study_sha256": "68f6d93a9a6da3c00d266b164b3ca5d35df511e460995314f1bd0cf8e727ba56"
+  },
+  "logical_source_bytes": 445644,
+  "native_regression": {
+    "diagnostics_reproduced": {
+      "independent_decimal_intervals": 30400,
+      "maximum_normalized_energy_residual": 2.601391919513645e-16,
+      "maximum_normalized_mass_error": 2.7001095861827147e-16,
+      "maximum_refinement_energy_error": 2.4171028556421184e-05,
+      "physical_validation": false,
+      "purpose": "Numerical solution verification only"
+    },
+    "export_check": {
+      "FND01_result_arms": 34,
+      "check": true,
+      "exported_system_cards": 5
+    },
+    "fnd01": {
+      "FND01_envelopes": 45,
+      "dependencies": {
+        "jsonschema": "4.24.0",
+        "referencing": "0.30.2"
+      },
+      "domain_cards_structural_and_semantic": 5,
+      "linked_arm_bundles": 34,
+      "schema_pins_verified": true,
+      "tamper_rejections": 3,
+      "validator_revision_note": "FND-01 released checkout, read-only; no environment installed or modified"
+    },
+    "main_analysis_reproduced": "PASS",
+    "pilot_and_main_replay": "PASS",
+    "reference_reconstruction": {
+      "all_sizing_ledgers_accounted": 3536,
+      "disjoint_pilot_main": true,
+      "fresh_installation": false,
+      "maximum_integrated_energy_residual": 1.1107545858997438e-14,
+      "maximum_mass_sum_residual": 2.4145766220648064e-16,
+      "physical_validation": false,
+      "stages": {
+        "main": {
+          "cases": 96,
+          "counts": {
+            "conditional": 2240,
+            "infeasible": 1024
+          },
+          "groups": 16,
+          "scheduled": 3264
+        },
+        "pilot": {
+          "cases": 8,
+          "counts": {
+            "conditional": 199,
+            "infeasible": 73
+          },
+          "groups": 4,
+          "scheduled": 272
+        }
+      }
+    },
+    "unit_tests_passed": 28
+  },
+  "negative_controls": {
+    "rehashed_false_gain": 1,
+    "wrong_freeze_and_study_pins": 2
+  },
+  "runtimes": {
+    "audit": "Python 3.12.14",
+    "replay": "Python 3.11.16"
+  },
+  "source_files": 83,
+  "status": "PASS",
+  "study_sha256": "68f6d93a9a6da3c00d266b164b3ca5d35df511e460995314f1bd0cf8e727ba56",
+  "temporary_export_removed": true
+}

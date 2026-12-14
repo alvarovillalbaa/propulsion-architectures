@@ -1,0 +1,56 @@
+{
+  "canonical_outputs_modified": false,
+  "denials": 6,
+  "pristine_baseline_checks": 1477,
+  "reference_cache": "Every actual global spectrum and finite-difference spectrum computed on pristine baseline,then memoized.Algebra,FE readback,coverage,condition and proof-limit checks rerun.",
+  "registered_forgeries": [
+    {
+      "denied": true,
+      "errors": [
+        "FE_energy_derivative"
+      ],
+      "forgery": "sensitivity_changed"
+    },
+    {
+      "denied": true,
+      "errors": [
+        "FE_shear_form"
+      ],
+      "forgery": "energy_fraction_changed"
+    },
+    {
+      "denied": true,
+      "errors": [
+        "exact_null_vector_identity",
+        "exact_structural_null",
+        "exact_structural_null"
+      ],
+      "forgery": "null_direction_forged"
+    },
+    {
+      "denied": true,
+      "errors": [
+        "exact_error_radius",
+        "exact_attained_error_radius",
+        "conditional_nu_radius"
+      ],
+      "forgery": "error_box_radius_changed"
+    },
+    {
+      "denied": true,
+      "errors": [
+        "FE_coverage",
+        "inverse_pair_failure:('0.4', 128):KeyError:('0.4', 128, 3)"
+      ],
+      "forgery": "case_omitted"
+    },
+    {
+      "denied": true,
+      "errors": [
+        "proof_limits"
+      ],
+      "forgery": "material_identification_claimed"
+    }
+  ],
+  "status": "PASS"
+}

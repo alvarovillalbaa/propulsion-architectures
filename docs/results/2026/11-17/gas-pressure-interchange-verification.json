@@ -1,0 +1,39 @@
+{
+  "artifact_sha256": "f87c3fca92e8188ffe562b6c63982dcaa30e5c33e4e4903dea84c1d57704410e",
+  "consumer_FND01_artifacts_checked": 1,
+  "consumer_result_domain_schemas_checked": 36,
+  "consumer_schema_sha256": "c9ccb2ff5113608e8f2e5d8e2452798c3749d27ddb19f92c6a26cd7a8188b26a",
+  "environment": "Existing compatible read-only interpreter; no installation/dependency/environment change",
+  "parent_artifact_ids": [
+    "EN-02:bbb923bf0c60453f590bf96a762125eb92b48a02436b56859f2d23942560b330",
+    "EN-02:8f455eb4321b6562dfbdc5a66c784b431b73af84808110f3dd5d4d1172a0a066",
+    "EN-02:d64c6b395f58cc8e9aa6575aa18a585ada3db6ae417abd7705e39b5c186d9f6d",
+    "EN-02:6ab3fb19e5f6f4835dd7b3f6b185fb92fd2fdb949ce090233f2961d834e6825a",
+    "EN-02:463d8e5eb77cc45c24df8c0fb33c4b0322ed22bbe1e08dd36ae3c5a577760a35",
+    "EN-02:601c1c60f7a83e6a4302e8fa194eff79c64dadba71dbc8b25fe50b09946d5335",
+    "EN-02:dd9b6e7500cdd7f4779701afeffe454395ddece94252e40e190f481f072b6f9f",
+    "EN-02:de883f562d3685ba1ba385f0c4af92b5504b1461e08eca3d241b79c0458c240d",
+    "EN-02:e8c7da7bfa03c8a0989023c7bf3560ee889c5c015593c1f2008bdb1a7f54b472",
+    "EN-02:905a6a50103e384dc449191aaff147787438b690c39d5593314cf33b4c8ef3b2",
+    "EN-02:38a09ba42d4937b73d0c503c1b88f75bfa04c5c303b48a7f9d0cbc09a9685355",
+    "EN-02:74970fb28d9e83e44d89ca13cba0e46a57072ab352ff503b96d85c9e7cfea5a4",
+    "EN-02:328c04856afc6101fedf12141c5648eacb5f5e78e2fc4eaec85bbcfe9cc129cc",
+    "EN-02:6397a02fb2be48859c0942ac4c1cf4b830e1dd1495a9858696515663c1f5bda1",
+    "EN-02:88a17f19a11c74de10c7d60cf6c935c44abb02afa357fb6edcd1ca4d7ef651cc",
+    "EN-02:addef2719ed935648d8162aaedf3857230bd793af46f5a86991a1f3d46cbbd20",
+    "EN-02:c0465db9dc3fb39acc468ff9358a09ed8e39bd0c70038c96847bface80e3b0f8",
+    "EN-02:dc79def11b9864634f90a032dbce169b5bd1d8e07755c50c2a58f7e72f3c5afa"
+  ],
+  "producer_FND01_artifacts_previously_checked": 18,
+  "producer_format_record": {
+    "path": "storage-density/docs/results/2026/11-17/gas-thermodynamics-artifact-verification.json",
+    "sha256": "1d16c00380197bc766075727dae03d384be5ac56e04717234abda233c6864f74"
+  },
+  "recorded_at": "2026-11-17T01:37:04.228680+00:00",
+  "scope": "Domain structure, portable contract and actual raw payload/parent identity; physical/numerical reconstruction remains separate.",
+  "status": "PASS_36_RESULT_SCHEMAS_FND01_ACTUAL_STUDY_AND_18_PARENTS",
+  "study_path": "successors/pressure-conditioning-v1/results/study.json",
+  "study_sha256": "904ee45b76a007936a0f9a3ed86954ef5ace464bfe058fefd551e44160d7c1aa",
+  "validation_errors": [],
+  "validator_sha256": "d4ea2e97d3104d800ae55299f56425086a97dd0418731ed63eeb6645edb7c8be"
+}

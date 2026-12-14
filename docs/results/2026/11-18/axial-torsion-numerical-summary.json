@@ -1,0 +1,36 @@
+{
+  "CSV_sha256": {
+    "axial-torsion-continuum.csv": "ab2e5759220cd2162afcb8b308b0344167e9ccb5c635ac5a4f4e72c3a59c5832",
+    "axial-torsion-finite-spaces.csv": "330301f686cfa45c1053a10df1c204b4f79c92a9945ac7f3a3967eeaa605fba6",
+    "axial-torsion-spectra.csv": "fbb3f0b9407232208fb3020f8e2e75921282597bebb6e70843f82e0c4772bb8e"
+  },
+  "central45_outward_rows": [
+    "| 0 | 0.000000 | [0.000000, 0.000000] | EXACT_ZERO_COUPLING | PASS |",
+    "| 1200 | 0.003704 | [0.000000, 0.010683] | NUMERICALLY_UNRESOLVED | PASS |",
+    "| 6000 | 2.522569 | [0.371732, 0.391733] | RESOLVED_FINITE_SOFTENING | PASS |",
+    "| 12000 | 51.756476 | [4.409641, 4.429642] | RESOLVED_FINITE_SOFTENING | FAIL |"
+  ],
+  "continuum_rows": 36,
+  "finest_paired_resolution_counts": {
+    "EXACT_ZERO_COUPLING": 27,
+    "NUMERICALLY_UNRESOLVED": 3,
+    "RESOLVED_FINITE_SOFTENING": 6
+  },
+  "finite_space_rows": 108,
+  "finite_spectrum_rows": 432,
+  "inherited_static_strain_counts": {
+    "FAIL": 9,
+    "PASS": 27
+  },
+  "maximum_continuum_reduction_upper_exact": "11570285601829527200132550001970521500255242630269164343/200000000000000000000000000000000000000000000000000000000000",
+  "maximum_reduction_upper_in_parent_static_PASS_cases_exact": "2789037645998634371715161051915618949739222863121925499/1000000000000000000000000000000000000000000000000000000000000",
+  "maximum_scaled_independent_matrix_gap": 6.080538928837387e-10,
+  "maximum_scaled_independent_scalar_gap": 6.067795115151451e-10,
+  "paired_resolution_counts": {
+    "EXACT_ZERO_COUPLING": 81,
+    "NUMERICALLY_UNRESOLVED": 9,
+    "RESOLVED_FINITE_SOFTENING": 18
+  },
+  "rounding": "Exact rational floor/ceiling outward. Loss is parts per million of frequency,not percent or a physical uncertainty. Finite matrix intervals have separate scope from continuum ratios.",
+  "status": "PASS"
+}

@@ -1,0 +1,108 @@
+{
+  "added_mechanism_fixtures": {
+    "reciprocal_work": "At authored RPM1400 and8elements, reconstruct each physical cubic using returned w/slope endpoint data. Independently integrate uniform-load times triangle-response and triangular-load times uniform-response using rational Boole weights (degree5 exact); compare positive cross works. No primary K/shape/vector helper used.",
+    "zero_rotation_quartic_MMS": "Only Omega0 and uniform q: exact w is quartic, exact curvature q(L-x)^2/(2EI). At1/2/4/8elements the maximum curvature endpoint error equals q*dx^2/(12EI) and raw free-tip FE moment equals -q*dx^2/12; halving dx reduces each error by4. No arbitrary load API, rotating MMS or continuum-stress bound inferred."
+  },
+  "checks": [
+    {
+      "PYTHONDONTWRITEBYTECODE": "1",
+      "command": [
+        "python3.12",
+        "-B",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "successors/centrifugal-stiffening-v1/tests",
+        "-v"
+      ],
+      "exit_code": 0,
+      "registered_matrix_loaded": false,
+      "stderr": "test_both_curvature_traces_are_retained (test_mechanics.Mechanics.test_both_curvature_traces_are_retained) ... ok\ntest_centrifugal_force_and_material_mass (test_mechanics.Mechanics.test_centrifugal_force_and_material_mass) ... ok\ntest_context_is_private_and_inputs_unchanged (test_mechanics.Mechanics.test_context_is_private_and_inputs_unchanged) ... ok\ntest_energy_balance_and_force_reaction (test_mechanics.Mechanics.test_energy_balance_and_force_reaction) ... ok\ntest_invalid_domains_refuse (test_mechanics.Mechanics.test_invalid_domains_refuse) ... ok\ntest_linear_load_scaling (test_mechanics.Mechanics.test_linear_load_scaling) ... ok\ntest_nested_ritz_spaces_increase_compliance (test_mechanics.Mechanics.test_nested_ritz_spaces_increase_compliance) ... ok\ntest_no_strength_pass_and_outside_domain_retained (test_mechanics.Mechanics.test_no_strength_pass_and_outside_domain_retained) ... ok\ntest_nonrotating_outward_triangle (test_mechanics.Mechanics.test_nonrotating_outward_triangle) ... ok\ntest_nonrotating_uniform_all_nodes (test_mechanics.Mechanics.test_nonrotating_uniform_all_nodes) ... ok\ntest_polynomial_extrema_include_interior (test_mechanics.Mechanics.test_polynomial_extrema_include_interior) ... ok\ntest_positive_prestress_decreases_ritz_compliance (test_mechanics.Mechanics.test_positive_prestress_decreases_ritz_compliance) ... ok\ntest_reciprocal_work_from_returned_displacement_fields (test_mechanics.Mechanics.test_reciprocal_work_from_returned_displacement_fields) ... ok\ntest_zero_load_has_zero_displacement_with_axial_prestress (test_mechanics.Mechanics.test_zero_load_has_zero_displacement_with_axial_prestress) ... ok\ntest_zero_rotation_quartic_curvature_and_free_tip_refinement (test_mechanics.Mechanics.test_zero_rotation_quartic_curvature_and_free_tip_refinement) ... ok\n\n----------------------------------------------------------------------\nRan 15 tests in 0.040s\n\nOK\n",
+      "stderr_sha256": "aef5453dd6a8e31fb1bb6e1352d3aa69406b08162f5e45a0fb753e011a3d6279",
+      "stdout": "",
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "test_methods": 15
+    },
+    {
+      "PYTHONDONTWRITEBYTECODE": "1",
+      "command": [
+        "python3.11",
+        "-B",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "successors/centrifugal-stiffening-v1/tests",
+        "-v"
+      ],
+      "exit_code": 0,
+      "registered_matrix_loaded": false,
+      "stderr": "test_both_curvature_traces_are_retained (test_mechanics.Mechanics.test_both_curvature_traces_are_retained) ... ok\ntest_centrifugal_force_and_material_mass (test_mechanics.Mechanics.test_centrifugal_force_and_material_mass) ... ok\ntest_context_is_private_and_inputs_unchanged (test_mechanics.Mechanics.test_context_is_private_and_inputs_unchanged) ... ok\ntest_energy_balance_and_force_reaction (test_mechanics.Mechanics.test_energy_balance_and_force_reaction) ... ok\ntest_invalid_domains_refuse (test_mechanics.Mechanics.test_invalid_domains_refuse) ... ok\ntest_linear_load_scaling (test_mechanics.Mechanics.test_linear_load_scaling) ... ok\ntest_nested_ritz_spaces_increase_compliance (test_mechanics.Mechanics.test_nested_ritz_spaces_increase_compliance) ... ok\ntest_no_strength_pass_and_outside_domain_retained (test_mechanics.Mechanics.test_no_strength_pass_and_outside_domain_retained) ... ok\ntest_nonrotating_outward_triangle (test_mechanics.Mechanics.test_nonrotating_outward_triangle) ... ok\ntest_nonrotating_uniform_all_nodes (test_mechanics.Mechanics.test_nonrotating_uniform_all_nodes) ... ok\ntest_polynomial_extrema_include_interior (test_mechanics.Mechanics.test_polynomial_extrema_include_interior) ... ok\ntest_positive_prestress_decreases_ritz_compliance (test_mechanics.Mechanics.test_positive_prestress_decreases_ritz_compliance) ... ok\ntest_reciprocal_work_from_returned_displacement_fields (test_mechanics.Mechanics.test_reciprocal_work_from_returned_displacement_fields) ... ok\ntest_zero_load_has_zero_displacement_with_axial_prestress (test_mechanics.Mechanics.test_zero_load_has_zero_displacement_with_axial_prestress) ... ok\ntest_zero_rotation_quartic_curvature_and_free_tip_refinement (test_mechanics.Mechanics.test_zero_rotation_quartic_curvature_and_free_tip_refinement) ... ok\n\n----------------------------------------------------------------------\nRan 15 tests in 0.041s\n\nOK\n",
+      "stderr_sha256": "e870cad60847cbb6c3df2ad545fada08ec47c9cc5f33a1c43522a7671af91767",
+      "stdout": "",
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "test_methods": 15
+    }
+  ],
+  "dependencies_installed": false,
+  "diff_check": {
+    "command": [
+      "git",
+      "diff",
+      "--check"
+    ],
+    "exit_code": 0,
+    "stderr": "",
+    "stdout": ""
+  },
+  "expanded_fixture_first_failure": {
+    "cause": "decimal.InvalidOperation evaluating Decimal(0)**0 at the first Boole quadrature endpoint in authored polynomial reconstruction",
+    "command": "PYTHONDONTWRITEBYTECODE=1 python3.12 -B -m unittest discover -s successors/centrifugal-stiffening-v1/tests -v",
+    "correction": "Evaluate the same physical cubic by independent Horner steps; no primary shape/matrix helper, numerical tolerance or mechanics source change.",
+    "errors": 1,
+    "exit_code": 1,
+    "location": "tests/test_mechanics.py:121",
+    "passed": 14,
+    "registered_cases_evaluated": 0,
+    "source_sha256": "cdf4fe0b4c08d2ed129bc7f22bf033133bac2b0e5c36ae21e9b073ad963236a5",
+    "test": "test_reciprocal_work_from_returned_displacement_fields",
+    "test_methods": 15,
+    "tests_sha256": "a14c026ba8406beb6573090f234ed3b5b097723c95bbb5b6da4f702a69478a89"
+  },
+  "first_development_failure": {
+    "assertion": "AssertionError: Decimal('7E-48') != 0",
+    "cause": "Endpoint evaluation of the local quadratic axial-force polynomial cancelled near the exact free-tip zero.",
+    "command": "PYTHONDONTWRITEBYTECODE=1 python3.12 -B -m unittest discover -s successors/centrifugal-stiffening-v1/tests -v",
+    "correction": "Use factorized physical axial-force integral mu*omega^2*L^2*(1-t)*(2*hub+1+t)/2 for reported forces and stress candidates; no epsilon clipping or loosened test. The same factorization initializes the matrix polynomial constant term.",
+    "exit_code": 1,
+    "failed": 1,
+    "failure_test": "test_centrifugal_force_and_material_mass",
+    "first_failure_location": "tests/test_mechanics.py:75",
+    "passed": 12,
+    "source_sha256": "9efabe8e4010f3554d740588984a2d5ec1360b6779b8ca6ca237cf34996e5db7",
+    "test_methods": 13,
+    "tests_sha256": "4c911895557665987638647657c3d4368d8c32a7b9affefcc8d375a59de83596",
+    "tolerance_changed": false
+  },
+  "main_results_written": false,
+  "numeric_boundary": {
+    "author_fixtures": "Separate nonregistered authored geometry/material/load identities. No input matrix/result inspected or computed.",
+    "mesh_fixture": "Uniform nonrotating analytical nodal deflection/slope checked at1,8,64elements; rotating authored tests at4/8/16.",
+    "no_physical_validation": true,
+    "primary": "private Decimal50 cubic Hermite Ritz, banded LDLT halfbandwidth3, analytical polynomial integration formulas"
+  },
+  "physical_measurements": 0,
+  "previous_receipt": {
+    "path": "docs/results/2026/11-17/centrifugal-stiffening-primary-development.json",
+    "preserved": true,
+    "raw_sha256": "70e6c03b5329670360df85d1f9a7743e23e5bf0f3e1ae1cdc49cf1cb769389da"
+  },
+  "recorded_at_utc": "2026-11-17T07:03:16.168567+00:00",
+  "registered_cases_evaluated": 0,
+  "schema": "ae03-centrifugal-stiffening-development/1.0.1",
+  "source_export": false,
+  "source_sha256": "cdf4fe0b4c08d2ed129bc7f22bf033133bac2b0e5c36ae21e9b073ad963236a5",
+  "status": "AUTHORED_NUMERICAL_CHECKS_PASS_NO_MAIN",
+  "tests_sha256": "966f509ff904f5d0aa307df3f7cfbb5adf0388777408695d98c20ea6160a0ce8"
+}

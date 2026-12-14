@@ -1,0 +1,36 @@
+{
+  "CSV_sha256": {
+    "centrifugal-feedback-finite-spaces.csv": "15d2df3b08823c2d574ac58b6788c727f85d11bfec1de2310845279ceb9d5d19",
+    "centrifugal-feedback-spectra.csv": "a58b3a6c336a5efb00ebf0c31d31421ad3de6a45a2e32e20578149ee03b3202d",
+    "centrifugal-feedback-static.csv": "c069904c2f1b7a7f62fc3adf4aecd96187755251f755ea304df9bb34f34e7501"
+  },
+  "authored_static_strain_counts": {
+    "FAIL": 9,
+    "PASS": 27
+  },
+  "continuum_shift_resolved": false,
+  "finest_paired_resolution_counts": {
+    "NUMERICALLY_UNRESOLVED": 9,
+    "RESOLVED_FINITE_INCREASE": 27
+  },
+  "finite_relative_frequency_change_envelope_exact": [
+    "-9999999950000000499999996250000037499999687500003127/1000000000000000000000000000000000000000000000000000000000000",
+    "10670040877278811485083624984383209901792786284279026193/20000000000000000000000000000000000000000000000000000000000"
+  ],
+  "finite_space_rows": 108,
+  "finite_spectrum_rows": 432,
+  "maximum_scaled_independent_matrix_gap": 1.7237004490411323e-08,
+  "maximum_uniform_extension_error_exact": "53844270906612193146764479424822272302052795969057658706033/1250000000000000000000000000000000000000000000000000000000000000000",
+  "maximum_uniform_pitch_error_rad_exact": "83574211884972674895332488167973595646497902778069633812841/100000000000000000000000000000000000000000000000000000000000000000",
+  "paired_resolution_counts": {
+    "NUMERICALLY_UNRESOLVED": 27,
+    "RESOLVED_FINITE_INCREASE": 81
+  },
+  "parent_static_strain_counts": {
+    "FAIL": 9,
+    "PASS": 27
+  },
+  "scope": "Conditional continuous static and broad first-frequency bounds. Signed spectral comparisons certify serialized finite matrices only;no resolved continuum contrast or physical calibration.",
+  "static_rows": 36,
+  "status": "PASS"
+}

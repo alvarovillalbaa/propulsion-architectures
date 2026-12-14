@@ -1,0 +1,60 @@
+{
+  "files": {
+    "README.md": {
+      "bytes": 2352,
+      "mtime_ns": "1795169643226573941",
+      "sha256": "179405fde1c36c2983327a954bee4a27cf616999dc96503814e2fe8d0b1b3ae5"
+    },
+    "audit.py": {
+      "bytes": 12599,
+      "mtime_ns": "1795169689225920160",
+      "sha256": "b7623e541d4a9ede746a995fd6360afc4eb49bbd208c458d37a716d9ba8e22c8"
+    },
+    "derivation.md": {
+      "bytes": 5540,
+      "mtime_ns": "1795169643159606155",
+      "sha256": "c917ea3cff450e5c93b33dae0e43e2cacf7b905aa000b524b2f8f8a2285eaf1d"
+    },
+    "freeze.json": {
+      "bytes": 1182,
+      "mtime_ns": "1795169690513174154",
+      "sha256": "a0dc95de17fa547ed58e394e0920425b3b276d8aad35ade0a1fd7c730dc718ee"
+    },
+    "model.py": {
+      "bytes": 4162,
+      "mtime_ns": "1795169279311731156",
+      "sha256": "56129503ea5a2c8e3d4c0d0efb4f3120f1fa5584795f8d8e7ee286cb4070570c"
+    },
+    "protocol.json": {
+      "bytes": 3717,
+      "mtime_ns": "1795169279361284465",
+      "sha256": "c4081624c4d3bead797b55ddfb7e69223d4ecc7c4a22a6882744bb3354b7741c"
+    },
+    "record.py": {
+      "bytes": 3081,
+      "mtime_ns": "1795169455199932836",
+      "sha256": "a42a8e4dc62b5e4fdd3b90dcdfed3a8eb6d98797443810f55a82a0dffce40718"
+    },
+    "source-binding.json": {
+      "bytes": 227017,
+      "mtime_ns": "1795169690510003980",
+      "sha256": "1ce6964aeaabd82a02bef82db748fcd5459106b7d8f2eb674d34c8b00088456b"
+    },
+    "study.py": {
+      "bytes": 4878,
+      "mtime_ns": "1795169689190790324",
+      "sha256": "d73e2b416566c177d672f553ddc242542eb2510bc9e84b1eb6f3f79d80592ff1"
+    },
+    "tests/README.md": {
+      "bytes": 474,
+      "mtime_ns": "1795169569889970250",
+      "sha256": "ce88be976cc8cae166d1c3978d87bf42728f23d3e83cf3f71aebf4ceb7db81c1"
+    },
+    "tests/unit/test_bounds.py": {
+      "bytes": 6870,
+      "mtime_ns": "1795169570083492618",
+      "sha256": "85c56f89439043b93e56d28ecead420ac1d82557c375cb32d667b601c33ac2f2"
+    }
+  },
+  "freeze_sha256": "a0dc95de17fa547ed58e394e0920425b3b276d8aad35ade0a1fd7c730dc718ee"
+}

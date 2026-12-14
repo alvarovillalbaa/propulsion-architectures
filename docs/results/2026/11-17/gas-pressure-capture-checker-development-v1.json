@@ -1,0 +1,43 @@
+{
+  "checker_sha256": "f85c217925aab65c687054768638c753aaf10b4fa383949b91b4e42034e0bc31",
+  "classification": "Authored inert metadata/typed-failure checker probes; no producer or consumer model imported/executed and no registered18/36case calculation",
+  "helpers": {
+    "check_gas_pressure_v1.py": "2314cb6ae105176b2a03fb7dd21f40f17d04bda40b688da652177f41df8e9139",
+    "check_pressure_conditioning_v1.py": "d4c017e353ea1dc5c8ee985df31ed5c746e6aa9a3d01c0f3092433a856fb4a4d"
+  },
+  "probes": [
+    {
+      "probe": "malformed_typed_failure",
+      "result": "REFUSED"
+    },
+    {
+      "probe": "malformed_typed_failure",
+      "result": "REFUSED"
+    },
+    {
+      "probe": "malformed_typed_failure",
+      "result": "REFUSED"
+    },
+    {
+      "probe": "genuine_empty_exception_message",
+      "result": "PRESERVED"
+    },
+    {
+      "comparisons": 197,
+      "probe": "inert18typedfailures_propagate36slots",
+      "result": "RETAINED_SCIENTIFIC_FAILURE"
+    },
+    {
+      "mismatches": 2,
+      "probe": "coherently_repinned_missing_consumer_slot",
+      "result": "REFUSED"
+    },
+    {
+      "probe": "malformed_fit_failure",
+      "result": "REFUSED"
+    }
+  ],
+  "result": "PASS",
+  "scientific_payloads_generated": 0,
+  "temporary_resources": "Owned temporary fixture directory automatically removed"
+}

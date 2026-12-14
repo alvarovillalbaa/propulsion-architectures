@@ -1,0 +1,97 @@
+{
+  "files": {
+    "README.md": {
+      "bytes": 2372,
+      "mtime_ns": "1795066339817773199",
+      "sha256": "44f4796a3b47b0e8a81e5bbd3fc4dfeb43e5ca2ba65dafeef71c03cfafb288c7"
+    },
+    "audit.py": {
+      "bytes": 10307,
+      "mtime_ns": "1795066339732450325",
+      "sha256": "252e37f1409a9b79208ba33bc68619320067ef85836ac728d03ed40e50889fb9"
+    },
+    "freeze.json": {
+      "bytes": 1300,
+      "mtime_ns": "1795066340757658545",
+      "sha256": "44998b342d5c54c83ffde66fc7aa56d6a0d3e4c98e3407a1d9ffe39792292d48"
+    },
+    "model.py": {
+      "bytes": 4999,
+      "mtime_ns": "1795066339698983210",
+      "sha256": "78786b828842c1dcfaf67dbb50a0274fe5810a29c6656e0ee6ec1f5e4156d706"
+    },
+    "protocol.json": {
+      "bytes": 4002,
+      "mtime_ns": "1795066099150833777",
+      "sha256": "244f17a3500fe201f6ceb8e1c1cb97fc80f9882d8b61bba063b55d60af5a73ee"
+    },
+    "record.py": {
+      "bytes": 1515,
+      "mtime_ns": "1795066099092453680",
+      "sha256": "1000680349d763d4bff7404ae1c9f7fb4c1564a7078acc6cbf1e361dfe0adae5"
+    },
+    "reference.md": {
+      "bytes": 5495,
+      "mtime_ns": "1795066339761100369",
+      "sha256": "a08589209f460da41714d7cc1a4fe3e725c123041a4cb242840c8f5d428328ae"
+    },
+    "requests.json": {
+      "bytes": 867,
+      "mtime_ns": "1795066099121763726",
+      "sha256": "e64e69fcd36f0e1f5f92efd1355f874676dd4fd21ad2c96e340356dea3db0a66"
+    },
+    "source-binding.json": {
+      "bytes": 757,
+      "mtime_ns": "1795066340754983131",
+      "sha256": "5849a0fe4862df8e20fb0e3459c9ebb69e43e75cea8a973a18d1b63453c61724"
+    },
+    "source-review.json": {
+      "bytes": 1642,
+      "mtime_ns": "1795066339789338908",
+      "sha256": "fef0eaf9be1c02d2e43d282d217432dfedb7944141f3321fc40969f4c1e550ce"
+    },
+    "study.py": {
+      "bytes": 2569,
+      "mtime_ns": "1795066099216934511",
+      "sha256": "bbd176930612e557dc0bc0a963d84a1b5a00804b4412f5a3d28ec1265762ffdf"
+    },
+    "tests/test_static.py": {
+      "bytes": 6236,
+      "mtime_ns": "1795066339903121407",
+      "sha256": "bbfa05a805c765c791429d7e3a68c3775ef22752c33f22ddadaab6ade1d0ed48"
+    },
+    "transfer.py": {
+      "bytes": 4590,
+      "mtime_ns": "1795066204833103587",
+      "sha256": "501be750a84009278a72bad1488ae9d88d262150bb19acaf9c785728fdcb496a"
+    }
+  },
+  "freeze_sha256": "44998b342d5c54c83ffde66fc7aa56d6a0d3e4c98e3407a1d9ffe39792292d48",
+  "parent_files": {
+    "docs/references/model.md": {
+      "bytes": 7790,
+      "mtime_ns": "1793827248195967330",
+      "sha256": "df56a4619f54ac3fb94b8b33b26b34d45b87a36fde278433594a863f645b049d"
+    },
+    "docs/sources/AE-03-propulsion-architectures.md": {
+      "bytes": 12070,
+      "mtime_ns": "1793825702560131225",
+      "sha256": "3f1d4ae7f795f0d3ca92d574ca9ae9169f11b9f5d428c48eafc2cc877f973d1d"
+    },
+    "successors/propeller-material-v1/README.md": {
+      "bytes": 6971,
+      "mtime_ns": "1794856118584210295",
+      "sha256": "2b2bb83c84fda1ad3fec3e7f98e4255eec887dc07ffe37608e2c6ecd4664ff93"
+    },
+    "successors/propeller-material-v1/protocol.json": {
+      "bytes": 1649,
+      "mtime_ns": "1794855894808563905",
+      "sha256": "0f79ebc430490826dc503cb3c7d6007ad6791a467c0db0e06c39639e349c2f2f"
+    },
+    "successors/spanwise-blade-v1/source-audit.md": {
+      "bytes": 3292,
+      "mtime_ns": "1794864391711083310",
+      "sha256": "176f4c71cb1fdfddaf28013254710b8486002b719067bff22fdb2725baaaf53c"
+    }
+  }
+}

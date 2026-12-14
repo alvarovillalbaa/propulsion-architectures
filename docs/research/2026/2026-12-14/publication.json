@@ -1,0 +1,1432 @@
+{
+  "scope": "Local source comparison. No assertion of physical validation or a complete independent historical replay.",
+  "remote_base": "09665cc49f00a53ba0b77221eaa8b88c4cccc37e",
+  "local_parent": "706a1f20b20a37187501c6e6fcbd86d8dce1156e",
+  "review": "Retain authored methods, protocols and evidence. External source bodies require documented reuse. Exclude machine-specific content. Keep failed attempts. Original frozen receipts remain at their historical paths.",
+  "omissions": {
+    "docs/results/2026/11-04/source-export-v2.json": {
+      "sha256": "cf7eceb9536011a3725b13f4ad0a9f25051fcb979baae48be5fbf91d7b827870",
+      "reason": "preserve original committed receipt, separately filed rerun"
+    },
+    "docs/results/2026/11-17/blade-identifiability-development-events.json": {
+      "sha256": "dd8aa128ed4829d907e33d8fb397c4cb87c231df1db123d5e8be6b6d430c25c4",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-17/centrifugal-stiffening-first-commands.json": {
+      "sha256": "7f366074b806f03940cc7a10befbe3b079756b737063aebb0aae2e39823f1da1",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-17/centrifugal-stiffening-independent-authored-checks-v1.0.1.json": {
+      "sha256": "5658bca89b87fbfb2e28eddec4d165ea5ab905d12ba6b6cc7d168381d47fbcb1",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-17/centrifugal-stiffening-independent-authored-checks.json": {
+      "sha256": "35702cbaa182e67be47550c5256d9cc1d729b208176805daa6248876110c31ad",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-17/centrifugal-stiffening-independent-development.json": {
+      "sha256": "20d7b9a9f157319ec909ef25f403e17e019337b429cbf44e9d3b9ab11911ab7a",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-17/centrifugal-stiffening-independent-replays.json": {
+      "sha256": "e825839da88331ebef70366ae51486a97e40f1ff05bb23b2ac5cc270239c0de9",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-17/check_blade_forced.py": {
+      "sha256": "e42044619043140896ddfcef2776d7abd2dfde4c4e94e33bdecae276b5992c73",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-17/check_blade_rayleigh.py": {
+      "sha256": "9dedefcaac1a4aeb16da9e60a4d70ef6f6b617cde8afa9fc42372d37633179ee",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-17/check_blade_shear.py": {
+      "sha256": "42370f526d11e8852ee8044cbe6583a05d0e77b25c2c1b493450c90d94eaa94a",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-18/centrifugal-feedback-development-failure-02.json": {
+      "sha256": "88ca93d0166157f273fd6c83b4931d808dc02bb8c137c7f7a8849f012547e586",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-18/continuous-buffer-energy-authored-first.json": {
+      "sha256": "28cbf6a9055d7118020acf6eebce786fa911dc1bb963873e21156385e12c3b27",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-18/continuous-buffer-energy-first-capture-command.json": {
+      "sha256": "f156552cea6b7a08146fd7d2243d8af28b0e43b1de0853331d93f3cfc510f88b",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-18/continuous-buffer-energy-native-checks.json": {
+      "sha256": "738bc533b61cb2f68fc9cb9376ea19c1cb58ee6aa89c3895d77fb0ebf3cffd68",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-18/continuous-buffer-energy-original-failure-replay.json": {
+      "sha256": "fdbc1645498882a067bcdcf38118472913a2e92f81df3849258bc04136292de5",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-18/continuous-buffer-energy-replay-3_12.json": {
+      "sha256": "e917b0833bee443c559b49af63ada5beb8bb080bfe647fba52684cda0e6d03c5",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-18/continuous-buffer-energy-seal.json": {
+      "sha256": "0933f3a24a4d23f3db6b9c5af0ecaf4e44d5abe11ac75d2607ec798f8b9b1e73",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-18/continuous-buffer-energy-v1.0.1-authored.json": {
+      "sha256": "fd6b91916329c1925e93d23238bd78a4cce010dfab5d90f23581135bea8fed8b",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-18/continuous-buffer-energy-v1.0.1-first-audit-command.json": {
+      "sha256": "0b39a402ddaf415a67b9129853737f8c1951d9d64453b68d8ff779296c45ff32",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-18/continuous-buffer-energy-v1.0.1-first-capture-command.json": {
+      "sha256": "e934c183983e232e55b03d8d8701d9e76107db406af1bbadd42e6b97d5e8c447",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-18/continuous-buffer-energy-v1.0.1-seal.json": {
+      "sha256": "4a6ffd3c1e06ad14d66ab856e822db3a3f304d6f15e96d14ce490bfd53b1fe45",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-18/continuous-coolant-contract-checks.json": {
+      "sha256": "fb2447fdb76acd2a6ec17f72a8841a3fbabab3197f601f43add053b83e2cdfd5",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-18/continuous-coolant-development-checks.json": {
+      "sha256": "3cc5dd253eab3bcead96ebc1e5fef430c0b87b84ef46986281c2898db5b18673",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-18/continuous-coolant-first-audit-command.json": {
+      "sha256": "233958bbc19b292cd3cb5a6c387c5aa259b4d81369e92a30b0ec9b4a13cf8134",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-18/continuous-coolant-first-capture-command.json": {
+      "sha256": "efa4c04b3c018f802db37a1c5ab2351566ab7bf0ad9686b8450873b3f5f08d61",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-18/continuous-coolant-native-checks.json": {
+      "sha256": "04f3313f1fb71478edd7e1f09c6e768c19e112bff5b10a1d08761e2ecaca6cfb",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-18/continuous-coolant-replay-python312.json": {
+      "sha256": "f7d31683d143365573dfc52662a4b37ac50b3d58b21dcd2af33daa19b8bd8c4b",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-18/delivered-coolant-closure-checks.json": {
+      "sha256": "6c944054baeecfc9e65583885d1c84ae8111ee9bb3ff4105a824be87519c3271",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-18/delivered-coolant-development-checks.json": {
+      "sha256": "ca108fb348220411b4140e6ab01566123e0e2bc57c06cdc350f7a5334172ec50",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-18/delivered-coolant-first-capture-command.json": {
+      "sha256": "3f584e9f29299b7245317a8baee1c7b5b601bed6fccaedebf4cde7a8edd27815",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-18/delivered-coolant-first-crosscheck-command.json": {
+      "sha256": "b3918961211c5e5b42037d2f8bb3a688ee0d4a63cc9dca3b492add3a4a7118a8",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-18/delivered-coolant-native-checks.json": {
+      "sha256": "8aada5f7f5cf5780616282944df7bf5ab89752cd312304377d68861c7cfd5120",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-18/native-replay-restoration-python312.json": {
+      "sha256": "567674f1013dd82ebeb8b6897e3ab180d1e018234e75c6746daae12621122ff6",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-18/native-replay-restoration-relocation.json": {
+      "sha256": "7abbbcaa0106cced2f7cf2efa1bab7b398052240dbad2375f8da041b55380aab",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-18/native-replay-restoration-verification.json": {
+      "sha256": "78c1424a4bb3ae9526c12291171fced7aa5e70699ed06f2758f6cc3142e85e6e",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-18/prestressed-torsion-primary-replay.json": {
+      "sha256": "ea10a77dc6b7273ab800598dc7695cb9e71c83cc14a106374f5d9accd96bf431",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-18/root-compliance-analysis-checks.json": {
+      "sha256": "c09f214d889821018d8af6e57fb67aed7089a430b144ce32c051d72988b64046",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-18/root-compliance-development-checks.json": {
+      "sha256": "acf70466efbfc5c3aa014a1855ae7ba3af8ce1f07044d5d65ae190abbf0343b5",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-18/root-compliance-first-audit-command.json": {
+      "sha256": "a59aebf173e529b117558a1a16f8cda9c844c01b9c2a4bb8cab063443a8084f7",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-18/root-compliance-first-capture-command.json": {
+      "sha256": "cd0e60b4197b3ad5be9a0fa3d16098ba1a8c156ca228e057a4715e0a4b66b180",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-18/root-compliance-native-checks.json": {
+      "sha256": "8cdbe73d4de8d0795a646f7cb4bbcd1b1ab11cdd6f4340c75d75d4a38afbb790",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-18/root-compliance-replay-python312.json": {
+      "sha256": "5cffd366d62221244bd1e8c61ed12503f3eafa6be8713d57eb771be51a27a4f9",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-19/advancing-propeller-development-controls.json": {
+      "sha256": "65f5e7712a4a43b92790a159fa7a93762af8ec8c6300da7948210c85de2403a3",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-19/advancing-propeller-first-phases.json": {
+      "sha256": "ca27b71402e817e946e3d8057b41affa6652a9f84355153749e71e4f8695e450",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-19/advancing-propeller-native.json": {
+      "sha256": "85fea3256295faae96661cc71b0805a4e4e26c428261a9b3db5e37c48eb7e6af",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-19/advancing-propeller-replay-python311.json": {
+      "sha256": "49147d606143fea6227387c5f868cfcbdd175f53d525d588257b6911b83c343d",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-19/advancing-propeller-replay-python312.json": {
+      "sha256": "24c64caa6873c9edb0c213c790e91894b105cac90a8a7b098e8ad0c4501f9511",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-19/advancing-propeller-runtime-readbacks.json": {
+      "sha256": "061709c0dcb7cbb7cab5ec2c57d10f3f99cc0d24cd52b9286b82dd94b8c548f2",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-19/advancing-propeller-verification.json": {
+      "sha256": "8c8275f07a5506718ce060127cfd8f369b4927f28d57ba36d66a54a506fbfeae",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-19/anchored-curves-development.json": {
+      "sha256": "4088cd77786027e9ba61813248ff933e3f7ea1e21a47a46f4ea6a6ed73a4efc9",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-19/anchored-curves-first.json": {
+      "sha256": "32e00655bfe23c2ac8a3beb483f7345f708be55131f6c6b90f7b29715b5bd8f8",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-19/anchored-curves-native-checks.json": {
+      "sha256": "53805302bb895d2dbd4d7e7c58f0eef91681776caa26cb6ed7fa3154b783a5d0",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-19/anchored-curves-python311.json": {
+      "sha256": "49aa9e162246f57e82fc7dbb8a2ef1a298ce859231870633ac407795a1e1a1db",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-19/anchored-curves-python312.json": {
+      "sha256": "0972e71b1058bc69862f6450ee44ebe4d1d908c00e9983faef8b857209d4d1a6",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-19/anchored-curves-readbacks.json": {
+      "sha256": "dd66c7ebdf657e8d7aedbdd41aa2f7f194f59992253c6c210fca558edba6e2ad",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-19/anchored-curves-verification.json": {
+      "sha256": "36c8c2358de3e5865cfcc123d01881b65b874d80df0051f8358c8a56bbb21e68",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-19/coordinate-boxes-development.json": {
+      "sha256": "3a4afe96112cb939de449b22be1baaf9f11ce4b41689b29b2fd443e897baa294",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-19/coordinate-boxes-first.json": {
+      "sha256": "aaddb2231c098292b14ef9f9edde39880f2bd5fa3b8702e96be8af8a84b1fc34",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-19/coordinate-boxes-native-checks.json": {
+      "sha256": "42657e39cc93a7e0d31324071a8580b8f69881e690ae1baf2603fa829c761975",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-19/coordinate-boxes-python311.json": {
+      "sha256": "84e346334276c0c8659229e1ce9b1aa789aa77f22d9ecd6131b942903577087d",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-19/coordinate-boxes-python312.json": {
+      "sha256": "1420fe6a89e7c25725cb2b02b2abdc156e04c37335e9335c5917b5d4f35fdf30",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-19/coordinate-boxes-readbacks.json": {
+      "sha256": "61480d17a92ce2adc37a4c6a8791db72f35dfb90d50244f357304e1d6ab7adb1",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-19/coordinate-boxes-verification.json": {
+      "sha256": "d50fa51d0395abcdbcce29b283e80b9fe768a6435a3db41aa8593440a2c90e1a",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-19/coupled-efficiency-development.json": {
+      "sha256": "5a6cac3030c80eeb98240176feba2236662cd55fcec0da9f0b4fb58e816795f0",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-19/coupled-efficiency-first.json": {
+      "sha256": "14f424be0dd9635670d4666cc6fb0e6f9e5fe9384f1169cfacac257adaa4a69f",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-19/coupled-efficiency-native-checks.json": {
+      "sha256": "bea377827392ac897177b4ed363f9f444642d09d4c647e5c31f68e01e4cc1975",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-19/coupled-efficiency-python311.json": {
+      "sha256": "33329c00a61d2dd0267fb18a9a01a7115c3761875668804534acdd5011d322e0",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-19/coupled-efficiency-python312.json": {
+      "sha256": "33f06306c0e4f8d62257fea0de109f53814cc0a64050d48b2c19f291f80ddb5f",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-19/coupled-efficiency-readbacks.json": {
+      "sha256": "01021aa74b8a16729d960823b222583ea334fe5464bb395aea4d007c2cf7557f",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-19/coupled-efficiency-verification.json": {
+      "sha256": "2505fb2cd6bc8b87c2de9892083c783b73a7717a8ec386b7b79c53bcecdef1e9",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-19/curve-compatibility-development.json": {
+      "sha256": "35a71a372cfbff6c930727b36b2f512f00c4a1568696ee250e4f09a9f33079ee",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-19/curve-compatibility-first.json": {
+      "sha256": "95bd3fb4ddeec00faba06afdc545754da84d0a9dc91499f48bc489d810cd37e1",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-19/curve-compatibility-native-checks.json": {
+      "sha256": "5b9c85922bf1abf186e0cd7d34c85e0cf691be70b4de1001bdc7fb988452c79d",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-19/curve-compatibility-python311.json": {
+      "sha256": "f0b52759c0ab4f452ecafa55d6e56629331a158b3e04425efdbc21e4456ad733",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-19/curve-compatibility-python312.json": {
+      "sha256": "75d191cc5e425d9f97db702bb19ec36ac9b05da49e986eab8e6db1d061c1ee75",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-19/curve-compatibility-readbacks.json": {
+      "sha256": "e4a231fd6b14bc862fc1ce6cd921cc2e5fcdf65418c45ff4b168491ba4e96954",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-19/curve-compatibility-verification.json": {
+      "sha256": "ef0dc27897f2bd0e0df386aa86e3b294beb5cedefba144c2d744f6156259dec7",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-19/efficiency-envelope-development.json": {
+      "sha256": "a1674c05972b5740ea4efc750ff4bc2af59d2b9d2257a4de371b5ece7dc4611d",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-19/efficiency-envelope-first.json": {
+      "sha256": "c171d0e325bf70fc070745bb6798611d5685f1889c380d45651884ae8a32c51f",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-19/efficiency-envelope-native-checks.json": {
+      "sha256": "0e82535fac49f9dc447ce7c03e885aecb8c4a0de5c383144eb8f4efbe878f291",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-19/efficiency-envelope-python311.json": {
+      "sha256": "7caca508a7104560c3b8c502b2d8bf1ad88f0fce8e08a4a789eae342e2cc5b23",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-19/efficiency-envelope-python312.json": {
+      "sha256": "7dac98454a98c02859370f2f3395212ce30fc8bbd3ac3bbc41a6893a42145f5a",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-19/efficiency-envelope-readbacks.json": {
+      "sha256": "24c59e6d09f997930efe235fee8eeabab51d1965f537c634fdf4cbc44c1e8cf3",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-19/efficiency-envelope-verification.json": {
+      "sha256": "57b1d9f800857c91d3cfb92b2df79e8cac499607e4bb52229c09269559293508",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-19/geometry-source-corrected-first-phases.json": {
+      "sha256": "820466acc123b63470fd3104ac08f2ac31fb6da5038c99c7af77a894e12559ce",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-19/geometry-source-corrected-replay-python311.json": {
+      "sha256": "149fb0953bfbbc738623156ff3ccad3bda3c8264b2581629bfe2a3cfee8d8f5d",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-19/geometry-source-corrected-replay-python312.json": {
+      "sha256": "2ea5620d4eda8eaae343abfe9d6f4304ba29f52b339a52c8075276917659996c",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-19/geometry-source-corrective-controls.json": {
+      "sha256": "26468d6e7ee53dc288fff1dbced0a7303a9ef44eb02d9ce1be3c0d7d70b81be8",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-19/geometry-source-development-controls.json": {
+      "sha256": "bdeefcbde3ab9b8fa39612511f54ef922a2c75c7e1f4b76e9560c610ab7375ad",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-19/geometry-source-first-phases.json": {
+      "sha256": "50dc8f57622554440d7e32066f08be6356aa69d4b41c22ab381149243a42eea3",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-19/geometry-source-native.json": {
+      "sha256": "e8309a4975797342ba36b01ace29e3e7c7fc6cdb86c97d769bf1efc0bc2b9aa4",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-19/geometry-source-replay-python311.json": {
+      "sha256": "63c9750d902ef4f2f41465527b8b35347c521499ecd8a2b901fa14b148240fea",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-19/geometry-source-replay-python312.json": {
+      "sha256": "1b958b6c7a8367b62ec23f0b16336a08edf7e64a11e2a521fcc2cfdf618a2d80",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-19/geometry-source-runtime-readbacks.json": {
+      "sha256": "f00c436195f21959df9ca48056c5cf9d7eca30102083bc99201e7a4e0fd9e346",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-19/geometry-source-verification.json": {
+      "sha256": "83ef15c51abdb41e12cff522f4485d96282986192053fef06b20380a9d80d37b",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-19/modal-box-interior-development-controls.json": {
+      "sha256": "e56ec2c4a2125ee819a9661c3141c2f8754b422ffcacb4362b3932e18273dd5d",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-19/modal-box-interior-first-phases.json": {
+      "sha256": "a01392adfd8937266fe3d1004943f7ce5a1c26b10ccb94ddff53df1c8ef04119",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-19/modal-box-interior-native.json": {
+      "sha256": "7969b064e01b2c5a7dd7da5a74a181ad6c1328a7b5991c04d669ca46f2a42944",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-19/modal-box-interior-replay-python311.json": {
+      "sha256": "e067b7355d9eaab1ef01d816549dfc1ef63d8c0babfc5a38457df4f9be367bdf",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-19/modal-box-interior-replay-python312.json": {
+      "sha256": "a2f95bc8cc25d949513ccdd92b74577c2489bb9b48bb9c4bc1ce4cb0b4745e91",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-19/modal-box-interior-runtime-readbacks.json": {
+      "sha256": "4104de683ec1ebd8c673375efd9b66a6bd8d4a9ed01654be1eb49b77d33c95ae",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-19/modal-box-interior-verification.json": {
+      "sha256": "dad6d83633c4ad9065f63f00dd0b1c7264466030058aa5ab0f8f1ebcb7476ff9",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-19/modal-consistency-development-controls.json": {
+      "sha256": "a4516a9173053ebb8aa89beb1514bb38e23b816373b0a0a585b56fc49230b8c0",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-19/modal-consistency-first-phases.json": {
+      "sha256": "65bb3957071098f6bdc81ae1ff347e60ebfa73b0dc7dcbe51abb21360e8437a7",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-19/modal-consistency-native.json": {
+      "sha256": "aff2ad07864f0ee93aab8c31387c58b495a6424f12f4ddb9d1b0c22801bc3361",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-19/modal-consistency-replay-python311.json": {
+      "sha256": "054bc8ad9894a1fb6a9962fdc45fe78018163de9fdc0759f0292632586bd566a",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-19/modal-consistency-replay-python312.json": {
+      "sha256": "9a76c9c66c6314603ab573bd6e8150d211734ec965b10ff6b4023c61182a773e",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-19/modal-consistency-runtime-readbacks.json": {
+      "sha256": "c07ca50fb0eabcff8fe02e66940fcecccedd3f9173616abff3954327cf7ea9a1",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-19/modal-consistency-verification.json": {
+      "sha256": "e2196dc915b5d530928fc32a2b769e6d1d6a172038299182baffb9dc853e0171",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-19/momentum-admission-development.json": {
+      "sha256": "dd349f69b79b2ed51f077feacc0d6df3a300440efa74124d138015b059db31df",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-19/momentum-admission-first.json": {
+      "sha256": "2a671ff5b39bcb9e89338f10438ee2d5d0c13026fa03ab7325bb25a63ad74766",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-19/momentum-admission-native-checks.json": {
+      "sha256": "38ec96bb9229859eb4ff262b51123a8cd28322f9b2b75eea3e797decdbbcf78a",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-19/momentum-admission-python311.json": {
+      "sha256": "e05f192f9b2732dfd5bd90a87ed3ac50006fd6d43be94030e12227551603e7ae",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-19/momentum-admission-python312.json": {
+      "sha256": "44d737831a99a46924f927c900b21312669d0bc892e764dc4e25a94bc75096ca",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-19/momentum-admission-readbacks.json": {
+      "sha256": "f65c434e99f89d1a319d9a7753d2bf4fe25c4f7c0de72b88759b740ab16d41c6",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-19/momentum-admission-verification.json": {
+      "sha256": "339c527903785bd41d962e7d26f5fca5d7ceba8cd4bfccdbd89e2700a812c63c",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-19/root-inertia-development-controls.json": {
+      "sha256": "6682fbb15426cad633c2bc98a16025bc2a71907dfdc8a1f419b263080be78ce7",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-19/root-inertia-first-phases.json": {
+      "sha256": "56afd2ec9d4a769f376067d2a2d263d2a05d4c28f809ec542ccf799a368defee",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-19/root-inertia-native-baseline.json": {
+      "sha256": "ead2f2946ab719bf142f6b308a17bf27586718f207d24ce39abffc5f32559984",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-19/root-inertia-replay-python311.json": {
+      "sha256": "53b1bcdc6d1efad70aacdbc67eb87c68dfa0100c14aeae64526fc6704add3358",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-19/root-inertia-replay-python312.json": {
+      "sha256": "8ce89d7c6b64882a42c603f3c8e95bd25bab781ff996bb5789d4e90438a26e97",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-19/root-inertia-runtime-readbacks.json": {
+      "sha256": "1bbb2571143aa079f164cd1428552a0b746c2f5fbba10a75da98465f8a20aa47",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-19/shared-coordinates-development.json": {
+      "sha256": "3ca342860c8db6ea19a2b2980ac5694477e8c1a5d176b23e8ac16dfbd04c631d",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-19/shared-coordinates-first.json": {
+      "sha256": "3416e3f713285731c1c5edbc0a3a96fa9a9922a1ce2ae3e2b5a078135c9154e4",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-19/shared-coordinates-native-checks.json": {
+      "sha256": "853c5da3358664bbc34c9e4a66c74e8dfb5b16903e48cba957712cc126b5a621",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-19/shared-coordinates-python311.json": {
+      "sha256": "00cd2d3cb418ab92afbc025d968c67f14cff802efba50685c5e422e916619cce",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-19/shared-coordinates-python312.json": {
+      "sha256": "7934a2a6288e29e0934d8ad79bfe91976f44ff6b1d62434ab8f21567c17740c1",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-19/shared-coordinates-readbacks.json": {
+      "sha256": "409493043e71d1d15e369cb7c8e8770204c2f0e9d7319c6402b156930448022f",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-19/shared-coordinates-verification.json": {
+      "sha256": "b7ffd53f01d85acc57d63c6da83a96dc7aea3ae98fadbe09d3f988fc9c746283",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-19/static-propeller-development-controls.json": {
+      "sha256": "8a7473b29c585688161b159ff91a6d13fd92ff603cf5de62b9def94d2d884571",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-19/static-propeller-first-phases.json": {
+      "sha256": "dee688eda7e377eb5afc4ee85ddf964523d182705f1a321250b8ebf462b7c5a8",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-19/static-propeller-native-baseline.json": {
+      "sha256": "e53f1e63207350f72b630d873f62d4eb6593c52c4b6e8ae2170c30fc803e6307",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-19/static-propeller-replay-python311.json": {
+      "sha256": "ff0d14318819178ff20679f1c1263a4973fe94770fc371f14405ccca85f27516",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-19/static-propeller-replay-python312.json": {
+      "sha256": "b8af7bdc970b11e95a87a6af53f43427f43ff8fe8f9021b864aae6eede515ccb",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-19/static-propeller-runtime-readbacks.json": {
+      "sha256": "4a55426a54113f31854b626eeb0cd4b1cf3aa72c311841c89445be04d4c528d2",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-19/two-mode-development-controls.json": {
+      "sha256": "14c06f56c813dac46a0cea4558d658141d4d161320833b879dd92744d399a790",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-19/two-mode-first-phases.json": {
+      "sha256": "208e30752d5a6b1f0af3d131aef11402e9b6359e72fe0c3a046c0ce9e56ca196",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-19/two-mode-native.json": {
+      "sha256": "b6e0bc6b3d297682018fdf3a45abe540a49fabc9039affe78cdc4f3e8437184e",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-19/two-mode-replay-python311.json": {
+      "sha256": "685fd6ffbe2906c626259c7ec9537af1eb12133925cfc812a9f1de02882264d6",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-19/two-mode-replay-python312.json": {
+      "sha256": "3f7386ab78a94aed3ab77e27d20e1ba13508b3803f91b61c88f3486853504982",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-19/two-mode-runtime-readbacks.json": {
+      "sha256": "d67f869d78123e94fcc2d27216a66c84a13d874c5a441a8b38459f27ec18ef04",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-19/two-mode-verification.json": {
+      "sha256": "09049fa349b0358d7f2472a90e0643e123bfd8f5870b751894a846a981a11208",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-19/unit-ceiling-correction-development.json": {
+      "sha256": "c4667d4552ed7616893ffc7cb8099d4fa09cc9580073354013b94d89a38dcce5",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-19/unit-ceiling-correction-first.json": {
+      "sha256": "8ee401863760daee7c0ce19786bc7ed1467f11f1ab372643ba36ade1cdc14e4d",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-19/unit-ceiling-correction-python311.json": {
+      "sha256": "84903c33e483667fb908fcdcf7421a36ccca23af0e70aab6bed12c098f505006",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-19/unit-ceiling-correction-python312.json": {
+      "sha256": "bb7ab50fe71de4a68cc94ca2925b90f112df1a1852b6a51b7e09a2f1fa61bf9f",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-19/unit-ceiling-correction-readbacks.json": {
+      "sha256": "8b460dc098816f8f06cf5a44be97cb534f78c77b9338a02a63bc445f88bdaef7",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-19/unit-ceiling-correction-verification.json": {
+      "sha256": "0fce54a703703d401770b68baa24a570615099534cdc84e1bd2c5c1ce1688882",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-19/unit-ceiling-development.json": {
+      "sha256": "8ff6f19d5761832a0c214bc564949b20d72cb760aee4d921cf93833ca74241c4",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-19/unit-ceiling-first.json": {
+      "sha256": "efd782f6c4de9abf496f937b93dd93e8472807dba6e54d647243055ed2c5c2f8",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-19/unit-ceiling-native-checks.json": {
+      "sha256": "abd14565990449eb2ed6bddd20aa22807f9ec086103d3ae05483443aea24cdad",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-19/unit-ceiling-parent-replay.json": {
+      "sha256": "a357b73d9d5f2bd4a2ddaba61e16c71b9e99d0267eb0b51594af2e602e81f906",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-20/bending-dynamics-development.json": {
+      "sha256": "8968e46b6373e91b4437a3b867757a72bdb0173b6d163420c5bcc54f0410d61a",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-20/bending-dynamics-first.json": {
+      "sha256": "e67bb764dc6372e103460f99a77d321d8b209cdecb3dd1a4806a60d50c69a473",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-20/bending-dynamics-native.json": {
+      "sha256": "405328d79cbefc92b71a057f4cef973ff0a7bae58e3166ee8d49fcf0e25c16bb",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-20/bending-dynamics-presentation-readback.json": {
+      "sha256": "40a395a5bfa1d539d753fe3e2ac66b1e9bc20f8afccfa1c0453a40eab0d58381",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-20/bending-dynamics-presentation-v1.0.1.json": {
+      "sha256": "7f38d800f716987a592aeffe0430821bcc9b684c3337e29b1e5c07f3e7f61b53",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-20/bending-dynamics-python311.json": {
+      "sha256": "93c4fdde0a681e1c9262a0997fd51351aeaae2e07d7d6dc17fbcbb6158667a4f",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-20/bending-dynamics-python312.json": {
+      "sha256": "c662287773512b25be4c34ea893dc3d45da418b9d8324aa390ef0115c2247f0c",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-20/bending-dynamics-readbacks.json": {
+      "sha256": "264eeae6f54c3c119e8ba33133efc2cc9d5d5a4d2de9ed610820c20edbdb0265",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-20/bending-dynamics-verification.json": {
+      "sha256": "c994ed2708d7b1f8da51ba42c93a47dab2e28e3b37a1c810ddeba36d14ad7021",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-20/graded-rotating-development.json": {
+      "sha256": "d311824a8aac503980fe516b28c3117868d50c3ecaa99bb59ddfd6deb6c4507e",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-20/graded-rotating-first-audit.log": {
+      "sha256": "b5cfb218bc6a5aa065754ca6a35f7a322318322cc6d34e0e1fd0e63cf97b2bdc",
+      "reason": "source material"
+    },
+    "docs/results/2026/11-20/graded-rotating-first-study.log": {
+      "sha256": "9d09f48da087327a37f79e6972f78db221e85d58099f8108b9ca1f1638f1bfdf",
+      "reason": "source material"
+    },
+    "docs/results/2026/11-20/graded-rotating-first.json": {
+      "sha256": "372fe3598863c6ff4f302d7f4d992e75fc9b866966df2b58d4db0d3096b3c070",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-20/graded-rotating-native.json": {
+      "sha256": "f6415b00995562c039c19556cfd017ba5f5a24e7dadd04e9b26dc684ea89b843",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-20/graded-rotating-python311-audit.log": {
+      "sha256": "b5cfb218bc6a5aa065754ca6a35f7a322318322cc6d34e0e1fd0e63cf97b2bdc",
+      "reason": "source material"
+    },
+    "docs/results/2026/11-20/graded-rotating-python311-study.log": {
+      "sha256": "9d09f48da087327a37f79e6972f78db221e85d58099f8108b9ca1f1638f1bfdf",
+      "reason": "source material"
+    },
+    "docs/results/2026/11-20/graded-rotating-python311.json": {
+      "sha256": "6dc5ad6598721ff78714f5e5ea692151324b871d1944c33bf17a0d98090322cd",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-20/graded-rotating-python312-audit.log": {
+      "sha256": "b5cfb218bc6a5aa065754ca6a35f7a322318322cc6d34e0e1fd0e63cf97b2bdc",
+      "reason": "source material"
+    },
+    "docs/results/2026/11-20/graded-rotating-python312-study.log": {
+      "sha256": "9d09f48da087327a37f79e6972f78db221e85d58099f8108b9ca1f1638f1bfdf",
+      "reason": "source material"
+    },
+    "docs/results/2026/11-20/graded-rotating-python312.json": {
+      "sha256": "8a8969bb8e22f03a70db2b772402bebdbf36e021513c3d9716512b90b175a682",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-20/graded-rotating-readbacks.json": {
+      "sha256": "199df4eaed4fe17c1f5683c15972def017c6cb86d6ccca0118b8daaae266711d",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-20/graded-rotating-verification.json": {
+      "sha256": "7f570422e7c15b25aa815fc25bfeb776dc0980fb9895d3c0749bafd0deab6fc6",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-20/load-harmonic-bound-execution.json": {
+      "sha256": "3b4f709896ae6032deb96489d9e8b900a279055b6610dc0f7f83fa6142d5b346",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-20/load-harmonic-contract-execution.json": {
+      "sha256": "2810343077cc4a07eab1d39f7b2f6b5bd9937192b025b98c93baa276b7c24ce0",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-20/load-harmonic-development.json": {
+      "sha256": "35dbeba20db759eeb15d14b51f61cd66986e5e6f248858ca62c1ee93171a7848",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-20/load-harmonic-first.json": {
+      "sha256": "2047fec7841243e2ed1047adeff56a7b8b2926a7702cfe8eb220c40194c2d17c",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-20/load-harmonic-native-remaining.json": {
+      "sha256": "a727bfdf98c629302347dea3dc21d882dde85f91e8d7ecc596979caea31bcf74",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-20/load-harmonic-native.json": {
+      "sha256": "8f26e12db449be5aa9d656309726bca413aaed7d37144b8b5460e1b1a91bda7c",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-20/load-harmonic-negative-execution.json": {
+      "sha256": "a59749b8f5cc3a65196ca9a1c33c59b5052a73e706a1d9b7a4ef3e887ca6b452",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-20/load-harmonic-python311.json": {
+      "sha256": "ae7bd37350fea69429df4a1625d219a492d567a927a597282d9ba2f8d34ae2b1",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-20/load-harmonic-python312.json": {
+      "sha256": "66a60aff2b3088cb5088f0da84781444cb93a007d9d9b5c5fa4f83baa0d59ed3",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-20/load-harmonic-readbacks-v1.0.1.json": {
+      "sha256": "06266fb548a6138d1f4093a42deb309e3d636af6a6750944579bfa7ad3107bfb",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-20/load-harmonic-readbacks.json": {
+      "sha256": "d5ba6c11ed8641e698d4493f41e0f2c25faa949da689bdacd4856b961618d5be",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-20/load-harmonic-verification.json": {
+      "sha256": "792afc5e89b995ba581053250b1252ec8fde8d6ffc4512052e82b0edbadea772",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-20/load-shape-development.json": {
+      "sha256": "af23fab286f0dd2bf965243718512c3adb89cfa4d5678e3885936f31eb7b85fd",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-20/load-shape-first.json": {
+      "sha256": "9cacb41e768874e303f44f6874ef3770e9703669bc767b4416cddf976be4b3b2",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-20/load-shape-native.json": {
+      "sha256": "59fd3945a6b05f82001ecfdbe3dfc64955fbf9fa74fb725ea2f4f1930851af9c",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-20/load-shape-python311.json": {
+      "sha256": "50001f0f1c2522d980ed98466c5b63457bfa1b866c262d0c2bff91041053b9bd",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-20/load-shape-python312.json": {
+      "sha256": "98d0d99b1a75fe34307dac01f2b66274263621a005f7a5fcebfc505167f440f0",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-20/load-shape-readbacks.json": {
+      "sha256": "160178b808832af0be1f33fffa72e0a9ff35959f508fac714fa0a13b70f2ff95",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-20/load-shape-verification.json": {
+      "sha256": "c9e64526b36f7a4452d705422b590f879177fed2c0306aed9da7a0a3459636d8",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-20/positive-service-development.json": {
+      "sha256": "ac7e6ef96ba8948be07f24bae1df85de760892afdeec793bc4869cce4804e2a0",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-20/positive-service-first.json": {
+      "sha256": "2c73c0cc56f79b42b87ddd798e0fd63a7a30e1bb63e2e03d701b982c6ce11b16",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-20/positive-service-native-checks.json": {
+      "sha256": "38ad14bd0efde8704b0035c503b37627cda2fe4fdae2b1aee77696050350d01a",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-20/positive-service-parent-replay.json": {
+      "sha256": "e74cf69e4c43babd317f8ff2c85b685734e2c590cd4815f9cd146f467d0dd1dc",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-20/positive-service-python311.json": {
+      "sha256": "fafe737723954f5a5530402749f26282b4acbf2bed0ebee776709636e7131039",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-20/positive-service-python312.json": {
+      "sha256": "c9bb27b97b9109071f90a8cce2b0e4cc6027db8fddca2456e5d0d17edfda426f",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-20/positive-service-readbacks.json": {
+      "sha256": "a7c0865d484fff7337994ef484f83650ca2d8506e20d753d2293b0637dc0f475",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-20/positive-service-verification.json": {
+      "sha256": "bbc60f6ef231e7cb8ad119327aeefc8f231b6011fd574bd2f65d3ccee4c4eea1",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-20/rotating-extrema-development.json": {
+      "sha256": "7ae7623f527e6a68e5d3e69dd792fcefba0dbc788c70b87a9e19581917d67b5f",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-20/rotating-extrema-first-audit.log": {
+      "sha256": "b7309718bf3c1aab3e409eceb4e412c780d6ab41d21ada5ae8c1631fe0b289ec",
+      "reason": "source material"
+    },
+    "docs/results/2026/11-20/rotating-extrema-first-study.log": {
+      "sha256": "d5571f73317802810e97cc56ae5ebbc9936d9c67dc791d180ff88b25829a7eb6",
+      "reason": "source material"
+    },
+    "docs/results/2026/11-20/rotating-extrema-first.json": {
+      "sha256": "236b7d15b6f7274725c10f6f2b9e0bc7b6096cfa1378cfd9b56b4b5025b3a040",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-20/rotating-extrema-native.json": {
+      "sha256": "d4f52de5c4812927697eccfbc757ec1c98adb19375e209a61394a25eec90a234",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-20/rotating-extrema-python311-audit.log": {
+      "sha256": "b7309718bf3c1aab3e409eceb4e412c780d6ab41d21ada5ae8c1631fe0b289ec",
+      "reason": "source material"
+    },
+    "docs/results/2026/11-20/rotating-extrema-python311-study.log": {
+      "sha256": "d5571f73317802810e97cc56ae5ebbc9936d9c67dc791d180ff88b25829a7eb6",
+      "reason": "source material"
+    },
+    "docs/results/2026/11-20/rotating-extrema-python311.json": {
+      "sha256": "9d17d95e00cc13eb9f2779fbdc1d5bd01893d7459677b59e7a6785838000c845",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-20/rotating-extrema-python312-audit.log": {
+      "sha256": "b7309718bf3c1aab3e409eceb4e412c780d6ab41d21ada5ae8c1631fe0b289ec",
+      "reason": "source material"
+    },
+    "docs/results/2026/11-20/rotating-extrema-python312-study.log": {
+      "sha256": "d5571f73317802810e97cc56ae5ebbc9936d9c67dc791d180ff88b25829a7eb6",
+      "reason": "source material"
+    },
+    "docs/results/2026/11-20/rotating-extrema-python312.json": {
+      "sha256": "11520564275f3ca4e81358803b43d3d5e48d5296a9e3527800783b583ea35176",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-20/rotating-extrema-readbacks.json": {
+      "sha256": "ef3b1a98ab9996a87fb32ee143fd70c6fce9856e0c705f09780580ba34bf1c21",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-20/rotating-extrema-verification.json": {
+      "sha256": "6a16333e9973d36a1f82972b332134744d7c94df3b34d18d2c9cd221f783a51c",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-20/service-optimum-development.json": {
+      "sha256": "9cc97f6e56280b46217f24d38d807019c0f55431fa0d711cd8f02dd00b2abae8",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-20/service-optimum-first.json": {
+      "sha256": "3cd81e4ef776a83af0c9c67df5abb8aebb7602d3112a742b25965fc529534dcf",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-20/service-optimum-native-checks.json": {
+      "sha256": "5b5cac1dca73f58925611a57493eb81bf6a00410f480cc322164fe69b2fe577b",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-20/service-optimum-parent-replay.json": {
+      "sha256": "8524c6775ba61a029edf973fca72470612ddd9e57e99f72ec1c59468eb28b357",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-20/service-optimum-python311.json": {
+      "sha256": "4fec7892a99a1d601ed98194fb300c198592c2f54576668bde870cd1982aea62",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-20/service-optimum-python312.json": {
+      "sha256": "df948b5951aa197179d2be2584273c6e26032f1d3eb35b789a3e236c30f00b05",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-20/service-optimum-readbacks.json": {
+      "sha256": "5eb36d52cf284ad694062ee98d68b2a64134c0d2b5d0a6d64ca15d726db64e9f",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-20/service-optimum-verification.json": {
+      "sha256": "bf53b59bb70b4ec8dd8c91452a73bb68ea5a51bd44c40697d9e0fcd7c756e3a8",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-20/spin-load-development.json": {
+      "sha256": "abdcb4853f4b9b1bf7f8c63d752f3c5e3108781b32a0d1eedcf01ea0407157b7",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-20/spin-load-first.json": {
+      "sha256": "a09f218c4e0ab0a914104a5e2eed2bac825aef836567cb74ccb3d05a7d38c18e",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-20/spin-load-native.json": {
+      "sha256": "ddc6203f0111ef86b55774e920f936260cadc9f2f46a26865af180191ab7d093",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-20/spin-load-python311.json": {
+      "sha256": "0e650e8ca672cbc212d2331a1403f13773ade56b6c9ebe9c145ebaa07ad76fd2",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-20/spin-load-python312.json": {
+      "sha256": "aab837e2c07f065fa3fc3916a4abc23dfff3d6c9cda54efd7fcd2e584d6e0a59",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-20/spin-load-readbacks.json": {
+      "sha256": "e6de8016c84e8215698bae30eb4555a4ac9b3a6b94f2e9493c835cc6ab0e9a4e",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-20/spin-load-verification.json": {
+      "sha256": "4c17266344c9002899af1876f99a726cb9efe629a5eb44ac4d2a7bbdf702125e",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-21/finite-cycle-development.json": {
+      "sha256": "e76b25f613e923b9d38c486ef8a24611f0b60401f367216c37f80f053cc12cbb",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-21/finite-cycle-exact-readback.json": {
+      "sha256": "df6c8fee5c1826e001072321a05aa6c11b24a441a4be9bf0cf4819ce91a95615",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-21/finite-cycle-first.json": {
+      "sha256": "a27cda2f07102ffdaf6c104c4545665a6878b31180a34b92d359779cea0eec91",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-21/finite-cycle-native.json": {
+      "sha256": "b13e6548a5228040cf611522d58a3438e4d932409de1f2a34a66071217e7d49d",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-21/finite-cycle-python311.json": {
+      "sha256": "a2c8a993958256de28117ad35d9a89dfc13f9a8a8ecc483f0a3d058559f69bc4",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-21/finite-cycle-python312.json": {
+      "sha256": "725df24592deb1d4ee01b17303ac2c961cdaf6f7e0c1e83b2e4fa631aaee665b",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-21/finite-cycle-readbacks.json": {
+      "sha256": "5dfe35193029699256863e01c739338c4512586821f243aad9833e9702c88df5",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-21/finite-cycle-supporting.json": {
+      "sha256": "5000b7834e396bd010f4c1dea5e04f41ab158fa38debef5bcb7085bb7e696921",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-21/finite-cycle-verification.json": {
+      "sha256": "91e73133db6e075b5fff1ea75201d5ff3c8dc090a15315a957f71a1c6ffb0fa9",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-21/measurement-dependencies-development.json": {
+      "sha256": "902b3d73b9c85b2b05d61390abe2d1e8472e6e27a95863d70e849d5e67fa2de0",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-21/measurement-dependencies-first.json": {
+      "sha256": "03002d3a5e3b788ef1d91d98f458ed762eb6dd633998b1eadf01a90e17ab099b",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-21/measurement-dependencies-native.json": {
+      "sha256": "35f74142ec2f74ec051d8b451a35ad399528a0e157580d91bdddfdd555d1cfb2",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-21/measurement-dependencies-python311.json": {
+      "sha256": "8f7df7af54e94dfc211de6767d726a63be623b403b9900568be84e87290b9855",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-21/measurement-dependencies-python312.json": {
+      "sha256": "1f77c497d119d2bf1e0a6aa0a77256cbdc61cbef6e9d221478457d5fc69fb05d",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-21/measurement-dependencies-readbacks.json": {
+      "sha256": "6cb99ca8952ddd783d0b8e8dfcd012c6a376c7c826321954c5f1f5b933325975",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-21/measurement-dependencies-verification.json": {
+      "sha256": "2076f318100293d7e669202d28e900c468ad1b6db9041cffe54eb12d9cc0f1d5",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-21/modal-damping-development-01.json": {
+      "sha256": "17e4ab86cc120541ed547eb4a48df147ed2d005b4f56d152113871ce89ca53d0",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-21/modal-damping-exact-readback.json": {
+      "sha256": "0cc18e22033915e424227214564b82cb35b4bee0e34a83253f60fa79652a32c5",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-21/modal-damping-first.json": {
+      "sha256": "58b00c3dfb055dc4c3c432baa9197528fad2b835358ec05cf457360ba9a18564",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-21/modal-damping-native.json": {
+      "sha256": "551a2b446bdcf76f2686d212bbb76ee76e56fa82a08c39c79267b8079428f3a4",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-21/modal-damping-python311.json": {
+      "sha256": "9bbbaa9c84e52a6be8cd757f70fe86195b3388a48c73f9dd4804c016ffb42e95",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-21/modal-damping-python312.json": {
+      "sha256": "9cf59df173c6a21ec9a296dee900de9611ecc657dbeaee2f008773c2d7e8dc8d",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-21/modal-damping-readbacks.json": {
+      "sha256": "143d752cbb70b7e3236c9396d099a80170b39dc11e66ef65a10bf5f91c3f0d68",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-21/modal-damping-supporting.json": {
+      "sha256": "31bd42e89da35e20fa2c2c5da42df4c69e0927da7d90fbda608dd9c6042a6dd0",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-21/modal-damping-verification.json": {
+      "sha256": "9828a05f41aed716870eecd844590214c881e7d3095cde47fae56502d7c5ec4e",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-21/shifted-window-development.json": {
+      "sha256": "64a3808162232cf949d6e78f265c4d2d23cf93bc89504cb94b6c0f105d3a5967",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-21/shifted-window-exact-readback.json": {
+      "sha256": "c32175355b962e9859100b259c478c49fa4fe5c038f7548deff57850cb4e772c",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-21/shifted-window-first.json": {
+      "sha256": "5518fb0c45747b1cc2524b8de2f434eaab702452373ff98a6f594a9c140e708c",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-21/shifted-window-native.json": {
+      "sha256": "6332a0b055a8d2c78412260d42252457c4307173036df4cc4a8d2911db5badf2",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-21/shifted-window-python311.json": {
+      "sha256": "c42d30dccf5b5478c168126312789c0c9741bacac11f0a65c95f673a023960c6",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-21/shifted-window-python312.json": {
+      "sha256": "2af6f3f9c3eb5fd1983bca312394b62d12728d5ed0e15f3f12aabc579b827e36",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-21/shifted-window-readbacks.json": {
+      "sha256": "6c8096242fe840ffdbe6e19c8624182b6eb7d3f0c8062775267958f982b7c68c",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-21/shifted-window-supporting.json": {
+      "sha256": "8cdf7203351ca2677ca78005498f75f02d830a060a3ffef379f03c382e1f0712",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-21/shifted-window-verification.json": {
+      "sha256": "5fed8304a89b2539eb68100569445f8a95a98a503daea6152d1773504259559f",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-21/sine-onset-development.json": {
+      "sha256": "30fce7f0c77d76146fce0e6ea5ad0dc871f4c676c60549c51b5433c7033c71f1",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-21/sine-onset-first.json": {
+      "sha256": "d65d2a4e98abc7903fadf4abf2f2f754cab18fbfa508aaf3a3e20721f348cf92",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-21/sine-onset-native.json": {
+      "sha256": "c7724e522e0b9367eab070bb90197608c466a3fcdbc8eff1efc210c128ea3518",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-21/sine-onset-python311.json": {
+      "sha256": "4680a6785cbcc63797d2552a9b3d9a297749b40fca91bb3880f67b6dbaeb543b",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-21/sine-onset-python312.json": {
+      "sha256": "5c332dd6f16160c4d72bc294ed010fbbe83627737c5fb93e76f41a53ecb574f7",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-21/sine-onset-readbacks.json": {
+      "sha256": "618db4d79cf9d4f8944e9c202a89074d02a73e5d5344be473f29aee8589556db",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-21/sine-onset-supporting.json": {
+      "sha256": "3fae586a1ca6efd1bb57f1cc671df3ad6fd593c8fd152351d02c34c446e28a0a",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-21/sine-onset-verification.json": {
+      "sha256": "8249753a01002ae60d78d87e4b9aab0b16efc465f4c95870d695814f2f47954b",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-22/forced-approach-development-01.json": {
+      "sha256": "d0739af4a77d3880aa35212b52b026daf6f28489135d372c12d4589fe6b663ec",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-22/forced-approach-exact-readback.json": {
+      "sha256": "007d66bf2efd065946d14a3233ee2531477aff08911da0dfc3029244b42b4261",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-22/forced-approach-first.json": {
+      "sha256": "eb31d85f161d5038b5023ad6b51792bab00dbacb6833c9f3a15f2cca1ab3dc07",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-22/forced-approach-native.json": {
+      "sha256": "649be8e2b457002f5f7a69d1d841d4c1c36f825f085445f76507e7b5c72ee769",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-22/forced-approach-python311.json": {
+      "sha256": "6c14ea8ed58c8122540529fcaa33ca7446ef31abe4e37935151a2f750b2476b0",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-22/forced-approach-python312.json": {
+      "sha256": "dfc2345de2a0f29ce6a209135faa72e9144419cd94972839acfd1d32c3525b80",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-22/forced-approach-readbacks.json": {
+      "sha256": "882451729f7fa072db5435435d8091b05e985351492bab1c22725b0b8181f316",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-22/forced-approach-supporting.json": {
+      "sha256": "300d4d4e85298cc17fef374c9d488d2573a18333ae385ecd39407dba348096fe",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-22/forced-approach-verification.json": {
+      "sha256": "6edcc1c0192fbd756c5f4add85a36992c6bcfb88edfbdb69218898fbc588d763",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-22/kelvin-bending-development-01.json": {
+      "sha256": "c9d97ebf6a3a5215007e7250a46ec82a8d29cc18cd2589e8f3f83a699420bc16",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-22/kelvin-bending-exact-readback.json": {
+      "sha256": "0e78c9077f95dc468bf11b38cedd27b4450b9aa3803a39ae6f1bea22dbcf2f2f",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-22/kelvin-bending-first.json": {
+      "sha256": "c2102c9775255238dd68c87655a59d45b4226418862804adcb7f0ad05c8c54ac",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-22/kelvin-bending-native.json": {
+      "sha256": "3502a0dc96ed59117a096b083b87dd05d7cf5343b1d8d386d4dde7943dc9ab58",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-22/kelvin-bending-python311.json": {
+      "sha256": "f4b58286aa46748909e9f37afe31d52266d436fe0b67819d0dc248c44784b010",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-22/kelvin-bending-python312.json": {
+      "sha256": "7306ce52887f8086a2a231a9b2fadcd84c465f539ab823d3d027e377c8004cee",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-22/kelvin-bending-readbacks.json": {
+      "sha256": "67082a1cca863f99ee24dc8dbaeec8b32ffecf29971e213f7cd659aea5fcbcf9",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-22/kelvin-bending-supporting.json": {
+      "sha256": "e04a2a7f9f5a75900f73eb4fbdc94f649e4f798413dffdf648d8eae7f52a8ee3",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-22/kelvin-bending-verification.json": {
+      "sha256": "eb5c91f23169dfe4f1d905ed8ef130a6aa9ef6758b28f8035ccd36f77e798d9e",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-22/transient-energy-development-01.json": {
+      "sha256": "7e45e5edcdcf71dd7ee79ae104be7088d25f5c187d7336e9469c8c6e19a12800",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-22/transient-energy-development-02.json": {
+      "sha256": "a1628b21e41f76df6e1d5c9c79dfee26d099fb13a11bb8e3f4baa96790acb8c2",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-22/transient-energy-exact-readback.json": {
+      "sha256": "da64e944e766d92aa3190017b43c5d1b77e1a7ead01c5341e8856c2cf8324ecc",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-22/transient-energy-first.json": {
+      "sha256": "03af119c538c06571f7eb7eb3d721e9e7efc8d03891ec89b3f20d076c0107c51",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-22/transient-energy-native.json": {
+      "sha256": "b97d52ee2981cc2f72a1f4df4cf6481f2a2fc3dabfe2908d7f12dc4517c0be67",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-22/transient-energy-python311.json": {
+      "sha256": "03c3c2c8c30d0b9750ab78aa5c8bcd6299c6dd86103a9e4ebe77329d6e469074",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-22/transient-energy-python312.json": {
+      "sha256": "af61882027ecc138dda070d43026007825e00d3e4e8e9799c1f4c989f9a1e1bd",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-22/transient-energy-readbacks.json": {
+      "sha256": "431f7e59eee5b64d1c865cd3bf7876ae7924f811a1ae4b9046156c2cbd3e9e41",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-22/transient-energy-supporting.json": {
+      "sha256": "c5a18535541e401e6b1137742e2d36fb571ff8a54458aea454b6805d7c0ff98f",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-22/transient-energy-verification.json": {
+      "sha256": "244c2d6df22a39536a90f264d9f2c1e4e13888cec3de68d074f945364a1f6e01",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-22/variable-damping-development-01.json": {
+      "sha256": "4eada43fff2d05643e8c16c57d0f320760a6a7c09171bfc96a726590f7792754",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-22/variable-damping-exact-readback.json": {
+      "sha256": "61921331809dbdf617715a0e07ca1ce7db2fbf499ee117c30f8b67a8bda43788",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-22/variable-damping-first.json": {
+      "sha256": "990a988c614a99abdd68fd52f516b26e443dcfd36c24208a097aba4e8fca1db9",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-22/variable-damping-native.json": {
+      "sha256": "129de384885fa90381f6ed8812e2527971bf1cac26cb03ee3155423e08a907ad",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-22/variable-damping-python311.json": {
+      "sha256": "e1ea0748bd1c4a6a4714dc4fbc741b87d81fe1a7ad6795c213db699486828929",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-22/variable-damping-python312.json": {
+      "sha256": "56db623d4e2ef387779dc820b3f58e5b46221a472fb1bd60d679521f9f01c8a0",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-22/variable-damping-readbacks.json": {
+      "sha256": "ae6ed9ca77fbe58638997ced20a48c78e2d76fd544475709dc50830bd64d7230",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-22/variable-damping-supporting.json": {
+      "sha256": "aee60ccf7b7b723b8046f0365addb2b1561912ab64ccddae1c9b2b03bf95ac24",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-22/variable-damping-verification.json": {
+      "sha256": "6ed3a6a484ac0faabdb8a1d01f61560e9bd54f1fa8ae1033bb7b69478128e072",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-24/intermittent-mass-first.json": {
+      "sha256": "53c1262e00637866340670a7c29e2d01be220be40b80d8f48d12d35fb9169068",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-24/intermittent-mass-native.json": {
+      "sha256": "098ed8002621394bfb9eefc92f7392f4328370f58c8def2adb0f6e01b3d90de5",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-24/intermittent-mass-python311.json": {
+      "sha256": "ab8a3b152847ed893ebc3b79179a702257b6b443315e62e46393bf7aaf538e13",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-24/intermittent-mass-python312.json": {
+      "sha256": "747224f21fc3f242d7c7101059b5251d10b370ab2e9fed99ab9ebb0e559766de",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-24/intermittent-viscosity-development.json": {
+      "sha256": "50b1e4711b26b2708bb8974a47e32e555fc0cfb832601814dc37cf90e60dde98",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-24/intermittent-viscosity-first.json": {
+      "sha256": "a04f6f39f1dd50ec3233b42af4a936620bcaa600e94bbad596489673ee677040",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-24/intermittent-viscosity-native.json": {
+      "sha256": "ea728c43807bf7f3328934c0ae993c54524c20e4a4b56361d78208ab7aee710f",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-24/intermittent-viscosity-python311.json": {
+      "sha256": "eb6e6323fc5cc5c2ff867320e07e9f5ed69062ec5a3c4f1cbe592bd6f8f2c521",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-24/intermittent-viscosity-python312.json": {
+      "sha256": "90ac9ca868dd29ef7fd658193ca72b29c3f4c817230d9ccbfa325414ecce6587",
+      "reason": "host or secret pattern"
+    },
+    "successors/advancing-propeller-v1/raw/apce_10x5_4005.txt": {
+      "sha256": "088add9d07eae933fb0098c187c980427e5f21525239791095e0dbb4ce2780ee",
+      "reason": "third-party source"
+    },
+    "successors/advancing-propeller-v1/raw/apce_10x5_6710.txt": {
+      "sha256": "ac7bef0903f53c227883c68b3e44867242ae00beb27ab6c27a7d8b76ac30b8e3",
+      "reason": "third-party source"
+    },
+    "successors/advancing-propeller-v1/raw/apce_10x7_4007.txt": {
+      "sha256": "8ee5ffa2e516f1d296f6253468b7fddb6427895dc163a826634f6c7df375be63",
+      "reason": "third-party source"
+    },
+    "successors/advancing-propeller-v1/raw/apce_10x7_6531.txt": {
+      "sha256": "128215766526442a355d134534f00fccf2f9a296951c5d279e785ddf15670959",
+      "reason": "third-party source"
+    },
+    "successors/advancing-propeller-v1/raw/apcsf_10x7_3008.txt": {
+      "sha256": "25859530a0f9ef35ef01f299e3a131a2dd26d11dc4230678bd3bf34c91ac7e74",
+      "reason": "third-party source"
+    },
+    "successors/advancing-propeller-v1/raw/apcsf_10x7_6014.txt": {
+      "sha256": "b5c852c539e1552cbf4d177ed46e4f9af4e5694edf2b4ee75c8438f3ac683ded",
+      "reason": "third-party source"
+    },
+    "successors/advancing-propeller-v1/results/transfer-plan.json": {
+      "sha256": "9b2fac3db9e26a619b342cf32f133cc4047124491644b6162130b025011baadc",
+      "reason": "host or secret pattern"
+    },
+    "successors/geometry-source-v1/raw/apc_10x5e.txt": {
+      "sha256": "b8befeda5ed073fedf35224d36ec11865794da82e6d853e14310b7020b62d0c4",
+      "reason": "third-party source"
+    },
+    "successors/geometry-source-v1/raw/apc_10x7e.txt": {
+      "sha256": "031f933470b867889f537d7e77a90b47fd62b68115e1e980191a3644860707c5",
+      "reason": "third-party source"
+    },
+    "successors/geometry-source-v1/raw/apc_10x7sf.txt": {
+      "sha256": "cc75952f66dcea63432dd54511420140801633a18a2e72c75d371a630ee9826a",
+      "reason": "third-party source"
+    },
+    "successors/geometry-source-v1/raw/uiuc_10x5e.txt": {
+      "sha256": "8f75a94d7fcac2cd4b6cdcb558e51f3c0dd4d6f46a01d4ab6095fbd511a666b2",
+      "reason": "third-party source"
+    },
+    "successors/geometry-source-v1/raw/uiuc_10x7e.txt": {
+      "sha256": "5a0e4d7ae40e948cfce7d039f2a3b768dec7303cf47a595af97b7219b95dfa4f",
+      "reason": "third-party source"
+    },
+    "successors/geometry-source-v1/raw/uiuc_10x7sf.txt": {
+      "sha256": "72be27087e93389dbcb5e1feba0adae28d373671d4697e2290abf48154d97672",
+      "reason": "third-party source"
+    },
+    "successors/geometry-source-v1/results/transfer-plan.json": {
+      "sha256": "d555780e2d3106d551b4fe9b6ba0819de13232f66acc6e6c79669abedbf88ab4",
+      "reason": "host or secret pattern"
+    },
+    "successors/hunter-twisted-blade-v1/observations.csv": {
+      "sha256": "c8037451e4551a79261040ad424fb379e2d1e2cee5612093dc666c3f87ccb387",
+      "reason": "data review"
+    },
+    "successors/hunter-twisted-blade-v1/sections.csv": {
+      "sha256": "920d1a5a9c70a8c95c6612cc73e400736532042162d3d50c59939fa26413c657",
+      "reason": "data review"
+    },
+    "successors/measurement-dependencies-v1/source/acquisition.json": {
+      "sha256": "9fe67dcd56f1ae84cd4cc924453551be5f56af2581d38b3de2ef8eb2c731d2c0",
+      "reason": "third-party source"
+    },
+    "successors/measurement-dependencies-v1/source/fixture-1.png": {
+      "sha256": "7dcdf27f400b798f8b4d6da3f7e23565568d749c0f7193008fc63a9830cbb600",
+      "reason": "third-party source"
+    },
+    "successors/measurement-dependencies-v1/source/fixture-2.png": {
+      "sha256": "a10f8aa76857d33d4f8d812fa406b411b5e898065fa78ba1916c75fbd88ec85d",
+      "reason": "third-party source"
+    },
+    "successors/measurement-dependencies-v1/source/fixture2015.headers.txt": {
+      "sha256": "fe437065908f9343120b42190e90ac1eefffc38e29c2201782bf88efb1b9dd3b",
+      "reason": "third-party source"
+    },
+    "successors/measurement-dependencies-v1/source/fixture2015.pdf": {
+      "sha256": "bfb35b34ab20699a72dc881162e9036ecb57576bed90d10c936d9e5f163266a6",
+      "reason": "third-party source"
+    },
+    "successors/measurement-dependencies-v1/source/fixture2015.txt": {
+      "sha256": "a49734ffa7df7e492a4942bd50f773341836aa41d6996af4efd007b2fb8bbf2c",
+      "reason": "third-party source"
+    },
+    "successors/measurement-dependencies-v1/source/methods-06.png": {
+      "sha256": "f0a1f799dd73810e8296753ed68944c6fc467d70be50c872e25f08249e601caf",
+      "reason": "third-party source"
+    },
+    "successors/measurement-dependencies-v1/source/methods-07.png": {
+      "sha256": "da53476891e480e7462f42479177f56d57d4d57cf627ffbf8b52704a1bc10069",
+      "reason": "third-party source"
+    },
+    "successors/measurement-dependencies-v1/source/methods2011.headers.txt": {
+      "sha256": "bab33179006b927bca50fd83cb882bb8b9c0425cd0ae7e38b721e5a491ffe31a",
+      "reason": "third-party source"
+    },
+    "successors/measurement-dependencies-v1/source/methods2011.pdf": {
+      "sha256": "5552e04e318602d4c71d94d12805d357280f0f49c0121b080bbd642c39f10667",
+      "reason": "third-party source"
+    },
+    "successors/measurement-dependencies-v1/source/methods2011.txt": {
+      "sha256": "2c193f00ffc14ff1e2246df1f8ac0daa63fba2dce89091c6c838799b1c28ccdd",
+      "reason": "third-party source"
+    },
+    "successors/measurement-dependencies-v1/source/processing.json": {
+      "sha256": "fb9dd773de926c16b10a12067db2b9dd7c2c4f0f90b1915eeff6903fb30bec3e",
+      "reason": "third-party source"
+    },
+    "successors/measurement-dependencies-v1/source/release_notes.headers.txt": {
+      "sha256": "383ffce6239d94289b856b41e781d6770896959d86d704f68b0f9ccf3d27b601",
+      "reason": "third-party source"
+    },
+    "successors/measurement-dependencies-v1/source/release_notes.html": {
+      "sha256": "9c03f444b79e9aa0aad048494e1e2b40ff17b481c840e23a3c2571cc53e46227",
+      "reason": "third-party source"
+    },
+    "successors/measurement-dependencies-v1/source/volume1.headers.txt": {
+      "sha256": "4ad7c9df79473da3f2843966ee12a002db59eb93458ee16f3e93987418cceb7f",
+      "reason": "third-party source"
+    },
+    "successors/measurement-dependencies-v1/source/volume1.html": {
+      "sha256": "1e69eee6b300ad71ec17f6caae15022c6c3b655edf3533d0461496b39c73dc9d",
+      "reason": "third-party source"
+    },
+    "successors/pressure-conditioning-v1/development-checks.json": {
+      "sha256": "4cc45d31a52cf9db791b63e748c5ef00f1f2ed192885f20ad4bc5a359f197c2d",
+      "reason": "host or secret pattern"
+    },
+    "successors/root-compliance-v1/development.json": {
+      "sha256": "aacc565f09fd75ef1f09cc53731e70e3ff9361d6d4740b4b4a80b8f28eacbd8d",
+      "reason": "host or secret pattern"
+    },
+    "successors/uiuc-static-v1/raw/apce_10x5.txt": {
+      "sha256": "9d4f0434c5e31f6c53082e8551426d2dba40def4a60ee5aca5eeee60a514f2dd",
+      "reason": "third-party source"
+    },
+    "successors/uiuc-static-v1/raw/apce_10x7.txt": {
+      "sha256": "736915625a2541d2b083053767a86e605f1650a7f676d30d1db7e7e827eeb9d1",
+      "reason": "third-party source"
+    },
+    "successors/uiuc-static-v1/raw/apcsf_10x7.txt": {
+      "sha256": "db7b05e2b4998bf96c7522541b2d5228059f7c75d06188616f161ef527a8dd80",
+      "reason": "third-party source"
+    },
+    "successors/uiuc-static-v1/results/transfer-plan.json": {
+      "sha256": "9816050fd16b55967bf597da77451c7e8d08dff845d0d5c1b9b5790b6132c897",
+      "reason": "host or secret pattern"
+    },
+    "successors/uiuc-static-v1/tests/test_static.py": {
+      "sha256": "bbfa05a805c765c791429d7e3a68c3775ef22752c33f22ddadaab6ade1d0ed48",
+      "reason": "host or secret pattern"
+    }
+  }
+}

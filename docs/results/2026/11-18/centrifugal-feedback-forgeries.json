@@ -1,0 +1,109 @@
+{
+  "canonical_outputs_modified": false,
+  "checks": [
+    {
+      "denied": true,
+      "forgery": "feedback_erased",
+      "structured_errors": [
+        "unsupported_or_missing_claim:reference_load_feedback_retained"
+      ]
+    },
+    {
+      "denied": true,
+      "forgery": "axial_spin_tangent_erased",
+      "structured_errors": [
+        "unsupported_or_missing_claim:axial_spin_tangent_retained"
+      ]
+    },
+    {
+      "denied": true,
+      "forgery": "kappa_erased",
+      "structured_errors": [
+        "parameter_and_spin_readback"
+      ]
+    },
+    {
+      "denied": true,
+      "forgery": "extension_erased",
+      "structured_errors": [
+        "extension_enclosure_gate",
+        "independent_RK4_extension",
+        "independent_unexpanded_Gauss_matrix"
+      ]
+    },
+    {
+      "denied": true,
+      "forgery": "pitch_forged",
+      "structured_errors": [
+        "pitch_enclosure_gate",
+        "independent_RK4_pitch"
+      ]
+    },
+    {
+      "denied": true,
+      "forgery": "axial_tangent_matrix_forged",
+      "structured_errors": [
+        "independent_unexpanded_Gauss_matrix",
+        "exact_nested_projection",
+        "exact_nested_projection",
+        "axial_spin_tangent_diagonal",
+        "case_refused:ArithmeticError:point not isolated at declared matrix tolerance:(0, 0, 0)"
+      ]
+    },
+    {
+      "denied": true,
+      "forgery": "torsion_matrix_forged",
+      "structured_errors": [
+        "independent_unexpanded_Gauss_matrix",
+        "exact_nested_projection",
+        "exact_nested_projection",
+        "case_refused:ArithmeticError:point not isolated at declared matrix tolerance:(0, 0, 0)"
+      ]
+    },
+    {
+      "denied": true,
+      "forgery": "root_forged",
+      "structured_errors": [
+        "case_refused:ArithmeticError:point not isolated at declared matrix tolerance:(24, 24, 0)"
+      ]
+    },
+    {
+      "denied": true,
+      "forgery": "vector_forged",
+      "structured_errors": [
+        "vector_normalization",
+        "exact_vector_residual",
+        "axial_mass_fraction",
+        "saved_residual_readback"
+      ]
+    },
+    {
+      "denied": true,
+      "forgery": "space_erased",
+      "structured_errors": [
+        "independent_unexpanded_Gauss_matrix",
+        "space_coverage",
+        "exact_nested_projection",
+        "case_refused:IndexError:list index out of range"
+      ]
+    },
+    {
+      "denied": true,
+      "forgery": "physical_admission_promoted",
+      "structured_errors": [
+        "unsupported_or_missing_claim:physical_operating_points_admitted"
+      ]
+    },
+    {
+      "denied": true,
+      "forgery": "full_rotor_promoted",
+      "structured_errors": [
+        "unsupported_or_missing_claim:full_rotor_model"
+      ]
+    }
+  ],
+  "negative_payloads": 12,
+  "pristine_selected_case_checks": 119,
+  "scope": "One exposed nonlinear centralnu6000RPM45degree case,three spaces;proof and matrix checks rerun without a cache. Full36-case audit is separate.",
+  "status": "PASS"
+}

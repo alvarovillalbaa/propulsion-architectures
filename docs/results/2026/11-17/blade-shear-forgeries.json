@@ -1,0 +1,52 @@
+{
+  "canonical_outputs_modified": false,
+  "denials": 6,
+  "independent_reference_cache": "27 actual spectra and252 actual forced polynomial solves checked on pristine baseline;memoized only across adversarial variants.All field/identity/coverage checks rerun.",
+  "pristine_baseline_checks": 3955,
+  "registered_forgeries": [
+    {
+      "denied": true,
+      "errors": [
+        "root_RPM_gap"
+      ],
+      "forgery": "root_RPM_changed"
+    },
+    {
+      "denied": true,
+      "errors": [
+        "field_energy_shear"
+      ],
+      "forgery": "shear_energy_zeroed"
+    },
+    {
+      "denied": true,
+      "errors": [
+        "FE64_reference24_probes_psi",
+        "FE32_FE64_probes_psi"
+      ],
+      "forgery": "rotation_probe_changed"
+    },
+    {
+      "denied": true,
+      "errors": [
+        "regime_readback"
+      ],
+      "forgery": "normal_strain_bound_changed"
+    },
+    {
+      "denied": true,
+      "errors": [
+        "response_coverage"
+      ],
+      "forgery": "case_removed"
+    },
+    {
+      "denied": true,
+      "errors": [
+        "new_properties_authored"
+      ],
+      "forgery": "Poisson_ratio_claimed_measured"
+    }
+  ],
+  "status": "PASS"
+}

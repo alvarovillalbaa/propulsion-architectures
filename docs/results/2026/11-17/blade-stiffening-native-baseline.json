@@ -1,0 +1,1751 @@
+{
+  "AE03_git": {
+    "branch": "main",
+    "dirty": true,
+    "head": "706a1f20b20a37187501c6e6fcbd86d8dce1156e",
+    "tree": "51ec88680e37180379cf19c9e47053c49bc0928a"
+  },
+  "commands": [
+    {
+      "command": "PYTHONDONTWRITEBYTECODE=1 PYTHONPATH=src EXISTING_PYTHON -B -m unittest discover -s tests/unit",
+      "condition": "completed",
+      "exit_code": 0,
+      "finished_at": "2026-11-17T06:51:53.666906+00:00",
+      "logs_truncated": false,
+      "name": "native_units",
+      "started_at": "2026-11-17T06:51:53.549354+00:00",
+      "stderr": "............................\n----------------------------------------------------------------------\nRan 28 tests in 0.032s\n\nOK\n",
+      "stdout": ""
+    },
+    {
+      "command": "PYTHONDONTWRITEBYTECODE=1 PYTHONPATH=src EXISTING_PYTHON -B scripts/verify.py",
+      "condition": "completed",
+      "exit_code": 0,
+      "finished_at": "2026-11-17T06:51:53.744721+00:00",
+      "logs_truncated": false,
+      "name": "native_verifier",
+      "started_at": "2026-11-17T06:51:53.550406+00:00",
+      "stderr": "",
+      "stdout": "{\"stages\": {\"pilot\": {\"groups\": 4, \"cases\": 8, \"scheduled\": 272, \"counts\": {\"conditional\": 199, \"infeasible\": 73}}, \"main\": {\"groups\": 16, \"cases\": 96, \"scheduled\": 3264, \"counts\": {\"conditional\": 2240, \"infeasible\": 1024}}}, \"all_sizing_ledgers_accounted\": 3536, \"maximum_integrated_energy_residual\": 1.1107545858997438e-14, \"maximum_mass_sum_residual\": 2.4145766220648064e-16, \"disjoint_pilot_main\": true, \"physical_validation\": false, \"fresh_installation\": false}\n"
+    },
+    {
+      "command": "PYTHONDONTWRITEBYTECODE=1 PYTHONPATH=src EXISTING_PYTHON -B scripts/study.py replay pilot",
+      "condition": "completed",
+      "exit_code": 0,
+      "finished_at": "2026-11-17T06:51:53.953373+00:00",
+      "logs_truncated": false,
+      "name": "pilot_replay",
+      "started_at": "2026-11-17T06:51:53.666965+00:00",
+      "stderr": "",
+      "stdout": "{\"replay\": \"pilot\", \"scheduled\": 272, \"counts\": {\"conditional\": 199, \"infeasible\": 73}, \"status\": \"PASS\"}\n"
+    },
+    {
+      "command": "PYTHONDONTWRITEBYTECODE=1 PYTHONPATH=src EXISTING_PYTHON -B scripts/study.py replay main",
+      "condition": "completed",
+      "exit_code": 0,
+      "finished_at": "2026-11-17T06:51:56.381737+00:00",
+      "logs_truncated": false,
+      "name": "main_replay",
+      "started_at": "2026-11-17T06:51:53.744762+00:00",
+      "stderr": "",
+      "stdout": "{\"replay\": \"main\", \"scheduled\": 3264, \"counts\": {\"conditional\": 2240, \"infeasible\": 1024}, \"status\": \"PASS\"}\n"
+    },
+    {
+      "command": "PYTHONDONTWRITEBYTECODE=1 PYTHONPATH=src EXISTING_PYTHON -B scripts/analyze.py pilot --check",
+      "condition": "completed",
+      "exit_code": 0,
+      "finished_at": "2026-11-17T06:51:54.036133+00:00",
+      "logs_truncated": false,
+      "name": "pilot_analysis_check",
+      "started_at": "2026-11-17T06:51:53.953413+00:00",
+      "stderr": "",
+      "stdout": "{\"stage\": \"pilot\", \"scheduled\": 272, \"counts\": {\"conditional\": 199, \"infeasible\": 73}, \"H1\": {\"outcome\": \"supported as boundary-accounting sensitivity\", \"rank_reversal_pair_count\": 40, \"rank_reversal_case_count\": 8, \"scheduled_cases\": 8, \"denominator\": \"All sized baseline pairs, including infeasible systems; not an operational ranking\"}, \"H2\": {\"outcome\": \"not supported at the preregistered 2% threshold\", \"paired_cases\": 4, \"scheduled_cases\": 8, \"fixed_conditional_cases\": 4, \"grid_conditional_cases\": 4, \"effect\": {\"mean_percent\": 0.0, \"interval_95_percent\": [0.0, 0.0], \"groups\": 2, \"interpretation\": \"Conditional synthetic group-resampling interval; no empirical population coverage claim\"}}, \"H3\": {\"outcome\": \"conditional taxonomy supported; empirical hypothesis inconclusive\", \"reason\": \"SAF shares engine cards by construction; no selected approved blend/engine or measured engineering-change data.\"}}\n"
+    },
+    {
+      "command": "PYTHONDONTWRITEBYTECODE=1 PYTHONPATH=src EXISTING_PYTHON -B scripts/analyze.py main --check",
+      "condition": "completed",
+      "exit_code": 0,
+      "finished_at": "2026-11-17T06:51:54.221783+00:00",
+      "logs_truncated": false,
+      "name": "main_analysis_check",
+      "started_at": "2026-11-17T06:51:54.036163+00:00",
+      "stderr": "",
+      "stdout": "{\"stage\": \"main\", \"scheduled\": 3264, \"counts\": {\"conditional\": 2240, \"infeasible\": 1024}, \"H1\": {\"outcome\": \"supported as boundary-accounting sensitivity\", \"rank_reversal_pair_count\": 480, \"rank_reversal_case_count\": 96, \"scheduled_cases\": 96, \"denominator\": \"All sized baseline pairs, including infeasible systems; not an operational ranking\"}, \"H2\": {\"outcome\": \"not supported at the preregistered 2% threshold\", \"paired_cases\": 48, \"scheduled_cases\": 96, \"fixed_conditional_cases\": 48, \"grid_conditional_cases\": 48, \"effect\": {\"mean_percent\": 0.7805165965209286, \"interval_95_percent\": [0.0, 2.341549789562786], \"groups\": 8, \"interpretation\": \"Conditional synthetic group-resampling interval; no empirical population coverage claim\"}}, \"H3\": {\"outcome\": \"conditional taxonomy supported; empirical hypothesis inconclusive\", \"reason\": \"SAF shares engine cards by construction; no selected approved blend/engine or measured engineering-change data.\"}}\n"
+    },
+    {
+      "command": "PYTHONDONTWRITEBYTECODE=1 PYTHONPATH=src EXISTING_PYTHON -B scripts/diagnostics.py --check",
+      "condition": "completed",
+      "exit_code": 0,
+      "finished_at": "2026-11-17T06:51:55.112538+00:00",
+      "logs_truncated": false,
+      "name": "diagnostics_check",
+      "started_at": "2026-11-17T06:51:54.221817+00:00",
+      "stderr": "",
+      "stdout": "{\"independent_decimal_intervals\": 30400, \"maximum_normalized_energy_residual\": 2.601391919513645e-16, \"maximum_normalized_mass_error\": 2.7001095861827147e-16, \"maximum_refinement_energy_error\": 2.4171028556421184e-05, \"physical_validation\": false, \"purpose\": \"Numerical solution verification only\"}\n"
+    },
+    {
+      "command": "PYTHONDONTWRITEBYTECODE=1 PYTHONPATH=src EXISTING_PYTHON -B scripts/export.py --check",
+      "condition": "completed",
+      "exit_code": 0,
+      "finished_at": "2026-11-17T06:51:55.332360+00:00",
+      "logs_truncated": false,
+      "name": "existing_artifact_comparison_only",
+      "started_at": "2026-11-17T06:51:55.112580+00:00",
+      "stderr": "",
+      "stdout": "{\"exported_system_cards\": 5, \"FND01_result_arms\": 34, \"check\": true}\n"
+    },
+    {
+      "command": "PYTHONDONTWRITEBYTECODE=1 PYTHONPATH=src EXISTING_PYTHON -B scripts/check_contracts.py --contracts-repo ../research-contracts",
+      "condition": "completed",
+      "exit_code": 0,
+      "finished_at": "2026-11-17T06:51:56.111906+00:00",
+      "logs_truncated": false,
+      "name": "FND_check_without_record",
+      "started_at": "2026-11-17T06:51:55.332398+00:00",
+      "stderr": "",
+      "stdout": "{\"FND01_envelopes\": 45, \"linked_arm_bundles\": 34, \"tamper_rejections\": 3, \"domain_cards_structural_and_semantic\": 5, \"dependencies\": {\"jsonschema\": \"4.24.0\", \"referencing\": \"0.30.2\"}, \"validator_revision_note\": \"FND-01 released checkout, read-only; no environment installed or modified\", \"schema_pins_verified\": true}\n"
+    }
+  ],
+  "created_by_this_baseline": [
+    "docs/results/2026/11-17/blade-stiffening-start.json",
+    "propulsion-architectures/docs/results/2026/11-17/blade-stiffening-native-baseline.json"
+  ],
+  "existing_successor_freeze_bindings": [
+    {
+      "bindings": 8,
+      "drift": [],
+      "field": "files",
+      "freeze": {
+        "bytes": 1433,
+        "path": "propulsion-architectures/successors/blade-stress-history-v1/freeze.json",
+        "sha256": "147095bde6227da2a278f4d28333171511e70c116e7464b8aaf0ca7728cb7e79"
+      },
+      "path_base": "stage",
+      "stage": "blade-stress-history-v1"
+    },
+    {
+      "bindings": 11,
+      "drift": [],
+      "field": "files",
+      "freeze": {
+        "bytes": 3515,
+        "path": "propulsion-architectures/successors/pressure-conditioning-v1/freeze.json",
+        "sha256": "90b715d47615a123a98302da17c4bf741f7afae139ee8178661d3a31d78def43"
+      },
+      "path_base": "stage",
+      "stage": "pressure-conditioning-v1"
+    },
+    {
+      "bindings": 13,
+      "drift": [],
+      "field": "source_sha256",
+      "freeze": {
+        "bytes": 1872,
+        "path": "propulsion-architectures/successors/spanwise-blade-v1/freeze.json",
+        "sha256": "e3d22eef2994c3953573565d554069a2393ed4b5cb9fd4643d0c0eafbfde8fdb"
+      },
+      "path_base": "repo",
+      "stage": "spanwise-blade-v1"
+    },
+    {
+      "bindings": 11,
+      "drift": [],
+      "field": "files",
+      "freeze": {
+        "bytes": 2033,
+        "path": "propulsion-architectures/successors/thermochemical-chain-v1/freeze.json",
+        "sha256": "f5239a7165dde22943cf2d581c2f0a2e74661c2808d15bc153b77c57588397f9"
+      },
+      "path_base": "repo",
+      "stage": "thermochemical-chain-v1"
+    }
+  ],
+  "failures": [],
+  "git_diff_check": {
+    "exit_code": 0,
+    "stderr": "",
+    "stdout": ""
+  },
+  "limits": [
+    "Original propulsion fixtures/cards are T2 sensitivity inputs; numerical verification does not validate material strength, aerodynamic loading, rotor dynamics, fatigue, aircraft feasibility or certification.",
+    "Replays use the existing native float comparison policy2e-12; exact byte replay is not claimed unless the native command specifically proves it.",
+    "All298 protected file hashes/bytes/exact mtimes are checked before/after. Living README is excluded from native preservation; new successor source paths are not included among the seven old stage trees.",
+    "The four existing successor freeze manifests are checked against current declared source bytes only; no old successor study is regenerated.",
+    "No stiffening model execution, code-source export, installation, environment, provider call, commit, branch or publication performed.",
+    "File metadata snapshots are sequential local observations, not atomic filesystem or authorship/rights authentication."
+  ],
+  "native_protocol_bindings": {
+    "main": {
+      "input_path": "experiments/main-v2-missions.json.gz",
+      "input_sha256": "5eb8584ead310b00c10c52a877a5bd762a3030454fc4ffb82eebea72234f0693",
+      "protocol": {
+        "bytes": 6078,
+        "path": "propulsion-architectures/experiments/main-v2-protocol.json",
+        "sha256": "58392e5e27f71ac810fe9808061629f756264d8827ed8570efdfee42f789936d"
+      },
+      "scheduled_attempts": 3264,
+      "source_bindings": 23,
+      "source_drift": []
+    },
+    "pilot": {
+      "input_path": "experiments/pilot-v2-missions.json.gz",
+      "input_sha256": "75eb124adb36cb2fbc65a09040152829eb6404a45f2d5ba58d3ab70906b3da5d",
+      "protocol": {
+        "bytes": 5374,
+        "path": "propulsion-architectures/experiments/pilot-v2-protocol.json",
+        "sha256": "664bf031194a65249c868ee210269b0e553f505b3bcf71522cb4127d5245226a"
+      },
+      "scheduled_attempts": 272,
+      "source_bindings": 23,
+      "source_drift": []
+    }
+  },
+  "preservation": {
+    "existing_successor_files": 81,
+    "existing_successor_stage_names": [
+      "ramp-envelope-v1",
+      "propeller-material-v1",
+      "nasa6061-reference-v1",
+      "spanwise-blade-v1",
+      "blade-stress-history-v1",
+      "thermochemical-chain-v1",
+      "pressure-conditioning-v1"
+    ],
+    "native_tracked_files_except_living_README": 217,
+    "ns_format": "Exact decimal STRING nanoseconds from the first Python snapshot; after-map equality is checked in memory and its canonical digest retained to avoid duplicating the full table.",
+    "prior_root_bindings": 173,
+    "prior_root_drift_after": [],
+    "prior_root_drift_before": [],
+    "prior_root_reference": {
+      "bytes": 39099,
+      "path": "docs/results/2026/11-17/thermal-policy-verification.json",
+      "sha256": "2b2336764b20f6f406bbc187f7b061189edd751f9b6bc8d9f4b0d7a1e08f99f9"
+    },
+    "protected_after_equal": true,
+    "protected_after_snapshot_sha256": "2201ea100fd63a022d2c2df5f1bd425c82708bd5ef0483454c6605a252a1be90",
+    "protected_before": {
+      ".gitattributes": {
+        "bytes": 139,
+        "mtime_ns": "1793827248195178878",
+        "sha256": "7a5a44660e95a2cc064e8f9616827c6a64a55a4533156eb1d1c3ebbb6a823f07"
+      },
+      ".gitignore": {
+        "bytes": 51,
+        "mtime_ns": "1793825702409020377",
+        "sha256": "771093f1478417655c45e9d5b3306d531338a5ee30471d4938d05676f7c3a345"
+      },
+      "AGENTS.md": {
+        "bytes": 938,
+        "mtime_ns": "1793825702388125856",
+        "sha256": "638d8551c9bfe82596e1547223efdfe4d49fec23dfeb08d4a653df30d048eb33"
+      },
+      "component_cards/battery.json": {
+        "bytes": 5416,
+        "mtime_ns": "1793825917640766572",
+        "sha256": "f6fcf93de465392f0d4f0c00f47a66b896a7747e88a98dbe684d6af8b06ae5f4"
+      },
+      "component_cards/conventional.json": {
+        "bytes": 4345,
+        "mtime_ns": "1793825917641123366",
+        "sha256": "9692ff1970eab0a63717f9dfbda10540f4c28c5a15dc2fe2c09d4821aa49d26e"
+      },
+      "component_cards/hydrogen_combustion.json": {
+        "bytes": 4355,
+        "mtime_ns": "1793825917642858295",
+        "sha256": "8a5ed364e0635e33ce132708c3066dac47e9b686682ad2d3dfb4876e40bee5cc"
+      },
+      "component_cards/hydrogen_fc.json": {
+        "bytes": 5571,
+        "mtime_ns": "1793825917642535668",
+        "sha256": "ab7edbd177718417773d2549911e6d63171e2c6bded598bd4886af1f617f90de"
+      },
+      "component_cards/saf.json": {
+        "bytes": 4336,
+        "mtime_ns": "1793825917641385535",
+        "sha256": "c82a33a26522183dbf21fd8a4176c69ef00f112887420e5624ff0a948a3dff91"
+      },
+      "docs/models/decisions/scope.md": {
+        "bytes": 1624,
+        "mtime_ns": "1793826095041487440",
+        "sha256": "eb8be84c01b0de280d737eadede0639b91257e8f8cda90ded3d31a88bc730bb5"
+      },
+      "docs/references/acceptance.md": {
+        "bytes": 3492,
+        "mtime_ns": "1793827248195648624",
+        "sha256": "99fa4a035c10d027b1b94c9e0e91c4d253c0c898c8715d3d4b935b5e43f057ab"
+      },
+      "docs/references/model.md": {
+        "bytes": 7790,
+        "mtime_ns": "1793827248195967330",
+        "sha256": "df56a4619f54ac3fb94b8b33b26b34d45b87a36fde278433594a863f645b049d"
+      },
+      "docs/release-status.json": {
+        "bytes": 816,
+        "mtime_ns": "1793827295698380281",
+        "sha256": "ac08d51e7c17c782da0564137b181be0f43914dcfad63269bd6e2dd800f64d18"
+      },
+      "docs/results/2026/11-04/buffer-peak-regression.json": {
+        "bytes": 397,
+        "mtime_ns": "1793827248196308118",
+        "sha256": "66973781ae8d43fe22a127e3c84fe39ae04a30e6029eab72d8567f9c01c3df54"
+      },
+      "docs/results/2026/11-04/completion-audit.json": {
+        "bytes": 3874,
+        "mtime_ns": "1793827248196523617",
+        "sha256": "97ad43c42c181c2ee15b018ea333e381a06935886a2f4a46c073b04f4f0ef29b"
+      },
+      "docs/results/2026/11-04/completion-final.json": {
+        "bytes": 4041,
+        "mtime_ns": "1793827295698173199",
+        "sha256": "06fd778475715099282006660a32d15a7c740103d00f5b999b6ec415b7288f32"
+      },
+      "docs/results/2026/11-04/contracts-v2.json": {
+        "bytes": 346,
+        "mtime_ns": "1793827248196766448",
+        "sha256": "34ea7a6a0d970db6bfba7c7b201e3c692411926028a05b687ae9d242ed14e6b5"
+      },
+      "docs/results/2026/11-04/contracts.json": {
+        "bytes": 346,
+        "mtime_ns": "1793827248196868114",
+        "sha256": "34ea7a6a0d970db6bfba7c7b201e3c692411926028a05b687ae9d242ed14e6b5"
+      },
+      "docs/results/2026/11-04/development.md": {
+        "bytes": 2222,
+        "mtime_ns": "1793827248197074071",
+        "sha256": "ba3fb44b34ef6d0c46349646d9545e8947cfbf9740786f1161461c4e85fe2811"
+      },
+      "docs/results/2026/11-04/publication.json": {
+        "bytes": 2444,
+        "mtime_ns": "1793827295697857785",
+        "sha256": "d6bb8129236c52734dd0862c4f907292782cd9e26dc5d5ed253ec999b28fb2bc"
+      },
+      "docs/results/2026/11-04/source-export-v2.json": {
+        "bytes": 7522,
+        "mtime_ns": "1793827248197332944",
+        "sha256": "3bad79fbde6cb465afa90fb438653ca8d68ed4fe5b971d7749804d57ca44c3ec"
+      },
+      "docs/results/2026/11-04/source-export.json": {
+        "bytes": 6869,
+        "mtime_ns": "1793827248197591192",
+        "sha256": "a2bafa72165ee109183b20e1254a80ecbccc733be0ceea4625da4b588a071f2b"
+      },
+      "docs/results/2026/11-04/v1-preservation.json": {
+        "bytes": 550,
+        "mtime_ns": "1793827248197793607",
+        "sha256": "0cc232e5b750e974b2131894208a1c7ae93cf07a00a9d64638961f21522a55ff"
+      },
+      "docs/results/2026/11-04/verification-v2.json": {
+        "bytes": 1396,
+        "mtime_ns": "1793827248198325561",
+        "sha256": "713710de043653858727fc0c25cc2c9160197ccb0e543a4536beb682dcb778ce"
+      },
+      "docs/sources/01-research-method.md": {
+        "bytes": 11433,
+        "mtime_ns": "1793825702560563269",
+        "sha256": "4b81599ed7548e9200e8efd3319737c00a8a6ad8f9478b28cfb0787c1cd59d8e"
+      },
+      "docs/sources/02-interface-contracts.md": {
+        "bytes": 11747,
+        "mtime_ns": "1793825702560748521",
+        "sha256": "0f63455ea2dc622dcb3ea37f90b3dc419acb79120f09c9a920577dc908d68499"
+      },
+      "docs/sources/AE-03-propulsion-architectures.md": {
+        "bytes": 12070,
+        "mtime_ns": "1793825702560131225",
+        "sha256": "3f1d4ae7f795f0d3ca92d574ca9ae9169f11b9f5d428c48eafc2cc877f973d1d"
+      },
+      "docs/sources/README.md": {
+        "bytes": 3790,
+        "mtime_ns": "1793826094984229206",
+        "sha256": "4ca582d8cdf3164d00e89484337f2407fa0df7cbb8520e5dbe93c6afe693e7df"
+      },
+      "examples/evaluate.json": {
+        "bytes": 8295,
+        "mtime_ns": "1793825917643688926",
+        "sha256": "57174b7ece1d5bfdddc30755ca24839cbb58ea864d3c74cf542651be2c1a8c6c"
+      },
+      "examples/optimize-buffer.json": {
+        "bytes": 8424,
+        "mtime_ns": "1793825917644046261",
+        "sha256": "6f6ae7704d7e2bdd6313805e294379d55fba09dc5fa70a0208c3e27e8d9ff1c4"
+      },
+      "examples/system-cards-v2.json": {
+        "bytes": 18239,
+        "mtime_ns": "1793827248198537101",
+        "sha256": "98a238879fe9cd167a2068f11b92d468a4aacf4e16a6dfdd41a69efdeee8ad72"
+      },
+      "examples/system-cards.json": {
+        "bytes": 18233,
+        "mtime_ns": "1793827248198781057",
+        "sha256": "eff4a0d83b1fa1826552dafa1f318e5b781c26c3da9b9531f940b4896a40f4f7"
+      },
+      "experiments/arms/battery-common-auxiliaries-0.6.json": {
+        "bytes": 100,
+        "mtime_ns": "1793827248199098471",
+        "sha256": "8cdc3df3f746328aa505c4ca108d79295ab12d6a9eccd6341e6f628754d464c0"
+      },
+      "experiments/arms/battery-common-buffer_transients-0.6.json": {
+        "bytes": 106,
+        "mtime_ns": "1793827248199323553",
+        "sha256": "d9f31aebb7a3effad701fb14d62b5f5e8f7bc5ae0a69fb9dbdccf0cf15d676a2"
+      },
+      "experiments/arms/battery-common-containment-0.6.json": {
+        "bytes": 100,
+        "mtime_ns": "1793827248200019797",
+        "sha256": "fc1d5c522eca46f7372e516aa8f721f7cccff9a01c349ea0951e99df21abb1be"
+      },
+      "experiments/arms/battery-common-none-0.6.json": {
+        "bytes": 93,
+        "mtime_ns": "1793827248200217795",
+        "sha256": "e6bc355940c2abd7d71589d48a73012f08f6683d2e1d66385e0023ff869e6503"
+      },
+      "experiments/arms/battery-common-thermal_mass-0.6.json": {
+        "bytes": 101,
+        "mtime_ns": "1793827248200428669",
+        "sha256": "651b5199d519baff7b724394cf4cd916f516b33637b0cd9df1833b345d6fc544"
+      },
+      "experiments/arms/battery-speculative-none-0.6.json": {
+        "bytes": 98,
+        "mtime_ns": "1793827248201082663",
+        "sha256": "33c3db927223084877801f1101c0ffc41f0f4ebed2f7faa1e7c83b0815aaf6fa"
+      },
+      "experiments/arms/conventional-common-auxiliaries-0.6.json": {
+        "bytes": 105,
+        "mtime_ns": "1793827248201216537",
+        "sha256": "28d59bb1c91177e4923e4cd38dd33efb79a3bb4c2dff11be704929c1ef2e8bed"
+      },
+      "experiments/arms/conventional-common-buffer_transients-0.6.json": {
+        "bytes": 111,
+        "mtime_ns": "1793827248201339995",
+        "sha256": "98b09ec2e410dbd82256b602a6cb5fdcc28b75e6898e7b2ecc058c41136ecab6"
+      },
+      "experiments/arms/conventional-common-containment-0.6.json": {
+        "bytes": 105,
+        "mtime_ns": "1793827248201458327",
+        "sha256": "70a146ff5e28a288f9de09e9dd761709aa4d84ea8c028d172197169cecbb6528"
+      },
+      "experiments/arms/conventional-common-none-0.6.json": {
+        "bytes": 98,
+        "mtime_ns": "1793827248201569909",
+        "sha256": "a30c5540e6622ed86ae063aa19c4133599bfee64c44e9e82574371ae6ddd1ee8"
+      },
+      "experiments/arms/conventional-common-thermal_mass-0.6.json": {
+        "bytes": 106,
+        "mtime_ns": "1793827248201684700",
+        "sha256": "68da61e6c28134215d4c2b2650fcf9271e258799e9c6cee04d4a89a22f714808"
+      },
+      "experiments/arms/conventional-speculative-none-0.6.json": {
+        "bytes": 103,
+        "mtime_ns": "1793827248201801241",
+        "sha256": "89a801c7fb6a841c985f8bfbd6ac57f52cdc316f74dd9317ef944b03cf6c8f80"
+      },
+      "experiments/arms/hydrogen_combustion-common-auxiliaries-0.6.json": {
+        "bytes": 112,
+        "mtime_ns": "1793827248201914323",
+        "sha256": "cfa4b2bc50abf59bdfe1a50a42b3c933b235e4ffbc3d1ba297ec6a142cc2b600"
+      },
+      "experiments/arms/hydrogen_combustion-common-buffer_transients-0.6.json": {
+        "bytes": 118,
+        "mtime_ns": "1793827248202046822",
+        "sha256": "fdeb2052a97b22f69448f79ca52ae65556e74cb033cc5e8878b2d73d1759893a"
+      },
+      "experiments/arms/hydrogen_combustion-common-containment-0.6.json": {
+        "bytes": 112,
+        "mtime_ns": "1793827248202171321",
+        "sha256": "5363a9d335866e1308e331a2c23396c8d5a8cc8b922db10781efb316aa46e6b8"
+      },
+      "experiments/arms/hydrogen_combustion-common-none-0.6.json": {
+        "bytes": 105,
+        "mtime_ns": "1793827248202286154",
+        "sha256": "9aae5ace31e09033f712c66f9469c5d8e5b7fac18056e3ad13275597b1b93824"
+      },
+      "experiments/arms/hydrogen_combustion-common-thermal_mass-0.6.json": {
+        "bytes": 113,
+        "mtime_ns": "1793827248202404194",
+        "sha256": "361bd0c373c718b85088ad4ba89088c5ee9539036c131de4a48c807f2215c9d0"
+      },
+      "experiments/arms/hydrogen_combustion-speculative-none-0.6.json": {
+        "bytes": 110,
+        "mtime_ns": "1793827248202520527",
+        "sha256": "6f23749734a560e30a0bcc4dd1b0630fc458d2ba599c6696aaef012a745a0e40"
+      },
+      "experiments/arms/hydrogen_fc-common-auxiliaries-0.6.json": {
+        "bytes": 104,
+        "mtime_ns": "1793827248202641318",
+        "sha256": "65452400a40fbf02d4b3181584134f234bba8544680fa24b6496ab7a9546a83d"
+      },
+      "experiments/arms/hydrogen_fc-common-buffer_transients-0.6.json": {
+        "bytes": 110,
+        "mtime_ns": "1793827248202770983",
+        "sha256": "15b35d154182ce663787dec980a9a7d7d4e803f974aabca8849a8be48a0e52a6"
+      },
+      "experiments/arms/hydrogen_fc-common-containment-0.6.json": {
+        "bytes": 104,
+        "mtime_ns": "1793827248202891774",
+        "sha256": "00ceff1181077fd23db5c8248033f4ba6c90385b3b8cd0f2a88ff3d772514517"
+      },
+      "experiments/arms/hydrogen_fc-common-grid-0.4.json": {
+        "bytes": 97,
+        "mtime_ns": "1793827248203008565",
+        "sha256": "79db5cb443ceed382bb2d1ccecf4f114f44a782f7075b402117f50f465234aef"
+      },
+      "experiments/arms/hydrogen_fc-common-grid-0.6.json": {
+        "bytes": 97,
+        "mtime_ns": "1793827248203120689",
+        "sha256": "df489b613f3d3087f785e7dc859b03c2d24c26db56ac9d806a71357818d33ab2"
+      },
+      "experiments/arms/hydrogen_fc-common-grid-0.8.json": {
+        "bytes": 97,
+        "mtime_ns": "1793827248203250521",
+        "sha256": "34c2c490cc8d0bb8bd79004aa31530cf571e7050c3f93eba9e768af48cfa1ecf"
+      },
+      "experiments/arms/hydrogen_fc-common-grid-1.0.json": {
+        "bytes": 97,
+        "mtime_ns": "1793827248203409270",
+        "sha256": "58445c8fc4da97038f54e6c7b4be27aa8ef499a5ddf9959ab970d38f883144e5"
+      },
+      "experiments/arms/hydrogen_fc-common-none-0.6.json": {
+        "bytes": 97,
+        "mtime_ns": "1793827248203551727",
+        "sha256": "8699f11917fe0b8b5b9f9cf7a81466694cac31d6812204b52f0f2c7b0c7a33f7"
+      },
+      "experiments/arms/hydrogen_fc-common-thermal_mass-0.6.json": {
+        "bytes": 105,
+        "mtime_ns": "1793827248203681309",
+        "sha256": "45ba06e0cd843eb30ac76ce2a36beb4a4d778124935b79469c87bbf3770a66e8"
+      },
+      "experiments/arms/hydrogen_fc-speculative-none-0.6.json": {
+        "bytes": 102,
+        "mtime_ns": "1793827248203893016",
+        "sha256": "a953432d05698d74d7a922405086e1202e2ddf793bf7656b5c0c7184326281de"
+      },
+      "experiments/arms/saf-common-auxiliaries-0.6.json": {
+        "bytes": 96,
+        "mtime_ns": "1793827248204228096",
+        "sha256": "4d9d317e71984e0110fff75c722b6bb6f2337d6562a298211d5349023cca2866"
+      },
+      "experiments/arms/saf-common-buffer_transients-0.6.json": {
+        "bytes": 102,
+        "mtime_ns": "1793827248204929924",
+        "sha256": "bf4328b35de6218786804d0021073a771f864ec67c957a487752d0f2f2781cf3"
+      },
+      "experiments/arms/saf-common-containment-0.6.json": {
+        "bytes": 96,
+        "mtime_ns": "1793827248205072381",
+        "sha256": "49a2c8b74f626ad7001713cfdbc096ea5544f62ae4e770306dc6f15335d3a4dc"
+      },
+      "experiments/arms/saf-common-none-0.6.json": {
+        "bytes": 89,
+        "mtime_ns": "1793827248205195172",
+        "sha256": "471cc0c352362eeded223b65def94925da99f3f857383d9b6a98a83ab52f7e30"
+      },
+      "experiments/arms/saf-common-thermal_mass-0.6.json": {
+        "bytes": 97,
+        "mtime_ns": "1793827248205310463",
+        "sha256": "7262f34d4d64c9e531cccc83d227356a575b5242d5cfdfe61e5884eae9e45046"
+      },
+      "experiments/arms/saf-speculative-none-0.6.json": {
+        "bytes": 94,
+        "mtime_ns": "1793827248205424087",
+        "sha256": "0b360a0129c9c0a343b92af48c9c0395d98a5f87fa1c6f70eb5974e272833d81"
+      },
+      "experiments/history/v1-source.tar.gz": {
+        "bytes": 819022,
+        "mtime_ns": "1793827248208953683",
+        "sha256": "c083b737aa53587e460e9aa272cbd4335a7dcd5f9241cef9ab63b9431bb5765d"
+      },
+      "experiments/main-missions.json.gz": {
+        "bytes": 5365,
+        "mtime_ns": "1793827248209521012",
+        "sha256": "2c84c33b92a2088f1aa3f8271a9ceefc3612d09bafd7d14ecb6826fb69bffd18"
+      },
+      "experiments/main-protocol.json": {
+        "bytes": 5730,
+        "mtime_ns": "1793827248209869676",
+        "sha256": "b95961ce24be23bab52752d40c4d4c05e976d40190b8410a89fdb6673bd1231f"
+      },
+      "experiments/main-v2-missions.json.gz": {
+        "bytes": 5368,
+        "mtime_ns": "1793827248211388747",
+        "sha256": "5eb8584ead310b00c10c52a877a5bd762a3030454fc4ffb82eebea72234f0693"
+      },
+      "experiments/main-v2-protocol.json": {
+        "bytes": 6078,
+        "mtime_ns": "1793827248212039367",
+        "sha256": "58392e5e27f71ac810fe9808061629f756264d8827ed8570efdfee42f789936d"
+      },
+      "experiments/pilot-missions.json.gz": {
+        "bytes": 1724,
+        "mtime_ns": "1793827248212561571",
+        "sha256": "84ee0e54146c4996242904a0cfc884017b063e3b28757f2a00384625254e35d0"
+      },
+      "experiments/pilot-protocol.json": {
+        "bytes": 5025,
+        "mtime_ns": "1793827248213171358",
+        "sha256": "c9247f9476db6af3d1f9b19a3625eb6e60ffb78f98c974735bf7051e4d919e71"
+      },
+      "experiments/pilot-v2-missions.json.gz": {
+        "bytes": 1728,
+        "mtime_ns": "1793827248213876310",
+        "sha256": "75eb124adb36cb2fbc65a09040152829eb6404a45f2d5ba58d3ab70906b3da5d"
+      },
+      "experiments/pilot-v2-protocol.json": {
+        "bytes": 5374,
+        "mtime_ns": "1793827248214395806",
+        "sha256": "664bf031194a65249c868ee210269b0e553f505b3bcf71522cb4127d5245226a"
+      },
+      "reference_missions/light.json": {
+        "bytes": 2121,
+        "mtime_ns": "1793825917643104421",
+        "sha256": "6d1647cd63f35907b15423051b14afbdb9e352c538f77099581f2c4a35b805c0"
+      },
+      "reference_missions/regional.json": {
+        "bytes": 2244,
+        "mtime_ns": "1793825917643289048",
+        "sha256": "32755e885bb03b72d9ca37235315a7d2aead03669d37e56e4f734a6c2ddfec51"
+      },
+      "reports/main-counts.csv": {
+        "bytes": 1696,
+        "mtime_ns": "1793827248214838053",
+        "sha256": "50c313e9b902f0baf9827667d6cbad28fb333f2b6f992b246934dd284bba3e06"
+      },
+      "reports/main-frontier.svg": {
+        "bytes": 917,
+        "mtime_ns": "1793827248215043259",
+        "sha256": "24b1f1b72d48574c4c9e6e9dfbb27bf49b85ed63f1e9e7cc311f195dd246698f"
+      },
+      "reports/main-v2-counts.csv": {
+        "bytes": 1696,
+        "mtime_ns": "1793827248215522172",
+        "sha256": "e883b1d976cbea50d89f42c264c9668b424d36f7dd7e86a0be68fbdbb3c13970"
+      },
+      "reports/main-v2-frontier.svg": {
+        "bytes": 920,
+        "mtime_ns": "1793827248215680379",
+        "sha256": "81bf93498eb6f719982b1cefa00269bef2ca429eee5c72105b43bc197aafe35c"
+      },
+      "reports/pilot-counts.csv": {
+        "bytes": 1609,
+        "mtime_ns": "1793827248215877502",
+        "sha256": "f9fb6baa2141cee5af8ece310affb0d163f69b86e7771ebf579f1a3143d1eff6"
+      },
+      "reports/pilot-frontier.svg": {
+        "bytes": 915,
+        "mtime_ns": "1793827248216090751",
+        "sha256": "56a1eb1ec659b702d823a77c6ee04e471ca2225a8dea39b1baf9eda1e4873886"
+      },
+      "reports/pilot-v2-counts.csv": {
+        "bytes": 1609,
+        "mtime_ns": "1793827248216534872",
+        "sha256": "24fe280a327776941865edcf84010f51aa56fc26514e67610fe17afd77081e3a"
+      },
+      "reports/pilot-v2-frontier.svg": {
+        "bytes": 918,
+        "mtime_ns": "1793827248216712787",
+        "sha256": "c488d4bb132869c81281039add2f5d8b8083933622459f39eeee02151516fe88"
+      },
+      "reports/thesis.md": {
+        "bytes": 13546,
+        "mtime_ns": "1793827248217713071",
+        "sha256": "3e6c439e1334c1becce1a80dbdbe50e47cdacc078fc648f27431676972f6fea6"
+      },
+      "results/contracts-v2/analysis.artifact.json": {
+        "bytes": 1164,
+        "mtime_ns": "1793827248217980361",
+        "sha256": "f6fe4e2eddb862095762949d39098fb631dcf10b377b88a523c95a30077869d3"
+      },
+      "results/contracts-v2/battery-common-auxiliaries-0.6.result.json": {
+        "bytes": 1214,
+        "mtime_ns": "1793827248218191401",
+        "sha256": "c21944ccef7b1f82c05c035c7d30295a051cd9c41dd3db3b033c5b79e22a479d"
+      },
+      "results/contracts-v2/battery-common-buffer_transients-0.6.result.json": {
+        "bytes": 1226,
+        "mtime_ns": "1793827248218971728",
+        "sha256": "877c708d68db74038207ab972e0650f9fa2e7851133bbd09748049d48399cd69"
+      },
+      "results/contracts-v2/battery-common-containment-0.6.result.json": {
+        "bytes": 1214,
+        "mtime_ns": "1793827248219168768",
+        "sha256": "b8c04b00b9218bf5d8cbe30bb6751443dc63bf72b30229da2bae7f6ec96d8c63"
+      },
+      "results/contracts-v2/battery-common-none-0.6.result.json": {
+        "bytes": 1200,
+        "mtime_ns": "1793827248219371974",
+        "sha256": "b80493de28a6f3d7af3a08f2422af6f4f85c704c74e71021a8aff0a8e070694c"
+      },
+      "results/contracts-v2/battery-common-thermal_mass-0.6.result.json": {
+        "bytes": 1216,
+        "mtime_ns": "1793827248219567181",
+        "sha256": "ef5d8aef8ba5fd6e7cca6c0d01b6d423b622d17240fdaa2240a12dd00a073521"
+      },
+      "results/contracts-v2/battery-speculative-none-0.6.result.json": {
+        "bytes": 1210,
+        "mtime_ns": "1793827248219756680",
+        "sha256": "547dfd56c1514e6efcfe1901ac991c3346d042290623dd78386f2bc6021a6efc"
+      },
+      "results/contracts-v2/battery.artifact.json": {
+        "bytes": 1167,
+        "mtime_ns": "1793827248219946220",
+        "sha256": "b38e5316a8190c8de673d3d9747f6294b14762269d63f5ae6057475c652bae20"
+      },
+      "results/contracts-v2/bundle.json": {
+        "bytes": 35607,
+        "mtime_ns": "1793827248220186509",
+        "sha256": "2f05fdcd0504a94811b4efa8be52c6d72d171310a50228297964269677554e5e"
+      },
+      "results/contracts-v2/conventional-common-auxiliaries-0.6.result.json": {
+        "bytes": 1224,
+        "mtime_ns": "1793827248220384966",
+        "sha256": "c8c0f22f7152852cb305492e35a504ce09470e01de444573e8991385801a15b2"
+      },
+      "results/contracts-v2/conventional-common-buffer_transients-0.6.result.json": {
+        "bytes": 1236,
+        "mtime_ns": "1793827248220568798",
+        "sha256": "75aeb3c533c0860b68514cf02b05302112501498cbeefba046949434871f57fa"
+      },
+      "results/contracts-v2/conventional-common-containment-0.6.result.json": {
+        "bytes": 1224,
+        "mtime_ns": "1793827248220769546",
+        "sha256": "79cc07234c0ff754e081db94490edbe8ae370dd53aca7d4bdd1dccfd8f8ac484"
+      },
+      "results/contracts-v2/conventional-common-none-0.6.result.json": {
+        "bytes": 1210,
+        "mtime_ns": "1793827248221759872",
+        "sha256": "30c5a943c9871b0c81d8bb18f172e675fbf35daa7355c95013a23598a601cc74"
+      },
+      "results/contracts-v2/conventional-common-thermal_mass-0.6.result.json": {
+        "bytes": 1234,
+        "mtime_ns": "1793827248221894996",
+        "sha256": "4db3a17b8fff8f60cff9080193342e900155953e18090ce121ecea9e03ccadd7"
+      },
+      "results/contracts-v2/conventional-speculative-none-0.6.result.json": {
+        "bytes": 1229,
+        "mtime_ns": "1793827248222018078",
+        "sha256": "4f023c588c5fd7ae3086b85a08fa0e6ff8de294a01b182da34df091902ae2a11"
+      },
+      "results/contracts-v2/conventional.artifact.json": {
+        "bytes": 1182,
+        "mtime_ns": "1793827248222136535",
+        "sha256": "8d98580a66a0e481b386a89ea374e42b262b016e0c7f8ceb282093856e3865aa"
+      },
+      "results/contracts-v2/dataset.json": {
+        "bytes": 5093,
+        "mtime_ns": "1793827248222325826",
+        "sha256": "9a5826e41d9fef90a7f452981583c1ec8f2abfd09fd9a5c73b40a3bec6315119"
+      },
+      "results/contracts-v2/experiment.json": {
+        "bytes": 25791,
+        "mtime_ns": "1793827248222540616",
+        "sha256": "37b0613068c5982a47d620e31750bc1b2e1dc58420d6575ce56f13db6952d9e3"
+      },
+      "results/contracts-v2/hydrogen_combustion-common-auxiliaries-0.6.result.json": {
+        "bytes": 1238,
+        "mtime_ns": "1793827248222702448",
+        "sha256": "fae1824a24dc04cffbd7fe204547390382c4a946f8e81e38f194b6b08690acac"
+      },
+      "results/contracts-v2/hydrogen_combustion-common-buffer_transients-0.6.result.json": {
+        "bytes": 1250,
+        "mtime_ns": "1793827248222835363",
+        "sha256": "2b76880f9873d3c15fba78cec0fafcb56eaab326e05545097d38e238a5cb4371"
+      },
+      "results/contracts-v2/hydrogen_combustion-common-containment-0.6.result.json": {
+        "bytes": 1246,
+        "mtime_ns": "1793827248222963904",
+        "sha256": "0b7fbb2cd414ba53170d668f0ecafd5f06e15dde8d19aad2dbb2299752d2846d"
+      },
+      "results/contracts-v2/hydrogen_combustion-common-none-0.6.result.json": {
+        "bytes": 1224,
+        "mtime_ns": "1793827248223091194",
+        "sha256": "b681e278befa786817835819da11abe3163cc012fa53e393adaad27de5c68f21"
+      },
+      "results/contracts-v2/hydrogen_combustion-common-thermal_mass-0.6.result.json": {
+        "bytes": 1240,
+        "mtime_ns": "1793827248223228902",
+        "sha256": "0826ebee3cdf94d7c2ac8ec404706439d94001c95dc3669e58bf27ad8cf50d7d"
+      },
+      "results/contracts-v2/hydrogen_combustion-speculative-none-0.6.result.json": {
+        "bytes": 1234,
+        "mtime_ns": "1793827248223360276",
+        "sha256": "5c78a511f73dbbe8eda1b8eba089fc576e3a7766c7980d77814b91da4d4cd883"
+      },
+      "results/contracts-v2/hydrogen_combustion.artifact.json": {
+        "bytes": 1203,
+        "mtime_ns": "1793827248223500816",
+        "sha256": "b6c3f62833d122d1c21fa95ac46a959fab072e26b50e3161f3257e9a0a728d46"
+      },
+      "results/contracts-v2/hydrogen_fc-common-auxiliaries-0.6.result.json": {
+        "bytes": 1222,
+        "mtime_ns": "1793827248223623107",
+        "sha256": "68be2e724c2a506be28de43de7eb035ada27571aebd1ecce38f85fd34a4c2728"
+      },
+      "results/contracts-v2/hydrogen_fc-common-buffer_transients-0.6.result.json": {
+        "bytes": 1234,
+        "mtime_ns": "1793827248223740939",
+        "sha256": "ff5f6995d5a44336a4b7983f2bafa15128e5f930d13fbc3df6a9b9f713b6fb60"
+      },
+      "results/contracts-v2/hydrogen_fc-common-containment-0.6.result.json": {
+        "bytes": 1222,
+        "mtime_ns": "1793827248223864021",
+        "sha256": "76a6444f80c46db2b8faa0e5ab591e72cc9a833cd594e5cf8f5314a925573c01"
+      },
+      "results/contracts-v2/hydrogen_fc-common-grid-0.4.result.json": {
+        "bytes": 1208,
+        "mtime_ns": "1793827248223982229",
+        "sha256": "77bdd3389dacc07cfa2f6ad5e9219dd80bf86b55a2cc7abf02936599f3c751f4"
+      },
+      "results/contracts-v2/hydrogen_fc-common-grid-0.6.result.json": {
+        "bytes": 1208,
+        "mtime_ns": "1793827248224103644",
+        "sha256": "0c03dee252e8573e9361f0f2ec5d545a8539601a39835498341985e729745dcf"
+      },
+      "results/contracts-v2/hydrogen_fc-common-grid-0.8.result.json": {
+        "bytes": 1208,
+        "mtime_ns": "1793827248224222185",
+        "sha256": "e71dc2e46697abdb881807c7f77256613b99c360634bf22ed90e22b8e55a6b90"
+      },
+      "results/contracts-v2/hydrogen_fc-common-grid-1.0.result.json": {
+        "bytes": 1208,
+        "mtime_ns": "1793827248224334226",
+        "sha256": "a1f9eeb103124be98546fcb6ee854ca45b9880cd09ae7e06b9dde91e54684f53"
+      },
+      "results/contracts-v2/hydrogen_fc-common-none-0.6.result.json": {
+        "bytes": 1208,
+        "mtime_ns": "1793827248224446433",
+        "sha256": "d03241ae418c621c0140d89cc249135aa6c411bfca66fc2896edd4e763509e21"
+      },
+      "results/contracts-v2/hydrogen_fc-common-thermal_mass-0.6.result.json": {
+        "bytes": 1224,
+        "mtime_ns": "1793827248224565891",
+        "sha256": "86c7ff3ed5a2ae09c0adc431be7ffd98893901305b243bef19c484d6c9b2f542"
+      },
+      "results/contracts-v2/hydrogen_fc-speculative-none-0.6.result.json": {
+        "bytes": 1218,
+        "mtime_ns": "1793827248224683556",
+        "sha256": "2b0f428a22634e2716f3d7f75ff9c8a05b2e16209b76ee7fc236982f495b0bdf"
+      },
+      "results/contracts-v2/hydrogen_fc.artifact.json": {
+        "bytes": 1179,
+        "mtime_ns": "1793827248224795389",
+        "sha256": "46f62969e6475900dadd79e49b7b4247524408e7c100b75398b7e6e97584fc0a"
+      },
+      "results/contracts-v2/missions.artifact.json": {
+        "bytes": 1174,
+        "mtime_ns": "1793827248224968846",
+        "sha256": "f18b46462f718a8676b280f4f6431dc303df19d281ec744c30e5bd87c0e7c12f"
+      },
+      "results/contracts-v2/saf-common-auxiliaries-0.6.result.json": {
+        "bytes": 1206,
+        "mtime_ns": "1793827248225155344",
+        "sha256": "48fdc90b12a6454ce97e3c03f30a5c59d082b8740e74ed625cdf674e9df9dab1"
+      },
+      "results/contracts-v2/saf-common-buffer_transients-0.6.result.json": {
+        "bytes": 1218,
+        "mtime_ns": "1793827248225991671",
+        "sha256": "bfddbc7f92ee09221223a3f577112e5d1bb8075fdc9dc3c39797277c8f497761"
+      },
+      "results/contracts-v2/saf-common-containment-0.6.result.json": {
+        "bytes": 1206,
+        "mtime_ns": "1793827248226117670",
+        "sha256": "115e166cd9745f379535eb0f842fd265fea86a22571871dc0be9b5614f9c72b7"
+      },
+      "results/contracts-v2/saf-common-none-0.6.result.json": {
+        "bytes": 1192,
+        "mtime_ns": "1793827248226234877",
+        "sha256": "58d9948d3df51058161b7547d160e3e9cd788a424071eb4a9ee822c87dbf8cb2"
+      },
+      "results/contracts-v2/saf-common-thermal_mass-0.6.result.json": {
+        "bytes": 1217,
+        "mtime_ns": "1793827248226348793",
+        "sha256": "58836a7af2915bf399b61778350364deef63a76f5e404e4b3d6200b97696b6e6"
+      },
+      "results/contracts-v2/saf-speculative-none-0.6.result.json": {
+        "bytes": 1211,
+        "mtime_ns": "1793827248226460376",
+        "sha256": "1a26c4f9f83467bc8563d5d07c76f142739f7d441507b5e64a220269e6380d7c"
+      },
+      "results/contracts-v2/saf.artifact.json": {
+        "bytes": 1155,
+        "mtime_ns": "1793827248226566791",
+        "sha256": "8a8610f753e0d3ab10c821c0145e34d052b254395fbb63044d0c665d0927bfd5"
+      },
+      "results/contracts-v2/study.artifact.json": {
+        "bytes": 1155,
+        "mtime_ns": "1793827248226684249",
+        "sha256": "8ae48359705da6be894ce6311bfdd50edf552783f19017360688a74df8caf3ac"
+      },
+      "results/contracts-v2/system-cards.artifact.json": {
+        "bytes": 1144,
+        "mtime_ns": "1793827248226799998",
+        "sha256": "4d371f0be65e114c18b779b9b54fdec34b2f824ee83a944f1ded457fbb04275a"
+      },
+      "results/contracts/analysis.artifact.json": {
+        "bytes": 1158,
+        "mtime_ns": "1793827248227066912",
+        "sha256": "d71f7a0f1fa09083993e0772e8871f128111a2f2cccd9e8baece7442b594c57d"
+      },
+      "results/contracts/battery-common-auxiliaries-0.6.result.json": {
+        "bytes": 1205,
+        "mtime_ns": "1793827248227285911",
+        "sha256": "6a4a4265d4748eb097c977581641b3aecb4069afb2f00375c0026fe184dc73e7"
+      },
+      "results/contracts/battery-common-buffer_transients-0.6.result.json": {
+        "bytes": 1217,
+        "mtime_ns": "1793827248228109487",
+        "sha256": "a8c25d2529eeadfc9dd48bd9c88b0ea590d5d8fe96c6a0235d02475bd8b08f46"
+      },
+      "results/contracts/battery-common-containment-0.6.result.json": {
+        "bytes": 1205,
+        "mtime_ns": "1793827248228262569",
+        "sha256": "09de67b83c3307030a4f717b293e41133063fce357170bacbd5944d90f14a95c"
+      },
+      "results/contracts/battery-common-none-0.6.result.json": {
+        "bytes": 1191,
+        "mtime_ns": "1793827248228385235",
+        "sha256": "86118c6299c7b6d3561489dec8d36e53772fd82daabdd40e8b929592953799a0"
+      },
+      "results/contracts/battery-common-thermal_mass-0.6.result.json": {
+        "bytes": 1207,
+        "mtime_ns": "1793827248228502984",
+        "sha256": "083f0994a9c065f5ba5eea9a129affbb9b9e2b41c9ef0a426b5e3b316f6383b0"
+      },
+      "results/contracts/battery-speculative-none-0.6.result.json": {
+        "bytes": 1201,
+        "mtime_ns": "1793827248228615358",
+        "sha256": "e168f1fa6100c9eecc8a6b1ce55e2d404c2fe2467d4720d3bd1194f44fdf7d0f"
+      },
+      "results/contracts/battery.artifact.json": {
+        "bytes": 1164,
+        "mtime_ns": "1793827248228730982",
+        "sha256": "aca7fd9491de84ac37d368fcf59d2edf6328daf54bcc95052fd5707ad0ba0e72"
+      },
+      "results/contracts/bundle.json": {
+        "bytes": 35487,
+        "mtime_ns": "1793827248228968564",
+        "sha256": "a78e842bae2ff52522e1703e0394fac71012b4d58535d8a3efa688a1ef54e980"
+      },
+      "results/contracts/conventional-common-auxiliaries-0.6.result.json": {
+        "bytes": 1215,
+        "mtime_ns": "1793827248229428060",
+        "sha256": "6885178d0297867ee554a9610db535473fa9f9de57a212f29dcb2fe43e1dd27b"
+      },
+      "results/contracts/conventional-common-buffer_transients-0.6.result.json": {
+        "bytes": 1227,
+        "mtime_ns": "1793827248229575642",
+        "sha256": "a9c5eec9afa34b1434575fec9b5ccf94a0ff113d2e3e76b9c6ff126d9ff75564"
+      },
+      "results/contracts/conventional-common-containment-0.6.result.json": {
+        "bytes": 1215,
+        "mtime_ns": "1793827248229705849",
+        "sha256": "90384768eb58230b47858d0324dbce9a6c162199258995448be033de77c23b8f"
+      },
+      "results/contracts/conventional-common-none-0.6.result.json": {
+        "bytes": 1201,
+        "mtime_ns": "1793827248229823432",
+        "sha256": "7b7f6eef23766927cbef326ca50db9a6ddb0f8657d68db67a89fb836d2d6ac84"
+      },
+      "results/contracts/conventional-common-thermal_mass-0.6.result.json": {
+        "bytes": 1226,
+        "mtime_ns": "1793827248229948556",
+        "sha256": "52ecbdcfdaff866a16a35d1ce3053cac1aeef757a7dc7f68311b81e7d66acb31"
+      },
+      "results/contracts/conventional-speculative-none-0.6.result.json": {
+        "bytes": 1220,
+        "mtime_ns": "1793827248230075305",
+        "sha256": "dfaefc585879d59d2c42132ebbf3e6512948b245d308f4a44d990e8927057fb4"
+      },
+      "results/contracts/conventional.artifact.json": {
+        "bytes": 1179,
+        "mtime_ns": "1793827248230277637",
+        "sha256": "ef17b51637d262c4f4c3724e42698149bb47368977bb4ff8ced1d149ae3d462b"
+      },
+      "results/contracts/dataset.json": {
+        "bytes": 5066,
+        "mtime_ns": "1793827248230555009",
+        "sha256": "04fbdf55af9444edcc765ebd67a56054c88ce31080684891fa0dfa9201cf0a5b"
+      },
+      "results/contracts/experiment.json": {
+        "bytes": 25716,
+        "mtime_ns": "1793827248231108713",
+        "sha256": "3fdce3bddf3ec7443c7badebca603a9d0515fe9b63bb684fec8f889d4e60f5fa"
+      },
+      "results/contracts/hydrogen_combustion-common-auxiliaries-0.6.result.json": {
+        "bytes": 1229,
+        "mtime_ns": "1793827248231358878",
+        "sha256": "b7b7218197d7aee524a0ef32f913517ef39302649e9e686b1e93cedd6a3603e3"
+      },
+      "results/contracts/hydrogen_combustion-common-buffer_transients-0.6.result.json": {
+        "bytes": 1241,
+        "mtime_ns": "1793827248231494377",
+        "sha256": "62bea9fa6edf201a1127c310d0a0c760329e98ddd9a64bbbb8c130effceab3f4"
+      },
+      "results/contracts/hydrogen_combustion-common-containment-0.6.result.json": {
+        "bytes": 1237,
+        "mtime_ns": "1793827248231615001",
+        "sha256": "c541736b53f8c03ab0ede5c585c5b4d567c54d337193d6bdadf58f120c7f592d"
+      },
+      "results/contracts/hydrogen_combustion-common-none-0.6.result.json": {
+        "bytes": 1215,
+        "mtime_ns": "1793827248231736250",
+        "sha256": "33f2e656c0e02edb81d7d02078d5ec91c013e88939d394d8f72f16a38dfdcedd"
+      },
+      "results/contracts/hydrogen_combustion-common-thermal_mass-0.6.result.json": {
+        "bytes": 1231,
+        "mtime_ns": "1793827248231852874",
+        "sha256": "500e6a49e8b376fbccc6f6746ab82d5f93f143165b321cd4877bd63d63c55cd3"
+      },
+      "results/contracts/hydrogen_combustion-speculative-none-0.6.result.json": {
+        "bytes": 1225,
+        "mtime_ns": "1793827248231970998",
+        "sha256": "e9b01049f7b35530712b48ce8608fac0f831ca3e9e9b6f9c2d9fcc4b34f64c96"
+      },
+      "results/contracts/hydrogen_combustion.artifact.json": {
+        "bytes": 1200,
+        "mtime_ns": "1793827248232093580",
+        "sha256": "f4cc2c5ffdfeee720d54f8c917000fbb5994240fc55c8754167e8dffb66b59a5"
+      },
+      "results/contracts/hydrogen_fc-common-auxiliaries-0.6.result.json": {
+        "bytes": 1213,
+        "mtime_ns": "1793827248232449911",
+        "sha256": "9e82929ba49e927c3a60d146a9b579999c9ab8130c138c07ce68fd97f3085f27"
+      },
+      "results/contracts/hydrogen_fc-common-buffer_transients-0.6.result.json": {
+        "bytes": 1225,
+        "mtime_ns": "1793827248232990906",
+        "sha256": "be1b941fd42673b0053fb4d8d9c7d2b5131a6549b77d745e80e18e403853fc66"
+      },
+      "results/contracts/hydrogen_fc-common-containment-0.6.result.json": {
+        "bytes": 1213,
+        "mtime_ns": "1793827248233797233",
+        "sha256": "7ed017d028fbed80bde4efc8c2545874fb65fa7b94de6165934767c5c95d73c8"
+      },
+      "results/contracts/hydrogen_fc-common-grid-0.4.result.json": {
+        "bytes": 1199,
+        "mtime_ns": "1793827248233923190",
+        "sha256": "1522a7a4c8dcf682509d40b0554eec6ec589981f4402e19afb3178c7cdc5055b"
+      },
+      "results/contracts/hydrogen_fc-common-grid-0.6.result.json": {
+        "bytes": 1199,
+        "mtime_ns": "1793827248234043773",
+        "sha256": "71e63d28ada069cc9bb87698bf1e6121bff3b869ba755d71a281e7a9d266c3c2"
+      },
+      "results/contracts/hydrogen_fc-common-grid-0.8.result.json": {
+        "bytes": 1199,
+        "mtime_ns": "1793827248234733642",
+        "sha256": "2ee21ae1e8bfb94915429c3ffc5fe29f629b0de1efd7b23e47ac1680f3d0d554"
+      },
+      "results/contracts/hydrogen_fc-common-grid-1.0.result.json": {
+        "bytes": 1199,
+        "mtime_ns": "1793827248235254596",
+        "sha256": "92faf82d229d95c878620e43752ea471255fa06df1b2a6684a73c4f7b8270f31"
+      },
+      "results/contracts/hydrogen_fc-common-none-0.6.result.json": {
+        "bytes": 1199,
+        "mtime_ns": "1793827248236023923",
+        "sha256": "dfa3ae1ba9e73bb51b0f3906490eff54d24a0a77d0249ed7362df07a9aa6606a"
+      },
+      "results/contracts/hydrogen_fc-common-thermal_mass-0.6.result.json": {
+        "bytes": 1215,
+        "mtime_ns": "1793827248236151381",
+        "sha256": "2a9582b1c63e60c876c07ce4e3c5a1814641db6e17b905f140b1409746945355"
+      },
+      "results/contracts/hydrogen_fc-speculative-none-0.6.result.json": {
+        "bytes": 1209,
+        "mtime_ns": "1793827248236271421",
+        "sha256": "93c8a3697d88d88bf57ef27ae383e739c90660614ee728ef41f4012c3a1e11ed"
+      },
+      "results/contracts/hydrogen_fc.artifact.json": {
+        "bytes": 1176,
+        "mtime_ns": "1793827248236514378",
+        "sha256": "99c842c6d254e84ac4e2367972f8c718668aa318de5f2fc21bf84f781dc8464e"
+      },
+      "results/contracts/missions.artifact.json": {
+        "bytes": 1168,
+        "mtime_ns": "1793827248236760834",
+        "sha256": "769b1cf3ba34e895fe3baf2dd31538bbb2359d6172367bb1deafb16ee273850e"
+      },
+      "results/contracts/saf-common-auxiliaries-0.6.result.json": {
+        "bytes": 1197,
+        "mtime_ns": "1793827248237458370",
+        "sha256": "68469ac2008ab430321e94fb3b7f98af97180a495b6af0f114dcc8a18421ce46"
+      },
+      "results/contracts/saf-common-buffer_transients-0.6.result.json": {
+        "bytes": 1209,
+        "mtime_ns": "1793827248237708243",
+        "sha256": "b30be905d3b808603b22b11518b3aecac9859efdf17e678a72711346081222f9"
+      },
+      "results/contracts/saf-common-containment-0.6.result.json": {
+        "bytes": 1197,
+        "mtime_ns": "1793827248237901908",
+        "sha256": "a2a6a5a9333cb5a7422df5dea07770b11335632b2c751757c488f2eabd589dde"
+      },
+      "results/contracts/saf-common-none-0.6.result.json": {
+        "bytes": 1183,
+        "mtime_ns": "1793827248238666736",
+        "sha256": "a1637a476bf17ff40e480fa6dedf8f9be118383b18a684fbdb70ff57d7ea6309"
+      },
+      "results/contracts/saf-common-thermal_mass-0.6.result.json": {
+        "bytes": 1206,
+        "mtime_ns": "1793827248238808401",
+        "sha256": "c3d4d5a4e3bda909e18a42b1bbbf309d8985624d3163a9464650011d5bd957d1"
+      },
+      "results/contracts/saf-speculative-none-0.6.result.json": {
+        "bytes": 1200,
+        "mtime_ns": "1793827248238944733",
+        "sha256": "bb68d3af3b2c061a09faed1e05dc994242af56133e4abcdb94bd22e149078df9"
+      },
+      "results/contracts/saf.artifact.json": {
+        "bytes": 1152,
+        "mtime_ns": "1793827248239088565",
+        "sha256": "2be4f72cd76267c5bf11031c668cc953ad5181840c51eb88ef98e72f8f482b7d"
+      },
+      "results/contracts/study.artifact.json": {
+        "bytes": 1149,
+        "mtime_ns": "1793827248239219273",
+        "sha256": "6e466577f4dc83bc85eb55e0b0eca0f432afca3355b769326ec6f8a4ad55ec7e"
+      },
+      "results/contracts/system-cards.artifact.json": {
+        "bytes": 1138,
+        "mtime_ns": "1793827248239342313",
+        "sha256": "2727f70553b3cacc1c3b579aa89fb783e79163bca088b4c5662ce60680f6de10"
+      },
+      "results/main-v2/analysis.json": {
+        "bytes": 455207,
+        "mtime_ns": "1793827248240018891",
+        "sha256": "3641f6a6d416b7519a02e328f7873ffcfe6221f22c4b58d8c0a93a686e17a978"
+      },
+      "results/main-v2/execution.json": {
+        "bytes": 405,
+        "mtime_ns": "1793827248240381222",
+        "sha256": "a5e56441290750f8fc82cdcecb860c56582ed299dec28624b55089467c268553"
+      },
+      "results/main-v2/study.json.gz": {
+        "bytes": 662253,
+        "mtime_ns": "1793827248244612104",
+        "sha256": "9b369661e35241f8694a12877df5e38860fb22c99f1be12dca78d5d3c9e9dcec"
+      },
+      "results/main/analysis.json": {
+        "bytes": 454641,
+        "mtime_ns": "1793827248245553930",
+        "sha256": "50462c88ee67276eebeb30d0556301522cea604c65ee72411d6a4c6f48f3a0cd"
+      },
+      "results/main/execution.json": {
+        "bytes": 394,
+        "mtime_ns": "1793827248245885677",
+        "sha256": "073759b6a5c0cd2445571c62196759539ae483ab0a3c58cf1f1b5e3c2d2f3ef4"
+      },
+      "results/main/study.json.gz": {
+        "bytes": 673604,
+        "mtime_ns": "1793827248251458966",
+        "sha256": "84f8f48f9ff2b33101ca822e4a8d79a59fa88de32f15b70fc2ca75c25d339e8a"
+      },
+      "results/pilot-v2/analysis.json": {
+        "bytes": 50438,
+        "mtime_ns": "1793827248252548124",
+        "sha256": "29b3fe8d49f06d8ed8009f547974eaff69ead7d0bb6f051b03226b3d06857b99"
+      },
+      "results/pilot-v2/execution.json": {
+        "bytes": 389,
+        "mtime_ns": "1793827248252911871",
+        "sha256": "7230e5a7f986e54c58775884d71daf4f376d01626f743dc923dc85c3cadca307"
+      },
+      "results/pilot-v2/study.json.gz": {
+        "bytes": 56929,
+        "mtime_ns": "1793827248254699231",
+        "sha256": "403d3ace25737d559e5f91a99cf3c840542e9a2f33230fd801aaf6ea1f4ca359"
+      },
+      "results/pilot/analysis.json": {
+        "bytes": 50406,
+        "mtime_ns": "1793827248255148269",
+        "sha256": "62b8b8c6378705061d39240664fe5f3f0106695c42ecc11055a98067665b79c3"
+      },
+      "results/pilot/execution.json": {
+        "bytes": 390,
+        "mtime_ns": "1793827248255627307",
+        "sha256": "f4583cd4ea84495594cd26507f58732f6f3d613a193b459a8930dd87a931d1d7"
+      },
+      "results/pilot/study.json.gz": {
+        "bytes": 57917,
+        "mtime_ns": "1793827248256342718",
+        "sha256": "9858eb5b6cf34bef59758cd0db116bef39eff3abb6041bdd562e60a9c7d52082"
+      },
+      "runtime-lock.json": {
+        "bytes": 147,
+        "mtime_ns": "1793827248257185920",
+        "sha256": "81cdfd89666eb7842c3fdfd8e028b32acc2d54cd62788f2b9a520f0deb229a30"
+      },
+      "schemas/README.md": {
+        "bytes": 1804,
+        "mtime_ns": "1793827248257701582",
+        "sha256": "f546497104acedfdacc3fba5c83b48149383ec6df493720d727562df221d99b8"
+      },
+      "schemas/component-card.schema.json": {
+        "bytes": 4300,
+        "mtime_ns": "1793826095095468317",
+        "sha256": "84a6ee5491e8de68232c3abe2fb4b1c2587d8a418850bcddc442c7f1eec46f72"
+      },
+      "schemas/fnd01/artifact.schema.json": {
+        "bytes": 1754,
+        "mtime_ns": "1793827248258200703",
+        "sha256": "529222f78c2e1d3d7ad97aac744f76381a9936810ad8e61789c09ee7b9e12986"
+      },
+      "schemas/fnd01/common.schema.json": {
+        "bytes": 3991,
+        "mtime_ns": "1793827248259089196",
+        "sha256": "b075858254a8a19207b18a48d5c6879a8b779a39eaf5aa52d0c550dd7005985b"
+      },
+      "schemas/fnd01/dataset.schema.json": {
+        "bytes": 4038,
+        "mtime_ns": "1793827248259216987",
+        "sha256": "f60816219ef12fab43da9af1baf555f04b0e387e00efd404a54f13ddfd0dd197"
+      },
+      "schemas/fnd01/decision-request.schema.json": {
+        "bytes": 3194,
+        "mtime_ns": "1793827248259336902",
+        "sha256": "9e6219d64b237e3bfe29ae849554c0be64c38fc3c4cc9f655bebed8c8e31392c"
+      },
+      "schemas/fnd01/decision-response.schema.json": {
+        "bytes": 3564,
+        "mtime_ns": "1793827248259455110",
+        "sha256": "bdfcccc1ae3450f0edd341453d02df5a52a7d7a9f586655ec9cb8f80a3da711e"
+      },
+      "schemas/fnd01/experiment.schema.json": {
+        "bytes": 5266,
+        "mtime_ns": "1793827248259733316",
+        "sha256": "40e5e502f853bd038ccf568271bd5860fbef5d344e34414aa02a4da0542adc3f"
+      },
+      "schemas/fnd01/result.schema.json": {
+        "bytes": 4802,
+        "mtime_ns": "1793827248260736516",
+        "sha256": "ea643f98d2f7012d2ea306d208ac071060fdae766673a7b75b50559c937ad51b"
+      },
+      "schemas/fnd01/trace-event.schema.json": {
+        "bytes": 1917,
+        "mtime_ns": "1793827248260858140",
+        "sha256": "d47ad25bc6cdb82fcec7331c235b05fb8a1d5a8a2909c6b7e5734d61ef930436"
+      },
+      "scripts/analyze.py": {
+        "bytes": 11622,
+        "mtime_ns": "1793827248261422927",
+        "sha256": "905702f4ae72a652fe75a68802d483b59b20afea7fd6f6c2c7903572612923c1"
+      },
+      "scripts/check_contracts.py": {
+        "bytes": 3335,
+        "mtime_ns": "1793827248261602759",
+        "sha256": "5c85a947e4b108277783fb2219b2e5aa939a57ef8c48ba66a5fe294c16e281e7"
+      },
+      "scripts/check_source_export.py": {
+        "bytes": 4090,
+        "mtime_ns": "1793827248261798091",
+        "sha256": "242468d958394e63f10f119cb4b18eccc91dcfdc74d8113bf2e2730c7620d65b"
+      },
+      "scripts/common.py": {
+        "bytes": 1773,
+        "mtime_ns": "1793827248262728250",
+        "sha256": "36624ea4610484dd6eea47eff0dfc1dd04b7d4567e24d216bb47b2db3eaf42a0"
+      },
+      "scripts/diagnostics.py": {
+        "bytes": 5004,
+        "mtime_ns": "1793827248262918123",
+        "sha256": "f8a54e97db18b1dce6a09a2e03ecf95c6c865cce5e2de2d21842605e524adad6"
+      },
+      "scripts/export.py": {
+        "bytes": 9757,
+        "mtime_ns": "1793827248263213913",
+        "sha256": "5246bbfd1603b68d9da5556701d569e0f21533f13cf4514c37837eec2b76698d"
+      },
+      "scripts/fixtures.py": {
+        "bytes": 7056,
+        "mtime_ns": "1793827248263883949",
+        "sha256": "2a344608a716368d4822393e2a7a3d1cb67bc065637b7f2be8ecb8389de2cf58"
+      },
+      "scripts/study.py": {
+        "bytes": 9757,
+        "mtime_ns": "1793827248264105281",
+        "sha256": "a0521e2054695ad5e232e3d271a6fcdf05167aa9db162b3ca9216c37eeaf8611"
+      },
+      "scripts/verify.py": {
+        "bytes": 3654,
+        "mtime_ns": "1793827248264223571",
+        "sha256": "23bf9cf38ffbc12c6a438b5b4da8bf2f07568d17e57e1cb309fa0dfcb15cb3a3"
+      },
+      "src/propulsion_architectures/__init__.py": {
+        "bytes": 262,
+        "mtime_ns": "1793827248264374528",
+        "sha256": "b54c23450b8b57f0e6acf50950d00178ce2706f4b319b737f50e9fafbe38d723"
+      },
+      "src/propulsion_architectures/__main__.py": {
+        "bytes": 846,
+        "mtime_ns": "1793825841883379127",
+        "sha256": "fbc7a78fa09ba8c7e48a2eace9a9e8444d9e6b5f6d8f1f1720c5fa9ef5c5a023"
+      },
+      "src/propulsion_architectures/model.py": {
+        "bytes": 19933,
+        "mtime_ns": "1793827248264642026",
+        "sha256": "3c39f179b797551acdca998a048a5ee07edcc1a5ecbc5b97997b8ab10437eb75"
+      },
+      "successors/blade-stress-history-v1/README.md": {
+        "bytes": 3196,
+        "mtime_ns": "1794867693244760445",
+        "sha256": "c7cbbdfbc7234d2104f6411025e8103ccd69aceac6a9738748e8577d0f218c47"
+      },
+      "successors/blade-stress-history-v1/authored.py": {
+        "bytes": 3229,
+        "mtime_ns": "1794867373795232437",
+        "sha256": "a9ef3beb443d48958b6c0d7d6f084b6eb53beef73f4b8668064f30a1287dd6fe"
+      },
+      "successors/blade-stress-history-v1/development-checks.json": {
+        "bytes": 689,
+        "mtime_ns": "1794867443055051021",
+        "sha256": "1579d78d211d4d70020efbf1f2e7bcc176559d6837fb011781f0afc180e67cd9"
+      },
+      "successors/blade-stress-history-v1/freeze.json": {
+        "bytes": 1433,
+        "mtime_ns": "1794867954376474526",
+        "sha256": "147095bde6227da2a278f4d28333171511e70c116e7464b8aaf0ca7728cb7e79"
+      },
+      "successors/blade-stress-history-v1/matrix.json": {
+        "bytes": 19523,
+        "mtime_ns": "1794867693339578169",
+        "sha256": "a13f117406715fda37edc28238a4d7429b4f8f5e7113659058904e168186ae7a"
+      },
+      "successors/blade-stress-history-v1/protocol.json": {
+        "bytes": 1329,
+        "mtime_ns": "1794867693227748162",
+        "sha256": "2faac8d3b2d162d95eaed37e75c3f208f1d13306560ef65ea63615c825a14bb0"
+      },
+      "successors/blade-stress-history-v1/results/handoff/00.json": {
+        "bytes": 13534,
+        "mtime_ns": "1794867954573334696",
+        "sha256": "9d137c6ace32387d8e892473e31db4261289070e726f79567f721328efb15d9d"
+      },
+      "successors/blade-stress-history-v1/results/handoff/01.json": {
+        "bytes": 13510,
+        "mtime_ns": "1794867954582799173",
+        "sha256": "842fbe7238095e469960fed63f2c14858dedbd6efd755fef0a00208789235cf8"
+      },
+      "successors/blade-stress-history-v1/results/handoff/02.json": {
+        "bytes": 14943,
+        "mtime_ns": "1794867954597125034",
+        "sha256": "7358a53e6f605aa7f7f7f9ec9c05ce4a159adb7a68d5dbcbb87d5223f8bc2e54"
+      },
+      "successors/blade-stress-history-v1/results/handoff/03.json": {
+        "bytes": 18473,
+        "mtime_ns": "1794867954623287292",
+        "sha256": "a943edb7416ef16558a9f924d19fbb3dcfda763a726700b1e70a3a25c69a8b73"
+      },
+      "successors/blade-stress-history-v1/results/handoff/04.json": {
+        "bytes": 14913,
+        "mtime_ns": "1794867954637206569",
+        "sha256": "e134f76d787703f00a7769d1e08fb13e0e088199b37cb49fc3f54cc609296c75"
+      },
+      "successors/blade-stress-history-v1/results/handoff/05.json": {
+        "bytes": 14932,
+        "mtime_ns": "1794867954651232013",
+        "sha256": "f1b318c863192e4b22d1518d85f6a2b9836b0c50e109cde5b7ecd002fb0fa741"
+      },
+      "successors/blade-stress-history-v1/results/handoff/manifest.json": {
+        "bytes": 9228,
+        "mtime_ns": "1794867954651492263",
+        "sha256": "67ec4b9c4d5c6ff07221118db2ef584fa22598c5fbbfdd4e26c4ab72ed9c6dcf"
+      },
+      "successors/blade-stress-history-v1/src/blade_stress_history.py": {
+        "bytes": 11346,
+        "mtime_ns": "1794867224262439332",
+        "sha256": "328a4a06aecc0146d8f251e43c6c2c3a43ca1dfd07089ea03045064739c05675"
+      },
+      "successors/blade-stress-history-v1/study.py": {
+        "bytes": 5438,
+        "mtime_ns": "1794867940888282132",
+        "sha256": "091701fb2ee7fc73fc94bfd2a8ad6af4291eb6c9244d982c398eab5407a8256a"
+      },
+      "successors/blade-stress-history-v1/tests/test_history.py": {
+        "bytes": 6421,
+        "mtime_ns": "1794867443035580734",
+        "sha256": "7c5d1026a18be85f29236673fe686c349999cb95db8191fc372b8abd4c8a0580"
+      },
+      "successors/nasa6061-reference-v1/README.md": {
+        "bytes": 4384,
+        "mtime_ns": "1794856775210039898",
+        "sha256": "46ba7e42c5e07a2845954c78c675f326e40efd4d090a162af32f519593a25be2"
+      },
+      "successors/nasa6061-reference-v1/assess.py": {
+        "bytes": 2764,
+        "mtime_ns": "1794856775279150851",
+        "sha256": "27cb04bb1f8d071ec1e50874a45c8adad3fa0cb9aa82ad633d70df81f3ef48cd"
+      },
+      "successors/nasa6061-reference-v1/assessment-protocol.json": {
+        "bytes": 1133,
+        "mtime_ns": "1794856775261008019",
+        "sha256": "3f3b0842863234651ec5547a88ef37e4bb018f86bd42ddc7397b681a193d1e79"
+      },
+      "successors/nasa6061-reference-v1/parameters.json": {
+        "bytes": 3304,
+        "mtime_ns": "1794856652348833915",
+        "sha256": "0e523cabe19f9cbf2a11ab87769b0e610bf633a41410127f5fc1f9ac05f699ef"
+      },
+      "successors/nasa6061-reference-v1/results/reference-assessment.json": {
+        "bytes": 13999,
+        "mtime_ns": "1794856818479665718",
+        "sha256": "7a37fd12456f6f028c14001ce35def82c4c64ceef2323dcc06ce1785c06aea32"
+      },
+      "successors/nasa6061-reference-v1/src/nasa6061_reference.py": {
+        "bytes": 5327,
+        "mtime_ns": "1794856652402986499",
+        "sha256": "6a80927a7b519aaa6f7127ea5210cc160b451ffc23b4740e651f357742192d51"
+      },
+      "successors/nasa6061-reference-v1/tests/test_reference.py": {
+        "bytes": 4902,
+        "mtime_ns": "1794856652459614428",
+        "sha256": "d2786fd58c7d772281a708903b49ab88cc6964c976cdaa59a96799961d65c2e0"
+      },
+      "successors/nasa6061-reference-v1/transcription-audit.md": {
+        "bytes": 2453,
+        "mtime_ns": "1794856990038319363",
+        "sha256": "f26b7079317ce80d36abacf3c9f04ecb71a13262f7637a340100bf7a15bc589d"
+      },
+      "successors/pressure-conditioning-v1/README.md": {
+        "bytes": 5494,
+        "mtime_ns": "1794878603234829148",
+        "sha256": "b1a942750c60ec33a6fc6d3906e5a51502f6d9659e137e2da1030a95169684ea"
+      },
+      "successors/pressure-conditioning-v1/development-checks.json": {
+        "bytes": 9398,
+        "mtime_ns": "1794878730457363929",
+        "sha256": "4cc45d31a52cf9db791b63e748c5ef00f1f2ed192885f20ad4bc5a359f197c2d"
+      },
+      "successors/pressure-conditioning-v1/examples/T500-reference.unit.json": {
+        "bytes": 6523,
+        "mtime_ns": "1794877762307994389",
+        "sha256": "e9d29581153024ca43b2fa49250f457db690913e41790ebea075bc87314dad48"
+      },
+      "successors/pressure-conditioning-v1/examples/T700-all_high.unit.json": {
+        "bytes": 7177,
+        "mtime_ns": "1794877762330399591",
+        "sha256": "d8ede6449c1bed6263003509482475064fea9956764b4b609f711b4f5bd64dfc"
+      },
+      "successors/pressure-conditioning-v1/freeze.json": {
+        "bytes": 3515,
+        "mtime_ns": "1794879082357277156",
+        "sha256": "90b715d47615a123a98302da17c4bf741f7afae139ee8178661d3a31d78def43"
+      },
+      "successors/pressure-conditioning-v1/input-contract.json": {
+        "bytes": 23863,
+        "mtime_ns": "1794877640161665771",
+        "sha256": "711189baf5990e17e8e0686b1036666696e59f99fcf30aec74296659a6c30eff"
+      },
+      "successors/pressure-conditioning-v1/input-seal.json": {
+        "bytes": 10182,
+        "mtime_ns": "1794879295663678917",
+        "sha256": "dd6230c0e159c4f8e89d1cb19d196c553bc585809c2c59057293a9eb7afff2a0"
+      },
+      "successors/pressure-conditioning-v1/pressure_conditioning.py": {
+        "bytes": 18653,
+        "mtime_ns": "1794877762354856179",
+        "sha256": "2a3da0b98138c3c9fa54cda32deeb66549e360d1856630490d3c33033d6dbd99"
+      },
+      "successors/pressure-conditioning-v1/protocol.json": {
+        "bytes": 4866,
+        "mtime_ns": "1794878152192200205",
+        "sha256": "d2c420cb2896bce72cc30ca4926d143316ad60fa132e8819c0f66e2e1df38d98"
+      },
+      "successors/pressure-conditioning-v1/results/first-capture.json": {
+        "bytes": 1046,
+        "mtime_ns": "1794879322032880218",
+        "sha256": "bffb30187ec0e8cfa8674eb39b6758bf5042852216fe4cdcbf35cf3e795d9df2"
+      },
+      "successors/pressure-conditioning-v1/results/first-registration.json": {
+        "bytes": 826,
+        "mtime_ns": "1794879295667763100",
+        "sha256": "28ab408bb60e08287cc672727fe8c2f64b16634eff18684b2cfc11b8f605e487"
+      },
+      "successors/pressure-conditioning-v1/results/study.json": {
+        "bytes": 332537,
+        "mtime_ns": "1794879322027861698",
+        "sha256": "904ee45b76a007936a0f9a3ed86954ef5ace464bfe058fefd551e44160d7c1aa"
+      },
+      "successors/pressure-conditioning-v1/results/study.json.artifact.json": {
+        "bytes": 2447,
+        "mtime_ns": "1794879322028365908",
+        "sha256": "f87c3fca92e8188ffe562b6c63982dcaa30e5c33e4e4903dea84c1d57704410e"
+      },
+      "successors/pressure-conditioning-v1/schema.json": {
+        "bytes": 3732,
+        "mtime_ns": "1794878209039309313",
+        "sha256": "c9ccb2ff5113608e8f2e5d8e2452798c3749d27ddb19f92c6a26cd7a8188b26a"
+      },
+      "successors/pressure-conditioning-v1/study.py": {
+        "bytes": 20201,
+        "mtime_ns": "1794878684736014479",
+        "sha256": "e9fb279d56341d33acb3b79d62f74df85279fed068f7035ca8c104d0c17f457f"
+      },
+      "successors/pressure-conditioning-v1/test_conditioning.py": {
+        "bytes": 8006,
+        "mtime_ns": "1794877762371698518",
+        "sha256": "c598a4bfd85b8df154a956be4aeadaf8c248176ef18d525aaeb1bb4d2b24bda0"
+      },
+      "successors/pressure-conditioning-v1/test_study.py": {
+        "bytes": 10440,
+        "mtime_ns": "1794878684754540551",
+        "sha256": "bb0e52943615199efefe70e2c19d83352ff15624a95ffcf78da4ba7a3c093789"
+      },
+      "successors/propeller-material-v1/README.md": {
+        "bytes": 6971,
+        "mtime_ns": "1794856118584210295",
+        "sha256": "2b2bb83c84fda1ad3fec3e7f98e4255eec887dc07ffe37608e2c6ecd4664ff93"
+      },
+      "successors/propeller-material-v1/examples/screen.json": {
+        "bytes": 1584,
+        "mtime_ns": "1794855766181934226",
+        "sha256": "806ed107a6fba256c237d15b1a3d71dd1dfb4daa5677e4050aebb9390306aa92"
+      },
+      "successors/propeller-material-v1/protocol.json": {
+        "bytes": 1649,
+        "mtime_ns": "1794855894808563905",
+        "sha256": "0f79ebc430490826dc503cb3c7d6007ad6791a467c0db0e06c39639e349c2f2f"
+      },
+      "successors/propeller-material-v1/results/census.json": {
+        "bytes": 279293,
+        "mtime_ns": "1794855960690517763",
+        "sha256": "a00e26335306c597e6b7515bb3d73e82094c72dd7e8143a516fced81b87e399b"
+      },
+      "successors/propeller-material-v1/src/propeller_materials.py": {
+        "bytes": 12613,
+        "mtime_ns": "1794855960439447952",
+        "sha256": "3f0134d78908d0456b065743def6ec03094d85979dc7ff99769a6a593cc37de9"
+      },
+      "successors/propeller-material-v1/study.py": {
+        "bytes": 2452,
+        "mtime_ns": "1794855894830152989",
+        "sha256": "0df40389c94b8940a9b2eb5c7e0a6efd78a2d0274e924334948f1837aaaa5e36"
+      },
+      "successors/propeller-material-v1/tests/test_materials.py": {
+        "bytes": 7860,
+        "mtime_ns": "1794855960458695688",
+        "sha256": "6578c08f280f7024dd5ade630762c369010a8e3aebccbecca263d9a3f21da478"
+      },
+      "successors/ramp-envelope-v1/README.md": {
+        "bytes": 5767,
+        "mtime_ns": "1794854942310141709",
+        "sha256": "d59f7518a4bd8eebe0fb2fa2801bf4ef21a088d963853d2bae0ca97bc2e7028b"
+      },
+      "successors/ramp-envelope-v1/diagnose.py": {
+        "bytes": 3272,
+        "mtime_ns": "1794854942292145455",
+        "sha256": "b1c1c0680ea7e95929bf5af05ca15171ffa731833398d9bd3f580524999abbaa"
+      },
+      "successors/ramp-envelope-v1/src/propulsion_ramp_envelope/__init__.py": {
+        "bytes": 7636,
+        "mtime_ns": "1794854942252973018",
+        "sha256": "47816fed934ddde6e5fa6f36531190336a25497e9a8cee3dfd53096f90eb4ead"
+      },
+      "successors/ramp-envelope-v1/src/propulsion_ramp_envelope/__main__.py": {
+        "bytes": 748,
+        "mtime_ns": "1794854724642354429",
+        "sha256": "f443bbbccdfe9290b06bc56d685d0498168e4b5b10fd7c606a21674985128ba9"
+      },
+      "successors/ramp-envelope-v1/tests/test_envelope.py": {
+        "bytes": 7812,
+        "mtime_ns": "1794854942274527615",
+        "sha256": "6d9440a775e32c29c0e95b9274a6320a8739a811849e47ac62bfbd08739a60b5"
+      },
+      "successors/spanwise-blade-v1/README.md": {
+        "bytes": 9027,
+        "mtime_ns": "1794864667787852657",
+        "sha256": "de2c85a278e3ab354c19e13830c47e501fe0b8bbacba8809b1b3c1c0d8f9f6ae"
+      },
+      "successors/spanwise-blade-v1/examples/beam.json": {
+        "bytes": 1607,
+        "mtime_ns": "1794864206140923717",
+        "sha256": "de4732013df2974bd174298fa6aa55333eee02bdf934ecccdadc078a7e204170"
+      },
+      "successors/spanwise-blade-v1/fixtures.py": {
+        "bytes": 2226,
+        "mtime_ns": "1794864227459631051",
+        "sha256": "11ea3be6403d55d08f1fe36c1b64a05f970e16bacb210c40386620eb194e0eb4"
+      },
+      "successors/spanwise-blade-v1/freeze.json": {
+        "bytes": 1872,
+        "mtime_ns": "1794864721607401056",
+        "sha256": "e3d22eef2994c3953573565d554069a2393ed4b5cb9fd4643d0c0eafbfde8fdb"
+      },
+      "successors/spanwise-blade-v1/protocol.json": {
+        "bytes": 2464,
+        "mtime_ns": "1794864391744664840",
+        "sha256": "4ea218fa34c9d6c29a21067eea9fcaba906a9c81ea587415ec1ec0b7079dbea8"
+      },
+      "successors/spanwise-blade-v1/results/diagnostic.json": {
+        "bytes": 100369,
+        "mtime_ns": "1794864721779305258",
+        "sha256": "297174b0865c34e286290d36a748fa7e5caab1421f5ed7a9611c4f0f6a815bcd"
+      },
+      "successors/spanwise-blade-v1/results/source-manifest.json": {
+        "bytes": 2329,
+        "mtime_ns": "1794864721890592829",
+        "sha256": "d57222969c9200247c8e85bf6fd3d150ac111cc492f6323391120c627bbd2a6b"
+      },
+      "successors/spanwise-blade-v1/results/storage-gate.json": {
+        "bytes": 1039,
+        "mtime_ns": "1794864605792734468",
+        "sha256": "2196edaf0ce8ddd344fdebfd12a3201f997d7366276550507b4bf6828bf69295"
+      },
+      "successors/spanwise-blade-v1/source-audit.md": {
+        "bytes": 3292,
+        "mtime_ns": "1794864391711083310",
+        "sha256": "176f4c71cb1fdfddaf28013254710b8486002b719067bff22fdb2725baaaf53c"
+      },
+      "successors/spanwise-blade-v1/source_manifest.py": {
+        "bytes": 2696,
+        "mtime_ns": "1794864605671486125",
+        "sha256": "6ab3c20f7fe22f14726e37811da226ac89c1175f238e0598e036675c5619e945"
+      },
+      "successors/spanwise-blade-v1/src/spanwise_blade.py": {
+        "bytes": 18229,
+        "mtime_ns": "1794864667722933685",
+        "sha256": "e2e80f65eff60f1245895fb49c6ebb19618f0592e2c1696732ade6288f2ed7fb"
+      },
+      "successors/spanwise-blade-v1/study.py": {
+        "bytes": 5022,
+        "mtime_ns": "1794864605701598523",
+        "sha256": "9c54150b7943aa9008de46f6f9b1d516c15b17b642b1ac3253e091af2a7ff5b8"
+      },
+      "successors/spanwise-blade-v1/tests/test_spanwise.py": {
+        "bytes": 16897,
+        "mtime_ns": "1794864667756204840",
+        "sha256": "9c828c14ac5285dc6433961308b010f2824819209818111243f5e1201a60a98a"
+      },
+      "successors/thermochemical-chain-v1/README.md": {
+        "bytes": 6983,
+        "mtime_ns": "1794865836696813876",
+        "sha256": "bc616bd3639070e911d8e9cf360404f0375a1ff28c7156454e71a09a3f5b5f16"
+      },
+      "successors/thermochemical-chain-v1/artifact.json": {
+        "bytes": 1440,
+        "mtime_ns": "1794864840514143179",
+        "sha256": "f712b2ab0406380543e6e9b2089db793711fa2728f92c638f1de0d194159cb9d"
+      },
+      "successors/thermochemical-chain-v1/freeze.json": {
+        "bytes": 2033,
+        "mtime_ns": "1794864840077086577",
+        "sha256": "f5239a7165dde22943cf2d581c2f0a2e74661c2808d15bc153b77c57588397f9"
+      },
+      "successors/thermochemical-chain-v1/inputs/en02-standard-thermodynamics-v1/ideal_gas-oxygen-external.json": {
+        "bytes": 4811,
+        "mtime_ns": "1794864035286826214",
+        "sha256": "095aba5efdba25945d83532b440ff62f407a53d0d01ae7cf57af65a1c6181b78"
+      },
+      "successors/thermochemical-chain-v1/inputs/en02-standard-thermodynamics-v1/ideal_gas-oxygen-onboard.json": {
+        "bytes": 4802,
+        "mtime_ns": "1794864035324708764",
+        "sha256": "c67754acfd50df802f8fdb6f8d0a61b3e33e5d0cdad26fa00b73bbd889891189"
+      },
+      "successors/thermochemical-chain-v1/inputs/en02-standard-thermodynamics-v1/liquid-oxygen-external.json": {
+        "bytes": 4805,
+        "mtime_ns": "1794864035362865859",
+        "sha256": "bbc63d7813ba0f82a522e6ee71911bb3059146243b8a985d64f5f87bd047d7c2"
+      },
+      "successors/thermochemical-chain-v1/inputs/en02-standard-thermodynamics-v1/liquid-oxygen-onboard.json": {
+        "bytes": 4796,
+        "mtime_ns": "1794864035398710132",
+        "sha256": "dbcd4a0fd605a22b46227bef1a6d4385f916901dfc8e722a64455399a9d19c5f"
+      },
+      "successors/thermochemical-chain-v1/inputs/producer-bindings.json": {
+        "bytes": 1599,
+        "mtime_ns": "1794864224441435383",
+        "sha256": "c35bd4bc34667d00cd4200011bc520e89852244e1a08294e5d81c0294161dce5"
+      },
+      "successors/thermochemical-chain-v1/inputs/producer-provenance.json": {
+        "bytes": 977,
+        "mtime_ns": "1794864035438117702",
+        "sha256": "d35277c9d8ccbe21a552b5ef9cd9a0aaa5c7949bbbee2166b893bdd1d22f9f11"
+      },
+      "successors/thermochemical-chain-v1/protocol.json": {
+        "bytes": 3774,
+        "mtime_ns": "1794864442695813016",
+        "sha256": "1276fdb4efe005ea52a010c27a3012c9728a3157d79899d9a0379b69487a7a7c"
+      },
+      "successors/thermochemical-chain-v1/results/first-case.json": {
+        "bytes": 1146,
+        "mtime_ns": "1794864915358876787",
+        "sha256": "352c8fd33c2f7a6b208c1e13ea1157b67920e6cd9e05b5d57dff53cde24746f7"
+      },
+      "successors/thermochemical-chain-v1/results/study.json": {
+        "bytes": 583900,
+        "mtime_ns": "1794864840512814426",
+        "sha256": "898c2b9dd44b4b46bd98f093e15f720e623e010d324dc3c0fe430a716498afed"
+      },
+      "successors/thermochemical-chain-v1/study.py": {
+        "bytes": 10606,
+        "mtime_ns": "1794864839891069762",
+        "sha256": "16eea81ce5c54476efbab14209e6a34df5af1334fe9322647334510963cc633c"
+      },
+      "successors/thermochemical-chain-v1/test_chain.py": {
+        "bytes": 10771,
+        "mtime_ns": "1794864721917642679",
+        "sha256": "62ee5837f4afacf14371a11730b8eeab4bb4e5fa06a1f011d74cf67901e094f3"
+      },
+      "successors/thermochemical-chain-v1/thermochemical_chain.py": {
+        "bytes": 20228,
+        "mtime_ns": "1794864721886342945",
+        "sha256": "f0a98895e8e26f9d03a9d797520416bd019057bf4c2777c5ed29a59742c79a19"
+      },
+      "tests/fixtures/invalid-card.json": {
+        "bytes": 5251,
+        "mtime_ns": "1793825917644475889",
+        "sha256": "b723661affd4a9cda2462ae1248ac1dca5d48f1f9b0355c30f93145f3726c7b5"
+      },
+      "tests/unit/test_model.py": {
+        "bytes": 9323,
+        "mtime_ns": "1793827248264918774",
+        "sha256": "7bcad648f1081c6bc51cf5f601282257316658510a1fe4e3ccc99abf942e5045"
+      },
+      "validation/baseline.json": {
+        "bytes": 83213,
+        "mtime_ns": "1793826106217163953",
+        "sha256": "40c89c7c26a575019dcc77259093a754856ee5cb5abda827ac5574083d8fa890"
+      },
+      "validation/diagnostics-v2.json": {
+        "bytes": 69671,
+        "mtime_ns": "1793827248265170230",
+        "sha256": "e544ef5b792b3d493ef0302051943d6060cbb1ac400a40229daf2b84605e1a75"
+      },
+      "validation/diagnostics.json": {
+        "bytes": 55668,
+        "mtime_ns": "1793827248265448728",
+        "sha256": "1f030d4125db21bde5f2f088c91e95ad4f88c68abef94c92c87697bfd92ff5fc"
+      }
+    },
+    "protected_before_snapshot_sha256": "2201ea100fd63a022d2c2df5f1bd425c82708bd5ef0483454c6605a252a1be90",
+    "protected_bytes": 5909283,
+    "protected_drift_after": [],
+    "protected_files": 298
+  },
+  "recorded_at": "2026-11-17T06:51:56.418529+00:00",
+  "runtime": {
+    "alias": "EXISTING_PYTHON",
+    "bytecode_writes_disabled": true,
+    "dependencies_installed": false,
+    "environment_reused_read_only": true,
+    "python": "3.12.14",
+    "pythonpath": "src"
+  },
+  "schema": "ae03-blade-stiffening-native-baseline/1.0.0",
+  "scope": "Current-turn required original AE03 units, ledger verification, pilot/main replay and analysis checks, diagnostics and read-only artifact/FND comparisons before a separate stiffening successor. No stiffening model case executed.",
+  "started_at": "2026-11-17T06:51:53.374912+00:00",
+  "status": "PASS",
+  "workspace_inventory": {
+    "bytes": 65782,
+    "path": "docs/results/2026/11-17/blade-stiffening-start.json",
+    "sha256": "523a1db63685cbef52c7f2049183eae6cc1630151c54762515bc140f0a708596"
+  },
+  "writer_inspection": {
+    "FND": "scripts/check_contracts.py without --record validates only; historical contracts receipt writer not invoked.",
+    "analyses": "scripts/analyze.py --check compares analysis/table/figure; writer branch not invoked.",
+    "artifact_check": "scripts/export.py --check compares already-existing artifacts/configurations; no export bytes written.",
+    "diagnostics": "scripts/diagnostics.py --check compares existing diagnostics; write branch not invoked.",
+    "native_verifier": "Unmodified scripts/verify.py::check returns its dict and __main__ prints it; no writer call.",
+    "replays": "scripts/study.py replay calls run and compare only; freeze/run writers not invoked.",
+    "source_export": "scripts/check_source_export.py was not invoked; no repository/code copy or dependency/environment creation.",
+    "writer_interception_used": false
+  }
+}

@@ -1,0 +1,981 @@
+{
+  "FND_source_changed": false,
+  "checks": [
+    {
+      "envelope": "original-freeze",
+      "rejected": true,
+      "structured_errors": [
+        {
+          "code": "payload.digest",
+          "message": "SHA-256 differs from the referenced raw bytes",
+          "path": "/payload_path"
+        },
+        {
+          "code": "payload.digest",
+          "message": "SHA-256 differs from the referenced raw bytes",
+          "path": "/payload_path"
+        }
+      ],
+      "tamper": "hash"
+    },
+    {
+      "envelope": "original-freeze",
+      "rejected": true,
+      "structured_errors": [
+        {
+          "code": "path.unauthorized",
+          "message": "Only plain relative paths without traversal or URI syntax are allowed",
+          "path": "/payload_path"
+        },
+        {
+          "code": "path.unauthorized",
+          "message": "Only plain relative paths without traversal or URI syntax are allowed",
+          "path": "/payload_path"
+        }
+      ],
+      "tamper": "path"
+    },
+    {
+      "envelope": "original-freeze",
+      "rejected": true,
+      "structured_errors": [
+        {
+          "code": "version.mutable",
+          "message": "Mutable aliases do not identify an immutable version",
+          "path": "/producer_version"
+        }
+      ],
+      "tamper": "mutable-producer"
+    },
+    {
+      "envelope": "freeze",
+      "rejected": true,
+      "structured_errors": [
+        {
+          "code": "payload.digest",
+          "message": "SHA-256 differs from the referenced raw bytes",
+          "path": "/payload_path"
+        },
+        {
+          "code": "payload.digest",
+          "message": "SHA-256 differs from the referenced raw bytes",
+          "path": "/payload_path"
+        }
+      ],
+      "tamper": "hash"
+    },
+    {
+      "envelope": "freeze",
+      "rejected": true,
+      "structured_errors": [
+        {
+          "code": "path.unauthorized",
+          "message": "Only plain relative paths without traversal or URI syntax are allowed",
+          "path": "/payload_path"
+        },
+        {
+          "code": "path.unauthorized",
+          "message": "Only plain relative paths without traversal or URI syntax are allowed",
+          "path": "/payload_path"
+        }
+      ],
+      "tamper": "path"
+    },
+    {
+      "envelope": "freeze",
+      "rejected": true,
+      "structured_errors": [
+        {
+          "code": "version.mutable",
+          "message": "Mutable aliases do not identify an immutable version",
+          "path": "/producer_version"
+        }
+      ],
+      "tamper": "mutable-producer"
+    },
+    {
+      "envelope": "source-binding",
+      "rejected": true,
+      "structured_errors": [
+        {
+          "code": "payload.digest",
+          "message": "SHA-256 differs from the referenced raw bytes",
+          "path": "/payload_path"
+        },
+        {
+          "code": "payload.digest",
+          "message": "SHA-256 differs from the referenced raw bytes",
+          "path": "/payload_path"
+        }
+      ],
+      "tamper": "hash"
+    },
+    {
+      "envelope": "source-binding",
+      "rejected": true,
+      "structured_errors": [
+        {
+          "code": "path.unauthorized",
+          "message": "Only plain relative paths without traversal or URI syntax are allowed",
+          "path": "/payload_path"
+        },
+        {
+          "code": "path.unauthorized",
+          "message": "Only plain relative paths without traversal or URI syntax are allowed",
+          "path": "/payload_path"
+        }
+      ],
+      "tamper": "path"
+    },
+    {
+      "envelope": "source-binding",
+      "rejected": true,
+      "structured_errors": [
+        {
+          "code": "version.mutable",
+          "message": "Mutable aliases do not identify an immutable version",
+          "path": "/producer_version"
+        }
+      ],
+      "tamper": "mutable-producer"
+    },
+    {
+      "envelope": "acquisition",
+      "rejected": true,
+      "structured_errors": [
+        {
+          "code": "payload.digest",
+          "message": "SHA-256 differs from the referenced raw bytes",
+          "path": "/payload_path"
+        },
+        {
+          "code": "payload.digest",
+          "message": "SHA-256 differs from the referenced raw bytes",
+          "path": "/payload_path"
+        }
+      ],
+      "tamper": "hash"
+    },
+    {
+      "envelope": "acquisition",
+      "rejected": true,
+      "structured_errors": [
+        {
+          "code": "path.unauthorized",
+          "message": "Only plain relative paths without traversal or URI syntax are allowed",
+          "path": "/payload_path"
+        },
+        {
+          "code": "path.unauthorized",
+          "message": "Only plain relative paths without traversal or URI syntax are allowed",
+          "path": "/payload_path"
+        }
+      ],
+      "tamper": "path"
+    },
+    {
+      "envelope": "acquisition",
+      "rejected": true,
+      "structured_errors": [
+        {
+          "code": "version.mutable",
+          "message": "Mutable aliases do not identify an immutable version",
+          "path": "/producer_version"
+        }
+      ],
+      "tamper": "mutable-producer"
+    },
+    {
+      "envelope": "study",
+      "rejected": true,
+      "structured_errors": [
+        {
+          "code": "payload.digest",
+          "message": "SHA-256 differs from the referenced raw bytes",
+          "path": "/payload_path"
+        },
+        {
+          "code": "payload.digest",
+          "message": "SHA-256 differs from the referenced raw bytes",
+          "path": "/payload_path"
+        }
+      ],
+      "tamper": "hash"
+    },
+    {
+      "envelope": "study",
+      "rejected": true,
+      "structured_errors": [
+        {
+          "code": "path.unauthorized",
+          "message": "Only plain relative paths without traversal or URI syntax are allowed",
+          "path": "/payload_path"
+        },
+        {
+          "code": "path.unauthorized",
+          "message": "Only plain relative paths without traversal or URI syntax are allowed",
+          "path": "/payload_path"
+        }
+      ],
+      "tamper": "path"
+    },
+    {
+      "envelope": "study",
+      "rejected": true,
+      "structured_errors": [
+        {
+          "code": "version.mutable",
+          "message": "Mutable aliases do not identify an immutable version",
+          "path": "/producer_version"
+        }
+      ],
+      "tamper": "mutable-producer"
+    },
+    {
+      "envelope": "audit",
+      "rejected": true,
+      "structured_errors": [
+        {
+          "code": "payload.digest",
+          "message": "SHA-256 differs from the referenced raw bytes",
+          "path": "/payload_path"
+        },
+        {
+          "code": "payload.digest",
+          "message": "SHA-256 differs from the referenced raw bytes",
+          "path": "/payload_path"
+        }
+      ],
+      "tamper": "hash"
+    },
+    {
+      "envelope": "audit",
+      "rejected": true,
+      "structured_errors": [
+        {
+          "code": "path.unauthorized",
+          "message": "Only plain relative paths without traversal or URI syntax are allowed",
+          "path": "/payload_path"
+        },
+        {
+          "code": "path.unauthorized",
+          "message": "Only plain relative paths without traversal or URI syntax are allowed",
+          "path": "/payload_path"
+        }
+      ],
+      "tamper": "path"
+    },
+    {
+      "envelope": "audit",
+      "rejected": true,
+      "structured_errors": [
+        {
+          "code": "version.mutable",
+          "message": "Mutable aliases do not identify an immutable version",
+          "path": "/producer_version"
+        }
+      ],
+      "tamper": "mutable-producer"
+    },
+    {
+      "envelope": "analysis",
+      "rejected": true,
+      "structured_errors": [
+        {
+          "code": "payload.digest",
+          "message": "SHA-256 differs from the referenced raw bytes",
+          "path": "/payload_path"
+        },
+        {
+          "code": "payload.digest",
+          "message": "SHA-256 differs from the referenced raw bytes",
+          "path": "/payload_path"
+        }
+      ],
+      "tamper": "hash"
+    },
+    {
+      "envelope": "analysis",
+      "rejected": true,
+      "structured_errors": [
+        {
+          "code": "path.unauthorized",
+          "message": "Only plain relative paths without traversal or URI syntax are allowed",
+          "path": "/payload_path"
+        },
+        {
+          "code": "path.unauthorized",
+          "message": "Only plain relative paths without traversal or URI syntax are allowed",
+          "path": "/payload_path"
+        }
+      ],
+      "tamper": "path"
+    },
+    {
+      "envelope": "analysis",
+      "rejected": true,
+      "structured_errors": [
+        {
+          "code": "version.mutable",
+          "message": "Mutable aliases do not identify an immutable version",
+          "path": "/producer_version"
+        }
+      ],
+      "tamper": "mutable-producer"
+    },
+    {
+      "envelope": "raw-uiuc_10x5e",
+      "rejected": true,
+      "structured_errors": [
+        {
+          "code": "payload.digest",
+          "message": "SHA-256 differs from the referenced raw bytes",
+          "path": "/payload_path"
+        },
+        {
+          "code": "payload.digest",
+          "message": "SHA-256 differs from the referenced raw bytes",
+          "path": "/payload_path"
+        }
+      ],
+      "tamper": "hash"
+    },
+    {
+      "envelope": "raw-uiuc_10x5e",
+      "rejected": true,
+      "structured_errors": [
+        {
+          "code": "path.unauthorized",
+          "message": "Only plain relative paths without traversal or URI syntax are allowed",
+          "path": "/payload_path"
+        },
+        {
+          "code": "path.unauthorized",
+          "message": "Only plain relative paths without traversal or URI syntax are allowed",
+          "path": "/payload_path"
+        }
+      ],
+      "tamper": "path"
+    },
+    {
+      "envelope": "raw-uiuc_10x5e",
+      "rejected": true,
+      "structured_errors": [
+        {
+          "code": "version.mutable",
+          "message": "Mutable aliases do not identify an immutable version",
+          "path": "/producer_version"
+        }
+      ],
+      "tamper": "mutable-producer"
+    },
+    {
+      "envelope": "raw-apc_10x5e",
+      "rejected": true,
+      "structured_errors": [
+        {
+          "code": "payload.digest",
+          "message": "SHA-256 differs from the referenced raw bytes",
+          "path": "/payload_path"
+        },
+        {
+          "code": "payload.digest",
+          "message": "SHA-256 differs from the referenced raw bytes",
+          "path": "/payload_path"
+        }
+      ],
+      "tamper": "hash"
+    },
+    {
+      "envelope": "raw-apc_10x5e",
+      "rejected": true,
+      "structured_errors": [
+        {
+          "code": "path.unauthorized",
+          "message": "Only plain relative paths without traversal or URI syntax are allowed",
+          "path": "/payload_path"
+        },
+        {
+          "code": "path.unauthorized",
+          "message": "Only plain relative paths without traversal or URI syntax are allowed",
+          "path": "/payload_path"
+        }
+      ],
+      "tamper": "path"
+    },
+    {
+      "envelope": "raw-apc_10x5e",
+      "rejected": true,
+      "structured_errors": [
+        {
+          "code": "version.mutable",
+          "message": "Mutable aliases do not identify an immutable version",
+          "path": "/producer_version"
+        }
+      ],
+      "tamper": "mutable-producer"
+    },
+    {
+      "envelope": "raw-uiuc_10x7e",
+      "rejected": true,
+      "structured_errors": [
+        {
+          "code": "payload.digest",
+          "message": "SHA-256 differs from the referenced raw bytes",
+          "path": "/payload_path"
+        },
+        {
+          "code": "payload.digest",
+          "message": "SHA-256 differs from the referenced raw bytes",
+          "path": "/payload_path"
+        }
+      ],
+      "tamper": "hash"
+    },
+    {
+      "envelope": "raw-uiuc_10x7e",
+      "rejected": true,
+      "structured_errors": [
+        {
+          "code": "path.unauthorized",
+          "message": "Only plain relative paths without traversal or URI syntax are allowed",
+          "path": "/payload_path"
+        },
+        {
+          "code": "path.unauthorized",
+          "message": "Only plain relative paths without traversal or URI syntax are allowed",
+          "path": "/payload_path"
+        }
+      ],
+      "tamper": "path"
+    },
+    {
+      "envelope": "raw-uiuc_10x7e",
+      "rejected": true,
+      "structured_errors": [
+        {
+          "code": "version.mutable",
+          "message": "Mutable aliases do not identify an immutable version",
+          "path": "/producer_version"
+        }
+      ],
+      "tamper": "mutable-producer"
+    },
+    {
+      "envelope": "raw-apc_10x7e",
+      "rejected": true,
+      "structured_errors": [
+        {
+          "code": "payload.digest",
+          "message": "SHA-256 differs from the referenced raw bytes",
+          "path": "/payload_path"
+        },
+        {
+          "code": "payload.digest",
+          "message": "SHA-256 differs from the referenced raw bytes",
+          "path": "/payload_path"
+        }
+      ],
+      "tamper": "hash"
+    },
+    {
+      "envelope": "raw-apc_10x7e",
+      "rejected": true,
+      "structured_errors": [
+        {
+          "code": "path.unauthorized",
+          "message": "Only plain relative paths without traversal or URI syntax are allowed",
+          "path": "/payload_path"
+        },
+        {
+          "code": "path.unauthorized",
+          "message": "Only plain relative paths without traversal or URI syntax are allowed",
+          "path": "/payload_path"
+        }
+      ],
+      "tamper": "path"
+    },
+    {
+      "envelope": "raw-apc_10x7e",
+      "rejected": true,
+      "structured_errors": [
+        {
+          "code": "version.mutable",
+          "message": "Mutable aliases do not identify an immutable version",
+          "path": "/producer_version"
+        }
+      ],
+      "tamper": "mutable-producer"
+    },
+    {
+      "envelope": "raw-uiuc_10x7sf",
+      "rejected": true,
+      "structured_errors": [
+        {
+          "code": "payload.digest",
+          "message": "SHA-256 differs from the referenced raw bytes",
+          "path": "/payload_path"
+        },
+        {
+          "code": "payload.digest",
+          "message": "SHA-256 differs from the referenced raw bytes",
+          "path": "/payload_path"
+        }
+      ],
+      "tamper": "hash"
+    },
+    {
+      "envelope": "raw-uiuc_10x7sf",
+      "rejected": true,
+      "structured_errors": [
+        {
+          "code": "path.unauthorized",
+          "message": "Only plain relative paths without traversal or URI syntax are allowed",
+          "path": "/payload_path"
+        },
+        {
+          "code": "path.unauthorized",
+          "message": "Only plain relative paths without traversal or URI syntax are allowed",
+          "path": "/payload_path"
+        }
+      ],
+      "tamper": "path"
+    },
+    {
+      "envelope": "raw-uiuc_10x7sf",
+      "rejected": true,
+      "structured_errors": [
+        {
+          "code": "version.mutable",
+          "message": "Mutable aliases do not identify an immutable version",
+          "path": "/producer_version"
+        }
+      ],
+      "tamper": "mutable-producer"
+    },
+    {
+      "envelope": "raw-apc_10x7sf",
+      "rejected": true,
+      "structured_errors": [
+        {
+          "code": "payload.digest",
+          "message": "SHA-256 differs from the referenced raw bytes",
+          "path": "/payload_path"
+        },
+        {
+          "code": "payload.digest",
+          "message": "SHA-256 differs from the referenced raw bytes",
+          "path": "/payload_path"
+        }
+      ],
+      "tamper": "hash"
+    },
+    {
+      "envelope": "raw-apc_10x7sf",
+      "rejected": true,
+      "structured_errors": [
+        {
+          "code": "path.unauthorized",
+          "message": "Only plain relative paths without traversal or URI syntax are allowed",
+          "path": "/payload_path"
+        },
+        {
+          "code": "path.unauthorized",
+          "message": "Only plain relative paths without traversal or URI syntax are allowed",
+          "path": "/payload_path"
+        }
+      ],
+      "tamper": "path"
+    },
+    {
+      "envelope": "raw-apc_10x7sf",
+      "rejected": true,
+      "structured_errors": [
+        {
+          "code": "version.mutable",
+          "message": "Mutable aliases do not identify an immutable version",
+          "path": "/producer_version"
+        }
+      ],
+      "tamper": "mutable-producer"
+    },
+    {
+      "envelope": "uiuc_10x5e",
+      "rejected": true,
+      "structured_errors": [
+        {
+          "code": "payload.digest",
+          "message": "SHA-256 differs from the referenced raw bytes",
+          "path": "/payload/locator"
+        },
+        {
+          "code": "payload.digest",
+          "message": "SHA-256 differs from the referenced raw bytes",
+          "path": "/payload/locator"
+        }
+      ],
+      "tamper": "hash"
+    },
+    {
+      "envelope": "uiuc_10x5e",
+      "rejected": true,
+      "structured_errors": [
+        {
+          "code": "path.unauthorized",
+          "message": "Only plain relative paths without traversal or URI syntax are allowed",
+          "path": "/payload/locator"
+        },
+        {
+          "code": "path.unauthorized",
+          "message": "Only plain relative paths without traversal or URI syntax are allowed",
+          "path": "/payload/locator"
+        }
+      ],
+      "tamper": "path"
+    },
+    {
+      "envelope": "uiuc_10x5e",
+      "rejected": true,
+      "structured_errors": [
+        {
+          "code": "split.count",
+          "message": "Split membership must account for every declared row",
+          "path": "/splits"
+        }
+      ],
+      "tamper": "row-count"
+    },
+    {
+      "envelope": "apc_10x5e",
+      "rejected": true,
+      "structured_errors": [
+        {
+          "code": "payload.digest",
+          "message": "SHA-256 differs from the referenced raw bytes",
+          "path": "/payload/locator"
+        },
+        {
+          "code": "payload.digest",
+          "message": "SHA-256 differs from the referenced raw bytes",
+          "path": "/payload/locator"
+        }
+      ],
+      "tamper": "hash"
+    },
+    {
+      "envelope": "apc_10x5e",
+      "rejected": true,
+      "structured_errors": [
+        {
+          "code": "path.unauthorized",
+          "message": "Only plain relative paths without traversal or URI syntax are allowed",
+          "path": "/payload/locator"
+        },
+        {
+          "code": "path.unauthorized",
+          "message": "Only plain relative paths without traversal or URI syntax are allowed",
+          "path": "/payload/locator"
+        }
+      ],
+      "tamper": "path"
+    },
+    {
+      "envelope": "apc_10x5e",
+      "rejected": true,
+      "structured_errors": [
+        {
+          "code": "split.count",
+          "message": "Split membership must account for every declared row",
+          "path": "/splits"
+        }
+      ],
+      "tamper": "row-count"
+    },
+    {
+      "envelope": "uiuc_10x7e",
+      "rejected": true,
+      "structured_errors": [
+        {
+          "code": "payload.digest",
+          "message": "SHA-256 differs from the referenced raw bytes",
+          "path": "/payload/locator"
+        },
+        {
+          "code": "payload.digest",
+          "message": "SHA-256 differs from the referenced raw bytes",
+          "path": "/payload/locator"
+        }
+      ],
+      "tamper": "hash"
+    },
+    {
+      "envelope": "uiuc_10x7e",
+      "rejected": true,
+      "structured_errors": [
+        {
+          "code": "path.unauthorized",
+          "message": "Only plain relative paths without traversal or URI syntax are allowed",
+          "path": "/payload/locator"
+        },
+        {
+          "code": "path.unauthorized",
+          "message": "Only plain relative paths without traversal or URI syntax are allowed",
+          "path": "/payload/locator"
+        }
+      ],
+      "tamper": "path"
+    },
+    {
+      "envelope": "uiuc_10x7e",
+      "rejected": true,
+      "structured_errors": [
+        {
+          "code": "split.count",
+          "message": "Split membership must account for every declared row",
+          "path": "/splits"
+        }
+      ],
+      "tamper": "row-count"
+    },
+    {
+      "envelope": "apc_10x7e",
+      "rejected": true,
+      "structured_errors": [
+        {
+          "code": "payload.digest",
+          "message": "SHA-256 differs from the referenced raw bytes",
+          "path": "/payload/locator"
+        },
+        {
+          "code": "payload.digest",
+          "message": "SHA-256 differs from the referenced raw bytes",
+          "path": "/payload/locator"
+        }
+      ],
+      "tamper": "hash"
+    },
+    {
+      "envelope": "apc_10x7e",
+      "rejected": true,
+      "structured_errors": [
+        {
+          "code": "path.unauthorized",
+          "message": "Only plain relative paths without traversal or URI syntax are allowed",
+          "path": "/payload/locator"
+        },
+        {
+          "code": "path.unauthorized",
+          "message": "Only plain relative paths without traversal or URI syntax are allowed",
+          "path": "/payload/locator"
+        }
+      ],
+      "tamper": "path"
+    },
+    {
+      "envelope": "apc_10x7e",
+      "rejected": true,
+      "structured_errors": [
+        {
+          "code": "split.count",
+          "message": "Split membership must account for every declared row",
+          "path": "/splits"
+        }
+      ],
+      "tamper": "row-count"
+    },
+    {
+      "envelope": "uiuc_10x7sf",
+      "rejected": true,
+      "structured_errors": [
+        {
+          "code": "payload.digest",
+          "message": "SHA-256 differs from the referenced raw bytes",
+          "path": "/payload/locator"
+        },
+        {
+          "code": "payload.digest",
+          "message": "SHA-256 differs from the referenced raw bytes",
+          "path": "/payload/locator"
+        }
+      ],
+      "tamper": "hash"
+    },
+    {
+      "envelope": "uiuc_10x7sf",
+      "rejected": true,
+      "structured_errors": [
+        {
+          "code": "path.unauthorized",
+          "message": "Only plain relative paths without traversal or URI syntax are allowed",
+          "path": "/payload/locator"
+        },
+        {
+          "code": "path.unauthorized",
+          "message": "Only plain relative paths without traversal or URI syntax are allowed",
+          "path": "/payload/locator"
+        }
+      ],
+      "tamper": "path"
+    },
+    {
+      "envelope": "uiuc_10x7sf",
+      "rejected": true,
+      "structured_errors": [
+        {
+          "code": "split.count",
+          "message": "Split membership must account for every declared row",
+          "path": "/splits"
+        }
+      ],
+      "tamper": "row-count"
+    },
+    {
+      "envelope": "apc_10x7sf",
+      "rejected": true,
+      "structured_errors": [
+        {
+          "code": "payload.digest",
+          "message": "SHA-256 differs from the referenced raw bytes",
+          "path": "/payload/locator"
+        },
+        {
+          "code": "payload.digest",
+          "message": "SHA-256 differs from the referenced raw bytes",
+          "path": "/payload/locator"
+        }
+      ],
+      "tamper": "hash"
+    },
+    {
+      "envelope": "apc_10x7sf",
+      "rejected": true,
+      "structured_errors": [
+        {
+          "code": "path.unauthorized",
+          "message": "Only plain relative paths without traversal or URI syntax are allowed",
+          "path": "/payload/locator"
+        },
+        {
+          "code": "path.unauthorized",
+          "message": "Only plain relative paths without traversal or URI syntax are allowed",
+          "path": "/payload/locator"
+        }
+      ],
+      "tamper": "path"
+    },
+    {
+      "envelope": "apc_10x7sf",
+      "rejected": true,
+      "structured_errors": [
+        {
+          "code": "split.count",
+          "message": "Split membership must account for every declared row",
+          "path": "/splits"
+        }
+      ],
+      "tamper": "row-count"
+    }
+  ],
+  "created_at": "2026-11-19T06:38:06.761014+00:00",
+  "envelopes": [
+    {
+      "kind": "artifact",
+      "path": "geometry-source-original-freeze.artifact.json",
+      "sha256": "cd13f0a3323bb409b824a553a6a9b084151d167bd295acb28c9f5faad1c6b7b3"
+    },
+    {
+      "kind": "artifact",
+      "path": "geometry-source-freeze.artifact.json",
+      "sha256": "bee0a05cb63ec246bea9e3550df85b01b4e0c1f1e3a7a84d0f7529614496499d"
+    },
+    {
+      "kind": "artifact",
+      "path": "geometry-source-source-binding.artifact.json",
+      "sha256": "57580621eb5621e84eb52debfd5add9e9fa8867156029d8213e7b28fe20f71e9"
+    },
+    {
+      "kind": "artifact",
+      "path": "geometry-source-acquisition.artifact.json",
+      "sha256": "13ca33cf9a4676aad8525ab3265012d8089f8a4a779ae91e8719b8fedeb75fef"
+    },
+    {
+      "kind": "artifact",
+      "path": "geometry-source-study.artifact.json",
+      "sha256": "5c773ff338a4928b242e7c9b6161947b66559d649d11d48426323768249810c7"
+    },
+    {
+      "kind": "artifact",
+      "path": "geometry-source-audit.artifact.json",
+      "sha256": "333c6b53f3523037ba969f2b3fcfeb07978a4cbd0005597c26f78ca6dae5ebc9"
+    },
+    {
+      "kind": "artifact",
+      "path": "geometry-source-analysis.artifact.json",
+      "sha256": "b43c5fce5425537a35b3c833a799dd5d31dcba838c8ca2a2de8ecc11c4ee3e7b"
+    },
+    {
+      "kind": "artifact",
+      "path": "geometry-source-raw-uiuc_10x5e.artifact.json",
+      "sha256": "0b7e13a7e0493547ba424916d0013abd4de145b3c08b6873231de29eaf23e0b7"
+    },
+    {
+      "kind": "artifact",
+      "path": "geometry-source-raw-apc_10x5e.artifact.json",
+      "sha256": "2fc5e1b039c06cca47acc9804c53975d01b4e0bc832b42df3d3cfe26ea85a240"
+    },
+    {
+      "kind": "artifact",
+      "path": "geometry-source-raw-uiuc_10x7e.artifact.json",
+      "sha256": "19db5db05709ea8c7c129bee2907025a15daa8ba62374eedda68bfd57e03756b"
+    },
+    {
+      "kind": "artifact",
+      "path": "geometry-source-raw-apc_10x7e.artifact.json",
+      "sha256": "ddac559372eb96a7d523e7b8e543f8193a687deb894af027bd72512b524d2288"
+    },
+    {
+      "kind": "artifact",
+      "path": "geometry-source-raw-uiuc_10x7sf.artifact.json",
+      "sha256": "8217e4f7ef942583eb90b357b95783624d1aa9050892895ca08929419d64d073"
+    },
+    {
+      "kind": "artifact",
+      "path": "geometry-source-raw-apc_10x7sf.artifact.json",
+      "sha256": "447b93ecb42196992e4fc1082b29e3b7578c2cd39f311c95bc1b56907cf433cd"
+    },
+    {
+      "kind": "dataset",
+      "path": "geometry-source-uiuc_10x5e.dataset.json",
+      "sha256": "0ac047d10b1fd0f7376fde262244dec83bb3fb998946c6ce1996e4746746081a"
+    },
+    {
+      "kind": "dataset",
+      "path": "geometry-source-apc_10x5e.dataset.json",
+      "sha256": "047de3adb53684d47d19416a9338f76a5e6fd56685fb1386d1c3e2ae126efcbf"
+    },
+    {
+      "kind": "dataset",
+      "path": "geometry-source-uiuc_10x7e.dataset.json",
+      "sha256": "092626e9ec689f251cd7ef22ca7847ae42e2d439abd25ce1d8bbda4464d0ccf8"
+    },
+    {
+      "kind": "dataset",
+      "path": "geometry-source-apc_10x7e.dataset.json",
+      "sha256": "5f94991a6546c5c18b8c3ff9937b13f2e208d5c14a49ecb140fb97773819b56f"
+    },
+    {
+      "kind": "dataset",
+      "path": "geometry-source-uiuc_10x7sf.dataset.json",
+      "sha256": "3fd1c59b8957090493411b2bf3ccec284ed830be75c9cc22eb6aea54433fa7b0"
+    },
+    {
+      "kind": "dataset",
+      "path": "geometry-source-apc_10x7sf.dataset.json",
+      "sha256": "6fca9c004a45f84c2a281db6e5b021b2f86516ed70463095019f4b27d04e1749"
+    }
+  ],
+  "independent_physical_specimens_counted": false,
+  "source_row_locators": 207,
+  "status": "PASS",
+  "structured_tamper_refusals": 57
+}

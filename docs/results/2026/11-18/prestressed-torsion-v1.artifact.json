@@ -1,0 +1,39 @@
+{
+  "artifact_id": "ae03-prestressed-torsion-v1.0.1",
+  "artifact_type": "QuasistaticPrestressedTorsion",
+  "evidence_class": "derived",
+  "limitations": [
+    "Uniform initially untwisted radial rectangle with prescribed root pitch,spin and reference centrifugal tension. Small-strain finite-angle axial/section kinematics with quasistatic elimination and inherited Saint-Venant shear rigidity.",
+    "Reference tension is evaluated at undeformed radii and treated as a prescribed dead load. Axial inertia,centrifugal feedback through extension,restrained warping/inertia,flap/lag/gyroscopic and aeroelastic coupling,root compliance and damping remain absent.",
+    "Continuous monotone-law equilibrium and variable-rigidity Rayleigh/Temple bounds apply only to this mathematical model. Derivation,inherited directed scalar arithmetic and parent section are trusted;no independent formal proof checker or physical error bound.",
+    "The small-normal-strain threshold is an inherited authored approximation screen,not a material yield limit,allowable,safety margin or operating qualification. Preserve failed/indeterminate cases without converting solvability into admission.",
+    "All source conditions,partial NASA E/density,authored isotropic nu and earlier outputs are exposed. No new measurement,parameter fit,holdout,metrology or physical confidence interval. Matched parent comparisons remain reused evidence.",
+    "Numerical shooting/refinement tolerances concern controls only and do not widen the independent continuous enclosure. Static and dynamic numerical controls share the point cubic inverse;the proof uses a separate monotonic residual bound.",
+    "No material identification,qualified strength/fatigue,complete rotor stability,flight capability or control authority. Existing AE05 histories and all earlier source/first outcomes retain their old scope.",
+    "Failed Storage Guard permits only bounded stdlib computation and existing read-only runtimes. No installation,source export,fresh-installation or publication.",
+    "FND checks raw integrity and structure,not physical validity or operating admission."
+  ],
+  "payload_path": "successors/prestressed-torsion-v1.0.1/results/independent.json",
+  "payload_schema": "ae03/prestressed-torsion-audit/1.0.1",
+  "payload_sha256": "672618898bea39fc40e5b5572927985bb4848a71685aac05899545f60b819633",
+  "producer_version": "1.0.1",
+  "project_id": "AE-03",
+  "provenance": {
+    "created_at": "2026-11-18T03:07:59.599768+00:00",
+    "parent_artifact_ids": [
+      "ae03-spinning-torsion-v1"
+    ],
+    "producer_revision": "sha256:01e1e600539defc0bdbf7ffb28b44907478be43ed27e1179c3dbc6845951e89f",
+    "source_refs": [
+      "urn:sha256:2c8ec2e215090dc65fa6e1f14b809d66402c48a8ea77f949280c98e648b89b2e",
+      "urn:sha256:13fbee3e0000c6c0f3603576da781ce3579039f264b63f0098696ae5af0f3b3b"
+    ]
+  },
+  "schema_version": "0.1.0",
+  "units": {
+    "angle": "rad",
+    "frequency": "Hz",
+    "rotation": "RPM",
+    "strain": "dimensionless"
+  }
+}

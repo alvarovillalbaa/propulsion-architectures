@@ -1,0 +1,70 @@
+{
+  "canonical_outputs_modified": false,
+  "denials": 6,
+  "pristine_baseline_checks": 2862,
+  "reference_cache": "All actual Prandtl sections and independent Gram roots evaluated on pristine baseline,then memoized;all identities,boxes,frequency/section bounds and proof limits rerun.",
+  "registered_forgeries": [
+    {
+      "denied": true,
+      "errors": [
+        "positive_section_bounds",
+        "exact_section_factor",
+        "primary_nested_bounds",
+        "section_route_intersection",
+        "section_route_intersection",
+        "section_route_intersection"
+      ],
+      "forgery": "section_lower_bound_forged"
+    },
+    {
+      "denied": true,
+      "errors": [
+        "frequency_point_inside_enclosure"
+      ],
+      "forgery": "torsional_frequency_changed"
+    },
+    {
+      "denied": true,
+      "errors": [
+        "geometry_error_map",
+        "conditional_nu_row",
+        "exact_group_radius",
+        "exact_attained_nu_radius",
+        "exact_group_radius",
+        "exact_attained_nu_radius",
+        "exact_group_radius",
+        "exact_attained_nu_radius",
+        "exact_group_radius",
+        "exact_attained_nu_radius",
+        "exact_group_radius",
+        "exact_attained_nu_radius"
+      ],
+      "forgery": "geometry_nuisance_erased"
+    },
+    {
+      "denied": true,
+      "errors": [
+        "exact_attained_nu_radius",
+        "design_failure:('0.25', 'FE128'):ZeroDivisionError:Fraction(1, 0)",
+        "complete_exact_vertex_count"
+      ],
+      "forgery": "nu_error_radius_forged"
+    },
+    {
+      "denied": true,
+      "errors": [
+        "design_coverage",
+        "complete_exact_vertex_count"
+      ],
+      "forgery": "design_omitted"
+    },
+    {
+      "denied": true,
+      "errors": [
+        "proof_limits"
+      ],
+      "forgery": "material_calibration_claimed"
+    }
+  ],
+  "status": "PASS"
+}

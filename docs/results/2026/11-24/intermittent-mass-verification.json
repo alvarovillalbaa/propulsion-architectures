@@ -1,0 +1,43 @@
+{
+  "command_receipts": {
+    "intermittent-mass-first.json": "53c1262e00637866340670a7c29e2d01be220be40b80d8f48d12d35fb9169068",
+    "intermittent-mass-native.json": "098ed8002621394bfb9eefc92f7392f4328370f58c8def2adb0f6e01b3d90de5",
+    "intermittent-mass-python311.json": "ab8a3b152847ed893ebc3b79179a702257b6b443315e62e46393bf7aaf538e13",
+    "intermittent-mass-python312.json": "747224f21fc3f242d7c7101059b5251d10b370ab2e9fed99ab9ebb0e559766de",
+    "intermittent-mass-workspace.json": "2693f14915e65dfae08ea27cc61055c979b76b984d7acecbf8116eddf72489cf"
+  },
+  "counts": {
+    "certified_scenario_families": 102,
+    "certified_scenario_targets": 468,
+    "families": 204,
+    "mass_only_no_damping_families": 17,
+    "mass_only_positive_families": 51,
+    "nonzero_material_viscosity_families": 136,
+    "parent_targets": 936,
+    "views": 312
+  },
+  "files_sha256": {
+    "propulsion-architectures/docs/results/2026/11-24/intermittent-mass-findings.md": "48eee15532864551adcda8bde146e4e71331940023b14bdc1d88a1e5ff1b9110",
+    "propulsion-architectures/docs/results/2026/11-24/intermittent-mass-first.json": "53c1262e00637866340670a7c29e2d01be220be40b80d8f48d12d35fb9169068",
+    "propulsion-architectures/docs/results/2026/11-24/intermittent-mass-native.json": "098ed8002621394bfb9eefc92f7392f4328370f58c8def2adb0f6e01b3d90de5",
+    "propulsion-architectures/docs/results/2026/11-24/intermittent-mass-python311.json": "ab8a3b152847ed893ebc3b79179a702257b6b443315e62e46393bf7aaf538e13",
+    "propulsion-architectures/docs/results/2026/11-24/intermittent-mass-python312.json": "747224f21fc3f242d7c7101059b5251d10b370ab2e9fed99ab9ebb0e559766de",
+    "propulsion-architectures/docs/results/2026/11-24/intermittent-mass-workspace.json": "2693f14915e65dfae08ea27cc61055c979b76b984d7acecbf8116eddf72489cf",
+    "propulsion-architectures/successors/intermittent-mass-v1/README.md": "eec76b82dcac541fb777908fc11f3927258a418e84e3a0efc6aa429900259f4b",
+    "propulsion-architectures/successors/intermittent-mass-v1/audit.py": "214e016e748ffe90e2708314e020af3eada57df693a7e8dcf994bcdbd4d8a6dd",
+    "propulsion-architectures/successors/intermittent-mass-v1/freeze.json": "d3be0e151e7d75af6500209695901c0dac802c4fd7c49849a6440425b3182688",
+    "propulsion-architectures/successors/intermittent-mass-v1/protocol.json": "5fc2cfed3efa91a9edce3cfa3d6c7cac88528f7095402568c4570962bbbd915c",
+    "propulsion-architectures/successors/intermittent-mass-v1/reference.md": "2c16798c2c3fc043e0ce57e1a38dc39aa8255e30ddc15953dc2d0a2e5c4c471c",
+    "propulsion-architectures/successors/intermittent-mass-v1/results/audit.json": "5a984486ec1cc29ab42b4745e9a243261e7433feb4d43e0444e769357715df69",
+    "propulsion-architectures/successors/intermittent-mass-v1/results/first-attempt.json": "2ebb2a8e24ca7d8797dcc43f8c6cb23e628d26df075459f2b1c26a64bf1b1792",
+    "propulsion-architectures/successors/intermittent-mass-v1/results/study.json": "1fdbe583da2e1cef77d746db2874c032eef6e52240dd68aff47ce2b8c12c70ba",
+    "propulsion-architectures/successors/intermittent-mass-v1/run.py": "9515837daf2aa576c6610d7f7cb49492f522ee59541dcf57147da3078f44bfd6"
+  },
+  "freeze_sha256": "d3be0e151e7d75af6500209695901c0dac802c4fd7c49849a6440425b3182688",
+  "fresh_installation": false,
+  "new_measurements": 0,
+  "operating_authority": "none",
+  "physical_validation": false,
+  "preexisting_owner_files_preserved_except_readme": 2486,
+  "status": "PASS"
+}

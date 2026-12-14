@@ -1,0 +1,552 @@
+{
+  "all_differences_in_trial_projection": true,
+  "candidate_path": "docs/results/2026/11-18/prestressed-torsion-v1-replay-3_11-candidate.json",
+  "candidate_sha256": "274ead936453c949df291746e473f130529a3971528b60dd9f7df3d7aef0d90f",
+  "difference_count": 108,
+  "differences": [
+    {
+      "path": "/cases/3/meshes/0/trial_sine_coefficients/1",
+      "producer3_12": "-0.0001441401094916468",
+      "replay3_11": "-0.00014414010949172351"
+    },
+    {
+      "path": "/cases/3/meshes/0/trial_sine_coefficients/2",
+      "producer3_12": "9.4497965796377981e-06",
+      "replay3_11": "9.4497965796427431e-06"
+    },
+    {
+      "path": "/cases/3/meshes/1/trial_sine_coefficients/1",
+      "producer3_12": "-0.0001441401094916468",
+      "replay3_11": "-0.00014414010949172351"
+    },
+    {
+      "path": "/cases/3/meshes/1/trial_sine_coefficients/2",
+      "producer3_12": "9.4497965796377981e-06",
+      "replay3_11": "9.4497965796427431e-06"
+    },
+    {
+      "path": "/cases/4/meshes/0/trial_sine_coefficients/1",
+      "producer3_12": "-0.0001440945389285065",
+      "replay3_11": "-0.00014409453892824973"
+    },
+    {
+      "path": "/cases/4/meshes/0/trial_sine_coefficients/2",
+      "producer3_12": "9.4518030783556872e-06",
+      "replay3_11": "9.4518030784633383e-06"
+    },
+    {
+      "path": "/cases/4/meshes/1/trial_sine_coefficients/1",
+      "producer3_12": "-0.00014409453890939667",
+      "replay3_11": "-0.00014409453890948449"
+    },
+    {
+      "path": "/cases/4/meshes/1/trial_sine_coefficients/2",
+      "producer3_12": "9.4518030755347862e-06",
+      "replay3_11": "9.4518030754267319e-06"
+    },
+    {
+      "path": "/cases/5/meshes/0/trial_sine_coefficients/1",
+      "producer3_12": "-0.0001441401094916468",
+      "replay3_11": "-0.00014414010949172351"
+    },
+    {
+      "path": "/cases/5/meshes/0/trial_sine_coefficients/2",
+      "producer3_12": "9.4497965796377981e-06",
+      "replay3_11": "9.4497965796427431e-06"
+    },
+    {
+      "path": "/cases/5/meshes/1/trial_sine_coefficients/1",
+      "producer3_12": "-0.0001441401094916468",
+      "replay3_11": "-0.00014414010949172351"
+    },
+    {
+      "path": "/cases/5/meshes/1/trial_sine_coefficients/2",
+      "producer3_12": "9.4497965796377981e-06",
+      "replay3_11": "9.4497965796427431e-06"
+    },
+    {
+      "path": "/cases/6/meshes/0/trial_sine_coefficients/1",
+      "producer3_12": "-0.0034825060544285643",
+      "replay3_11": "-0.0034825060544287642"
+    },
+    {
+      "path": "/cases/6/meshes/0/trial_sine_coefficients/2",
+      "producer3_12": "0.00025285925438297565",
+      "replay3_11": "0.00025285925438297359"
+    },
+    {
+      "path": "/cases/6/meshes/1/trial_sine_coefficients/1",
+      "producer3_12": "-0.0034825060544285643",
+      "replay3_11": "-0.0034825060544287642"
+    },
+    {
+      "path": "/cases/6/meshes/1/trial_sine_coefficients/2",
+      "producer3_12": "0.00025285925438297565",
+      "replay3_11": "0.00025285925438297359"
+    },
+    {
+      "path": "/cases/7/meshes/0/trial_sine_coefficients/1",
+      "producer3_12": "-0.0034557554559847309",
+      "replay3_11": "-0.0034557554559840904"
+    },
+    {
+      "path": "/cases/7/meshes/0/trial_sine_coefficients/2",
+      "producer3_12": "0.00025383341632108136",
+      "replay3_11": "0.00025383341632152187"
+    },
+    {
+      "path": "/cases/7/meshes/1/trial_sine_coefficients/1",
+      "producer3_12": "-0.0034557552010846494",
+      "replay3_11": "-0.0034557552010848372"
+    },
+    {
+      "path": "/cases/7/meshes/1/trial_sine_coefficients/2",
+      "producer3_12": "0.00025383337667544802",
+      "replay3_11": "0.00025383337667530111"
+    },
+    {
+      "path": "/cases/8/meshes/0/trial_sine_coefficients/1",
+      "producer3_12": "-0.0034825060544285643",
+      "replay3_11": "-0.0034825060544287642"
+    },
+    {
+      "path": "/cases/8/meshes/0/trial_sine_coefficients/2",
+      "producer3_12": "0.00025285925438297565",
+      "replay3_11": "0.00025285925438297359"
+    },
+    {
+      "path": "/cases/8/meshes/1/trial_sine_coefficients/1",
+      "producer3_12": "-0.0034825060544285643",
+      "replay3_11": "-0.0034825060544287642"
+    },
+    {
+      "path": "/cases/8/meshes/1/trial_sine_coefficients/2",
+      "producer3_12": "0.00025285925438297565",
+      "replay3_11": "0.00025285925438297359"
+    },
+    {
+      "path": "/cases/9/meshes/0/trial_sine_coefficients/1",
+      "producer3_12": "-0.012625387214360663",
+      "replay3_11": "-0.012625387214360439"
+    },
+    {
+      "path": "/cases/9/meshes/0/trial_sine_coefficients/2",
+      "producer3_12": "0.0011612507266256763",
+      "replay3_11": "0.0011612507266259122"
+    },
+    {
+      "path": "/cases/9/meshes/1/trial_sine_coefficients/1",
+      "producer3_12": "-0.012625387214360663",
+      "replay3_11": "-0.012625387214360439"
+    },
+    {
+      "path": "/cases/9/meshes/1/trial_sine_coefficients/2",
+      "producer3_12": "0.0011612507266256763",
+      "replay3_11": "0.0011612507266259122"
+    },
+    {
+      "path": "/cases/10/meshes/0/trial_sine_coefficients/1",
+      "producer3_12": "-0.012274893570336702",
+      "replay3_11": "-0.012274893570335916"
+    },
+    {
+      "path": "/cases/10/meshes/0/trial_sine_coefficients/2",
+      "producer3_12": "0.0011663946786144676",
+      "replay3_11": "0.0011663946786144889"
+    },
+    {
+      "path": "/cases/10/meshes/1/trial_sine_coefficients/1",
+      "producer3_12": "-0.012274882536579525",
+      "replay3_11": "-0.012274882536579086"
+    },
+    {
+      "path": "/cases/10/meshes/1/trial_sine_coefficients/2",
+      "producer3_12": "0.001166392461414459",
+      "replay3_11": "0.001166392461414591"
+    },
+    {
+      "path": "/cases/11/meshes/0/trial_sine_coefficients/1",
+      "producer3_12": "-0.012625387214360661",
+      "replay3_11": "-0.012625387214360429"
+    },
+    {
+      "path": "/cases/11/meshes/0/trial_sine_coefficients/2",
+      "producer3_12": "0.0011612507266256502",
+      "replay3_11": "0.0011612507266258682"
+    },
+    {
+      "path": "/cases/11/meshes/1/trial_sine_coefficients/1",
+      "producer3_12": "-0.012625387214360661",
+      "replay3_11": "-0.012625387214360429"
+    },
+    {
+      "path": "/cases/11/meshes/1/trial_sine_coefficients/2",
+      "producer3_12": "0.0011612507266256502",
+      "replay3_11": "0.0011612507266258682"
+    },
+    {
+      "path": "/cases/15/meshes/0/trial_sine_coefficients/1",
+      "producer3_12": "-0.00015373455163411015",
+      "replay3_11": "-0.0001537345516341381"
+    },
+    {
+      "path": "/cases/15/meshes/0/trial_sine_coefficients/2",
+      "producer3_12": "1.0081917937808315e-05",
+      "replay3_11": "1.0081917937505071e-05"
+    },
+    {
+      "path": "/cases/15/meshes/1/trial_sine_coefficients/1",
+      "producer3_12": "-0.00015373455163411015",
+      "replay3_11": "-0.0001537345516341381"
+    },
+    {
+      "path": "/cases/15/meshes/1/trial_sine_coefficients/2",
+      "producer3_12": "1.0081917937808315e-05",
+      "replay3_11": "1.0081917937505071e-05"
+    },
+    {
+      "path": "/cases/16/meshes/0/trial_sine_coefficients/1",
+      "producer3_12": "-0.00015368331637094379",
+      "replay3_11": "-0.00015368331637049984"
+    },
+    {
+      "path": "/cases/16/meshes/0/trial_sine_coefficients/2",
+      "producer3_12": "1.0084102643360559e-05",
+      "replay3_11": "1.0084102643735297e-05"
+    },
+    {
+      "path": "/cases/16/meshes/1/trial_sine_coefficients/1",
+      "producer3_12": "-0.00015368331634774097",
+      "replay3_11": "-0.00015368331634738367"
+    },
+    {
+      "path": "/cases/16/meshes/1/trial_sine_coefficients/2",
+      "producer3_12": "1.0084102639747493e-05",
+      "replay3_11": "1.00841026401252e-05"
+    },
+    {
+      "path": "/cases/17/meshes/0/trial_sine_coefficients/1",
+      "producer3_12": "-0.00015373455163411015",
+      "replay3_11": "-0.0001537345516341381"
+    },
+    {
+      "path": "/cases/17/meshes/0/trial_sine_coefficients/2",
+      "producer3_12": "1.0081917937808315e-05",
+      "replay3_11": "1.0081917937505071e-05"
+    },
+    {
+      "path": "/cases/17/meshes/1/trial_sine_coefficients/1",
+      "producer3_12": "-0.00015373455163411015",
+      "replay3_11": "-0.0001537345516341381"
+    },
+    {
+      "path": "/cases/17/meshes/1/trial_sine_coefficients/2",
+      "producer3_12": "1.0081917937808315e-05",
+      "replay3_11": "1.0081917937505071e-05"
+    },
+    {
+      "path": "/cases/18/meshes/0/trial_sine_coefficients/1",
+      "producer3_12": "-0.003706068514383389",
+      "replay3_11": "-0.0037060685143836514"
+    },
+    {
+      "path": "/cases/18/meshes/0/trial_sine_coefficients/2",
+      "producer3_12": "0.00027084275683865303",
+      "replay3_11": "0.00027084275683860755"
+    },
+    {
+      "path": "/cases/18/meshes/1/trial_sine_coefficients/1",
+      "producer3_12": "-0.003706068514383389",
+      "replay3_11": "-0.0037060685143836514"
+    },
+    {
+      "path": "/cases/18/meshes/1/trial_sine_coefficients/2",
+      "producer3_12": "0.00027084275683865303",
+      "replay3_11": "0.00027084275683860755"
+    },
+    {
+      "path": "/cases/19/meshes/0/trial_sine_coefficients/1",
+      "producer3_12": "-0.0036760822599782271",
+      "replay3_11": "-0.0036760822599784257"
+    },
+    {
+      "path": "/cases/19/meshes/0/trial_sine_coefficients/2",
+      "producer3_12": "0.00027188439512842582",
+      "replay3_11": "0.00027188439512850491"
+    },
+    {
+      "path": "/cases/19/meshes/1/trial_sine_coefficients/1",
+      "producer3_12": "-0.0036760819533949362",
+      "replay3_11": "-0.0036760819533947046"
+    },
+    {
+      "path": "/cases/19/meshes/1/trial_sine_coefficients/2",
+      "producer3_12": "0.00027188434711260425",
+      "replay3_11": "0.00027188434711278102"
+    },
+    {
+      "path": "/cases/20/meshes/0/trial_sine_coefficients/1",
+      "producer3_12": "-0.003706068514383389",
+      "replay3_11": "-0.0037060685143836514"
+    },
+    {
+      "path": "/cases/20/meshes/0/trial_sine_coefficients/2",
+      "producer3_12": "0.00027084275683865303",
+      "replay3_11": "0.00027084275683860755"
+    },
+    {
+      "path": "/cases/20/meshes/1/trial_sine_coefficients/1",
+      "producer3_12": "-0.003706068514383389",
+      "replay3_11": "-0.0037060685143836514"
+    },
+    {
+      "path": "/cases/20/meshes/1/trial_sine_coefficients/2",
+      "producer3_12": "0.00027084275683865303",
+      "replay3_11": "0.00027084275683860755"
+    },
+    {
+      "path": "/cases/21/meshes/0/trial_sine_coefficients/1",
+      "producer3_12": "-0.013357134253609406",
+      "replay3_11": "-0.013357134253609128"
+    },
+    {
+      "path": "/cases/21/meshes/0/trial_sine_coefficients/2",
+      "producer3_12": "0.0012493189569147878",
+      "replay3_11": "0.0012493189569150155"
+    },
+    {
+      "path": "/cases/21/meshes/1/trial_sine_coefficients/1",
+      "producer3_12": "-0.013357134253609406",
+      "replay3_11": "-0.013357134253609128"
+    },
+    {
+      "path": "/cases/21/meshes/1/trial_sine_coefficients/2",
+      "producer3_12": "0.0012493189569147878",
+      "replay3_11": "0.0012493189569150155"
+    },
+    {
+      "path": "/cases/22/meshes/0/trial_sine_coefficients/1",
+      "producer3_12": "-0.012968366181792281",
+      "replay3_11": "-0.01296836618179157"
+    },
+    {
+      "path": "/cases/22/meshes/0/trial_sine_coefficients/2",
+      "producer3_12": "0.0012540356594173175",
+      "replay3_11": "0.0012540356594172696"
+    },
+    {
+      "path": "/cases/22/meshes/1/trial_sine_coefficients/1",
+      "producer3_12": "-0.012968353219613355",
+      "replay3_11": "-0.01296835321961283"
+    },
+    {
+      "path": "/cases/22/meshes/1/trial_sine_coefficients/2",
+      "producer3_12": "0.0012540330084911463",
+      "replay3_11": "0.001254033008491076"
+    },
+    {
+      "path": "/cases/23/meshes/0/trial_sine_coefficients/1",
+      "producer3_12": "-0.013357134253609407",
+      "replay3_11": "-0.013357134253609128"
+    },
+    {
+      "path": "/cases/23/meshes/0/trial_sine_coefficients/2",
+      "producer3_12": "0.0012493189569147863",
+      "replay3_11": "0.0012493189569150155"
+    },
+    {
+      "path": "/cases/23/meshes/1/trial_sine_coefficients/1",
+      "producer3_12": "-0.013357134253609407",
+      "replay3_11": "-0.013357134253609128"
+    },
+    {
+      "path": "/cases/23/meshes/1/trial_sine_coefficients/2",
+      "producer3_12": "0.0012493189569147863",
+      "replay3_11": "0.0012493189569150155"
+    },
+    {
+      "path": "/cases/27/meshes/0/trial_sine_coefficients/1",
+      "producer3_12": "-0.00016140876693179694",
+      "replay3_11": "-0.00016140876693145553"
+    },
+    {
+      "path": "/cases/27/meshes/0/trial_sine_coefficients/2",
+      "producer3_12": "1.0587806426868622e-05",
+      "replay3_11": "1.0587806426850519e-05"
+    },
+    {
+      "path": "/cases/27/meshes/1/trial_sine_coefficients/1",
+      "producer3_12": "-0.00016140876693179694",
+      "replay3_11": "-0.00016140876693145553"
+    },
+    {
+      "path": "/cases/27/meshes/1/trial_sine_coefficients/2",
+      "producer3_12": "1.0587806426868622e-05",
+      "replay3_11": "1.0587806426850519e-05"
+    },
+    {
+      "path": "/cases/28/meshes/0/trial_sine_coefficients/1",
+      "producer3_12": "-0.00016135282106614546",
+      "replay3_11": "-0.00016135282106640928"
+    },
+    {
+      "path": "/cases/28/meshes/0/trial_sine_coefficients/2",
+      "producer3_12": "1.059012852349757e-05",
+      "replay3_11": "1.0590128523227349e-05"
+    },
+    {
+      "path": "/cases/28/meshes/1/trial_sine_coefficients/1",
+      "producer3_12": "-0.00016135282104110893",
+      "replay3_11": "-0.00016135282104098178"
+    },
+    {
+      "path": "/cases/28/meshes/1/trial_sine_coefficients/2",
+      "producer3_12": "1.059012852023744e-05",
+      "replay3_11": "1.0590128520388334e-05"
+    },
+    {
+      "path": "/cases/29/meshes/0/trial_sine_coefficients/1",
+      "producer3_12": "-0.00016140876693179694",
+      "replay3_11": "-0.00016140876693145553"
+    },
+    {
+      "path": "/cases/29/meshes/0/trial_sine_coefficients/2",
+      "producer3_12": "1.0587806426868622e-05",
+      "replay3_11": "1.0587806426850519e-05"
+    },
+    {
+      "path": "/cases/29/meshes/1/trial_sine_coefficients/1",
+      "producer3_12": "-0.00016140876693179694",
+      "replay3_11": "-0.00016140876693145553"
+    },
+    {
+      "path": "/cases/29/meshes/1/trial_sine_coefficients/2",
+      "producer3_12": "1.0587806426868622e-05",
+      "replay3_11": "1.0587806426850519e-05"
+    },
+    {
+      "path": "/cases/30/meshes/0/trial_sine_coefficients/1",
+      "producer3_12": "-0.0038841776483679899",
+      "replay3_11": "-0.0038841776483677188"
+    },
+    {
+      "path": "/cases/30/meshes/0/trial_sine_coefficients/2",
+      "producer3_12": "0.00028532131147720411",
+      "replay3_11": "0.0002853213114774377"
+    },
+    {
+      "path": "/cases/30/meshes/1/trial_sine_coefficients/1",
+      "producer3_12": "-0.0038841776483679899",
+      "replay3_11": "-0.0038841776483677188"
+    },
+    {
+      "path": "/cases/30/meshes/1/trial_sine_coefficients/2",
+      "producer3_12": "0.00028532131147720411",
+      "replay3_11": "0.0002853213114774377"
+    },
+    {
+      "path": "/cases/31/meshes/0/trial_sine_coefficients/1",
+      "producer3_12": "-0.0038515086519639611",
+      "replay3_11": "-0.003851508651963946"
+    },
+    {
+      "path": "/cases/31/meshes/0/trial_sine_coefficients/2",
+      "producer3_12": "0.00028641226656690705",
+      "replay3_11": "0.00028641226656688656"
+    },
+    {
+      "path": "/cases/31/meshes/1/trial_sine_coefficients/1",
+      "producer3_12": "-0.0038515082995927582",
+      "replay3_11": "-0.003851508299593034"
+    },
+    {
+      "path": "/cases/31/meshes/1/trial_sine_coefficients/2",
+      "producer3_12": "0.00028641221107656681",
+      "replay3_11": "0.00028641221107684718"
+    },
+    {
+      "path": "/cases/32/meshes/0/trial_sine_coefficients/1",
+      "producer3_12": "-0.0038841776483679899",
+      "replay3_11": "-0.0038841776483677188"
+    },
+    {
+      "path": "/cases/32/meshes/0/trial_sine_coefficients/2",
+      "producer3_12": "0.00028532131147720411",
+      "replay3_11": "0.0002853213114774377"
+    },
+    {
+      "path": "/cases/32/meshes/1/trial_sine_coefficients/1",
+      "producer3_12": "-0.0038841776483679899",
+      "replay3_11": "-0.0038841776483677188"
+    },
+    {
+      "path": "/cases/32/meshes/1/trial_sine_coefficients/2",
+      "producer3_12": "0.00028532131147720411",
+      "replay3_11": "0.0002853213114774377"
+    },
+    {
+      "path": "/cases/33/meshes/0/trial_sine_coefficients/1",
+      "producer3_12": "-0.01393412258438248",
+      "replay3_11": "-0.013934122584382333"
+    },
+    {
+      "path": "/cases/33/meshes/0/trial_sine_coefficients/2",
+      "producer3_12": "0.0013203722420064652",
+      "replay3_11": "0.0013203722420062889"
+    },
+    {
+      "path": "/cases/33/meshes/1/trial_sine_coefficients/1",
+      "producer3_12": "-0.01393412258438248",
+      "replay3_11": "-0.013934122584382333"
+    },
+    {
+      "path": "/cases/33/meshes/1/trial_sine_coefficients/2",
+      "producer3_12": "0.0013203722420064652",
+      "replay3_11": "0.0013203722420062889"
+    },
+    {
+      "path": "/cases/34/meshes/0/trial_sine_coefficients/1",
+      "producer3_12": "-0.013514038697358198",
+      "replay3_11": "-0.013514038697358314"
+    },
+    {
+      "path": "/cases/34/meshes/0/trial_sine_coefficients/2",
+      "producer3_12": "0.001324631458202956",
+      "replay3_11": "0.0013246314582029523"
+    },
+    {
+      "path": "/cases/34/meshes/1/trial_sine_coefficients/1",
+      "producer3_12": "-0.013514024074134939",
+      "replay3_11": "-0.013514024074135232"
+    },
+    {
+      "path": "/cases/34/meshes/1/trial_sine_coefficients/2",
+      "producer3_12": "0.0013246284265222307",
+      "replay3_11": "0.0013246284265217073"
+    },
+    {
+      "path": "/cases/35/meshes/0/trial_sine_coefficients/1",
+      "producer3_12": "-0.013934122584382702",
+      "replay3_11": "-0.013934122584382458"
+    },
+    {
+      "path": "/cases/35/meshes/0/trial_sine_coefficients/2",
+      "producer3_12": "0.0013203722420066168",
+      "replay3_11": "0.0013203722420065645"
+    },
+    {
+      "path": "/cases/35/meshes/1/trial_sine_coefficients/1",
+      "producer3_12": "-0.013934122584382702",
+      "replay3_11": "-0.013934122584382458"
+    },
+    {
+      "path": "/cases/35/meshes/1/trial_sine_coefficients/2",
+      "producer3_12": "0.0013203722420066168",
+      "replay3_11": "0.0013203722420065645"
+    }
+  ],
+  "frozen_v1_modified": false,
+  "note": "Candidate is diagnostic evidence from exposed inputs,not a replacement first outcome or successful replay.",
+  "producer_sha256": "77a235eea8696fd215d4c92527b48285d7501190def6d6d41c674cc9c6c8ca76",
+  "status": "RETAINED_CROSS_RUNTIME_BYTE_FAILURE"
+}

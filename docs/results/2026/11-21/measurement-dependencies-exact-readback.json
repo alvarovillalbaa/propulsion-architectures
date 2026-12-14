@@ -1,0 +1,21 @@
+{
+  "complete_CSV_cells_reopened": 22651,
+  "numeric_source_lexemes_reopened": 568,
+  "outward_factor_displays_rechecked": 16,
+  "physical_uncertainty_admitted": false,
+  "reader_sha256": "c4886af4dec92aa926f6ebc6a8fdc0645f19c10ff4e4b0a5286ff6b50c5e9699",
+  "scientific_counts": {
+    "CSV_cells": 22651,
+    "CSV_rows": 1820,
+    "distinct_factor_corners": 140,
+    "factor_cards": 8,
+    "numeric_source_lexemes": 568,
+    "physical_uncertainty_admissions": 0,
+    "sensitivity_roles": 1232,
+    "source_body_bytes": 4491786,
+    "source_curves": 9,
+    "source_rows": 154,
+    "strict_extra_width_roles": 530
+  },
+  "status": "PASS"
+}

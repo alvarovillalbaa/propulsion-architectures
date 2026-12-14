@@ -1,0 +1,67 @@
+{
+  "denial_probes_per_process": 6,
+  "exact_replay": true,
+  "files_sha256": {
+    "docs/results/2026/12-02/hunter-first-mode-curvature-verification.json": "2f78526336a747503ea3514549589dca6e0d0bd171fe39edd7738d5c7e0a314a",
+    "docs/results/2026/12-02/hunter-twisted-blade-verification.json": "3e4ddda6c613af978de61d0cd0f500f4172659793c6fdfb6a152737baf067ece",
+    "successors/blade-modes-v1/spectral.py": "da06a5668b97fa834655d05ae211bf0608071b9e7be53352ac584430a7e0351d",
+    "successors/hunter-first-mode-curvature-v1/README.md": "73fc2fc52eb79648c489f19b2ab6f089ae60e1bfad6b5c1ebf2c1c2b1ecea13b",
+    "successors/hunter-first-mode-curvature-v1/audit_curvature.py": "954f7913753d94355276161ef6dd5b1ca651866ce186e30f26ebd2ea6c54425b",
+    "successors/hunter-first-mode-curvature-v1/freeze.json": "7af0f7c3e38fdfa7b2f1ca882bb4fcbb35fc422b9bccc50d09a14a621f74950f",
+    "successors/hunter-first-mode-curvature-v1/protocol.json": "5caee18b3db199d5b162ae199855122709a2066c080d2cf44846853960918582",
+    "successors/hunter-first-mode-curvature-v1/results/first-attempt.json": "c8eab8c84a0724fddfcab98f3a5c29087f181221111dfd21d6630c30afd3e7d5",
+    "successors/hunter-first-mode-curvature-v1/results/study.json": "11c33f1aebc1f1fab72936f86767afba56d793b4144b450a4a4e9220b3cf4d36",
+    "successors/hunter-first-mode-curvature-v1/run.py": "3db78cec2c5982b93d0ea17ec6bec04a5936c3e9f3c2a8e33ecf3864e2a86943",
+    "successors/hunter-joint-mode-curvature-v1/README.md": "e1ff5125c4e3ef19f4297d363490c660cafd62ff6c91ca9f4ca35c547fbf4b21",
+    "successors/hunter-joint-mode-curvature-v1/audit_joint_curvature.py": "2fa5c8de438f008b4e17565c1622942fee68a27b98a0d4427a8c32bfb8279862",
+    "successors/hunter-joint-mode-curvature-v1/freeze.json": "bee7ed8b6b7f329a97a8191d47f83704ed17b375651eb77da7efd0a5e985466e",
+    "successors/hunter-joint-mode-curvature-v1/linear.py": "5e745700f607e6611d48e69f464caca8301b78190d44fd817012410d0c07dd56",
+    "successors/hunter-joint-mode-curvature-v1/protocol.json": "914a5f7a71d6305d717c7c0afae49d8f337cb90ae327fe20d1b90e7bc01282bb",
+    "successors/hunter-joint-mode-curvature-v1/results/first-attempt.json": "d117d46f657cf78b42f19c7d4047ca6b3f494d597f5a8f21c49daf3066b799dc",
+    "successors/hunter-joint-mode-curvature-v1/results/study.json": "a8f29d4df447a2d4f46f86aad3df2baf6b7443f6044e34bf9604998a94df12ad",
+    "successors/hunter-joint-mode-curvature-v1/run_joint_curvature.py": "f1a2769c2ca6644e9dd40b5bac88fcbbd57df9043b52c9fa012f9cdd2936a636",
+    "successors/hunter-twisted-blade-v1/README.md": "8477066e90677fb1b8627e67876808ee2a0bf60bd5c5dc540804969260257d9f",
+    "successors/hunter-twisted-blade-v1/audit.py": "d4fc9d2c01d7bcf9f11ef362223d7ef5c5116991cb8a696603d08e983ea4981e",
+    "successors/hunter-twisted-blade-v1/beam.py": "b2a13b0448de4f87b39961b936fe96cbe3db17d916c8ed9c3e5f26c4cd33b8d1",
+    "successors/hunter-twisted-blade-v1/freeze.json": "1dc54838d2deae486a8e5f6e560c55129fc901612a4cfdd997ee4ce607cf8f7d",
+    "successors/hunter-twisted-blade-v1/observations.csv": "c8037451e4551a79261040ad424fb379e2d1e2cee5612093dc666c3f87ccb387",
+    "successors/hunter-twisted-blade-v1/protocol.json": "8ff2c83608eae9ae106b69795d98f52b0bc28a81236457ce1df3f108340139a5",
+    "successors/hunter-twisted-blade-v1/results/first-attempt.json": "6b53e727e039c6a0246c4d3d6d9d559ae5a1c3629714a59cbd0e5967af5417ac",
+    "successors/hunter-twisted-blade-v1/results/study.json": "0483a8fd9b0e5424f0ae56d9f3afb54cf6c0851af84bd879dfa0bb4e50c7189c",
+    "successors/hunter-twisted-blade-v1/ritz.py": "07ddfa41c8c108067b5eceed5c7b50fc429d9eee511722fa94d6c9b991f5ad4c",
+    "successors/hunter-twisted-blade-v1/run.py": "d4f467809cb43152cb8568003f968e54e322c12af2a6bae084033cae3f615f2f",
+    "successors/hunter-twisted-blade-v1/sections.csv": "920d1a5a9c70a8c95c6612cc73e400736532042162d3d50c59939fa26413c657",
+    "tools/verify_blade_domain_export.py": "acb30372c137c9aae169cde5368f4b65f2d3d4c2856b5d776aa700c134594505",
+    "tools/verify_hunter_joint_curvature_export.py": "6eb31891cefa6ad46821dd5fd0e4ee540299cb949c987b7757eb4f4043b3e9f6",
+    "tools/verify_hunter_twisted_export.py": "e8c6386c8f8c5f8446c6a7717de8093724a6401b752c8959a2f162d45ec6c2c2"
+  },
+  "freeze_sha256": "bee7ed8b6b7f329a97a8191d47f83704ed17b375651eb77da7efd0a5e985466e",
+  "gitless": true,
+  "independent_audit": {
+    "counts": {
+      "dual_certificates_checked": 6,
+      "dual_terms_checked": 36,
+      "exact_toy_controls": 2,
+      "reading_checks": 46,
+      "secant_checks": 68
+    },
+    "freeze_sha256": "bee7ed8b6b7f329a97a8191d47f83704ed17b375651eb77da7efd0a5e985466e",
+    "status": "PASS",
+    "study": "ae03/hunter-joint-mode-curvature/1.0.0",
+    "study_sha256": "a8f29d4df447a2d4f46f86aad3df2baf6b7443f6044e34bf9604998a94df12ad"
+  },
+  "logical_bytes": 107890,
+  "payload_bytes_copied": 0,
+  "runtimes": {
+    "audit": "Python 3.12.14",
+    "replay": "Python 3.11.16"
+  },
+  "source_files": 32,
+  "status": "PASS",
+  "study_sha256": "a8f29d4df447a2d4f46f86aad3df2baf6b7443f6044e34bf9604998a94df12ad",
+  "temporary_export_removed": true,
+  "wrong_pin_controls": {
+    "audit": "study",
+    "replay": "freeze"
+  }
+}

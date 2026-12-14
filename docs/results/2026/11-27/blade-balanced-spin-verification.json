@@ -1,0 +1,67 @@
+{
+  "study": "ae03/blade-balanced-spin/1.0.0",
+  "status": "PASS",
+  "freeze_sha256": "1626f808e66f8e40c91c2da55a9fcce8b9630a3cf2ed33bb607ed8dffd8c0a03",
+  "source": {
+    "parent_owner_receipt_sha256": "838d693ed1e95cdf479cd4884a010d369fe149f788312ebc492029d54b95f014",
+    "parent_stationary_result_sha256": "80b5f7319e943872bee72b446d874b2fc1f92757033e2b3dd362525bb7c2605e",
+    "spanwise_beam_fixture_sha256": "de4732013df2974bd174298fa6aa55333eee02bdf934ecccdadc078a7e204170",
+    "projected_trial_library_sha256": "da06a5668b97fa834655d05ae211bf0608071b9e7be53352ac584430a7e0351d",
+    "residual_estimate_reference": "https://arxiv.org/abs/math/0511408",
+    "owner_input_files": 21,
+    "evidence_class": "authored sensitivity"
+  },
+  "primary": {
+    "fixed_mass_kg": "2187/6250",
+    "fixed_centroid_radius_m": "11/40",
+    "fixed_polar_inertia_kg_m2": "80919/2500000",
+    "certified_continuous_steady_speed_interval_rpm": [0, 3000],
+    "strict_ascending_frequency_order": ["outboard_force_witness", "uniform", "complement"],
+    "fixture_1500_rpm_first_frequency_hz": {
+      "outboard_force_witness": [36.535112, 36.535113],
+      "uniform": [36.582347, 36.582348],
+      "complement": [36.629633, 36.629634]
+    },
+    "complement_minus_witness_hz": {
+      "0_rpm": [0.125366, 0.125368],
+      "1500_rpm": [0.094520, 0.094522],
+      "3000_rpm": [0.085185, 0.085187]
+    },
+    "certified_closed_bands": 12,
+    "certified_band_pair_orders": 36,
+    "indeterminate_bands": 0,
+    "smallest_band_signed_squared_frequency_lower_bound_hz2_exceeds": 2.7795
+  },
+  "checks": {
+    "capture_python": "3.12.14",
+    "focused_tests_per_runtime": 5,
+    "independent_point_profile_certificates": 18,
+    "independent_band_profile_certificates": 36,
+    "independent_si_invariants": 9,
+    "native_unit_tests": 28,
+    "native_v2_sizing_ledgers": 3536,
+    "native_v2_pilot_main_replay_analysis_export": "PASS",
+    "native_independent_diagnostic_intervals": 30400,
+    "native_source_archive_commands": 11,
+    "native_source_archive_preserved_receipt_sha256": "3bad79fbde6cb465afa90fb438653ca8d68ed4fe5b971d7749804d57ca44c3ec",
+    "study_gitless": {
+      "replay_python": "3.11.16",
+      "independent_audit_python": "3.12.14",
+      "files": 30,
+      "logical_bytes": 504804,
+      "sha256_manifest_sha256": "f34c3ebb387bbd1e9b7ce11f34240b46d42ceb297f988081c7f1d7f396509c22",
+      "source_and_staged_digests_agree": true,
+      "byte_identical_replay": true,
+      "denial_probes": ["socket creation", "DNS", "original checkout read", "file write", "directory creation"],
+      "tamper_refusals": ["wrong freeze pin", "wrong study pin", "changed parent result", "changed first attempt", "invalid band decision with recomputed study pin"]
+    },
+    "git_diff_check": "PASS"
+  },
+  "files_sha256": {
+    "successors/blade-balanced-spin-v1/freeze.json": "1626f808e66f8e40c91c2da55a9fcce8b9630a3cf2ed33bb607ed8dffd8c0a03",
+    "successors/blade-balanced-spin-v1/results/first-attempt.json": "750d9afe9a3211718876836cf92998a14898ae16fb760830ea2ffbdc176fd511",
+    "successors/blade-balanced-spin-v1/results/study.json": "3f2b200a5d1679b0b6f5efbb3ffe00dfb3ef162d029044e546b87d32e7b51795",
+    "docs/results/2026/11-27/blade-balanced-spin-findings.md": "4b29b3e1a76161b2be0ec81dc8d724cd031f631c8efa08e9dbd2c740c7aa93fd"
+  },
+  "scope": "Three fixed-moment profiles in the first undamped flap mode of the authored continuous clamped-free prismatic beam with steady centrifugal tension. The ordering is proved on the stated speed interval. Monotonic variation of the differences, other profile families, higher and coupled modes, physical measurements and qualification remain open."
+}

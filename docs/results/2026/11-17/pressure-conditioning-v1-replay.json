@@ -1,0 +1,104 @@
+{
+  "checks": [
+    {
+      "command": [
+        "PYTHONDONTWRITEBYTECODE=1",
+        "python3.12",
+        "successors/pressure-conditioning-v1/study.py",
+        "check",
+        "--expected-input-seal-sha256",
+        "dd6230c0e159c4f8e89d1cb19d196c553bc585809c2c59057293a9eb7afff2a0"
+      ],
+      "exit_code": 0,
+      "output": {
+        "comparisons_failed": 0,
+        "comparisons_unavailable": 0,
+        "completed": 36,
+        "failed": 0,
+        "producer_diagnostic_failed": 0,
+        "producer_failed": 0,
+        "raw_sha256": "904ee45b76a007936a0f9a3ed86954ef5ace464bfe058fefd551e44160d7c1aa",
+        "scheduled": 36,
+        "status": "PASS_EXACT_REPLAY"
+      },
+      "runtime_version": "3.12.14"
+    },
+    {
+      "command": [
+        "PYTHONDONTWRITEBYTECODE=1",
+        "python3.11",
+        "successors/pressure-conditioning-v1/study.py",
+        "check",
+        "--expected-input-seal-sha256",
+        "dd6230c0e159c4f8e89d1cb19d196c553bc585809c2c59057293a9eb7afff2a0"
+      ],
+      "exit_code": 0,
+      "output": {
+        "comparisons_failed": 0,
+        "comparisons_unavailable": 0,
+        "completed": 36,
+        "failed": 0,
+        "producer_diagnostic_failed": 0,
+        "producer_failed": 0,
+        "raw_sha256": "904ee45b76a007936a0f9a3ed86954ef5ace464bfe058fefd551e44160d7c1aa",
+        "scheduled": 36,
+        "status": "PASS_EXACT_REPLAY"
+      },
+      "runtime_version": "3.11.16"
+    }
+  ],
+  "classification": "Two read-only re-executions of the frozen36-case exploratory reference calculation, checked against exact first scientific bytes and artifact identity; no new measurements or independent empirical confirmation.",
+  "consumer_source_freeze_raw_sha256": "90b715d47615a123a98302da17c4bf741f7afae139ee8178661d3a31d78def43",
+  "first_artifact_raw_sha256": "f87c3fca92e8188ffe562b6c63982dcaa30e5c33e4e4903dea84c1d57704410e",
+  "first_study_raw_sha256": "904ee45b76a007936a0f9a3ed86954ef5ace464bfe058fefd551e44160d7c1aa",
+  "input_seal_raw_sha256": "dd6230c0e159c4f8e89d1cb19d196c553bc585809c2c59057293a9eb7afff2a0",
+  "limitations": [
+    "Exact replay and source hashes establish reproducibility of this declared ideal reference, not provenance authenticity or physical validation.",
+    "Runtime is metadata only; no timing-based physics or efficiency claim."
+  ],
+  "new_replay_failures": 0,
+  "recorded_at_utc": "2026-11-17T01:40:37.053659Z",
+  "schema_version": "ae03/pressure-conditioning-replay/1.0.0",
+  "side_effect_boundary": {
+    "code_protocol_or_stage_readme_edits": 0,
+    "environments_or_dependencies_changed": 0,
+    "network_required": false,
+    "scientific_files_written": 0,
+    "source_exports_or_code_closure_copies": 0
+  },
+  "source_preservation": {
+    "frozen_files_verified": 11,
+    "prior_science_and_domain_files": {
+      "docs/research/2026/2026-11-17/pressure-conditioning-boundary-v1.md": "8eb95d33a82354abf7ab7769352ef41d53136eb21ebb469bc04f9386b076d199",
+      "experiments/main-v2-protocol.json": "58392e5e27f71ac810fe9808061629f756264d8827ed8570efdfee42f789936d",
+      "successors/thermochemical-chain-v1/artifact.json": "f712b2ab0406380543e6e9b2089db793711fa2728f92c638f1de0d194159cb9d",
+      "successors/thermochemical-chain-v1/freeze.json": "f5239a7165dde22943cf2d581c2f0a2e74661c2808d15bc153b77c57588397f9",
+      "successors/thermochemical-chain-v1/inputs/en02-standard-thermodynamics-v1/ideal_gas-oxygen-external.json": "095aba5efdba25945d83532b440ff62f407a53d0d01ae7cf57af65a1c6181b78",
+      "successors/thermochemical-chain-v1/inputs/en02-standard-thermodynamics-v1/ideal_gas-oxygen-onboard.json": "c67754acfd50df802f8fdb6f8d0a61b3e33e5d0cdad26fa00b73bbd889891189",
+      "successors/thermochemical-chain-v1/inputs/en02-standard-thermodynamics-v1/liquid-oxygen-external.json": "bbc63d7813ba0f82a522e6ee71911bb3059146243b8a985d64f5f87bd047d7c2",
+      "successors/thermochemical-chain-v1/inputs/en02-standard-thermodynamics-v1/liquid-oxygen-onboard.json": "dbcd4a0fd605a22b46227bef1a6d4385f916901dfc8e722a64455399a9d19c5f",
+      "successors/thermochemical-chain-v1/inputs/producer-bindings.json": "c35bd4bc34667d00cd4200011bc520e89852244e1a08294e5d81c0294161dce5",
+      "successors/thermochemical-chain-v1/inputs/producer-provenance.json": "d35277c9d8ccbe21a552b5ef9cd9a0aaa5c7949bbbee2166b893bdd1d22f9f11",
+      "successors/thermochemical-chain-v1/protocol.json": "1276fdb4efe005ea52a010c27a3012c9728a3157d79899d9a0379b69487a7a7c",
+      "successors/thermochemical-chain-v1/results/study.json": "898c2b9dd44b4b46bd98f093e15f720e623e010d324dc3c0fe430a716498afed",
+      "successors/thermochemical-chain-v1/study.py": "16eea81ce5c54476efbab14209e6a34df5af1334fe9322647334510963cc633c",
+      "successors/thermochemical-chain-v1/test_chain.py": "62ee5837f4afacf14371a11730b8eeab4bb4e5fa06a1f011d74cf67901e094f3",
+      "successors/thermochemical-chain-v1/thermochemical_chain.py": "f0a98895e8e26f9d03a9d797520416bd019057bf4c2777c5ed29a59742c79a19"
+    },
+    "prior_science_and_domain_files_verified": 15,
+    "source_files": {
+      "README.md": "b1a942750c60ec33a6fc6d3906e5a51502f6d9659e137e2da1030a95169684ea",
+      "development-checks.json": "4cc45d31a52cf9db791b63e748c5ef00f1f2ed192885f20ad4bc5a359f197c2d",
+      "examples/T500-reference.unit.json": "e9d29581153024ca43b2fa49250f457db690913e41790ebea075bc87314dad48",
+      "examples/T700-all_high.unit.json": "d8ede6449c1bed6263003509482475064fea9956764b4b609f711b4f5bd64dfc",
+      "input-contract.json": "711189baf5990e17e8e0686b1036666696e59f99fcf30aec74296659a6c30eff",
+      "pressure_conditioning.py": "2a3da0b98138c3c9fa54cda32deeb66549e360d1856630490d3c33033d6dbd99",
+      "protocol.json": "d2c420cb2896bce72cc30ca4926d143316ad60fa132e8819c0f66e2e1df38d98",
+      "schema.json": "c9ccb2ff5113608e8f2e5d8e2452798c3749d27ddb19f92c6a26cd7a8188b26a",
+      "study.py": "e9fb279d56341d33acb3b79d62f74df85279fed068f7035ca8c104d0c17f457f",
+      "test_conditioning.py": "c598a4bfd85b8df154a956be4aeadaf8c248176ef18d525aaeb1bb4d2b24bda0",
+      "test_study.py": "bb0e52943615199efefe70e2c19d83352ff15624a95ffcf78da4ba7a3c093789"
+    }
+  },
+  "working_directory": "propulsion-architectures"
+}

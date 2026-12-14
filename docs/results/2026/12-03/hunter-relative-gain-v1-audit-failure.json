@@ -1,0 +1,22 @@
+{
+  "study": "ae03/hunter-relative-gain/1.0.0",
+  "status": "FAILED_INDEPENDENT_ANGULAR_CHECK",
+  "freeze_sha256": "3ca391886851c5a4a936af5c7a52e2825130ed437e8505a676677a7836637cfe",
+  "study_sha256": "7ed2204ba81eb14f7d4daf6e9a6e195fe558d0747a74c24213f8cfd8ac196d11",
+  "detail": "The declared half-rpm witness violated the exact 0-to-40 degree angular cap at three union knots. The optimizer had taken the numerator of a fractional speed from its slash-delimited diagnostic row label and treated it as the full speed. Independent direct evaluation of the ordinates detected the resulting excess.",
+  "violations": [
+    {
+      "corrected_rpm": "3211/2",
+      "angular_excess_Hz_squared": "8993935832958996444134344787/288099035040556877495575000"
+    },
+    {
+      "corrected_rpm": "3335/2",
+      "angular_excess_Hz_squared": "2299259360475757231159719896237/5894326195032893365511029765625"
+    },
+    {
+      "corrected_rpm": "7367/2",
+      "angular_excess_Hz_squared": "875603697473441/355108574581250"
+    }
+  ],
+  "consequence": "The first witness cannot establish attainment. The original freeze and output remain unchanged. Version 1.0.1 retains both lower bounds and uses the exact squared-speed coefficient already present in the constraint."
+}
