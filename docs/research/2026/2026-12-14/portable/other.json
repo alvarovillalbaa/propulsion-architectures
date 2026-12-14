@@ -1,0 +1,745 @@
+[
+  {
+    "source": "successors/advancing-propeller-v1/results/transfer-plan.json",
+    "original_sha256": "9b2fac3db9e26a619b342cf32f133cc4047124491644b6162130b025011baadc",
+    "content": {
+      "freeze_sha256": "eb20af7873f14b29d1e8d7e6acf9a18a6452c4420115fb8cc8fb28535b988c50",
+      "rows": [
+        {
+          "command": [
+            "curl",
+            "-LsS",
+            "--max-redirs",
+            "0",
+            "--retry",
+            "0",
+            "--connect-timeout",
+            "10",
+            "--max-time",
+            "45",
+            "--max-filesize",
+            "65536",
+            "--proto",
+            "=https",
+            "--proto-redir",
+            "=https",
+            "--dump-header",
+            "{tmp}/ae03-advancing-q83l7nny/apce_10x5_4005.headers",
+            "--output",
+            "{tmp}/ae03-advancing-q83l7nny/apce_10x5_4005.body",
+            "--stderr",
+            "{tmp}/ae03-advancing-q83l7nny/apce_10x5_4005.stderr",
+            "https://m-selig.ae.illinois.edu/props/volume-1/data/apce_10x5_pg0820_4005.txt"
+          ],
+          "id": "apce_10x5_4005"
+        },
+        {
+          "command": [
+            "curl",
+            "-LsS",
+            "--max-redirs",
+            "0",
+            "--retry",
+            "0",
+            "--connect-timeout",
+            "10",
+            "--max-time",
+            "45",
+            "--max-filesize",
+            "65536",
+            "--proto",
+            "=https",
+            "--proto-redir",
+            "=https",
+            "--dump-header",
+            "{tmp}/ae03-advancing-q83l7nny/apce_10x5_6710.headers",
+            "--output",
+            "{tmp}/ae03-advancing-q83l7nny/apce_10x5_6710.body",
+            "--stderr",
+            "{tmp}/ae03-advancing-q83l7nny/apce_10x5_6710.stderr",
+            "https://m-selig.ae.illinois.edu/props/volume-1/data/apce_10x5_kt0826_6710.txt"
+          ],
+          "id": "apce_10x5_6710"
+        },
+        {
+          "command": [
+            "curl",
+            "-LsS",
+            "--max-redirs",
+            "0",
+            "--retry",
+            "0",
+            "--connect-timeout",
+            "10",
+            "--max-time",
+            "45",
+            "--max-filesize",
+            "65536",
+            "--proto",
+            "=https",
+            "--proto-redir",
+            "=https",
+            "--dump-header",
+            "{tmp}/ae03-advancing-q83l7nny/apce_10x7_4007.headers",
+            "--output",
+            "{tmp}/ae03-advancing-q83l7nny/apce_10x7_4007.body",
+            "--stderr",
+            "{tmp}/ae03-advancing-q83l7nny/apce_10x7_4007.stderr",
+            "https://m-selig.ae.illinois.edu/props/volume-1/data/apce_10x7_pg0812_4007.txt"
+          ],
+          "id": "apce_10x7_4007"
+        },
+        {
+          "command": [
+            "curl",
+            "-LsS",
+            "--max-redirs",
+            "0",
+            "--retry",
+            "0",
+            "--connect-timeout",
+            "10",
+            "--max-time",
+            "45",
+            "--max-filesize",
+            "65536",
+            "--proto",
+            "=https",
+            "--proto-redir",
+            "=https",
+            "--dump-header",
+            "{tmp}/ae03-advancing-q83l7nny/apce_10x7_6531.headers",
+            "--output",
+            "{tmp}/ae03-advancing-q83l7nny/apce_10x7_6531.body",
+            "--stderr",
+            "{tmp}/ae03-advancing-q83l7nny/apce_10x7_6531.stderr",
+            "https://m-selig.ae.illinois.edu/props/volume-1/data/apce_10x7_pg0817_6531.txt"
+          ],
+          "id": "apce_10x7_6531"
+        },
+        {
+          "command": [
+            "curl",
+            "-LsS",
+            "--max-redirs",
+            "0",
+            "--retry",
+            "0",
+            "--connect-timeout",
+            "10",
+            "--max-time",
+            "45",
+            "--max-filesize",
+            "65536",
+            "--proto",
+            "=https",
+            "--proto-redir",
+            "=https",
+            "--dump-header",
+            "{tmp}/ae03-advancing-q83l7nny/apcsf_10x7_3008.headers",
+            "--output",
+            "{tmp}/ae03-advancing-q83l7nny/apcsf_10x7_3008.body",
+            "--stderr",
+            "{tmp}/ae03-advancing-q83l7nny/apcsf_10x7_3008.stderr",
+            "https://m-selig.ae.illinois.edu/props/volume-1/data/apcsf_10x7_kt0828_3008.txt"
+          ],
+          "id": "apcsf_10x7_3008"
+        },
+        {
+          "command": [
+            "curl",
+            "-LsS",
+            "--max-redirs",
+            "0",
+            "--retry",
+            "0",
+            "--connect-timeout",
+            "10",
+            "--max-time",
+            "45",
+            "--max-filesize",
+            "65536",
+            "--proto",
+            "=https",
+            "--proto-redir",
+            "=https",
+            "--dump-header",
+            "{tmp}/ae03-advancing-q83l7nny/apcsf_10x7_6014.headers",
+            "--output",
+            "{tmp}/ae03-advancing-q83l7nny/apcsf_10x7_6014.body",
+            "--stderr",
+            "{tmp}/ae03-advancing-q83l7nny/apcsf_10x7_6014.stderr",
+            "https://m-selig.ae.illinois.edu/props/volume-1/data/apcsf_10x7_kt0834_6014.txt"
+          ],
+          "id": "apcsf_10x7_6014"
+        }
+      ],
+      "temporary_folder": "{tmp}/ae03-advancing-q83l7nny"
+    }
+  },
+  {
+    "source": "successors/geometry-source-v1/results/transfer-plan.json",
+    "original_sha256": "d555780e2d3106d551b4fe9b6ba0819de13232f66acc6e6c79669abedbf88ab4",
+    "content": {
+      "freeze_sha256": "d29ccb33b9e3303a50d728a90ba8c11469db39d552bb9b21a24511810b795fb7",
+      "rows": [
+        {
+          "command": [
+            "curl",
+            "-LsS",
+            "--max-redirs",
+            "0",
+            "--retry",
+            "0",
+            "--connect-timeout",
+            "10",
+            "--max-time",
+            "45",
+            "--max-filesize",
+            "65536",
+            "--proto",
+            "=https",
+            "--proto-redir",
+            "=https",
+            "--dump-header",
+            "{tmp}/ae03-geometry-source-1grhc2dj/uiuc_10x5e.headers",
+            "--output",
+            "{tmp}/ae03-geometry-source-1grhc2dj/uiuc_10x5e.body",
+            "--stderr",
+            "{tmp}/ae03-geometry-source-1grhc2dj/uiuc_10x5e.stderr",
+            "https://m-selig.ae.illinois.edu/props/volume-1/data/apce_10x5_geom.txt"
+          ],
+          "id": "uiuc_10x5e"
+        },
+        {
+          "command": [
+            "curl",
+            "-LsS",
+            "--max-redirs",
+            "0",
+            "--retry",
+            "0",
+            "--connect-timeout",
+            "10",
+            "--max-time",
+            "45",
+            "--max-filesize",
+            "65536",
+            "--proto",
+            "=https",
+            "--proto-redir",
+            "=https",
+            "--dump-header",
+            "{tmp}/ae03-geometry-source-1grhc2dj/apc_10x5e.headers",
+            "--output",
+            "{tmp}/ae03-geometry-source-1grhc2dj/apc_10x5e.body",
+            "--stderr",
+            "{tmp}/ae03-geometry-source-1grhc2dj/apc_10x5e.stderr",
+            "https://www.apcprop.com/propeller-technical-data-files/10x5E-PERF.PE0"
+          ],
+          "id": "apc_10x5e"
+        },
+        {
+          "command": [
+            "curl",
+            "-LsS",
+            "--max-redirs",
+            "0",
+            "--retry",
+            "0",
+            "--connect-timeout",
+            "10",
+            "--max-time",
+            "45",
+            "--max-filesize",
+            "65536",
+            "--proto",
+            "=https",
+            "--proto-redir",
+            "=https",
+            "--dump-header",
+            "{tmp}/ae03-geometry-source-1grhc2dj/uiuc_10x7e.headers",
+            "--output",
+            "{tmp}/ae03-geometry-source-1grhc2dj/uiuc_10x7e.body",
+            "--stderr",
+            "{tmp}/ae03-geometry-source-1grhc2dj/uiuc_10x7e.stderr",
+            "https://m-selig.ae.illinois.edu/props/volume-1/data/apce_10x7_geom.txt"
+          ],
+          "id": "uiuc_10x7e"
+        },
+        {
+          "command": [
+            "curl",
+            "-LsS",
+            "--max-redirs",
+            "0",
+            "--retry",
+            "0",
+            "--connect-timeout",
+            "10",
+            "--max-time",
+            "45",
+            "--max-filesize",
+            "65536",
+            "--proto",
+            "=https",
+            "--proto-redir",
+            "=https",
+            "--dump-header",
+            "{tmp}/ae03-geometry-source-1grhc2dj/apc_10x7e.headers",
+            "--output",
+            "{tmp}/ae03-geometry-source-1grhc2dj/apc_10x7e.body",
+            "--stderr",
+            "{tmp}/ae03-geometry-source-1grhc2dj/apc_10x7e.stderr",
+            "https://www.apcprop.com/propeller-technical-data-files/10x7E-PERF.PE0"
+          ],
+          "id": "apc_10x7e"
+        },
+        {
+          "command": [
+            "curl",
+            "-LsS",
+            "--max-redirs",
+            "0",
+            "--retry",
+            "0",
+            "--connect-timeout",
+            "10",
+            "--max-time",
+            "45",
+            "--max-filesize",
+            "65536",
+            "--proto",
+            "=https",
+            "--proto-redir",
+            "=https",
+            "--dump-header",
+            "{tmp}/ae03-geometry-source-1grhc2dj/uiuc_10x7sf.headers",
+            "--output",
+            "{tmp}/ae03-geometry-source-1grhc2dj/uiuc_10x7sf.body",
+            "--stderr",
+            "{tmp}/ae03-geometry-source-1grhc2dj/uiuc_10x7sf.stderr",
+            "https://m-selig.ae.illinois.edu/props/volume-1/data/apcsf_10x7_geom.txt"
+          ],
+          "id": "uiuc_10x7sf"
+        },
+        {
+          "command": [
+            "curl",
+            "-LsS",
+            "--max-redirs",
+            "0",
+            "--retry",
+            "0",
+            "--connect-timeout",
+            "10",
+            "--max-time",
+            "45",
+            "--max-filesize",
+            "65536",
+            "--proto",
+            "=https",
+            "--proto-redir",
+            "=https",
+            "--dump-header",
+            "{tmp}/ae03-geometry-source-1grhc2dj/apc_10x7sf.headers",
+            "--output",
+            "{tmp}/ae03-geometry-source-1grhc2dj/apc_10x7sf.body",
+            "--stderr",
+            "{tmp}/ae03-geometry-source-1grhc2dj/apc_10x7sf.stderr",
+            "https://www.apcprop.com/propeller-technical-data-files/10x7SF-PERF.PE0"
+          ],
+          "id": "apc_10x7sf"
+        }
+      ],
+      "temporary_folder": "{tmp}/ae03-geometry-source-1grhc2dj"
+    }
+  },
+  {
+    "source": "successors/pressure-conditioning-v1/development-checks.json",
+    "original_sha256": "4cc45d31a52cf9db791b63e748c5ef00f1f2ed192885f20ad4bc5a359f197c2d",
+    "content": {
+      "checks": [
+        {
+          "command": "PYTHONDONTWRITEBYTECODE=1 python3.12 -m unittest discover -s successors/pressure-conditioning-v1 -p test_conditioning.py",
+          "errors": 0,
+          "exit_code": 0,
+          "failures": 0,
+          "tests": 12
+        },
+        {
+          "command": "PYTHONDONTWRITEBYTECODE=1 python3.12 -m unittest discover -s successors/pressure-conditioning-v1 -p 'test_*.py'",
+          "errors": 2,
+          "exit_code": 1,
+          "failures": 0,
+          "retained_errors": [
+            {
+              "cause": "Test globally replaced Path.read_bytes, so the intentional consumer source-drift guard read manufactured freeze bytes. Corrected mock to affect only the nonexistent main freeze path.",
+              "message": "loaded consumer source changed",
+              "test": "test_all36_failed_slots_and_comparisons_retained",
+              "type": "ValueError"
+            },
+            {
+              "cause": "Harness test executed before protocol file was authored; protocol subsequently added before source freeze.",
+              "message": "No such file or directory: successors/pressure-conditioning-v1/protocol.json",
+              "test": "test_evaluation_failure_is_retained_without_stopping",
+              "type": "FileNotFoundError"
+            }
+          ],
+          "scientific_outcomes": "No registered main result was computed; all12 thermodynamic core tests still passed.",
+          "tests": 17
+        },
+        {
+          "checkpoint": "After fixing overly broad test read mock and adding protocol; before fit-boundary public intake refinement",
+          "command": "PYTHONDONTWRITEBYTECODE=1 python3.12 -m unittest discover -s successors/pressure-conditioning-v1 -p 'test_*.py'",
+          "exit_code": 0,
+          "tests": 17
+        },
+        {
+          "checkpoint": "Before fit-boundary public intake refinement",
+          "command": "PYTHONDONTWRITEBYTECODE=1 python3.11 -m unittest discover -s successors/pressure-conditioning-v1 -p 'test_*.py'",
+          "exit_code": 0,
+          "tests": 17
+        },
+        {
+          "cause": "Command omitted documented PYTHONPATH=src. No model tests ran; corrected next invocation.",
+          "command": "PYTHONDONTWRITEBYTECODE=1 python3.12 -m unittest discover -s tests/unit",
+          "error": "No module named 'propulsion_architectures'",
+          "error_type": "ModuleNotFoundError",
+          "errors": 1,
+          "exit_code": 1,
+          "tests": 1
+        },
+        {
+          "command": "PYTHONDONTWRITEBYTECODE=1 PYTHONPATH=src python3.12 -m unittest discover -s tests/unit",
+          "exit_code": 0,
+          "tests": 28
+        },
+        {
+          "accounted": 3536,
+          "command": "PYTHONDONTWRITEBYTECODE=1 PYTHONPATH=src python3.12 scripts/verify.py",
+          "exit_code": 0,
+          "maximum_integrated_energy_residual": 1.1107545858997438e-14,
+          "maximum_mass_sum_residual": 2.4145766220648064e-16,
+          "physical_validation": false
+        },
+        {
+          "command": "PYTHONDONTWRITEBYTECODE=1 PYTHONPATH=src python3.12 scripts/study.py replay pilot",
+          "conditional": 199,
+          "exit_code": 0,
+          "infeasible": 73,
+          "scheduled": 272
+        },
+        {
+          "command": "PYTHONDONTWRITEBYTECODE=1 PYTHONPATH=src python3.12 scripts/study.py replay main",
+          "conditional": 2240,
+          "exit_code": 0,
+          "infeasible": 1024,
+          "scheduled": 3264
+        },
+        {
+          "H2": "not supported at preregistered2percent threshold",
+          "H3": "empirical hypothesis inconclusive",
+          "command": "PYTHONDONTWRITEBYTECODE=1 PYTHONPATH=src python3.12 scripts/analyze.py main --check",
+          "exit_code": 0
+        },
+        {
+          "command": "Existing read-only Python3.12 jsonschema Draft202012 schema check and validation of4 exposed unit outputs",
+          "exit_code": 0,
+          "jsonschema_version": "4.24.0",
+          "warning": "jsonschema.__version__ deprecation only; no environment mutation"
+        },
+        {
+          "bindings": 15,
+          "command": "PYTHONDONTWRITEBYTECODE=1 python3.12 independent study.prior_bindings() hash check",
+          "exit_code": 0
+        },
+        {
+          "command": "PYTHONDONTWRITEBYTECODE=1 python3.12 -m unittest discover -s successors/pressure-conditioning-v1 -p 'test_*.py'",
+          "consumer_code_sha256": "2a3da0b98138c3c9fa54cda32deeb66549e360d1856630490d3c33033d6dbd99",
+          "exit_code": 0,
+          "study_code_sha256": "dfda015fdef0450eb17fb51de84f4325450aabfdc4a6fd06e8cbaeb0b350448b",
+          "tests": 18
+        },
+        {
+          "command": "PYTHONDONTWRITEBYTECODE=1 python3.11 -m unittest discover -s successors/pressure-conditioning-v1 -p 'test_*.py'",
+          "consumer_code_sha256": "2a3da0b98138c3c9fa54cda32deeb66549e360d1856630490d3c33033d6dbd99",
+          "exit_code": 0,
+          "study_code_sha256": "dfda015fdef0450eb17fb51de84f4325450aabfdc4a6fd06e8cbaeb0b350448b",
+          "tests": 18
+        },
+        {
+          "checkpoint": "Public registration exposes fit-diagnostic failure flag while retaining seal",
+          "command": "PYTHONDONTWRITEBYTECODE=1 python3.12 -m unittest discover -s successors/pressure-conditioning-v1 -p 'test_*.py'",
+          "exit_code": 0,
+          "study_code_sha256": "57142fb462600ba970a790b7e65e010d7716816340fbed371c5093731ce40063",
+          "tests": 18
+        },
+        {
+          "command": "PYTHONDONTWRITEBYTECODE=1 python3.11 -m unittest discover -s successors/pressure-conditioning-v1 -p 'test_*.py'",
+          "exit_code": 0,
+          "study_code_sha256": "57142fb462600ba970a790b7e65e010d7716816340fbed371c5093731ce40063",
+          "tests": 18
+        },
+        {
+          "command": "PYTHONDONTWRITEBYTECODE=1 python3.12 -m unittest discover -s successors/pressure-conditioning-v1 -p 'test_*.py'",
+          "consumer_code_sha256": "2a3da0b98138c3c9fa54cda32deeb66549e360d1856630490d3c33033d6dbd99",
+          "exit_code": 0,
+          "study_code_sha256": "e9fb279d56341d33acb3b79d62f74df85279fed068f7035ca8c104d0c17f457f",
+          "tests": 19
+        },
+        {
+          "command": "PYTHONDONTWRITEBYTECODE=1 python3.11 -m unittest discover -s successors/pressure-conditioning-v1 -p 'test_*.py'",
+          "consumer_code_sha256": "2a3da0b98138c3c9fa54cda32deeb66549e360d1856630490d3c33033d6dbd99",
+          "exit_code": 0,
+          "study_code_sha256": "e9fb279d56341d33acb3b79d62f74df85279fed068f7035ca8c104d0c17f457f",
+          "tests": 19
+        }
+      ],
+      "classification": "Exposed pre-freeze software development checks; no registered18-output or36-case main capture",
+      "independent_confirmatory_units": 0,
+      "independent_reviews": [
+        {
+          "boundary": "Same-team independent data-only computation, not new measurement or independent empirical confirmation",
+          "comparisons": 566,
+          "maximum_absolute_difference": "8.160693637E-65",
+          "path": "docs/results/2026/11-17/pressure-conditioning-independent-development-v1.json",
+          "result": "PASS",
+          "support": "1E-50"
+        },
+        {
+          "coherently_rehashed_negative_probes": 4,
+          "path": "docs/results/2026/11-17/gas-pressure-independent-negative-probes-v1.json",
+          "result": "PASS expected refusals by independent checker"
+        }
+      ],
+      "new_measurements": 0,
+      "old_check_reuse": "Native28unit/3536verifier/272+3264replay/analysis checks above remain applicable after only new-stage driver/test metadata changes. No original source/evidence edit, no repeat broad suite or source export.",
+      "review_refinements": [
+        {
+          "history": "Initial driver retained typed failed diagnostic and reported nonzero. Root first requested strict complete admission, briefly added in driver c41e77262c04572390742b523d07bec001a9f8181cbc4f0a33181e8033536d93. Root clarified before freeze: valid typed failure must remain admissible so all36rows/errors survive; complete claims need exact bytes and independent numeric knot validation. Final dfda015 driver implements that distinction;18 targeted tests pass both runtimes. No main freeze/inputseal/capture occurred at any intermediate version.",
+          "topic": "fit-boundary status admission"
+        },
+        {
+          "correction": "Shared validation requires nonempty string exception class and string reason, permitting actual empty str(Exception()). Public inspect_manifest regression uses coherent re-pinned entirely inert18failed-slot metadata; valid failures retained, malformed causes denied. No scientific main payload is generated.",
+          "finding": "Payload failure row checked keys but allowed type7/reasonNone. Independent reviewer identified metadata asymmetry before freeze.",
+          "topic": "typed upstream failure cause"
+        }
+      ],
+      "storage_boundary": "Failed30GiB reserve; no source/repository copy, dependency, install, environment, build or export. Two selected unit payloads are bounded intentional data exchange.",
+      "temporary_unit_outputs": {
+        "bytes": 35253,
+        "classification": "4 exposed consumer unit outputs only, generated from2 unit input packets for independent data-only review; not36-case main",
+        "cleanup": "Completed after independent reviewer acknowledged safe: all4 owned files verified against retained hashes,35,253bytes unlinked, owned directory removed; no unrelated files or readers affected.",
+        "consumer_source_sha256": "2a3da0b98138c3c9fa54cda32deeb66549e360d1856630490d3c33033d6dbd99",
+        "count": 4,
+        "directory": "{tmp}/ae03-pressure-unit-review-20261117",
+        "raw_sha256": [
+          "1cecdc87a01a5d69a3dd2ebdaf3a4f830a49553d60c1365d271d20836bbc20f9",
+          "4a1a369949a81d4e12470b110ec2037c7ff35f1eb3d8cbcb33ffd9d47f1c667f",
+          "51a9e5d14f4b944afb702a5b4c0ca52cd50f8cf82f3c37c294bff66f7b0f3806",
+          "0546a7f1c1c1189074893152fee9b4804c5cc4fe308e7ebf4db549924f670636"
+        ]
+      }
+    }
+  },
+  {
+    "source": "successors/root-compliance-v1/development.json",
+    "original_sha256": "aacc565f09fd75ef1f09cc53731e70e3ff9361d6d4740b4b4a80b8f28eacbd8d",
+    "content": {
+      "controls_per_runtime": 24,
+      "development_receipt_sha256": "acf70466efbfc5c3aa014a1855ae7ba3af8ce1f07044d5d65ae190abbf0343b5",
+      "new_dependencies": 0,
+      "new_measurements": 0,
+      "new_source_matrix_before_freeze": 0,
+      "runtimes": [
+        "{python312}",
+        "{bin}/python3.11"
+      ],
+      "status": "PASS",
+      "version": "ae03/root-compliance-development/1.0.0"
+    }
+  },
+  {
+    "source": "successors/uiuc-static-v1/results/transfer-plan.json",
+    "original_sha256": "9816050fd16b55967bf597da77451c7e8d08dff845d0d5c1b9b5790b6132c897",
+    "content": {
+      "freeze_sha256": "44998b342d5c54c83ffde66fc7aa56d6a0d3e4c98e3407a1d9ffe39792292d48",
+      "rows": [
+        {
+          "command": [
+            "curl",
+            "-LsS",
+            "--max-redirs",
+            "0",
+            "--retry",
+            "0",
+            "--connect-timeout",
+            "10",
+            "--max-time",
+            "45",
+            "--max-filesize",
+            "65536",
+            "--proto",
+            "=https",
+            "--proto-redir",
+            "=https",
+            "--dump-header",
+            "{tmp}/ae03-uiuc-static-qrdeah_d/apce_10x5.headers",
+            "--output",
+            "{tmp}/ae03-uiuc-static-qrdeah_d/apce_10x5.body",
+            "--stderr",
+            "{tmp}/ae03-uiuc-static-qrdeah_d/apce_10x5.stderr",
+            "https://m-selig.ae.illinois.edu/props/volume-1/data/apce_10x5_static_pg0819.txt"
+          ],
+          "id": "apce_10x5"
+        },
+        {
+          "command": [
+            "curl",
+            "-LsS",
+            "--max-redirs",
+            "0",
+            "--retry",
+            "0",
+            "--connect-timeout",
+            "10",
+            "--max-time",
+            "45",
+            "--max-filesize",
+            "65536",
+            "--proto",
+            "=https",
+            "--proto-redir",
+            "=https",
+            "--dump-header",
+            "{tmp}/ae03-uiuc-static-qrdeah_d/apce_10x7.headers",
+            "--output",
+            "{tmp}/ae03-uiuc-static-qrdeah_d/apce_10x7.body",
+            "--stderr",
+            "{tmp}/ae03-uiuc-static-qrdeah_d/apce_10x7.stderr",
+            "https://m-selig.ae.illinois.edu/props/volume-1/data/apce_10x7_static_pg0811.txt"
+          ],
+          "id": "apce_10x7"
+        },
+        {
+          "command": [
+            "curl",
+            "-LsS",
+            "--max-redirs",
+            "0",
+            "--retry",
+            "0",
+            "--connect-timeout",
+            "10",
+            "--max-time",
+            "45",
+            "--max-filesize",
+            "65536",
+            "--proto",
+            "=https",
+            "--proto-redir",
+            "=https",
+            "--dump-header",
+            "{tmp}/ae03-uiuc-static-qrdeah_d/apcsf_10x7.headers",
+            "--output",
+            "{tmp}/ae03-uiuc-static-qrdeah_d/apcsf_10x7.body",
+            "--stderr",
+            "{tmp}/ae03-uiuc-static-qrdeah_d/apcsf_10x7.stderr",
+            "https://m-selig.ae.illinois.edu/props/volume-1/data/apcsf_10x7_static_kt0827.txt"
+          ],
+          "id": "apcsf_10x7"
+        }
+      ],
+      "temporary_folder": "{tmp}/ae03-uiuc-static-qrdeah_d"
+    }
+  },
+  {
+    "source": "successors/uiuc-static-v1/tests/test_static.py",
+    "original_sha256": "bbfa05a805c765c791429d7e3a68c3775ef22752c33f22ddadaab6ade1d0ed48",
+    "content": [
+      "\"\"\"Pre-data source,split,prediction and numerical-bound controls.\"\"\"",
+      "from copy import deepcopy",
+      "from fractions import Fraction as Q",
+      "from pathlib import Path",
+      "import sys",
+      "import tempfile",
+      "import unittest",
+      "",
+      "sys.path.insert(0, str(Path(__file__).resolve().parents[1])); import model; import audit; import record; import transfer",
+      "",
+      "FIXTURE = b'RPM CT CP\\n1000 .05 .04\\n1000 .07 .06\\n2000 .08 .06\\n3000 .09 .07\\n4000 .10 .08\\n5000 .11 .09\\n'",
+      "",
+      "class Static(unittest.TestCase):",
+      "    def test_complete_parity(self): self.assertEqual(model.curve(FIXTURE), audit.curve(FIXTURE))",
+      "    def test_duplicate_RPM_kept(self):",
+      "        c = model.curve(FIXTURE); self.assertEqual(c['source_rows'], 6); self.assertEqual(c['calibration_rows'], 3); self.assertEqual(c['evaluation_rows'], 3)",
+      "    def test_grouped_split(self):",
+      "        c = model.curve(FIXTURE); self.assertEqual([r['split'] for r in c['rows']], ['calibration']*3+['evaluation']*3)",
+      "    def test_OLS_group_mean_identity(self):",
+      "        c = model.curve(FIXTURE); self.assertEqual(c['models_exact']['linear']['CT'], ['1/25', '1/50000'])",
+      "    def test_constant_keeps_replicate_weights(self): self.assertEqual(model.curve(FIXTURE)['models_exact']['constant']['CT'], ['1/15', '0'])",
+      "    def test_future_values_do_not_fit(self):",
+      "        changed = FIXTURE.replace(b'3000 .09 .07', b'3000 .9 .7'); self.assertEqual(model.curve(FIXTURE)['models_exact'], model.curve(changed)['models_exact'])",
+      "    def test_original_line_identity(self):",
+      "        rows = FIXTURE.splitlines(); changed = b'\\n'.join([rows[0], rows[-1], *rows[1:-1]])+b'\\n'",
+      "        self.assertEqual(model.parse(changed)[-1]['source_line'], 2); self.assertEqual(model.curve(changed), audit.curve(changed))",
+      "    def test_case_and_blank_lines(self): self.assertEqual(len(model.parse(FIXTURE.replace(b'RPM CT CP', b'\\nrpm Ct Cp\\r\\n'))), 6)",
+      "    def test_header_refusal(self):",
+      "        with self.assertRaises(ValueError): model.parse(FIXTURE.replace(b'RPM CT CP', b'RPM Thrust Power'))",
+      "    def test_extra_column_refused(self):",
+      "        with self.assertRaises(ValueError): model.parse(FIXTURE.replace(b'1000 .05 .04', b'1000 .05 .04 5'))",
+      "    def test_nonfinite_and_quoted_refused(self):",
+      "        for token in (b'NaN', b'Inf', b'True', b'\"0.05\"', b'1e100000000'):",
+      "            raw = FIXTURE.replace(b'.05', token)",
+      "            with self.subTest(token=token), self.assertRaises(ValueError): model.parse(raw)",
+      "            with self.subTest(token=token), self.assertRaises(ValueError): audit.parse(raw)",
+      "    def test_nonpositive_refused(self):",
+      "        for token in (b'0', b'-.05'):",
+      "            with self.subTest(token=token), self.assertRaises(ValueError): model.parse(FIXTURE.replace(b'.05', token))",
+      "    def test_insufficient_groups(self):",
+      "        with self.assertRaises(ValueError): model.parse(b'RPM CT CP\\n1000 .1 .1\\n1000 .1 .1\\n2000 .1 .1\\n2000 .1 .1\\n2000 .1 .1\\n')",
+      "    def test_source_byte_cap(self):",
+      "        with self.assertRaises(ValueError): model.parse(b' '*65537)",
+      "    def test_exact_5percent_boundary(self):",
+      "        raw = b'RPM CT CP\\n1000 .105 .1\\n2000 .105 .1\\n3000 .1 .1\\n4000 .1 .1\\n5000 .1 .1\\n'",
+      "        c = model.curve(raw); self.assertEqual(c['metrics']['constant']['CT']['maximum_absolute_relative_error_exact'], '1/20'); self.assertTrue(c['metrics']['constant']['CT']['within_5percent_max_relative_diagnostic'])",
+      "    def test_above_5percent_retained(self):",
+      "        raw = b'RPM CT CP\\n1000 .105 .1\\n2000 .105 .1\\n3000 .099 .1\\n4000 .099 .1\\n5000 .099 .1\\n'",
+      "        self.assertFalse(model.curve(raw)['metrics']['constant']['CT']['within_5percent_max_relative_diagnostic'])",
+      "    def test_negative_linear_prediction_retained(self):",
+      "        raw = b'RPM CT CP\\n1000 .05 .04\\n2000 .04 .04\\n3000 .03 .04\\n7000 .01 .04\\n8000 .01 .04\\n'",
+      "        c = model.curve(raw); self.assertEqual(c, audit.curve(raw)); self.assertFalse(c['rows'][-1]['linear']['positive_powered_static_prediction']); self.assertLess(Q(c['rows'][-1]['linear']['CT_prediction_exact']), 0)",
+      "    def test_FM_above_one_not_clamped(self):",
+      "        raw = b'RPM CT CP\\n1000 1 .01\\n2000 1 .01\\n3000 1 .01\\n4000 1 .01\\n5000 1 .01\\n'",
+      "        c = model.curve(raw); self.assertEqual(len(c['FM_proved_greater_than_one_rows']), 5); self.assertGreater(c['rows'][0]['FM_pico'][0], 10**12)",
+      "    def test_static_eta_distinct_from_FM(self):",
+      "        c = model.curve(FIXTURE); self.assertEqual(c['static_propulsive_efficiency_exact'], '0'); self.assertGreater(c['rows'][0]['FM_pico'][0], 0)",
+      "    def test_sqrt_exact_zero_and_square(self):",
+      "        self.assertEqual(model.sqrt_bins(Q(0)), [0, 0]); self.assertEqual(model.sqrt_bins(Q(4)), [2*10**12]*2)",
+      "    def test_sqrt_outward_nonsquare(self):",
+      "        a, b = model.sqrt_bins(Q(2)); self.assertLessEqual(Q(a, 10**12)**2, 2); self.assertGreaterEqual(Q(b, 10**12)**2, 2); self.assertEqual(b-a, 1)",
+      "    def test_sqrt_bisection_parity(self):",
+      "        for n in range(1, 41): self.assertEqual(model.sqrt_bins(Q(n, 37)), audit.sqrt_bins(audit.R(n, 37)))",
+      "    def test_pi_identities_overlap(self):",
+      "        a, b = model.PI; c, d = (Q(v.n, v.d) for v in audit.PI); self.assertLess(max(a, c), min(b, d)); self.assertLess(b-a, Q(1, 10**60))",
+      "    def test_independent_pairs(self):",
+      "        self.assertEqual(str(audit.R('-.0125')), '-1/80')",
+      "        with self.assertRaises(ValueError): audit.R(True)",
+      "    def test_duplicate_JSON_refused(self):",
+      "        with self.assertRaises(ValueError): record.loads('{\"a\":1,\"a\":2}')",
+      "    def test_record_exclusive(self):",
+      "        with tempfile.TemporaryDirectory(prefix='ae03-static-control-', dir='{tmp}') as folder:",
+      "            p = Path(folder)/'record.json'; record.write(p, {'a': 1})",
+      "            with self.assertRaises(FileExistsError): record.write(p, {'a': 2})",
+      "    def test_transport_limits(self):",
+      "        args = transfer.command({'id': 'fixture', 'url': 'https://example.invalid/fixture'}, '{tmp}/fixture')",
+      "        self.assertEqual(args[:2], ['curl', '-LsS']); self.assertEqual(args[args.index('--max-filesize')+1], '65536'); self.assertEqual(args[args.index('--retry')+1], '0')",
+      "    def test_header_sanitization(self):",
+      "        code, h = transfer.headers(b'HTTP/2 200\\r\\nContent-Type: text/plain\\r\\nSet-Cookie: fixture\\r\\n')",
+      "        self.assertEqual((code, h), (200, {'content-type': 'text/plain'}))",
+      "",
+      "if __name__ == '__main__': unittest.main()"
+    ]
+  }
+]

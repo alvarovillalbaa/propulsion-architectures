@@ -1,0 +1,1023 @@
+[
+  {
+    "source": "docs/results/2026/11-17/blade-identifiability-development-events.json",
+    "original_sha256": "dd8aa128ed4829d907e33d8fb397c4cb87c231df1db123d5e8be6b6d430c25c4",
+    "content": {
+      "before_seal": true,
+      "events": [
+        {
+          "attempt": 1,
+          "exit_code": 1,
+          "runtime": "existing3.12",
+          "stderr": "...E...\n======================================================================\nERROR: test_pseudo_FE_mode_and_energy_derivative (test_identify.IdentifyTests.test_pseudo_FE_mode_and_energy_derivative)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"{workspace}/propulsion-architectures/successors/blade-identifiability-v1/tests/unit/test_identify.py\", line 39, in test_pseudo_FE_mode_and_energy_derivative\n    source=identify.e.fe_roots(CARD,'1/3','5/6',8,2,'3000')\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"{workspace}/propulsion-architectures/successors/blade-shear-v1/engine.py\", line 172, in fe_roots\n    t,s=parameters(card,nu,kappa_s);p=r.modal.parameters(card,maximum_rpm);K,M,G,_,free=fe_matrices(p['eta'],dec(t),dec(s),n)\n                                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"{workspace}/propulsion-architectures/successors/blade-modes-v1/modal.py\", line 31, in parameters\n    if m['qualified_allowable_Pa'] is not None:raise ValueError('no qualified strength admitted')\n       ~^^^^^^^^^^^^^^^^^^^^^^^^^^\nKeyError: 'qualified_allowable_Pa'\n\n----------------------------------------------------------------------\nRan 7 tests in 0.125s\n\nFAILED (errors=1)\n",
+          "stdout": ""
+        },
+        {
+          "attempt": 2,
+          "correction": "Pseudo fixture completed required null strength and numerical criteria fields;no solver/source-card outcome change.",
+          "exit_code": 1,
+          "runtime": "existing3.12",
+          "stderr": "...E...\n======================================================================\nERROR: test_pseudo_FE_mode_and_energy_derivative (test_identify.IdentifyTests.test_pseudo_FE_mode_and_energy_derivative)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"{workspace}/propulsion-architectures/successors/blade-identifiability-v1/tests/unit/test_identify.py\", line 41, in test_pseudo_FE_mode_and_energy_derivative\n    out=identify.fe_sensitivity(CARD,'1/3','5/6',source)\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"{workspace}/propulsion-architectures/successors/blade-identifiability-v1/identify.py\", line 38, in fe_sensitivity\n    raise ArithmeticError('crossing sensitivity reconstruction failed')\nArithmeticError: crossing sensitivity reconstruction failed\n\n----------------------------------------------------------------------\nRan 7 tests in 0.190s\n\nFAILED (errors=1)\n",
+          "stdout": ""
+        },
+        {
+          "attempt": 3,
+          "diagnostic": "Iterating(K-shift*H)^-1*M has a fixed-shift vector error floor;the correct pencil iteration uses H on the right-hand side.Thresholds unchanged.",
+          "exit_code": 1,
+          "observed_error": "Pseudo-beam reconstruction residual9.5927645166e-19 at fixed shift1e-18,while sensitivity remained positive.",
+          "runtime": "existing3.12"
+        },
+        {
+          "attempt": 4,
+          "correction": "Changed only new inverse iteration right-hand side to H*x;mass normalization retained.",
+          "exit_code": 0,
+          "runtime": "existing3.12",
+          "stderr": ".......\n----------------------------------------------------------------------\nRan 7 tests in 0.191s\n\nOK\n",
+          "stdout": ""
+        }
+      ],
+      "registered_source_card_evaluated": false
+    }
+  },
+  {
+    "source": "docs/results/2026/11-17/centrifugal-stiffening-first-commands.json",
+    "original_sha256": "7f366074b806f03940cc7a10befbe3b079756b737063aebb0aae2e39823f1da1",
+    "content": {
+      "schema": "ae03-centrifugal-first-command-receipts/1.0.0",
+      "study_id": "AE03-centrifugal-stiffening-v1",
+      "scope": "Actual exclusive first captures and optional envelope checks; no first result was replaced.",
+      "primary": {
+        "command": "PYTHONDONTWRITEBYTECODE=1 EXISTING_PYTHON3.12 -B successors/centrifugal-stiffening-v1/study.py --capture --freeze-sha256 2b81a2ae6928639bff3b3349ad85dd5aba363d17c57777a5812d3afbfe079fe5 --source-root .",
+        "working_directory": "propulsion-architectures",
+        "exit_code": 0,
+        "combined_output": "{\"bytes\": 979348, \"exact_replay_bytes_match\": null, \"mode\": \"capture\", \"outside_domain_mesh_outcomes\": 0, \"primary_gate_failures\": [], \"sha256\": \"85df5f0cd3e9a675ff2901f5f0fea9e948458d050ca4e9c1c14e4f287fb71029\", \"status\": \"complete_primary_assessment\", \"target_bytes_met\": true}\n"
+      },
+      "independent": {
+        "command": "PYTHONDONTWRITEBYTECODE=1 EXISTING_PYTHON3.12 -B successors/centrifugal-stiffening-v1/independent_check.py --capture --freeze-sha256 2b81a2ae6928639bff3b3349ad85dd5aba363d17c57777a5812d3afbfe079fe5 --study-sha256 85df5f0cd3e9a675ff2901f5f0fea9e948458d050ca4e9c1c14e4f287fb71029 --source-root .",
+        "working_directory": "propulsion-architectures",
+        "live_session_id_first_observed": 76525,
+        "same_session_polled_to_terminal": true,
+        "exit_code": 0,
+        "combined_output": "{\"audited_primary_slots\": 18, \"bytes\": 490690, \"comparisons\": 22141, \"errors\": 0, \"references\": 6, \"report_raw_sha256\": \"ff4aa681496d02674722dff18b5905a30c1c82759804fd55328f5ecd55495dad\", \"status\": \"PASS\"}\n",
+        "restarted_on_observation_timeout": false
+      },
+      "FND_envelope": {
+        "capture": {
+          "exit_code": 0,
+          "combined_output": "{\"FND_envelopes\": 1, \"artifact_sha256\": \"3709d081f476823aaa0801ac51d4c983cff27b3186c6360be6ce52961acb4e0f\", \"dependencies_installed\": false, \"domain_physics_verified_by_FND\": false, \"payload_sha256\": \"85df5f0cd3e9a675ff2901f5f0fea9e948458d050ca4e9c1c14e4f287fb71029\", \"status\": \"PASS_ENVELOPE_ONLY\", \"tamper_denials\": 3}\n"
+        },
+        "replay_checks": [
+          {
+            "runtime": "existing Python3.12.14 environment",
+            "condition": "fulfilled",
+            "exit_code": 0,
+            "combined_output": "{\"FND_envelopes\": 1, \"artifact_sha256\": \"3709d081f476823aaa0801ac51d4c983cff27b3186c6360be6ce52961acb4e0f\", \"dependencies_installed\": false, \"domain_physics_verified_by_FND\": false, \"payload_sha256\": \"85df5f0cd3e9a675ff2901f5f0fea9e948458d050ca4e9c1c14e4f287fb71029\", \"status\": \"PASS_ENVELOPE_ONLY\", \"tamper_denials\": 3}\n"
+          },
+          {
+            "runtime": "base Python3.11.16",
+            "condition": "fulfilled",
+            "exit_code": 1,
+            "combined_output": "Traceback (most recent call last):\n  File \"{workspace}/propulsion-architectures/docs/results/2026/11-17/check_centrifugal_artifact.py\", line 88, in <module>\n    print(json.dumps(check(args.freeze_sha256, args.capture), sort_keys=True))\n                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"{workspace}/propulsion-architectures/docs/results/2026/11-17/check_centrifugal_artifact.py\", line 60, in check\n    from research_contracts import validate, verify_payloads\n  File \"{workspace}/research-contracts/src/research_contracts/__init__.py\", line 3, in <module>\n    from .validator import validate, validate_bundle, verify_payloads\n  File \"{workspace}/research-contracts/src/research_contracts/validator.py\", line 19, in <module>\n    from jsonschema import Draft202012Validator, FormatChecker\nModuleNotFoundError: No module named 'jsonschema'\n"
+          }
+        ],
+        "status": "PASS_IN_AVAILABLE_EXISTING_3_12_ENVIRONMENT_WITH_EXPLICIT_3_11_DEPENDENCY_LIMIT",
+        "versions_3_12": {
+          "jsonschema": "4.24.0",
+          "referencing": "0.30.2"
+        },
+        "python_3_11_limit": "The optional FND adapter cannot import jsonschema in base Python3.11. No dependency was installed. Pure-stdlib model/auditor replay is separate.",
+        "domain_physics_verified_by_FND": false,
+        "artifact_replay_semantics": "Parsed envelope fields and raw payload digest; not byte-exact envelope reserialization."
+      },
+      "limits": [
+        "Combined tool output is retained as captured; separate stdout/stderr streams are not claimed.",
+        "Both first scientific captures returned exit0. The optional3.11 envelope dependency failure is retained and is not relabeled as a pass.",
+        "No new environment, installation, source export, publication or physical operation."
+      ]
+    }
+  },
+  {
+    "source": "docs/results/2026/11-17/centrifugal-stiffening-independent-authored-checks-v1.0.1.json",
+    "original_sha256": "5658bca89b87fbfb2e28eddec4d165ea5ab905d12ba6b6cc7d168381d47fbcb1",
+    "content": {
+      "checks": [
+        {
+          "PYTHONDONTWRITEBYTECODE": "1",
+          "command": [
+            "python3.12",
+            "-B",
+            "{workspace}/propulsion-architectures/docs/results/2026/11-17/check_centrifugal_independent_authored_v1.py",
+            "--expected-primary-sha256",
+            "cdf4fe0b4c08d2ed129bc7f22bf033133bac2b0e5c36ae21e9b073ad963236a5",
+            "--expected-independent-sha256",
+            "2945da7ecd89a68bc564173f9a52b1648fb9fb149a5989d9169477582feba3ae"
+          ],
+          "exit_code": 0,
+          "stderr": "",
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stdout_bytes": 3329,
+          "stdout_sha256": "fcd6a9d224c7f76997b85e67ea47d37c27d207a7df21b0f7f732e2fe3b9c8a39"
+        },
+        {
+          "PYTHONDONTWRITEBYTECODE": "1",
+          "command": [
+            "python3.11",
+            "-B",
+            "{workspace}/propulsion-architectures/docs/results/2026/11-17/check_centrifugal_independent_authored_v1.py",
+            "--expected-primary-sha256",
+            "cdf4fe0b4c08d2ed129bc7f22bf033133bac2b0e5c36ae21e9b073ad963236a5",
+            "--expected-independent-sha256",
+            "2945da7ecd89a68bc564173f9a52b1648fb9fb149a5989d9169477582feba3ae"
+          ],
+          "exit_code": 0,
+          "stderr": "",
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stdout_bytes": 3329,
+          "stdout_sha256": "fcd6a9d224c7f76997b85e67ea47d37c27d207a7df21b0f7f732e2fe3b9c8a39"
+        }
+      ],
+      "comparison_excludes_only": [
+        "independent_sha256",
+        "reference_payload_sha256"
+      ],
+      "cross_runtime_stdout_identical": true,
+      "large_raw_payload_written": false,
+      "limits": [
+        "Same authored r0.04/L.3/c.03/h.003/rho2700/E7e10/F1/RPM1200 uniform profile, not the registered six-case NASA matrix.",
+        "This final-source linkage repeats exactly the existing fixture and eight negative probes; no new fixture, tolerance or scientific claim.",
+        "Reference payload digest changes with its checker source identity; numerical reference/profile values are unchanged."
+      ],
+      "model_calls_per_runtime": {
+        "authored_independent_reference": 1,
+        "authored_primary": 1
+      },
+      "numeric_audit_and_primary_payload_match_previous_checkpoint": true,
+      "output": {
+        "authored_primary_solves": 1,
+        "authored_reference_solves": 1,
+        "card_sha256": "a48f6a64da87f3693a9904d003d3f0795356f80717c8e0236894aaecaee75966",
+        "case_sha256": "0cd9baaad85ecd830a00a45e7190524fc0c5c4a0d44428a298b12bf94ddf0fb2",
+        "forgery_denials": {
+          "bending_energy": {
+            "class": "AssertionError",
+            "comparisons_before_refusal": 1815,
+            "reason": "reported FE polynomial integral bending_energy_J"
+          },
+          "domain_flag": {
+            "class": "AssertionError",
+            "comparisons_before_refusal": 1833,
+            "reason": "declared FE-domain flag small_slope"
+          },
+          "domain_measure": {
+            "class": "AssertionError",
+            "comparisons_before_refusal": 1829,
+            "reason": "FE applicability measure max_abs_slope_rad"
+          },
+          "missing_element": {
+            "class": "AssertionError",
+            "comparisons_before_refusal": 10,
+            "reason": "all scheduled nodes and elements retained"
+          },
+          "surface_stress": {
+            "class": "AssertionError",
+            "comparisons_before_refusal": 222,
+            "reason": "nominal FE stress from axial force and curvature"
+          },
+          "truncated_nodes": {
+            "class": "AssertionError",
+            "comparisons_before_refusal": 10,
+            "reason": "all scheduled nodes and elements retained"
+          },
+          "wrong_case_identity": {
+            "class": "AssertionError",
+            "comparisons_before_refusal": 1,
+            "reason": "primary case/mesh identity"
+          },
+          "wrong_primary_source": {
+            "class": "AssertionError",
+            "comparisons_before_refusal": 2,
+            "reason": "actual mechanics implementation pin"
+          }
+        },
+        "harness_sha256": "ad964087790ced408633574da6d87e24b032f9f29ea73625cae799e2df1e433b",
+        "independent_sha256": "2945da7ecd89a68bc564173f9a52b1648fb9fb149a5989d9169477582feba3ae",
+        "limits": "Only authored numerical integration and metadata/numeric negative probes; no registered main outcomes, new measurements, source export or physical-validation claim.",
+        "positive_comparisons": 1849,
+        "primary_elements": 64,
+        "primary_payload_sha256": "da9015329a8f2e4f1354d07da47ea2a5b64b1c2425fe18c151dd2f78ef9eb362",
+        "primary_sha256": "cdf4fe0b4c08d2ed129bc7f22bf033133bac2b0e5c36ae21e9b073ad963236a5",
+        "profile_audit": {
+          "continuum_gates_applied": true,
+          "domain_status": "within_authored_1D_domain",
+          "elements": 64,
+          "field_structure_and_arithmetic": "passed",
+          "independent_returned_field_weak_residual": "5.009829710038378321063666936980700491695473225676424685772096794379329936422784871706322335743484908E-46",
+          "scaled_continuum_errors": {
+            "curvature": "0.0000482983952560351684747448379071893341641600141853618964392615459876864654511348788426010651961063025",
+            "displacement": "6.60342481600864109953281553172057315502050625207629890564194390435269696765301090849584137175E-11",
+            "energy": "1.11487685725287246064176542655133389785427966029584188556716849539515900950303543497489008305E-10",
+            "root_reaction_moment": "4.145527924977488020039227759893301604831728107180537839957650366980155223911012577895166546666666667E-10",
+            "slope": "7.780780474022608430685032637641765582011954496264433619185128951695665325649511628757661768E-11"
+          }
+        },
+        "raw_payload_written": false,
+        "reference_max_error_bound": "2.117858279768069835014248980671082071179684755361364941645181896545983472244675856443772984078608409E-41",
+        "reference_payload_sha256": "4bb0412677220a48eb4c411b9d6c9c6112c6cf789a0a3e84861965163a91d909",
+        "reference_terms": 24,
+        "registered_cases_solved": 0,
+        "registered_matrix_read": false,
+        "schema": "ae03-centrifugal-independent-authored/1.0.0",
+        "sources_unchanged": true,
+        "status": "AUTHORED_ONLY_PASS"
+      },
+      "previous_receipt": {
+        "path": "docs/results/2026/11-17/centrifugal-stiffening-independent-authored-checks.json",
+        "preserved": true,
+        "raw_sha256": "35702cbaa182e67be47550c5256d9cc1d729b208176805daa6248876110c31ad"
+      },
+      "recorded_at_utc": "2026-11-17T07:31:39.478810+00:00",
+      "registered_cases_solved": 0,
+      "registered_matrix_read": false,
+      "schema": "ae03-centrifugal-independent-authored-command/1.0.1",
+      "second_output": null,
+      "source_sha256": {
+        "authored_harness": "ad964087790ced408633574da6d87e24b032f9f29ea73625cae799e2df1e433b",
+        "independent_check.py": "2945da7ecd89a68bc564173f9a52b1648fb9fb149a5989d9169477582feba3ae",
+        "mechanics.py": "cdf4fe0b4c08d2ed129bc7f22bf033133bac2b0e5c36ae21e9b073ad963236a5"
+      },
+      "sources_unchanged": true,
+      "status": "AUTHORED_ONLY_FINAL_SOURCE_PASS"
+    }
+  },
+  {
+    "source": "docs/results/2026/11-17/centrifugal-stiffening-independent-authored-checks.json",
+    "original_sha256": "35702cbaa182e67be47550c5256d9cc1d729b208176805daa6248876110c31ad",
+    "content": {
+      "checks": [
+        {
+          "PYTHONDONTWRITEBYTECODE": "1",
+          "command": [
+            "python3.12",
+            "-B",
+            "{workspace}/propulsion-architectures/docs/results/2026/11-17/check_centrifugal_independent_authored_v1.py",
+            "--expected-primary-sha256",
+            "cdf4fe0b4c08d2ed129bc7f22bf033133bac2b0e5c36ae21e9b073ad963236a5",
+            "--expected-independent-sha256",
+            "1f783d6bbb4324053b877a867aa94be4ee6e39ec7430f9a6a958b2f8a370232e"
+          ],
+          "exit_code": 0,
+          "stderr": "",
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stdout": "{\"authored_primary_solves\": 1, \"authored_reference_solves\": 1, \"card_sha256\": \"a48f6a64da87f3693a9904d003d3f0795356f80717c8e0236894aaecaee75966\", \"case_sha256\": \"0cd9baaad85ecd830a00a45e7190524fc0c5c4a0d44428a298b12bf94ddf0fb2\", \"forgery_denials\": {\"bending_energy\": {\"class\": \"AssertionError\", \"comparisons_before_refusal\": 1815, \"reason\": \"reported FE polynomial integral bending_energy_J\"}, \"domain_flag\": {\"class\": \"AssertionError\", \"comparisons_before_refusal\": 1833, \"reason\": \"declared FE-domain flag small_slope\"}, \"domain_measure\": {\"class\": \"AssertionError\", \"comparisons_before_refusal\": 1829, \"reason\": \"FE applicability measure max_abs_slope_rad\"}, \"missing_element\": {\"class\": \"AssertionError\", \"comparisons_before_refusal\": 10, \"reason\": \"all scheduled nodes and elements retained\"}, \"surface_stress\": {\"class\": \"AssertionError\", \"comparisons_before_refusal\": 222, \"reason\": \"nominal FE stress from axial force and curvature\"}, \"truncated_nodes\": {\"class\": \"AssertionError\", \"comparisons_before_refusal\": 10, \"reason\": \"all scheduled nodes and elements retained\"}, \"wrong_case_identity\": {\"class\": \"AssertionError\", \"comparisons_before_refusal\": 1, \"reason\": \"primary case/mesh identity\"}, \"wrong_primary_source\": {\"class\": \"AssertionError\", \"comparisons_before_refusal\": 2, \"reason\": \"actual mechanics implementation pin\"}}, \"harness_sha256\": \"ad964087790ced408633574da6d87e24b032f9f29ea73625cae799e2df1e433b\", \"independent_sha256\": \"1f783d6bbb4324053b877a867aa94be4ee6e39ec7430f9a6a958b2f8a370232e\", \"limits\": \"Only authored numerical integration and metadata/numeric negative probes; no registered main outcomes, new measurements, source export or physical-validation claim.\", \"positive_comparisons\": 1849, \"primary_elements\": 64, \"primary_payload_sha256\": \"da9015329a8f2e4f1354d07da47ea2a5b64b1c2425fe18c151dd2f78ef9eb362\", \"primary_sha256\": \"cdf4fe0b4c08d2ed129bc7f22bf033133bac2b0e5c36ae21e9b073ad963236a5\", \"profile_audit\": {\"continuum_gates_applied\": true, \"domain_status\": \"within_authored_1D_domain\", \"elements\": 64, \"field_structure_and_arithmetic\": \"passed\", \"independent_returned_field_weak_residual\": \"5.009829710038378321063666936980700491695473225676424685772096794379329936422784871706322335743484908E-46\", \"scaled_continuum_errors\": {\"curvature\": \"0.0000482983952560351684747448379071893341641600141853618964392615459876864654511348788426010651961063025\", \"displacement\": \"6.60342481600864109953281553172057315502050625207629890564194390435269696765301090849584137175E-11\", \"energy\": \"1.11487685725287246064176542655133389785427966029584188556716849539515900950303543497489008305E-10\", \"root_reaction_moment\": \"4.145527924977488020039227759893301604831728107180537839957650366980155223911012577895166546666666667E-10\", \"slope\": \"7.780780474022608430685032637641765582011954496264433619185128951695665325649511628757661768E-11\"}}, \"raw_payload_written\": false, \"reference_max_error_bound\": \"2.117858279768069835014248980671082071179684755361364941645181896545983472244675856443772984078608409E-41\", \"reference_payload_sha256\": \"8b7fc1c6bb325d34580a4c1f6827010987c7128dfa5eb6e868b10ffa3c9d5c8b\", \"reference_terms\": 24, \"registered_cases_solved\": 0, \"registered_matrix_read\": false, \"schema\": \"ae03-centrifugal-independent-authored/1.0.0\", \"sources_unchanged\": true, \"status\": \"AUTHORED_ONLY_PASS\"}\n",
+          "stdout_json": {
+            "authored_primary_solves": 1,
+            "authored_reference_solves": 1,
+            "card_sha256": "a48f6a64da87f3693a9904d003d3f0795356f80717c8e0236894aaecaee75966",
+            "case_sha256": "0cd9baaad85ecd830a00a45e7190524fc0c5c4a0d44428a298b12bf94ddf0fb2",
+            "forgery_denials": {
+              "bending_energy": {
+                "class": "AssertionError",
+                "comparisons_before_refusal": 1815,
+                "reason": "reported FE polynomial integral bending_energy_J"
+              },
+              "domain_flag": {
+                "class": "AssertionError",
+                "comparisons_before_refusal": 1833,
+                "reason": "declared FE-domain flag small_slope"
+              },
+              "domain_measure": {
+                "class": "AssertionError",
+                "comparisons_before_refusal": 1829,
+                "reason": "FE applicability measure max_abs_slope_rad"
+              },
+              "missing_element": {
+                "class": "AssertionError",
+                "comparisons_before_refusal": 10,
+                "reason": "all scheduled nodes and elements retained"
+              },
+              "surface_stress": {
+                "class": "AssertionError",
+                "comparisons_before_refusal": 222,
+                "reason": "nominal FE stress from axial force and curvature"
+              },
+              "truncated_nodes": {
+                "class": "AssertionError",
+                "comparisons_before_refusal": 10,
+                "reason": "all scheduled nodes and elements retained"
+              },
+              "wrong_case_identity": {
+                "class": "AssertionError",
+                "comparisons_before_refusal": 1,
+                "reason": "primary case/mesh identity"
+              },
+              "wrong_primary_source": {
+                "class": "AssertionError",
+                "comparisons_before_refusal": 2,
+                "reason": "actual mechanics implementation pin"
+              }
+            },
+            "harness_sha256": "ad964087790ced408633574da6d87e24b032f9f29ea73625cae799e2df1e433b",
+            "independent_sha256": "1f783d6bbb4324053b877a867aa94be4ee6e39ec7430f9a6a958b2f8a370232e",
+            "limits": "Only authored numerical integration and metadata/numeric negative probes; no registered main outcomes, new measurements, source export or physical-validation claim.",
+            "positive_comparisons": 1849,
+            "primary_elements": 64,
+            "primary_payload_sha256": "da9015329a8f2e4f1354d07da47ea2a5b64b1c2425fe18c151dd2f78ef9eb362",
+            "primary_sha256": "cdf4fe0b4c08d2ed129bc7f22bf033133bac2b0e5c36ae21e9b073ad963236a5",
+            "profile_audit": {
+              "continuum_gates_applied": true,
+              "domain_status": "within_authored_1D_domain",
+              "elements": 64,
+              "field_structure_and_arithmetic": "passed",
+              "independent_returned_field_weak_residual": "5.009829710038378321063666936980700491695473225676424685772096794379329936422784871706322335743484908E-46",
+              "scaled_continuum_errors": {
+                "curvature": "0.0000482983952560351684747448379071893341641600141853618964392615459876864654511348788426010651961063025",
+                "displacement": "6.60342481600864109953281553172057315502050625207629890564194390435269696765301090849584137175E-11",
+                "energy": "1.11487685725287246064176542655133389785427966029584188556716849539515900950303543497489008305E-10",
+                "root_reaction_moment": "4.145527924977488020039227759893301604831728107180537839957650366980155223911012577895166546666666667E-10",
+                "slope": "7.780780474022608430685032637641765582011954496264433619185128951695665325649511628757661768E-11"
+              }
+            },
+            "raw_payload_written": false,
+            "reference_max_error_bound": "2.117858279768069835014248980671082071179684755361364941645181896545983472244675856443772984078608409E-41",
+            "reference_payload_sha256": "8b7fc1c6bb325d34580a4c1f6827010987c7128dfa5eb6e868b10ffa3c9d5c8b",
+            "reference_terms": 24,
+            "registered_cases_solved": 0,
+            "registered_matrix_read": false,
+            "schema": "ae03-centrifugal-independent-authored/1.0.0",
+            "sources_unchanged": true,
+            "status": "AUTHORED_ONLY_PASS"
+          },
+          "stdout_sha256": "fd03d122036c3d325671b1a7f4fbe24a285f2ab3fadc6277531217e6af90fa65"
+        },
+        {
+          "PYTHONDONTWRITEBYTECODE": "1",
+          "command": [
+            "python3.11",
+            "-B",
+            "{workspace}/propulsion-architectures/docs/results/2026/11-17/check_centrifugal_independent_authored_v1.py",
+            "--expected-primary-sha256",
+            "cdf4fe0b4c08d2ed129bc7f22bf033133bac2b0e5c36ae21e9b073ad963236a5",
+            "--expected-independent-sha256",
+            "1f783d6bbb4324053b877a867aa94be4ee6e39ec7430f9a6a958b2f8a370232e"
+          ],
+          "exit_code": 0,
+          "stderr": "",
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stdout": "{\"authored_primary_solves\": 1, \"authored_reference_solves\": 1, \"card_sha256\": \"a48f6a64da87f3693a9904d003d3f0795356f80717c8e0236894aaecaee75966\", \"case_sha256\": \"0cd9baaad85ecd830a00a45e7190524fc0c5c4a0d44428a298b12bf94ddf0fb2\", \"forgery_denials\": {\"bending_energy\": {\"class\": \"AssertionError\", \"comparisons_before_refusal\": 1815, \"reason\": \"reported FE polynomial integral bending_energy_J\"}, \"domain_flag\": {\"class\": \"AssertionError\", \"comparisons_before_refusal\": 1833, \"reason\": \"declared FE-domain flag small_slope\"}, \"domain_measure\": {\"class\": \"AssertionError\", \"comparisons_before_refusal\": 1829, \"reason\": \"FE applicability measure max_abs_slope_rad\"}, \"missing_element\": {\"class\": \"AssertionError\", \"comparisons_before_refusal\": 10, \"reason\": \"all scheduled nodes and elements retained\"}, \"surface_stress\": {\"class\": \"AssertionError\", \"comparisons_before_refusal\": 222, \"reason\": \"nominal FE stress from axial force and curvature\"}, \"truncated_nodes\": {\"class\": \"AssertionError\", \"comparisons_before_refusal\": 10, \"reason\": \"all scheduled nodes and elements retained\"}, \"wrong_case_identity\": {\"class\": \"AssertionError\", \"comparisons_before_refusal\": 1, \"reason\": \"primary case/mesh identity\"}, \"wrong_primary_source\": {\"class\": \"AssertionError\", \"comparisons_before_refusal\": 2, \"reason\": \"actual mechanics implementation pin\"}}, \"harness_sha256\": \"ad964087790ced408633574da6d87e24b032f9f29ea73625cae799e2df1e433b\", \"independent_sha256\": \"1f783d6bbb4324053b877a867aa94be4ee6e39ec7430f9a6a958b2f8a370232e\", \"limits\": \"Only authored numerical integration and metadata/numeric negative probes; no registered main outcomes, new measurements, source export or physical-validation claim.\", \"positive_comparisons\": 1849, \"primary_elements\": 64, \"primary_payload_sha256\": \"da9015329a8f2e4f1354d07da47ea2a5b64b1c2425fe18c151dd2f78ef9eb362\", \"primary_sha256\": \"cdf4fe0b4c08d2ed129bc7f22bf033133bac2b0e5c36ae21e9b073ad963236a5\", \"profile_audit\": {\"continuum_gates_applied\": true, \"domain_status\": \"within_authored_1D_domain\", \"elements\": 64, \"field_structure_and_arithmetic\": \"passed\", \"independent_returned_field_weak_residual\": \"5.009829710038378321063666936980700491695473225676424685772096794379329936422784871706322335743484908E-46\", \"scaled_continuum_errors\": {\"curvature\": \"0.0000482983952560351684747448379071893341641600141853618964392615459876864654511348788426010651961063025\", \"displacement\": \"6.60342481600864109953281553172057315502050625207629890564194390435269696765301090849584137175E-11\", \"energy\": \"1.11487685725287246064176542655133389785427966029584188556716849539515900950303543497489008305E-10\", \"root_reaction_moment\": \"4.145527924977488020039227759893301604831728107180537839957650366980155223911012577895166546666666667E-10\", \"slope\": \"7.780780474022608430685032637641765582011954496264433619185128951695665325649511628757661768E-11\"}}, \"raw_payload_written\": false, \"reference_max_error_bound\": \"2.117858279768069835014248980671082071179684755361364941645181896545983472244675856443772984078608409E-41\", \"reference_payload_sha256\": \"8b7fc1c6bb325d34580a4c1f6827010987c7128dfa5eb6e868b10ffa3c9d5c8b\", \"reference_terms\": 24, \"registered_cases_solved\": 0, \"registered_matrix_read\": false, \"schema\": \"ae03-centrifugal-independent-authored/1.0.0\", \"sources_unchanged\": true, \"status\": \"AUTHORED_ONLY_PASS\"}\n",
+          "stdout_json": {
+            "authored_primary_solves": 1,
+            "authored_reference_solves": 1,
+            "card_sha256": "a48f6a64da87f3693a9904d003d3f0795356f80717c8e0236894aaecaee75966",
+            "case_sha256": "0cd9baaad85ecd830a00a45e7190524fc0c5c4a0d44428a298b12bf94ddf0fb2",
+            "forgery_denials": {
+              "bending_energy": {
+                "class": "AssertionError",
+                "comparisons_before_refusal": 1815,
+                "reason": "reported FE polynomial integral bending_energy_J"
+              },
+              "domain_flag": {
+                "class": "AssertionError",
+                "comparisons_before_refusal": 1833,
+                "reason": "declared FE-domain flag small_slope"
+              },
+              "domain_measure": {
+                "class": "AssertionError",
+                "comparisons_before_refusal": 1829,
+                "reason": "FE applicability measure max_abs_slope_rad"
+              },
+              "missing_element": {
+                "class": "AssertionError",
+                "comparisons_before_refusal": 10,
+                "reason": "all scheduled nodes and elements retained"
+              },
+              "surface_stress": {
+                "class": "AssertionError",
+                "comparisons_before_refusal": 222,
+                "reason": "nominal FE stress from axial force and curvature"
+              },
+              "truncated_nodes": {
+                "class": "AssertionError",
+                "comparisons_before_refusal": 10,
+                "reason": "all scheduled nodes and elements retained"
+              },
+              "wrong_case_identity": {
+                "class": "AssertionError",
+                "comparisons_before_refusal": 1,
+                "reason": "primary case/mesh identity"
+              },
+              "wrong_primary_source": {
+                "class": "AssertionError",
+                "comparisons_before_refusal": 2,
+                "reason": "actual mechanics implementation pin"
+              }
+            },
+            "harness_sha256": "ad964087790ced408633574da6d87e24b032f9f29ea73625cae799e2df1e433b",
+            "independent_sha256": "1f783d6bbb4324053b877a867aa94be4ee6e39ec7430f9a6a958b2f8a370232e",
+            "limits": "Only authored numerical integration and metadata/numeric negative probes; no registered main outcomes, new measurements, source export or physical-validation claim.",
+            "positive_comparisons": 1849,
+            "primary_elements": 64,
+            "primary_payload_sha256": "da9015329a8f2e4f1354d07da47ea2a5b64b1c2425fe18c151dd2f78ef9eb362",
+            "primary_sha256": "cdf4fe0b4c08d2ed129bc7f22bf033133bac2b0e5c36ae21e9b073ad963236a5",
+            "profile_audit": {
+              "continuum_gates_applied": true,
+              "domain_status": "within_authored_1D_domain",
+              "elements": 64,
+              "field_structure_and_arithmetic": "passed",
+              "independent_returned_field_weak_residual": "5.009829710038378321063666936980700491695473225676424685772096794379329936422784871706322335743484908E-46",
+              "scaled_continuum_errors": {
+                "curvature": "0.0000482983952560351684747448379071893341641600141853618964392615459876864654511348788426010651961063025",
+                "displacement": "6.60342481600864109953281553172057315502050625207629890564194390435269696765301090849584137175E-11",
+                "energy": "1.11487685725287246064176542655133389785427966029584188556716849539515900950303543497489008305E-10",
+                "root_reaction_moment": "4.145527924977488020039227759893301604831728107180537839957650366980155223911012577895166546666666667E-10",
+                "slope": "7.780780474022608430685032637641765582011954496264433619185128951695665325649511628757661768E-11"
+              }
+            },
+            "raw_payload_written": false,
+            "reference_max_error_bound": "2.117858279768069835014248980671082071179684755361364941645181896545983472244675856443772984078608409E-41",
+            "reference_payload_sha256": "8b7fc1c6bb325d34580a4c1f6827010987c7128dfa5eb6e868b10ffa3c9d5c8b",
+            "reference_terms": 24,
+            "registered_cases_solved": 0,
+            "registered_matrix_read": false,
+            "schema": "ae03-centrifugal-independent-authored/1.0.0",
+            "sources_unchanged": true,
+            "status": "AUTHORED_ONLY_PASS"
+          },
+          "stdout_sha256": "fd03d122036c3d325671b1a7f4fbe24a285f2ab3fadc6277531217e6af90fa65"
+        }
+      ],
+      "cross_runtime_stdout_identical": true,
+      "large_raw_payload_written": false,
+      "limits": [
+        "An external harness imports the two owned new implementations to generate one nonregistered test profile; the independent checker imports no primary solver.",
+        "All mutations reuse the same in-memory payload/reference; no additional solve or main capture.",
+        "No physical validation or strength/life inference."
+      ],
+      "model_calls_per_runtime": {
+        "authored_independent_reference": 1,
+        "authored_primary": 1
+      },
+      "recorded_at_utc": "2026-11-17T07:28:04.639716+00:00",
+      "registered_cases_solved": 0,
+      "registered_matrix_read": false,
+      "schema": "ae03-centrifugal-independent-authored-command/1.0.0",
+      "source_sha256": {
+        "authored_harness": "ad964087790ced408633574da6d87e24b032f9f29ea73625cae799e2df1e433b",
+        "independent_check.py": "1f783d6bbb4324053b877a867aa94be4ee6e39ec7430f9a6a958b2f8a370232e",
+        "mechanics.py": "cdf4fe0b4c08d2ed129bc7f22bf033133bac2b0e5c36ae21e9b073ad963236a5"
+      },
+      "sources_unchanged": true,
+      "status": "AUTHORED_ONLY_PASS"
+    }
+  },
+  {
+    "source": "docs/results/2026/11-17/centrifugal-stiffening-independent-development.json",
+    "original_sha256": "20d7b9a9f157319ec909ef25f403e17e019337b429cbf44e9d3b9ab11911ab7a",
+    "content": {
+      "schema": "ae03-centrifugal-independent-development/1.0.0",
+      "created_at_utc": "2026-11-17T07:29:58Z",
+      "classification": "Prospective authored numerical development; no registered experiment or physical validation",
+      "source": "successors/centrifugal-stiffening-v1/independent_check.py",
+      "final_source_sha256": "2945da7ecd89a68bc564173f9a52b1648fb9fb149a5989d9169477582feba3ae",
+      "final_source_bytes": 67374,
+      "registered_matrix_read_or_evaluated": false,
+      "registered_cases_solved": 0,
+      "registered_results_directory_absent_at_check": true,
+      "methods": {
+        "continuum_reference": "Exact Fraction Volterra/Picard slope-boundary polynomials; factorial/geometric rigorous remainders, positive tensile denominator, independently integrated displacement, reactions and incremental energies. No FE assembly, quadrature, primary or parent solver import.",
+        "returned_FE_profile_audit": "Reconstruct returned cubic Hermite fields from node deflections/slopes; analytically integrate energy, load work, restoring moment and all generalized virtual-test residuals. Verify both interface curvature sides, centrifugal force, all surface stress candidates, extrema and numerical domain metadata. This is consistency of declared FE fields, not a second FE solve or a continuum strength bound.",
+        "rounding": "Exact Fraction computation with fully specified private Decimal100 contexts only at point/outward interval serialization. Fixed finite pi token defines the declared numerical model; it is not physical input precision."
+      },
+      "optimization": {
+        "earlier_math_source_sha256": "e04bf8e96985896556b29be03883e835e6ab84654d7b0f22c8e29c219cc67546",
+        "optimized_math_checkpoint_sha256": "543c7fad7bc453f01be950ca7c6313afed01b913a03a24e0130eabba79cfe067",
+        "earlier_reference_elapsed_seconds": 33.88300533298752,
+        "optimized_reference_elapsed_seconds": 6.664441458007786,
+        "each_reference_canonical_bytes": 79231,
+        "numeric_payload_sha256_excluding_only_source_sha256": "3b35a7d464c24f7f8827fc7f728cde1c6a02aa3795f0862978da8cd0e45a722a",
+        "payload_numeric_identity_observed": true,
+        "optimization": "Cached least-common-denominator integer coefficients; exact integer convolution, weighted integer integration and integer Horner, followed by Fraction reduction. Equations and certificate bounds unchanged.",
+        "timing_limits": "One authored reference before/after exact optimization; host timings are observations, not performance or physical claims. No raw reference payload or earlier source archive was written. The recorded source hashes and numerical-payload identity are the retained development evidence.",
+        "authored_fixture": {
+          "geometry": {
+            "root_radius_m": ".04",
+            "span_m": ".3",
+            "chord_m": ".03",
+            "thickness_m": ".003"
+          },
+          "density_kg_m3": "2700",
+          "youngs_modulus_Pa": "70000000000",
+          "temperature_K": "290",
+          "total_force_N": "1",
+          "rpm": "1200",
+          "load_shape": "uniform"
+        },
+        "reference_terms": 24,
+        "normalized_max_error_bound": "2.117858279768069835014248980671082071179684755361364941645181896545983472244675856443772984078608409E-41"
+      },
+      "self_checks": [
+        {
+          "command": "PYTHONDONTWRITEBYTECODE=1 {python312} -B successors/centrifugal-stiffening-v1/independent_check.py --self-test",
+          "runtime": "Python 3.12.14",
+          "working_directory": "propulsion-architectures",
+          "exit_code": 0,
+          "stdout": "{\"authored_checks\": 49, \"method\": \"rational_Volterra_Picard_with_factorial_geometric_tail_bounds\", \"registered_cases_solved\": 0, \"status\": \"PASS\"}\n",
+          "stderr": ""
+        },
+        {
+          "command": "PYTHONDONTWRITEBYTECODE=1 {bin}/python3.11 -B successors/centrifugal-stiffening-v1/independent_check.py --self-test",
+          "runtime": "Python 3.11.16",
+          "working_directory": "propulsion-architectures",
+          "exit_code": 0,
+          "stdout": "{\"authored_checks\": 49, \"method\": \"rational_Volterra_Picard_with_factorial_geometric_tail_bounds\", \"registered_cases_solved\": 0, \"status\": \"PASS\"}\n",
+          "stderr": ""
+        }
+      ],
+      "self_check_scope": [
+        "Forty mathematical checks passed on both runtimes before metadata integration: exact zero-spin uniform/triangular solutions; constant-tension hyperbolic solution; zero load; tail refusal; exact convolution/integration/Horner equivalence; manufactured variable-tension solution.",
+        "Manufactured solution theta=t-t^2+t^3/3, n=1-t^2, forcing=theta''-n*theta: rigorous point/derivative/displacement enclosures at 0, 1/3, 1/2, 1; exact initial slope coefficient1, tip theta1/3 and normalized deflection1/4.",
+        "Nine added pure metadata/strict-JSON checks: exact18/6 authored slot matrix; reject missing mesh, wrong case, boolean mesh, missing comparison, duplicate JSON key, NaN, overflow-to-infinity JSON number and boolean/integer alias. These do not read a registered forcing, card or matrix."
+      ],
+      "positive_field_and_adversarial_integration": {
+        "receipt": "docs/results/2026/11-17/centrifugal-stiffening-independent-authored-checks.json",
+        "receipt_sha256": "35702cbaa182e67be47550c5256d9cc1d729b208176805daa6248876110c31ad",
+        "checked_source_sha256": "1f783d6bbb4324053b877a867aa94be4ee6e39ec7430f9a6a958b2f8a370232e",
+        "comparisons_per_runtime": 1849,
+        "JSON_decoupled_forgery_denials_per_runtime": 8,
+        "runtimes": [
+          "3.12.14",
+          "3.11.16"
+        ],
+        "stdout_identical": true,
+        "changes_after_that_checkpoint": "Only the nine pure metadata/JSON selfchecks were added to self_test; continuum, profile audit, whole-study audit, intake and CLI functions were unchanged. The authored integration receipt and its original source binding remain intact."
+      },
+      "intake_review": {
+        "contributor_snippet_sha256": "8afc9bb554c8894141f647ff3d27cd8a34fad3204d115bb3d38d22dce7b72286",
+        "scope": "Independent raw data intake only; exact external freeze/study pins, ten frozen files, fifteen ancestor pins, two full parent rows, recorded material renderings and geometry, exact matrix, primary atomic-claim binding. No primary/parent code imported.",
+        "reported_authored_reader_checks": 8,
+        "registered_intake_executed": false
+      },
+      "static_checks": {
+        "AST_parse": "PASS",
+        "explicit_all_line_whitespace_and_final_newline": "PASS",
+        "git_diff_check": "PASS",
+        "note": "The new checker is untracked; explicit byte/line checks cover it in addition to git diff --check."
+      },
+      "limits": [
+        "All checks are authored or analytic numerical evidence, not additional specimens, measured loads, material uncertainty or physical validation.",
+        "No registered six-case continuum solve, eighteen primary-run capture, main replay or independent main assessment has occurred at this checkpoint.",
+        "Only root may authorize the coordinated source freeze and first registered capture. No dependencies, environments, source exports, hardware or external services were used."
+      ]
+    }
+  },
+  {
+    "source": "docs/results/2026/11-17/centrifugal-stiffening-independent-replays.json",
+    "original_sha256": "e825839da88331ebef70366ae51486a97e40f1ff05bb23b2ac5cc270239c0de9",
+    "content": {
+      "schema": "ae03-centrifugal-independent-replays/1.0.0",
+      "classification": "Read-only post-capture exact replays; no new experiment, capture, inputs or scientific source edits",
+      "source_freeze_sha256": "2b81a2ae6928639bff3b3349ad85dd5aba363d17c57777a5812d3afbfe079fe5",
+      "primary_study_raw_sha256": "85df5f0cd3e9a675ff2901f5f0fea9e948458d050ca4e9c1c14e4f287fb71029",
+      "independent_report_raw_sha256": "ff4aa681496d02674722dff18b5905a30c1c82759804fd55328f5ecd55495dad",
+      "independent_report_bytes": 490690,
+      "first_independent_report": "successors/centrifugal-stiffening-v1/results/independent.json",
+      "source_sha256": "2945da7ecd89a68bc564173f9a52b1648fb9fb149a5989d9169477582feba3ae",
+      "commands": [
+        {
+          "command": "PYTHONDONTWRITEBYTECODE=1 {python312} -B successors/centrifugal-stiffening-v1/independent_check.py --check --freeze-sha256 2b81a2ae6928639bff3b3349ad85dd5aba363d17c57777a5812d3afbfe079fe5 --study-sha256 85df5f0cd3e9a675ff2901f5f0fea9e948458d050ca4e9c1c14e4f287fb71029 --source-root . --expected-report-sha256 ff4aa681496d02674722dff18b5905a30c1c82759804fd55328f5ecd55495dad",
+          "working_directory": "propulsion-architectures",
+          "runtime": "Python 3.12.14",
+          "exit_code": 0,
+          "terminal_output": "{\"audited_primary_slots\": 18, \"bytes\": 490690, \"comparisons\": 22141, \"errors\": 0, \"references\": 6, \"report_raw_sha256\": \"ff4aa681496d02674722dff18b5905a30c1c82759804fd55328f5ecd55495dad\", \"status\": \"PASS\"}\n",
+          "output_capture": "Tool combined stdout/stderr stream; successful checker prints the shown JSON to stdout. No separate stderr file was created."
+        },
+        {
+          "command": "PYTHONDONTWRITEBYTECODE=1 {bin}/python3.11 -B successors/centrifugal-stiffening-v1/independent_check.py --check --freeze-sha256 2b81a2ae6928639bff3b3349ad85dd5aba363d17c57777a5812d3afbfe079fe5 --study-sha256 85df5f0cd3e9a675ff2901f5f0fea9e948458d050ca4e9c1c14e4f287fb71029 --source-root . --expected-report-sha256 ff4aa681496d02674722dff18b5905a30c1c82759804fd55328f5ecd55495dad",
+          "working_directory": "propulsion-architectures",
+          "runtime": "Python 3.11.16",
+          "exit_code": 0,
+          "terminal_output": "{\"audited_primary_slots\": 18, \"bytes\": 490690, \"comparisons\": 22141, \"errors\": 0, \"references\": 6, \"report_raw_sha256\": \"ff4aa681496d02674722dff18b5905a30c1c82759804fd55328f5ecd55495dad\", \"status\": \"PASS\"}\n",
+          "output_capture": "Tool combined stdout/stderr stream; successful checker prints the shown JSON to stdout. No separate stderr file was created."
+        }
+      ],
+      "both_terminal_exit_zero": true,
+      "both_terminal_outputs_identical": true,
+      "exact_first_report_replay": true,
+      "comparisons_per_runtime": 22141,
+      "audited_primary_slots_per_runtime": 18,
+      "references_per_runtime": 6,
+      "errors_per_runtime": 0,
+      "preservation": {
+        "files": {
+          "README.md": {
+            "bytes": 2001,
+            "mtime_ns": "1794898693520379646",
+            "sha256": "ce13c0a40d399930be569f1b8bf1ce09ac95eaa038f53bd141a72a43c55ef42b"
+          },
+          "card.json": {
+            "bytes": 721,
+            "mtime_ns": "1794898405710180228",
+            "sha256": "619cde67a6eb511deab250d7f9a4db67cfd083349fb5445e8c1f15d66d760db6"
+          },
+          "freeze.json": {
+            "bytes": 1499,
+            "mtime_ns": "1794900746701350455",
+            "sha256": "2b81a2ae6928639bff3b3349ad85dd5aba363d17c57777a5812d3afbfe079fe5"
+          },
+          "independent_check.py": {
+            "bytes": 67374,
+            "mtime_ns": "1794900554436342787",
+            "sha256": "2945da7ecd89a68bc564173f9a52b1648fb9fb149a5989d9169477582feba3ae"
+          },
+          "matrix.json": {
+            "bytes": 1517,
+            "mtime_ns": "1794898405744463033",
+            "sha256": "e648b09a0612f37dc2fa868ad3cca7e787ca95d95594a53f2e1048d3ad997244"
+          },
+          "mechanics.py": {
+            "bytes": 14822,
+            "mtime_ns": "1794898486057462408",
+            "sha256": "cdf4fe0b4c08d2ed129bc7f22bf033133bac2b0e5c36ae21e9b073ad963236a5"
+          },
+          "protocol.json": {
+            "bytes": 7629,
+            "mtime_ns": "1794899854899063471",
+            "sha256": "b8bb45615f7d420db819e789ac602effd9dfaf7aae9232747fadb49ef57caaab"
+          },
+          "reference.md": {
+            "bytes": 8126,
+            "mtime_ns": "1794899111510983742",
+            "sha256": "8afc6aec60fc2ca3948006e45fa335ef3a68b3890992c93470ca534addfe384c"
+          },
+          "results/capture-claim.json": {
+            "bytes": 3256,
+            "mtime_ns": "1794900765937581530",
+            "sha256": "01732065500eb7462239aa47a67bff883fc43cc8069768a00ade6aec288e9645"
+          },
+          "results/independent-claim.json": {
+            "bytes": 470,
+            "mtime_ns": "1794900790638511597",
+            "sha256": "d9f5686bab4fe8c9562498324b13cdbcd4258aeaf11f737cf946206d3e9b24e6"
+          },
+          "results/independent.json": {
+            "bytes": 490690,
+            "mtime_ns": "1794900842569775192",
+            "sha256": "ff4aa681496d02674722dff18b5905a30c1c82759804fd55328f5ecd55495dad"
+          },
+          "results/study.json": {
+            "bytes": 979348,
+            "mtime_ns": "1794900766055208422",
+            "sha256": "85df5f0cd3e9a675ff2901f5f0fea9e948458d050ca4e9c1c14e4f287fb71029"
+          },
+          "source-contract.json": {
+            "bytes": 3561,
+            "mtime_ns": "1794898405727508592",
+            "sha256": "6d79dc9310a64023a1805f16e5cde6e36847dcd9cc086a4c040cb37e7b65376e"
+          },
+          "study.py": {
+            "bytes": 34443,
+            "mtime_ns": "1794899712507391521",
+            "sha256": "44e80d368a74c712a9446e20eea13df89ccfaad613068a6306fb88213904b62c"
+          },
+          "tests/test_mechanics.py": {
+            "bytes": 11464,
+            "mtime_ns": "1794898963653696733",
+            "sha256": "966f509ff904f5d0aa307df3f7cfbb5adf0388777408695d98c20ea6160a0ce8"
+          }
+        },
+        "file_count": 15,
+        "sha256_and_bytes_and_exact_string_mtime_ns_before_after_equal": true,
+        "mtime_ns_encoding": "Exact decimal string; no binary64 timestamp conversion"
+      },
+      "data_only_report_statistics": {
+        "finest_scaled_error_maxima": {
+          "curvature": "0.0001167499835005232924232959101697517848091676048809313731620423563700103224465496896744030368315923628",
+          "displacement": "2.827500598577733688653221080691862090451720731688077837215217708548339758428912896694860289984782694E-10",
+          "energy": "2.523884373603045601816445883404606604901881794625496699688292277073969665082188584670894455763093839E-10",
+          "root_reaction_moment": "7.882290717842870277800460240517413658285498232672677503789312226149781764344330435995292886711111112E-9",
+          "slope": "5.114904463511541789351455969145790491266736091449921905376771452912916359519541614369190454614714143E-10"
+        },
+        "references": [
+          {
+            "attempts": [
+              {
+                "normalized_max_error_bound": "0",
+                "tail_contracting": true,
+                "terms": 1,
+                "tolerance_met": true
+              }
+            ],
+            "case_id": "nasa6061-uniform-rpm0",
+            "maximum_bound": "0",
+            "terms": 1
+          },
+          {
+            "attempts": [
+              {
+                "normalized_max_error_bound": "2.730551383743447821204875945843067336920217028743606838296167621255970518984763387809819676786602380E-17",
+                "tail_contracting": true,
+                "terms": 16,
+                "tolerance_met": false
+              },
+              {
+                "normalized_max_error_bound": "2.360789085614121746558920034078825571686672966110301617362499202618864598467413136241940188279564454E-33",
+                "tail_contracting": true,
+                "terms": 24,
+                "tolerance_met": true
+              }
+            ],
+            "case_id": "nasa6061-uniform-rpm1500",
+            "maximum_bound": "2.360789085614121746558920034078825571686672966110301617362499202618864598467413136241940188279564454E-33",
+            "terms": 24
+          },
+          {
+            "attempts": [
+              {
+                "normalized_max_error_bound": "0.000001211298862527291771321858201418608568662944449907750734910217158739784326110862065309751738026406923",
+                "tail_contracting": true,
+                "terms": 16,
+                "tolerance_met": false
+              },
+              {
+                "normalized_max_error_bound": "6.468198108700697747759629239555026279996269983728382558128741446910458195093491862961116840183114114E-18",
+                "tail_contracting": true,
+                "terms": 24,
+                "tolerance_met": false
+              },
+              {
+                "normalized_max_error_bound": "1.709324996513369128039686493421042359982119883988803840560951289873876536867853864517776613458146611E-31",
+                "tail_contracting": true,
+                "terms": 32,
+                "tolerance_met": true
+              }
+            ],
+            "case_id": "nasa6061-uniform-rpm3000",
+            "maximum_bound": "1.709324996513369128039686493421042359982119883988803840560951289873876536867853864517776613458146611E-31",
+            "terms": 32
+          },
+          {
+            "attempts": [
+              {
+                "normalized_max_error_bound": "0",
+                "tail_contracting": true,
+                "terms": 1,
+                "tolerance_met": true
+              }
+            ],
+            "case_id": "nasa6061-outward_triangular-rpm0",
+            "maximum_bound": "0",
+            "terms": 1
+          },
+          {
+            "attempts": [
+              {
+                "normalized_max_error_bound": "3.024563682135097692320348655451005056479125305184767658864188817110487359370992467401843581565799216E-17",
+                "tail_contracting": true,
+                "terms": 16,
+                "tolerance_met": false
+              },
+              {
+                "normalized_max_error_bound": "2.642726470038064332375548815935960617629467505386466853281298638180663658156641913394672485126893328E-33",
+                "tail_contracting": true,
+                "terms": 24,
+                "tolerance_met": true
+              }
+            ],
+            "case_id": "nasa6061-outward_triangular-rpm1500",
+            "maximum_bound": "2.642726470038064332375548815935960617629467505386466853281298638180663658156641913394672485126893328E-33",
+            "terms": 24
+          },
+          {
+            "attempts": [
+              {
+                "normalized_max_error_bound": "0.000001278695597336890959998887930478860317797313927588845151055709450228730144814237115381317503784431262",
+                "tail_contracting": true,
+                "terms": 16,
+                "tolerance_met": false
+              },
+              {
+                "normalized_max_error_bound": "6.897190380858573304581835541395872619472119067010736886316304153927169843029420185990584802014414115E-18",
+                "tail_contracting": true,
+                "terms": 24,
+                "tolerance_met": false
+              },
+              {
+                "normalized_max_error_bound": "1.833520593897542019679991015592499837090614637741925820320515415822594737773370702440595342037157015E-31",
+                "tail_contracting": true,
+                "terms": 32,
+                "tolerance_met": true
+              }
+            ],
+            "case_id": "nasa6061-outward_triangular-rpm3000",
+            "maximum_bound": "1.833520593897542019679991015592499837090614637741925820320515415822594737773370702440595342037157015E-31",
+            "terms": 32
+          }
+        ]
+      },
+      "limits": [
+        "Reference intervals bound numerical error of the declared static beam model only. FE comparison gates and FE domain flags do not establish physical validation, strength, fatigue life or rotor/aircraft readiness.",
+        "Earlier insufficient Picard orders remain in the first immutable reference term_attempts. They were not deleted or recast as passes.",
+        "No new capture, primary solves, scientific source edits, environment, dependency installation, export or hardware operation occurred. Only this compact replay receipt is new."
+      ]
+    }
+  },
+  {
+    "source": "docs/results/2026/11-17/check_blade_forced.py",
+    "original_sha256": "e42044619043140896ddfcef2776d7abd2dfde4c4e94e33bdecae276b5992c73",
+    "content": [
+      "\"\"\"Read-only scientific tamper/replay checks; bounded exclusive evidence outputs.\"\"\"",
+      "import argparse",
+      "from copy import deepcopy",
+      "from functools import lru_cache",
+      "import hashlib",
+      "import json",
+      "from pathlib import Path",
+      "import subprocess",
+      "import sys",
+      "",
+      "OWNER=Path(__file__).resolve().parents[4]",
+      "STAGE=OWNER/'successors/blade-forced-response-v1'",
+      "sys.path.insert(0,str(STAGE))",
+      "import study",
+      "import audit",
+      "import reference",
+      "",
+      "FREEZE='9a7c8b49cfa59606d454d7b10dd3c47075a02e9fffb20854c47a4ca070624309'",
+      "STUDY='82ee9857b5ea97f0184031163e2e4579b2cc3e83b6f7f90353eaa40071b39cd0'",
+      "AUDIT='a3f74fb70772dc160163b61f3741ed1391530aa5fb0e86783f7e84edcd361c3b'",
+      "",
+      "def snapshot():",
+      "    return {str(p.relative_to(STAGE)):{'sha256':study.sha(p.read_bytes()),'bytes':p.stat().st_size,'mtime_ns':str(p.stat().st_mtime_ns)}",
+      "            for p in sorted(STAGE.rglob('*')) if p.is_file() and '__pycache__' not in p.parts}",
+      "",
+      "def forgeries():",
+      "    card,protocol,roots,lam=study.checked(FREEZE);cases=study.cases(protocol,roots)",
+      "    raw=(STAGE/'results/study.json').read_bytes();assert study.sha(raw)==STUDY",
+      "    report=study.load(raw);original=reference.solve;cache={}",
+      "    def cached(card,rpm,h,z,lam,shape,order):",
+      "        key=(rpm,h,z,lam,shape,order)",
+      "        if key not in cache:cache[key]=original(card,rpm,h,z,lam,shape,order)",
+      "        return deepcopy(cache[key])",
+      "    reference.solve=cached",
+      "    baseline=audit.check(report,card,protocol,cases,lam)",
+      "    assert baseline['status']=='PASS'",
+      "    records=[]",
+      "    for name in protocol['forgeries']:",
+      "        bad=deepcopy(report);first=bad['cases'][0];fine=first['meshes']['64']",
+      "        if name=='tip_probe_changed':fine['tip_u'][0]='1'",
+      "        elif name=='mass_form_changed':fine['forms']['mass']='1'",
+      "        elif name=='regime_flag_changed':first['regime_by_force'][0]['status']='FORGED'",
+      "        elif name=='case_removed':bad['cases'].pop()",
+      "        elif name=='power_input_sign_reversed':fine['average_power_W']['input']='-'+fine['average_power_W']['input']",
+      "        elif name=='empirical_validation_true':bad['empirical_validation']=True",
+      "        else:raise ValueError(name)",
+      "        result=audit.check(bad,card,protocol,cases,lam)",
+      "        assert result['status']=='FAIL',name",
+      "        records.append({'forgery':name,'denied':True,'errors':result['errors'][:12]})",
+      "        print(name,'DENIED',flush=True)",
+      "    return {'status':'PASS','baseline_checks':baseline['checks'],'registered_forgeries':records,'denials':len(records),",
+      "            'independent_reference_cache':'180 actual global-polynomial solves freshly checked on pristine baseline; exact condition results memoized only for adversarial variants. Field/identity/coverage checks rerun for each variant.',",
+      "            'canonical_outputs_modified':False}",
+      "",
+      "def replay():",
+      "    before=snapshot();records=[]",
+      "    for version,py in (('3.12','{python312}'),('3.11','{bin}/python3.11')):",
+      "        for action in ('replay','audit-replay'):",
+      "            args=[py,'-B',str(STAGE/'study.py'),action,'--freeze-sha256',FREEZE,'--study-sha256',STUDY]",
+      "            if action=='audit-replay':args+=['--audit-sha256',AUDIT]",
+      "            r=subprocess.run(args,text=True,capture_output=True,check=True)",
+      "            records.append({'runtime':version,'action':action,'exit_code':r.returncode,'stdout':r.stdout.strip()});print(version,action,'PASS',flush=True)",
+      "    assert snapshot()==before",
+      "    return {'status':'PASS','checks':records,'stage_files_preserved_hash_bytes_and_string_ns':before,'source_export_or_fresh_install':False,'new_environments':0}",
+      "",
+      "if __name__=='__main__':",
+      "    parser=argparse.ArgumentParser();parser.add_argument('action',choices=('forgeries','replay'));a=parser.parse_args()",
+      "    result=forgeries() if a.action=='forgeries' else replay()",
+      "    target=Path(__file__).parent/('blade-forced-'+a.action+'.json')",
+      "    study.exclusive(target,result)"
+    ]
+  },
+  {
+    "source": "docs/results/2026/11-17/check_blade_rayleigh.py",
+    "original_sha256": "9dedefcaac1a4aeb16da9e60a4d70ef6f6b617cde8afa9fc42372d37633179ee",
+    "content": [
+      "\"\"\"Postcapture adversarial checks and read-only dual-runtime replay driver.\"\"\"",
+      "import argparse",
+      "from copy import deepcopy",
+      "from pathlib import Path",
+      "import subprocess",
+      "import sys",
+      "",
+      "OWNER=Path(__file__).resolve().parents[4]",
+      "STAGE=OWNER/'successors/blade-rayleigh-v1.0.1'",
+      "sys.path.insert(0,str(STAGE))",
+      "import study",
+      "import audit",
+      "import engine",
+      "FREEZE='2b4202dca8a6c7d739c2dd612d4bbe3f99f8f411a181c9186058ece782b069d2'",
+      "STUDY='5485cc82bd35eeb6fcc79f32f45411dd2db96c6e9bf4f11272211e334e5f944a'",
+      "",
+      "def snapshot():",
+      "    paths=[p for directory in (STAGE,OWNER/'successors/blade-rayleigh-v1') for p in directory.rglob('*') if p.is_file() and '__pycache__' not in p.parts]",
+      "    return {str(p.relative_to(OWNER)):{'sha256':study.sha(p.read_bytes()),'bytes':p.stat().st_size,'mtime_ns':str(p.stat().st_mtime_ns)} for p in sorted(paths)}",
+      "def forgeries():",
+      "    card,protocol,prior,oldroots=study.checked(FREEZE);raw=(STAGE/'results/study.json').read_bytes();assert study.sha(raw)==STUDY;report=study.load(raw)",
+      "    original_root=engine.polynomial_roots;original_forced=engine.forced_polynomial;rootcache={};responsecache={}",
+      "    def root(card,h,order,variant,rpm):",
+      "        key=(h,order,variant,rpm)",
+      "        if key not in rootcache:rootcache[key]=original_root(card,h,order,variant,rpm)",
+      "        return deepcopy(rootcache[key])",
+      "    def forced(card,case,lam,order):",
+      "        key=(study.encoded(case),lam,order)",
+      "        if key not in responsecache:responsecache[key]=original_forced(card,case,lam,order)",
+      "        return deepcopy(responsecache[key])",
+      "    engine.polynomial_roots=root;engine.forced_polynomial=forced",
+      "    baseline=audit.check(report,card,protocol,prior,oldroots);assert baseline['status']=='PASS';records=[]",
+      "    for name in protocol['forgeries']:",
+      "        bad=deepcopy(report);fine=bad['responses'][0]['meshes']['64']",
+      "        if name=='root_RPM_changed':next(r for r in bad['roots'] if r['roots'])['roots'][0]['rpm']='1'",
+      "        elif name=='rotary_energy_zeroed':fine['energy_decomposition_J']['rotary_kinetic']='0'",
+      "        elif name=='spin_energy_sign_reversed':fine['energy_decomposition_J']['section_spin_potential']=fine['energy_decomposition_J']['section_spin_potential'].removeprefix('-')",
+      "        elif name=='regime_flag_changed':fine['regime_by_force'][0]['status']='FORGED'",
+      "        elif name=='case_removed':bad['responses'].pop()",
+      "        elif name=='continuum_theorem_transferred_true':bad['continuum_count_theorem_transferred']=True",
+      "        else:raise ValueError(name)",
+      "        out=audit.check(bad,card,protocol,prior,oldroots);assert out['status']=='FAIL',name",
+      "        records.append({'forgery':name,'denied':True,'errors':out['errors'][:12]});print(name,'DENIED',flush=True)",
+      "    return {'status':'PASS','denials':len(records),'registered_forgeries':records,'pristine_baseline_checks':baseline['checks'],",
+      "            'independent_solver_cache':'18 actual spectra and216 actual forced polynomial solves checked on pristine baseline; memoized only across adversarial variants. All FE/field/identity checks rerun.',",
+      "            'canonical_outputs_modified':False}",
+      "def replay(audit_sha):",
+      "    before=snapshot();records=[]",
+      "    for version,py in (('3.12','{python312}'),('3.11','{bin}/python3.11')):",
+      "        for stage,freeze,primary,independent,status in ((STAGE,FREEZE,STUDY,audit_sha,'PASS'),(OWNER/'successors/blade-rayleigh-v1','f50386a17585cff9a5d6d8894d2a7e9fd9e3e87b80a4d29c794ea6dce3ee2f25','81823371c00a990cc2ddc8efb34e5cf098f58b8ad03bf636030ce0aec511791c','2e67900347f0936ec6b2b0d3545d54c6d6e5021aed136871e6f9236a9d7a50fe','FAIL')):",
+      "            for action in ('replay','audit-replay'):",
+      "                args=[py,'-B',str(stage/'study.py'),action,'--freeze-sha256',freeze,'--study-sha256',primary]",
+      "                if action=='audit-replay':args+=['--audit-sha256',independent]",
+      "                out=subprocess.run(args,text=True,capture_output=True,check=True);records.append({'runtime':version,'stage':stage.name,'first_audit_status_preserved':status,'action':action,'exit_code':out.returncode,'stdout':out.stdout.strip()});print(version,stage.name,action,'EXACT BYTES',status,flush=True)",
+      "    assert snapshot()==before",
+      "    return {'status':'PASS','checks':records,'stage_files_preserved_hash_bytes_and_string_ns':before,'new_dependencies_or_environments':0,'source_export_or_fresh_install':False}",
+      "if __name__=='__main__':",
+      "    p=argparse.ArgumentParser();p.add_argument('action',choices=('forgeries','replay'));p.add_argument('--audit-sha256');a=p.parse_args()",
+      "    out=forgeries() if a.action=='forgeries' else replay(a.audit_sha256)",
+      "    study.exclusive(Path(__file__).parent/('blade-rayleigh-'+a.action+'.json'),out)"
+    ]
+  },
+  {
+    "source": "docs/results/2026/11-17/check_blade_shear.py",
+    "original_sha256": "42370f526d11e8852ee8044cbe6583a05d0e77b25c2c1b493450c90d94eaa94a",
+    "content": [
+      "\"\"\"Registered tamper checks and exact dual-runtime replay,exclusive receipts.\"\"\"",
+      "import argparse",
+      "from copy import deepcopy",
+      "from pathlib import Path",
+      "import subprocess",
+      "import sys",
+      "OWNER=Path(__file__).resolve().parents[4]",
+      "STAGE=OWNER/'successors/blade-shear-v1';sys.path.insert(0,str(STAGE))",
+      "import study",
+      "import audit",
+      "import independent",
+      "FREEZE='412bf3f6d51e203eaee4a410c61af0bc18f401fe4dcfaed97b1ffd7547f1d0e1'",
+      "STUDY='ed7f591b1310ab2225f7c72f74b0219474cdd02d00c83a6f94b883c779b72eef'",
+      "def snapshot():return {str(p.relative_to(STAGE)):{'sha256':study.sha(p.read_bytes()),'bytes':p.stat().st_size,'mtime_ns':str(p.stat().st_mtime_ns)} for p in sorted(STAGE.rglob('*')) if p.is_file() and '__pycache__' not in p.parts}",
+      "def forgeries():",
+      "    card,protocol,prior=study.checked(FREEZE);raw=(STAGE/'results/study.json').read_bytes();assert study.sha(raw)==STUDY;report=study.load(raw)",
+      "    root_original,response_original=independent.roots,independent.response;roots={};responses={}",
+      "    def root(card,nu,kappa_s,order,harmonic,rpm):",
+      "        key=(nu,kappa_s,order,harmonic,rpm)",
+      "        if key not in roots:roots[key]=root_original(card,nu,kappa_s,order,harmonic,rpm)",
+      "        return deepcopy(roots[key])",
+      "    def response(card,case,lam,order,kappa_s):",
+      "        key=(study.encoded(case),lam,order,kappa_s)",
+      "        if key not in responses:responses[key]=response_original(card,case,lam,order,kappa_s)",
+      "        return deepcopy(responses[key])",
+      "    independent.roots=root;independent.response=response",
+      "    baseline=audit.check(report,card,protocol,prior);assert baseline['status']=='PASS';records=[]",
+      "    for name in protocol['forgeries']:",
+      "        bad=deepcopy(report);fine=bad['responses'][0]['meshes']['64']",
+      "        if name=='root_RPM_changed':next(r for r in bad['roots'] if r['roots'])['roots'][0]['rpm']='1'",
+      "        elif name=='shear_energy_zeroed':fine['average_energy_J']['shear']='0'",
+      "        elif name=='rotation_probe_changed':fine['probes_psi'][-1][0]='1'",
+      "        elif name=='normal_strain_bound_changed':fine['regime_by_force'][0]['bounds']['total_normal_strain']['upper']='0'",
+      "        elif name=='case_removed':bad['responses'].pop()",
+      "        elif name=='Poisson_ratio_claimed_measured':bad['poisson_ratio_evidence']='measured'",
+      "        else:raise ValueError(name)",
+      "        out=audit.check(bad,card,protocol,prior);assert out['status']=='FAIL',name",
+      "        records.append({'forgery':name,'denied':True,'errors':out['errors'][:12]});print(name,'DENIED',flush=True)",
+      "    return {'status':'PASS','denials':len(records),'registered_forgeries':records,'pristine_baseline_checks':baseline['checks'],'independent_reference_cache':'27 actual spectra and252 actual forced polynomial solves checked on pristine baseline;memoized only across adversarial variants.All field/identity/coverage checks rerun.','canonical_outputs_modified':False}",
+      "def replay(audit_sha):",
+      "    before=snapshot();records=[]",
+      "    for version,py in (('3.12','{python312}'),('3.11','{bin}/python3.11')):",
+      "        for action in ('replay','audit-replay'):",
+      "            args=[py,'-B',str(STAGE/'study.py'),action,'--freeze-sha256',FREEZE,'--study-sha256',STUDY]",
+      "            if action=='audit-replay':args+=['--audit-sha256',audit_sha]",
+      "            out=subprocess.run(args,capture_output=True,text=True,check=True);records.append({'runtime':version,'action':action,'exit_code':out.returncode,'stdout':out.stdout.strip()});print(version,action,'EXACT BYTES',flush=True)",
+      "    assert snapshot()==before",
+      "    return {'status':'PASS','checks':records,'stage_files_preserved_hash_bytes_and_string_ns':before,'new_dependencies_or_environments':0,'source_export_or_fresh_install':False}",
+      "if __name__=='__main__':",
+      "    p=argparse.ArgumentParser();p.add_argument('action',choices=('forgeries','replay'));p.add_argument('--audit-sha256');a=p.parse_args()",
+      "    result=forgeries() if a.action=='forgeries' else replay(a.audit_sha256)",
+      "    study.exclusive(Path(__file__).parent/('blade-shear-'+a.action+'.json'),result)"
+    ]
+  }
+]
