@@ -1,2 +1,34 @@
 # Supplied source snapshots retain original Markdown hard breaks byte-for-byte.
 docs/sources/AE-03-propulsion-architectures.md -whitespace
+# Historical CSV files have byte-bound CRLF digests.
+/docs/results/2026/11-17/blade-critical-speeds.csv -text
+/docs/results/2026/11-17/blade-forced-response.csv -text
+/docs/results/2026/11-17/blade-modal-frequencies.csv -text
+/docs/results/2026/11-17/blade-rayleigh-crossings.csv -text
+/docs/results/2026/11-17/blade-rayleigh-response.csv -text
+/docs/results/2026/11-17/blade-shear-crossings.csv -text
+/docs/results/2026/11-17/blade-shear-response.csv -text
+/docs/results/2026/11-18/axial-torsion-continuum.csv -text
+/docs/results/2026/11-18/axial-torsion-finite-spaces.csv -text
+/docs/results/2026/11-18/axial-torsion-spectra.csv -text
+/docs/results/2026/11-18/centrifugal-feedback-finite-spaces.csv -text
+/docs/results/2026/11-18/centrifugal-feedback-spectra.csv -text
+/docs/results/2026/11-18/centrifugal-feedback-static.csv -text
+/docs/results/2026/11-18/continuous-coolant-cases.csv -text
+/docs/results/2026/11-18/continuum-spectrum-cases.csv -text
+/docs/results/2026/11-18/continuum-spectrum-controls.csv -text
+/docs/results/2026/11-18/continuum-spectrum-models.csv -text
+/docs/results/2026/11-18/continuum-spectrum-refinements.csv -text
+/docs/results/2026/11-18/prestressed-torsion-results.csv -text
+/docs/results/2026/11-18/root-compliance-cases.csv -text
+/docs/results/2026/11-18/root-compliance-support.csv -text
+/docs/results/2026/11-18/root-compliance-thresholds.csv -text
+/docs/results/2026/11-18/spinning-torsion-results.csv -text
+/docs/results/2026/11-20/bending-dynamics-decisions.csv -text
+/docs/results/2026/11-20/bending-dynamics-matrices.csv -text
+/docs/results/2026/11-20/bending-dynamics-operators-v1.0.1.csv -text
+/docs/results/2026/11-20/bending-dynamics-operators.csv -text
+/docs/results/2026/11-20/bending-dynamics-ritz.csv -text
+/docs/results/2026/11-20/bending-dynamics-sections.csv -text
+/docs/results/2026/11-20/bending-dynamics-source-comparisons.csv -text
+/docs/results/2026/11-20/bending-dynamics-views.csv -text
