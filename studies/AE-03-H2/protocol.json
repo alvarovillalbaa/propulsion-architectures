@@ -1,0 +1,81 @@
+{
+  "version": "1.0.0",
+  "date": "2026-12-13",
+  "evidence": "Offline finite sensitivity study. No physical qualification or population inference.",
+  "runtime": "Python 3.12 standard library. No network, provider calls, random sampling or spend.",
+  "retention": "No substitutions. Record all scheduled cases including infeasible and unsupported outcomes. Abort on invariant breach. First capture is exclusive. Change a frozen method only in a successor.",
+  "pilot": {
+    "families": [
+      "light"
+    ],
+    "cruise_scales": [
+      0.8
+    ],
+    "temperature_offsets_K": [
+      5
+    ]
+  },
+  "main": {
+    "families": [
+      "light",
+      "regional"
+    ],
+    "cruise_scales": [
+      0.5,
+      1,
+      1.5
+    ],
+    "temperature_offsets_K": [
+      0,
+      20
+    ]
+  },
+  "reference": "AE-03 synthetic light and regional profiles with common payload and flown reserve. Multiply cruise duration and route length by the same factor. Every architecture uses the same reference except power is proportional to departure mass throughout. No midflight mass relief. No jet extrapolation.",
+  "airframe_excluding_payload_and_system_kg": {
+    "light": 800,
+    "regional": 10000
+  },
+  "mass_feedback": "Normalize demand to the conventional system on each mission. Iterate the affine gross mass map with relative scale tolerance 1e-10 up to 256 times. Reject nonpositive fixed points and preserve unmapped or unconverged cases. Re-evaluate the native engine at closed mass and test against analytic scale.",
+  "prices_2026_12_13_scenario": {
+    "kerosene_EUR_kg": 0.8,
+    "hydrogen_EUR_kg": 6,
+    "stored_electric_EUR_kWh": 0.18
+  },
+  "SAF": "Use AE-09 base 30% volume cards for comparison at unchanged combustion performance. Source properties only, irrespective of procurement constraints or real eligibility.",
+  "saf_input_sha256": "c2b718a26c525a905c5336f280fd503df74d1c9d6781136ca3308d094e894dc4",
+  "numerics": "Evaluate native energy at 30 and 10 seconds. Require normalized source discrepancy <= 1%, Decimal mass and energy errors <= 1e-10, closed-form and direct scaled checks <= 1e-8. Preserve all failures by reason. Expense assumes purchased carrier withdrawal and stored buffer withdrawal, excludes capital, reserves left unused, taxes, turnaround and infrastructure.",
+  "study": "AE-03-H2",
+  "hypothesis": "At least half of closed nominal hydrogen systems that fail the native screen would pass by enlarging available volume alone by 50%. Report FC and combustion separately. No verdict for an empty denominator.",
+  "chains": [
+    "hydrogen_fc",
+    "hydrogen_combustion"
+  ],
+  "variants": {
+    "nominal": {},
+    "more_space": {
+      "volume_limit_factor": 1.5
+    },
+    "lighter_tank": {
+      "tank_kg_per_kg": 1.5
+    },
+    "smaller_installation": {
+      "containment_volume_fraction": 0.15
+    },
+    "higher_loss": {
+      "storage_loss_fraction": 0.06
+    },
+    "lighter_cooling": {
+      "cooling_factor": 2
+    },
+    "lighter_converter": {
+      "converter_factor": 2
+    },
+    "combined": {
+      "tank_kg_per_kg": 1.5,
+      "cooling_factor": 2,
+      "converter_factor": 2,
+      "containment_volume_fraction": 0.15
+    }
+  },
+  "selection": "Pilot uses the nominal and more_space treatments. Main enumerates all independent and combined sensitivities. Estimate failure clearance on fixed paired missions with the same branches. No optimization of the frozen fuel-cell fraction 0.6."
+}
