@@ -1,0 +1,25 @@
+{"chain": 0, "mesh": 128, "members": ["uniform", "outward_triangular"], "rpm": 1500, "unresolved": 18, "stop": false}
+{"chain": 0, "mesh": 256, "members": ["uniform", "outward_triangular"], "rpm": 1500, "unresolved": 0, "stop": true}
+{"chain": 1, "mesh": 128, "members": ["uniform", "outward_triangular"], "rpm": 3000, "unresolved": 18, "stop": false}
+{"chain": 1, "mesh": 256, "members": ["uniform", "outward_triangular"], "rpm": 3000, "unresolved": 0, "stop": true}
+{"chain": 2, "mesh": 128, "members": ["thin_outer_half"], "rpm": 1500, "unresolved": 7, "stop": false}
+{"chain": 2, "mesh": 256, "members": ["thin_outer_half"], "rpm": 1500, "unresolved": 0, "stop": true}
+{"chain": 3, "mesh": 128, "members": ["thin_outer_half"], "rpm": 3000, "unresolved": 7, "stop": false}
+{"chain": 3, "mesh": 256, "members": ["thin_outer_half"], "rpm": 3000, "unresolved": 2, "stop": false}
+{"chain": 3, "mesh": 512, "members": ["thin_outer_half"], "rpm": 3000, "unresolved": 0, "stop": true}
+{"chain": 4, "mesh": 128, "members": ["nasa_uniform", "nasa_triangular", "nasa_inertial_only"], "rpm": 1500, "unresolved": 28, "stop": false}
+{"chain": 4, "mesh": 256, "members": ["nasa_uniform", "nasa_triangular", "nasa_inertial_only"], "rpm": 1500, "unresolved": 0, "stop": true}
+{"chain": 5, "mesh": 128, "members": ["nasa_uniform", "nasa_triangular", "nasa_inertial_only"], "rpm": 3000, "unresolved": 28, "stop": false}
+{"chain": 5, "mesh": 256, "members": ["nasa_uniform", "nasa_triangular", "nasa_inertial_only"], "rpm": 3000, "unresolved": 0, "stop": true}
+{"chain": 6, "mesh": 128, "members": ["outside_slenderness"], "rpm": 1500, "unresolved": 10, "stop": false}
+{"chain": 6, "mesh": 256, "members": ["outside_slenderness"], "rpm": 1500, "unresolved": 0, "stop": true}
+{"chain": 7, "mesh": 128, "members": ["outside_slenderness"], "rpm": 3000, "unresolved": 10, "stop": false}
+{"chain": 7, "mesh": 256, "members": ["outside_slenderness"], "rpm": 3000, "unresolved": 0, "stop": true}
+{"chain": 8, "mesh": 128, "members": ["outside_small_deformation"], "rpm": 1500, "unresolved": 8, "stop": false}
+{"chain": 8, "mesh": 256, "members": ["outside_small_deformation"], "rpm": 1500, "unresolved": 4, "stop": false}
+{"chain": 8, "mesh": 512, "members": ["outside_small_deformation"], "rpm": 1500, "unresolved": 0, "stop": true}
+{"chain": 9, "mesh": 128, "members": ["outside_small_deformation"], "rpm": 3000, "unresolved": 8, "stop": false}
+{"chain": 9, "mesh": 256, "members": ["outside_small_deformation"], "rpm": 3000, "unresolved": 4, "stop": false}
+{"chain": 9, "mesh": 512, "members": ["outside_small_deformation"], "rpm": 3000, "unresolved": 1, "stop": false}
+{"chain": 9, "mesh": 1024, "members": ["outside_small_deformation"], "rpm": 3000, "unresolved": 0, "stop": true}
+{"status": "PASS_CERTIFIED_GRADED_ENCLOSURES", "sha256": "8b72fb768f5d76f094cf85e5be277257b8e2037da589170b33876f99bd56ccca", "counts": {"source_cases": 8, "source_classes": 40, "operator_cards": 5, "operator_chains": 10, "operator_pairs": 24, "step_BVP_solves": 48, "trial_rows": 180, "final_rows": 120, "final_status_counts": {"CERTIFIED_ENDPOINTS": 114, "INFEASIBLE_CLASS": 6}, "final_width_counts": {"WITHIN_NUMERICAL_WIDTH_TARGET": 228}, "chain_stop_counts": {"WIDTH_TARGET_MET": 10}, "selected_mesh_counts": {"256": 7, "512": 2, "1024": 1}, "parent_unresolved_endpoints": 151, "remaining_unresolved_endpoints": 0, "old_continuum_checks": 10, "total_operator_canonical_bytes": 7761851, "total_operator_gzip_bytes": 2042207}}
