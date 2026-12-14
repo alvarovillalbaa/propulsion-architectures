@@ -1,0 +1,13 @@
+{
+  "version": "1.0.0",
+  "date": "2026-12-13",
+  "evidence": "Offline finite sensitivity study. No physical qualification or population inference.",
+  "runtime": "Python 3.12 standard library. No network, provider calls, random sampling or spend.",
+  "retention": "No substitutions. Record all scheduled cases including infeasible and unsupported outcomes. Abort on invariant breach. First capture is exclusive. Change a frozen method only in a successor.",
+  "study": "AE-03-E-threshold",
+  "trigger": "The first passing tested energy was identical at both drive ratings even though motor mass changed. Resolve the specific-energy effect hidden between grid points.",
+  "hypothesis": "At least one route changes the required uncontained energy density by over 5% when motor and inverter specific power doubles.",
+  "source_sha256": "7c429c3bda5bbd68526a0ff99c2f4fc518155df636acc3c78dd7a000c95449e9",
+  "method": "Replay existing base temperature cases only because the authored map preserves rating with temperature. Reuse 100 km as pilot, remaining five ranges as descriptive follow-up. Solve mass, volume and map-scale inequalities analytically on the affine mass-feedback envelope for nominal, doubled and zero-mass motor/inverter. Cross-check nominal and doubled ratings at either side of the controlling bound with native solver. Use +/-0.001 Wh/kg. Zero mass is a mathematical lower limit. No claim beyond fixture assumptions.",
+  "analysis": "Report uncontained carrier Wh/kg and usable Wh/kg after housing, degradation and depth allowance. Values above 1500 Wh/kg are analytic extrapolations of the fixture, independent of any technology projection."
+}
