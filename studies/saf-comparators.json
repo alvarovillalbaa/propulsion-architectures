@@ -1,0 +1,28 @@
+{
+  "producer": "AE-09/1.0.0",
+  "location": "main.comparators",
+  "result_sha256": "4525e4cd28edea2189db7aa3a3469e637108ba0dc4f96184271a144659026b54",
+  "cards": {
+    "ATJ_forest": {
+      "EUR_kg": 1.106637168141593,
+      "LHV_J_kg": 43116814.159292035,
+      "density_kg_m3": 791,
+      "gCO2e_MJ": 69.83423504782233,
+      "volume_fraction": 0.3
+    },
+    "FT_forest": {
+      "EUR_kg": 1.2651044965167828,
+      "LHV_J_kg": 43203483.217226095,
+      "density_kg_m3": 789.5,
+      "gCO2e_MJ": 65.2716923464818,
+      "volume_fraction": 0.3
+    },
+    "HEFA_UCO": {
+      "EUR_kg": 1.017005076142132,
+      "LHV_J_kg": 43289340.10152284,
+      "density_kg_m3": 788,
+      "gCO2e_MJ": 66.91383677298312,
+      "volume_fraction": 0.3
+    }
+  }
+}
