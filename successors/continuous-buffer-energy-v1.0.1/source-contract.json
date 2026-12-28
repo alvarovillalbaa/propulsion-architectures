@@ -1,0 +1,106 @@
+{
+  "files": {
+    "docs/references/model.md": {
+      "bytes": 7790,
+      "sha256": "df56a4619f54ac3fb94b8b33b26b34d45b87a36fde278433594a863f645b049d"
+    },
+    "docs/results/2026/11-16/ramp-envelope-verification.md": {
+      "bytes": 2169,
+      "sha256": "f6a48efe989cf9ea0985d36715e6e7071ddea033730a7dcb6fc8f62d089a4eea"
+    },
+    "docs/results/2026/11-18/continuous-buffer-energy-first-capture-command.json": {
+      "bytes": 913,
+      "sha256": "f156552cea6b7a08146fd7d2243d8af28b0e43b1de0853331d93f3cfc510f88b"
+    },
+    "examples/optimize-buffer.json": {
+      "bytes": 8424,
+      "sha256": "6f6ae7704d7e2bdd6313805e294379d55fba09dc5fa70a0208c3e27e8d9ff1c4"
+    },
+    "src/propulsion_architectures/__init__.py": {
+      "bytes": 262,
+      "sha256": "b54c23450b8b57f0e6acf50950d00178ce2706f4b319b737f50e9fafbe38d723"
+    },
+    "src/propulsion_architectures/model.py": {
+      "bytes": 19933,
+      "sha256": "3c39f179b797551acdca998a048a5ee07edcc1a5ecbc5b97997b8ab10437eb75"
+    },
+    "successors/continuous-buffer-energy-v1/README.md": {
+      "bytes": 2301,
+      "sha256": "2f32f5b60a478566e23e77c2e5993e0e58cc269083eddc617b57a2ca918ae722"
+    },
+    "successors/continuous-buffer-energy-v1/development.json": {
+      "bytes": 1187,
+      "sha256": "0744a9417dc88104ecd451ba8a2699352263b7c2c960e1f43e12e239ebeddc26"
+    },
+    "successors/continuous-buffer-energy-v1/deviation.json": {
+      "bytes": 907,
+      "sha256": "6dbcf73cc8a5efa70fc181b04d743274d416784be06134da1e48affd9a85b21b"
+    },
+    "successors/continuous-buffer-energy-v1/enclosure.py": {
+      "bytes": 6043,
+      "sha256": "661d04d13c32f9e36e05ae2bc9cad64433a928650b30cb90b87b6d16d5e24ec3"
+    },
+    "successors/continuous-buffer-energy-v1/freeze.json": {
+      "bytes": 985,
+      "sha256": "a2bfabb4412d9d8a1756c1e3587c0e0d5589152d8c73fb5a39b8370dc52a0fc8"
+    },
+    "successors/continuous-buffer-energy-v1/inputs.json": {
+      "bytes": 18228,
+      "sha256": "7c84e42bf3a53919926260494959d194185085ed66e5be5e59f9252eba7abc29"
+    },
+    "successors/continuous-buffer-energy-v1/protocol.json": {
+      "bytes": 2581,
+      "sha256": "931571aa405379d4c3b24c4fe9af07b26d53d665fdb951d1b7ef3de96d954313"
+    },
+    "successors/continuous-buffer-energy-v1/reference.md": {
+      "bytes": 5862,
+      "sha256": "ef62fa20acced5c53b04bbdae26d672cd5f250cfebc89e2a81ae64ebd6770b08"
+    },
+    "successors/continuous-buffer-energy-v1/reference.py": {
+      "bytes": 3801,
+      "sha256": "c0262800f65d21617ccb7958a869a80cd50f57aabd74a50856e08f0a40638464"
+    },
+    "successors/continuous-buffer-energy-v1/results/first-capture-attempt.json": {
+      "bytes": 124,
+      "sha256": "a91ad5c235da1ed05ad92cd3cd4578b2207ab158f549b93585888908183ac0ba"
+    },
+    "successors/continuous-buffer-energy-v1/results/study.json": {
+      "bytes": 2594,
+      "sha256": "9bdd2a5a95fd6b83185ac6cc3eb4f97b7f003c874c0462146d20e812bd349ae2"
+    },
+    "successors/continuous-buffer-energy-v1/source-contract.json": {
+      "bytes": 1884,
+      "sha256": "6c25980a56905694e2b89fa8a88b94411684a54c3334e912b6fe4b6576c1f848"
+    },
+    "successors/continuous-buffer-energy-v1/study.py": {
+      "bytes": 11032,
+      "sha256": "6263c8ffb5f5379c02d5e4fc9ef62613535f77a147c38738978eb202d60f6755"
+    },
+    "successors/continuous-buffer-energy-v1/tests/unit/test_enclosure.py": {
+      "bytes": 5658,
+      "sha256": "4c532aba14d316414a7852775fdb29dd9c7c5e58d2a269a4ba5da18646eaa4e9"
+    },
+    "successors/ramp-envelope-v1/README.md": {
+      "bytes": 5767,
+      "sha256": "d59f7518a4bd8eebe0fb2fa2801bf4ef21a088d963853d2bae0ca97bc2e7028b"
+    },
+    "successors/ramp-envelope-v1/diagnose.py": {
+      "bytes": 3272,
+      "sha256": "b1c1c0680ea7e95929bf5af05ca15171ffa731833398d9bd3f580524999abbaa"
+    },
+    "successors/ramp-envelope-v1/src/propulsion_ramp_envelope/__init__.py": {
+      "bytes": 7636,
+      "sha256": "47816fed934ddde6e5fa6f36531190336a25497e9a8cee3dfd53096f90eb4ead"
+    },
+    "successors/ramp-envelope-v1/src/propulsion_ramp_envelope/__main__.py": {
+      "bytes": 748,
+      "sha256": "f443bbbccdfe9290b06bc56d685d0498168e4b5b10fd7c606a21674985128ba9"
+    },
+    "successors/ramp-envelope-v1/tests/test_envelope.py": {
+      "bytes": 7812,
+      "sha256": "6d9440a775e32c29c0e95b9274a6320a8739a811849e47ac62bfbd08739a60b5"
+    }
+  },
+  "schema_version": "continuous-buffer-energy-source-contract/1.0.1",
+  "scope": "Native source/card and frozen failed v1 adapter/source/results. Same numerical kernels and data; no mutable navigation or environment export."
+}

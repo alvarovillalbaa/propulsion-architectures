@@ -1,0 +1,35 @@
+{
+  "artifact_id": "AE-03:continuous-coolant:independent:a8717a180f968e00353501a4c5aee7a94bc2c50f5c202f3b99bdb1356b3430ce",
+  "artifact_type": "ContinuousCoolantIndependentContainment",
+  "evidence_class": "derived",
+  "limitations": [
+    "Conditional required-demand trajectories under synthetic maps and exact executed cooling coefficients;no actual delivered-temperature or physical cooling validation.",
+    "35 thermal model passes and one failure;21 width diagnostics unresolved. Buffer composition retains19fails,15indeterminate and2passes of only two inequalities.",
+    "No complete installation reranking,aircraft feasibility,empirical parameter uncertainty,hardware authority or fresh-install proof."
+  ],
+  "payload_path": "independent.json",
+  "payload_schema": "ae03/continuous-coolant/1.0.0",
+  "payload_sha256": "a8717a180f968e00353501a4c5aee7a94bc2c50f5c202f3b99bdb1356b3430ce",
+  "producer_version": "ae03/continuous-coolant/1.0.0",
+  "project_id": "AE-03",
+  "provenance": {
+    "created_at": "2026-11-18T11:50:12.495079Z",
+    "parent_artifact_ids": [
+      "AE-03:continuous-buffer-energy:6f812fb66aa786ce0c3cea20b17e73f373aa5d0ac4e59998ff87b6f3ebd085a9"
+    ],
+    "producer_revision": "706a1f20b20a37187501c6e6fcbd86d8dce1156e",
+    "source_refs": [
+      "freeze.json SHA256 311344ce9e0a2e0d50e9603e6a39efafd8b330a40ce9176d6776c4b3c4917715",
+      "source-contract.json SHA256 172232dd910e74fa0c51759c03094c1952644ba893815728da6359d163c2d91b"
+    ]
+  },
+  "schema_version": "0.1.0",
+  "units": {
+    "capacity": "J/K",
+    "conductance": "W/K",
+    "energy": "J",
+    "power": "W",
+    "temperature": "K",
+    "time": "s"
+  }
+}

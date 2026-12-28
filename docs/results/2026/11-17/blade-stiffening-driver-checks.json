@@ -1,0 +1,67 @@
+{
+  "capture_claim_exists": false,
+  "commands": [
+    {
+      "command": "PYTHONDONTWRITEBYTECODE=1 EXISTING_PYTHON -B propulsion-architectures/successors/centrifugal-stiffening-v1/study.py --self-test",
+      "exit_code": 0,
+      "finished_at": "2026-11-17T07:16:01.588976+00:00",
+      "logs_truncated": false,
+      "name": "authored_driver_selftest_3_12",
+      "started_at": "2026-11-17T07:16:01.438616+00:00",
+      "stderr": "",
+      "stdin_python": null,
+      "stdout": "{\"authored_checks\": 14, \"model_calls\": 0, \"registered_cases_solved\": 0, \"scope\": \"Mock eighteen-result/six-comparison gates, retention, exact ratios and capture ownership only\", \"status\": \"PASS\"}\n"
+    },
+    {
+      "command": "PYTHONDONTWRITEBYTECODE=1 EXISTING_PYTHON_3_11 -B propulsion-architectures/successors/centrifugal-stiffening-v1/study.py --self-test",
+      "exit_code": 0,
+      "finished_at": "2026-11-17T07:16:01.677706+00:00",
+      "logs_truncated": false,
+      "name": "authored_driver_selftest_3_11",
+      "started_at": "2026-11-17T07:16:01.438699+00:00",
+      "stderr": "",
+      "stdin_python": null,
+      "stdout": "{\"authored_checks\": 14, \"model_calls\": 0, \"registered_cases_solved\": 0, \"scope\": \"Mock eighteen-result/six-comparison gates, retention, exact ratios and capture ownership only\", \"status\": \"PASS\"}\n"
+    },
+    {
+      "command": "PYTHONDONTWRITEBYTECODE=1 EXISTING_PYTHON -B -",
+      "exit_code": 0,
+      "finished_at": "2026-11-17T07:16:01.560313+00:00",
+      "logs_truncated": false,
+      "name": "read_only_source_and_prospective_matrix",
+      "started_at": "2026-11-17T07:16:01.438788+00:00",
+      "stderr": "",
+      "stdin_python": "from pathlib import Path\nimport importlib.util,json\np=Path('propulsion-architectures/successors/centrifugal-stiffening-v1/study.py');s=importlib.util.spec_from_file_location('stiffening_registered_input_only',p);m=importlib.util.module_from_spec(s);s.loader.exec_module(m)\nraw={n:(p.parent/n).read_bytes() for n in ('card.json','source-contract.json','matrix.json','protocol.json')}\ncard,contract,matrix,protocol=(m.strict_json(raw[n]) for n in ('card.json','source-contract.json','matrix.json','protocol.json'))\nparents=m.source_inputs(Path('propulsion-architectures'),contract,raw['card.json']);cases=m.matrix_shape(raw['card.json'],raw['source-contract.json'],matrix,protocol)\nprint(json.dumps({'status':'PASS_DATA_ONLY_INTAKE','parent_raw_files':len(contract['parent_files_sha256']),'parent_full_row_digests':len(parents),'material_canonical_guard_matched':True,'recorded_material_decimal_renderings_matched':True,'planned_cases':len(cases),'planned_primary_solves':len(cases)*len(m.MESHES),'new_core_imported':False,'registered_cases_solved':0,'input_raw_sha256':{n:m.sha(v) for n,v in raw.items()}},sort_keys=True))\n",
+      "stdout": "{\"input_raw_sha256\": {\"card.json\": \"619cde67a6eb511deab250d7f9a4db67cfd083349fb5445e8c1f15d66d760db6\", \"matrix.json\": \"e648b09a0612f37dc2fa868ad3cca7e787ca95d95594a53f2e1048d3ad997244\", \"protocol.json\": \"be0fa894b58e1a49c74c90a9586dd7f8dbc13518cb68ccc7c3c2b52d3919e7b4\", \"source-contract.json\": \"6d79dc9310a64023a1805f16e5cde6e36847dcd9cc086a4c040cb37e7b65376e\"}, \"material_canonical_guard_matched\": true, \"new_core_imported\": false, \"parent_full_row_digests\": 2, \"parent_raw_files\": 15, \"planned_cases\": 6, \"planned_primary_solves\": 18, \"recorded_material_decimal_renderings_matched\": true, \"registered_cases_solved\": 0, \"status\": \"PASS_DATA_ONLY_INTAKE\"}\n"
+    }
+  ],
+  "driver": {
+    "bytes": 34443,
+    "path": "propulsion-architectures/successors/centrifugal-stiffening-v1/study.py",
+    "sha256": "44e80d368a74c712a9446e20eea13df89ccfaad613068a6306fb88213904b62c"
+  },
+  "first_study_exists": false,
+  "limits": [
+    "Mock tests exercise transport/denominators/gate bookkeeping, not the FE equations.",
+    "Discrete energy/equilibrium and parentzero-speed parities do not establish continuum accuracy; independent assessment remains separate.",
+    "No strength, physical material precision, fatigue, rotor qualification, source export, installation or operating authority."
+  ],
+  "recorded_at": "2026-11-17T07:16:01.703814+00:00",
+  "registered_cases_solved": 0,
+  "retained_review_corrections": [
+    "Protocol/card/sourcecontract raw binding consistency.",
+    "Malformed comparison-consumed result scalars are retained per mesh rather than aborting after18results.",
+    "Numerical comparison availability requires every current/referenced mesh gate and relevantvariational/parentgate; outside-model-domain remains a separate resolvedclassification."
+  ],
+  "schema": "ae03-stiffening-driver-checks/1.0.0",
+  "scope": "Pre-freeze authored mock18-result/6-comparison pipeline and read-only15parentpins/twofullrows/materialrecorded-value/matrix checks. No actual mechanics solve or parent solver import.",
+  "started_at": "2026-11-17T07:16:01.437933+00:00",
+  "static": {
+    "AST": "PASS",
+    "git_diff_exit_code": 0,
+    "git_diff_stderr": "",
+    "git_diff_stdout": "",
+    "whitespace": "PASS"
+  },
+  "status": "PASS"
+}

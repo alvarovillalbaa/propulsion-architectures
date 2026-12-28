@@ -1,0 +1,15 @@
+{
+  "files": {
+    "README.md": "6f21e1edb476242497a8a3b9c6e114c03e336a275273924cad9b42f9c5d47698",
+    "audit.py": "985d5b96e1ea3f07e9d66803300695d44620c1142881aec59ff200c4ca00ca56",
+    "development.json": "86dc25a81e6310816599669cc612686f36d4c1ffcdd379bb2fdcaaaec4f09c28",
+    "observe.py": "f66501c85500ecdcd0d55108d8c92c1f1262dec77b78eb107fc2a529d406aae6",
+    "protocol.json": "d24a17bf3411b29c83dd485adee8e9db4582943b9561967a0828ff9b988e0779",
+    "reference.md": "f2dcb26c02c75c3ced185145e24e4ce7caa26b08687ef7ea178cf7c711b222d8",
+    "reference.py": "008d8d16133bd62388957762e0b681dd5a2b3fac0f357388210f0833894f5ee3",
+    "source-contract.json": "d21c53e6691ed2ee2b547893b88a14083fb1b4503d90186f40e58185ff4633df",
+    "study.py": "afc50310c87b63fb3ab7870a02c70b02bde566e8a338989a39676fce7298e8c5",
+    "tests/unit/test_observe.py": "49a0b497338824c9084f4a3bbd068ab6cfb36f79d80b8c12abc127fe29f57f16"
+  },
+  "version": "ae03/torsion-observation/1.0.0"
+}

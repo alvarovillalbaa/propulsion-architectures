@@ -1,0 +1,24 @@
+{
+  "all_required_science_complete": true,
+  "arithmetic_reconstruction_pass": true,
+  "checker_sha256": "f85c217925aab65c687054768638c753aaf10b4fa383949b91b4e42034e0bc31",
+  "comparisons": 5513,
+  "consumer_complete": 36,
+  "consumer_failures": {},
+  "consumer_result_raw_sha256": "904ee45b76a007936a0f9a3ed86954ef5ace464bfe058fefd551e44160d7c1aa",
+  "consumer_slots": 36,
+  "errors": [],
+  "fit_boundary_complete": true,
+  "helper_sha256": {
+    "check_gas_pressure_v1.py": "2314cb6ae105176b2a03fb7dd21f40f17d04bda40b688da652177f41df8e9139",
+    "check_pressure_conditioning_v1.py": "d4c017e353ea1dc5c8ee985df31ed5c746e6aa9a3d01c0f3092433a856fb4a4d"
+  },
+  "maximum_absolute_difference": "1.3720905324E-64",
+  "producer_complete": 18,
+  "producer_failures": {},
+  "producer_receipt_raw_sha256": "bfcba605a938abad4f4a0142b18fcf5caad9def54d5f644fd7bed7af7aaf0f8c",
+  "producer_slots": 18,
+  "propagated_producer_failures": {},
+  "result": "PASS_COMPLETE_REFERENCE_MATRIX",
+  "scope": "Read-only retained-artifact reconstruction and complete matrix/failure accounting; no project imports, study rerun, empirical validation or rights grant."
+}

@@ -1,0 +1,70 @@
+{
+  "certificate_scope": "Only the uniform unloaded Euler-Bernoulli centrifugal-flap model and exact recorded parameter conventions under the README derivation.",
+  "continuum_model_counts": {
+    "1P": 0,
+    "2P": 1,
+    "3P": 1
+  },
+  "control_authority": "none",
+  "eta": "1/9",
+  "freeze_sha256": "5ff340a6e908c75370f0349c9f7cdc70ba26bce07c9d6273ec899af40e044221",
+  "guards": {
+    "2P_positive_trial_B": true,
+    "2P_trial_negative": true,
+    "3P_positive_trial_B": true,
+    "3P_trial_negative": true,
+    "higher_modes_excluded": true,
+    "nonnegative_eta": true,
+    "pi_lower": true,
+    "pi_upper": true,
+    "positive_cap": true,
+    "positive_uniform_parameters": true,
+    "second_beta_sign": true
+  },
+  "kappa_cap": "2909957638419383433784017774883316303763684709858392610176802650993245210559635552808048688618826146737921552786188841/55369865289393016000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+  "physical_validation": false,
+  "precise_continuum_root_localization_certified": false,
+  "proof_values": {
+    "cosh_sine_lower": "10898131/8575000",
+    "higher_mode_margin": "188994056070422764307182225116683696236315290141607389823197349006754789440364447191951311381173853262078447213811159/6921233161174127000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+    "pi_enclosure": [
+      "1339760982986645756/426459285655703125",
+      "5277328977275528/1679825970703125"
+    ],
+    "root_bounds": [
+      {
+        "harmonic": 2,
+        "kappa_lower": "4",
+        "kappa_upper": "540/67",
+        "rpm_lower_enclosure": [
+          "827646057/1000000",
+          "413823029/500000"
+        ],
+        "rpm_upper_enclosure": [
+          "1174827579/1000000",
+          "58741379/50000"
+        ],
+        "trial_dynamic_form_at_cap": "-6113608685845424497167747811747488605635810205944900180809102874686941818796132668079231931017087104868175705062024161/276849326446965080000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
+      },
+      {
+        "harmonic": 3,
+        "kappa_lower": "3/2",
+        "kappa_upper": "270/101",
+        "rpm_lower_enclosure": [
+          "506827631/1000000",
+          "31676727/62500"
+        ],
+        "rpm_upper_enclosure": [
+          "84575751/125000",
+          "676606009/1000000"
+        ],
+        "trial_dynamic_form_at_cap": "-10331698438971170833043918343082035062227116877618431615846558064826583935797155216059737687055608919278891734496484183/138424663223482540000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
+      }
+    ],
+    "trial_G": "41/135"
+  },
+  "source_contract_sha256": "2f893ffb6c3953cdcf8ae67ec513375497774c2b2b9d31886a3be6a5e42acaa6",
+  "status": "PASS_EXACT_MODEL_COUNT",
+  "timing": "Separate analytic followup after numerical count exposure, not independent empirical confirmation.",
+  "version": "ae03/blade-count-theorem/1.0.0"
+}

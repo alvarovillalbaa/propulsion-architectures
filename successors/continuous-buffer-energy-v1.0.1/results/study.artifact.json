@@ -1,0 +1,33 @@
+{
+  "artifact_id": "AE-03:continuous-buffer-energy:6f812fb66aa786ce0c3cea20b17e73f373aa5d0ac4e59998ff87b6f3ebd085a9",
+  "artifact_type": "ContinuousRampBufferResourceEnclosure",
+  "evidence_class": "derived",
+  "limitations": [
+    "Exact-coefficient mathematical extension of synthetic native maps and18prescribed cases; enclosures are not physical parameter uncertainty or measurements.",
+    "Seventeen energy-width diagnostics resolved at1%;one reversal remains unresolved in width. Buffer resource pass/fail is not global or thermal feasibility.",
+    "No coolant-temperature solution,complete installation reranking,optimal dispatch,aircraft mass feedback,physical FC response or hardware authority.",
+    "Version1first18adapter errors preserved. Correction maps native carrier_input_J to the new converter_input_J comparison only; repeated cases are not independent confirmation."
+  ],
+  "payload_path": "study.json",
+  "payload_schema": "ae03/continuous-buffer-energy/1.0.1",
+  "payload_sha256": "6f812fb66aa786ce0c3cea20b17e73f373aa5d0ac4e59998ff87b6f3ebd085a9",
+  "producer_version": "ae03/continuous-buffer-energy/1.0.1",
+  "project_id": "AE-03",
+  "provenance": {
+    "created_at": "2026-11-18T11:22:17.807997Z",
+    "parent_artifact_ids": [],
+    "producer_revision": "08db199d99ff32277e86189e6979cb727e05ddda777c57f17295f72d6cc16c7c",
+    "source_refs": [
+      "freeze.json SHA256 f3812689d47e297063207426b76cce231ab46d563bdff9465702794212c9864f",
+      "source-contract.json SHA256 aa59f5555b9474033028ce4070826c1d778adbb2c70ec49ce9b0b44726d842c4",
+      "original failed study SHA256 9bdd2a5a95fd6b83185ac6cc3eb4f97b7f003c874c0462146d20e812bd349ae2"
+    ]
+  },
+  "schema_version": "0.1.0",
+  "units": {
+    "energy": "J",
+    "power": "W",
+    "required_buffer_mass": "kg",
+    "time": "s"
+  }
+}

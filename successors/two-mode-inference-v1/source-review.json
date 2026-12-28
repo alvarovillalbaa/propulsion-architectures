@@ -1,0 +1,8 @@
+{
+  "accessed_on": "2026-11-19",
+  "source": "https://www.acadlore.com/article/ATAMS/2025_3_1/atams030105",
+  "inspected": "Published HTML model boundary conditions and equation41:free-end spring/inertia torsion-bar characteristic equation. Same source context as root-inertia-v1 after coordinate reflection. No article data,table,physical coefficient or damping result imported.",
+  "own_derivation": "Jacobian,positive determinant,fixed-compliance/first-frequency family monotonicity and local error boxes are explicitly derived for the pinned parent model. The source is not cited as proving this new inverse argument.",
+  "representation": "Read web-rendered HTML;no original publisher-body digest,figure reproduction or independent scientific assessor claimed.",
+  "new_measurements": 0
+}

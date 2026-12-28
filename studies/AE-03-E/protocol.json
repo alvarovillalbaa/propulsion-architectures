@@ -1,0 +1,65 @@
+{
+  "version": "1.0.0",
+  "date": "2026-12-13",
+  "evidence": "Offline finite sensitivity study. No physical qualification or population inference.",
+  "runtime": "Python 3.12 standard library. No network, provider calls, random sampling or spend.",
+  "retention": "No substitutions. Record all scheduled cases including infeasible and unsupported outcomes. Abort on invariant breach. First capture is exclusive. Change a frozen method only in a successor.",
+  "pilot": {
+    "families": [
+      "light"
+    ],
+    "cruise_scales": [
+      0.8
+    ],
+    "temperature_offsets_K": [
+      5
+    ]
+  },
+  "main": {
+    "families": [
+      "light",
+      "regional"
+    ],
+    "cruise_scales": [
+      0.5,
+      1,
+      1.5
+    ],
+    "temperature_offsets_K": [
+      0,
+      20
+    ]
+  },
+  "reference": "AE-03 synthetic light and regional profiles with common payload and flown reserve. Multiply cruise duration and route length by the same factor. Every architecture uses the same reference except power is proportional to departure mass throughout. No midflight mass relief. No jet extrapolation.",
+  "airframe_excluding_payload_and_system_kg": {
+    "light": 800,
+    "regional": 10000
+  },
+  "mass_feedback": "Normalize demand to the conventional system on each mission. Iterate the affine gross mass map with relative scale tolerance 1e-10 up to 256 times. Reject nonpositive fixed points and preserve unmapped or unconverged cases. Re-evaluate the native engine at closed mass and test against analytic scale.",
+  "prices_2026_12_13_scenario": {
+    "kerosene_EUR_kg": 0.8,
+    "hydrogen_EUR_kg": 6,
+    "stored_electric_EUR_kWh": 0.18
+  },
+  "SAF": "Use AE-09 base 30% volume cards for comparison at unchanged combustion performance. Source properties only, irrespective of procurement constraints or real eligibility.",
+  "saf_input_sha256": "c2b718a26c525a905c5336f280fd503df74d1c9d6781136ca3308d094e894dc4",
+  "numerics": "Evaluate native energy at 30 and 10 seconds. Require normalized source discrepancy <= 1%, Decimal mass and energy errors <= 1e-10, closed-form and direct scaled checks <= 1e-8. Preserve all failures by reason. Expense assumes purchased carrier withdrawal and stored buffer withdrawal, excludes capital, reserves left unused, taxes, turnaround and infrastructure.",
+  "study": "AE-03-E",
+  "hypothesis": "Doubling storage specific energy restores more nominally failing or unsupported missions than doubling motor and inverter specific power. Compare on matched cases, including nonclosure.",
+  "chains": [
+    "battery"
+  ],
+  "carrier_Wh_kg": [
+    250,
+    350,
+    500,
+    700,
+    1000,
+    1500
+  ],
+  "drive_power_factors": [
+    1,
+    2
+  ],
+  "selection": "Pilot uses 250 and 500 Wh/kg. Main returns first passing tested carrier energy by drive rating, never interpolates. Keep native packaging and degradation. Include hypothetical extremes only as thresholds."
+}

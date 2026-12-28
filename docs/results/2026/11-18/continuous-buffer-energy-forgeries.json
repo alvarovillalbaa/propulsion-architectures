@@ -1,0 +1,28 @@
+{
+  "status": "PASS",
+  "probes": [
+    {
+      "probe": "converter_bound_excludes_truth",
+      "rejected": true,
+      "reason": "rational enclosure not contained:('native_light', 0.4, 1, 'converter_input_J')"
+    },
+    {
+      "probe": "mass_bound_excludes_truth",
+      "rejected": true,
+      "reason": "rational enclosure not contained:('native_light', 0.4, 1, 'required_buffer_mass_kg')"
+    },
+    {
+      "probe": "partition_count",
+      "rejected": true,
+      "reason": "partition identity differs"
+    },
+    {
+      "probe": "duplicate_case",
+      "rejected": true,
+      "reason": "case identities incomplete"
+    }
+  ],
+  "method": "In-memory payload read and matching external hash replacement; real source freeze,rational computation and numerical checks remain active. No file bytes altered.",
+  "scope": "Four scoped containment/identity controls,not exhaustive authenticity or every-diagnostic validation.",
+  "first_corrected_study_sha256_unchanged": "6f812fb66aa786ce0c3cea20b17e73f373aa5d0ac4e59998ff87b6f3ebd085a9"
+}

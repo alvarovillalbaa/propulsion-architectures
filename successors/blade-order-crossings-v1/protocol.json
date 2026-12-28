@@ -1,0 +1,9 @@
+{
+  "study": "ae03/blade-order-crossings/1.0.0",
+  "parent_study_sha256": "12f49fda373178bad3a17c0a25af596c5d094c863ef21ebafe09d976ee42d3e0",
+  "evaluator_freeze_sha256": "aa430990bf0c79a9cd0b8993896951f7350291f0d2418805d3354ade991ce7cc",
+  "speed_domain_rpm": [0, 3000],
+  "terminal_width_rpm": 1,
+  "slope_offsets_rpm": [8, 32, 128],
+  "roles": [[3, 0], [4, 0], [4, 1000]]
+}

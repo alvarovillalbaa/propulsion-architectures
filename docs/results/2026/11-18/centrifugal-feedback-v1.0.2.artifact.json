@@ -1,0 +1,38 @@
+{
+  "artifact_id": "ae03-centrifugal-feedback-v1.0.2",
+  "artifact_type": "DisplacedRadiusAxialTorsion",
+  "evidence_class": "derived",
+  "limitations": [
+    "Displaced-radius radial centrifugal load with reference mass and the inherited small-normal-strain sectional law;not exact finite-strain or full rotor mechanics.",
+    "Two-component contraction proves unique equilibrium only in the admitted continuous rectangle. Shared directed scalar arithmetic,section and derivation remain trusted;no formal proof checker.",
+    "Continuous Young/Poincare positivity and one-sine upper bounds are broad first-frequency enclosures;finite resolved parent contrasts do not establish resolved continuum shifts.",
+    "Exact integer inertia certifies only serialized finite pencils,excluding quadrature,static-background and spatial errors. Independent RK4 and Gauss routes are numerical controls.",
+    "All36 source conditions are exposed and reused;no new observation,fit,holdout,metrology,material or physical mode identification.",
+    "Authored static strain threshold is not yield,allowable,dynamic stress amplitude,safety or operating qualification. Earlier static failures and all first outcomes remain immutable.",
+    "No restrained warping/inertia,flap/lag/aeroelastic coupling,damping,forced amplitudes,qualified strength/fatigue or flight/control authority. AE05 receives no new calibration.",
+    "Failed Storage Guard permits bounded stdlib and existing read-only runtimes only. No installations,exports,fresh-installation proof,branches,commits,pushes,PRs or physical operation.",
+    "FND checks raw integrity and structure,not scientific or physical validity."
+  ],
+  "payload_path": "successors/centrifugal-feedback-v1.0.2/results/independent.json",
+  "payload_schema": "ae03/centrifugal-feedback-audit/1.0.2",
+  "payload_sha256": "8335c2e646ebea9a5c9342c0e41af1e5bde3c91819ea94b97ccb7fc133d66b8f",
+  "producer_version": "1.0.2",
+  "project_id": "AE-03",
+  "provenance": {
+    "created_at": "2026-11-18T05:33:36.640294+00:00",
+    "parent_artifact_ids": [
+      "ae03-axial-torsion-v1"
+    ],
+    "producer_revision": "sha256:8085b9941076d95e318a81de81d9d68e690d7c66821b3b4169c8e985af4b1278",
+    "source_refs": [
+      "urn:sha256:8315700ed6bd03ecdb6e9ce0d8c63b6f35867afd75cd63e85ed34685aac40c36",
+      "urn:sha256:14fa26e3bdb2dcf9295d213fd26e1a5b42b8d6b03588df3ec8d3296b39a7f67c"
+    ]
+  },
+  "schema_version": "0.1.0",
+  "units": {
+    "eigenvalue": "dimensionless",
+    "frequency": "Hz",
+    "strain": "dimensionless"
+  }
+}

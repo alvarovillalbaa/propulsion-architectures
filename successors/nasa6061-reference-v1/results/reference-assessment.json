@@ -1,0 +1,259 @@
+{
+  "attempted_temperature_checks": 3,
+  "independent_holdout": false,
+  "new_measurements": 0,
+  "physical_validation": false,
+  "protocol_id": "ae03-nasa6061-partial-reference-check-v1",
+  "qualified_strength_allowable": false,
+  "rows": [
+    {
+      "illustrative_unprestressed_tip_deflection_m": 0.011269854298550838,
+      "reference": {
+        "calculation_sha256": "77ab3683b8dced492089d20b9a2ea4c2c3334916eb425a10371e93f0012b2d58",
+        "complete_propeller_material_card": null,
+        "evidence_class": "sourced_report_parameterization",
+        "flight_authority": "none",
+        "identity": {
+          "alloy": "6061",
+          "lot_or_heat": "not_specified",
+          "material_direction": "not_specified",
+          "product_form": "not_specified_for_property_table",
+          "temper": "T6"
+        },
+        "implementation_sha256": "6a80927a7b519aaa6f7127ea5210cc160b451ffc23b4740e651f357742192d51",
+        "input_sha256": "5bb0ae7af0e9f27cdd7eff1e840cd8a5bebc94728335744c9b400a624b432e0f",
+        "interpolation": {
+          "domain_F": [
+            0,
+            100
+          ],
+          "extrapolation": "reject",
+          "method": "authored_linear_between_two_reported_English_unit_knots",
+          "provenance": "Interpolation is a new modeling choice; the report supplies the knots, not this interpolant."
+        },
+        "interpolation_prediction_uncertainty": null,
+        "isotropic_model_status": "consumer modeling assumption; not a validation of the source material",
+        "limitations": [
+          "Report Section 2.5 states that material properties were taken from existing data, with no elevated-temperature property measurements performed by that study.",
+          "The report context includes 0.25-inch-thick cylindrical-shell experiments, but this does not qualify a stock form, direction, lot or property-test basis for the table.",
+          "Only the English-unit values are transcribed. Inconsistent parenthetical SI labels and values in the scanned table are not used.",
+          "Reported yield is an unqualified reference input; it is not a rotor design allowable or a bound on a new specimen.",
+          "No error band, fit residual or specimen-to-specimen uncertainty is established by this extraction.",
+          "No fatigue, fracture, corrosion, manufacturing, anisotropy or blade thermal qualification is provided."
+        ],
+        "measurement_uncertainty": null,
+        "new_measurements": 0,
+        "parameter_file_sha256": "0e523cabe19f9cbf2a11ab87769b0e610bf633a41410127f5fc1f9ac05f699ef",
+        "parameterization_id": "nasa-cr144074-6061-t6-partial-reference/1.0.0",
+        "partial_material_card": {
+          "density_kg_m3": 2712.630661599906,
+          "id": "nasa-cr144074-6061-t6-partial-reference/1.0.0",
+          "model": "linear_elastic_isotropic",
+          "temperature_max_K": 310.9277777777778,
+          "temperature_min_K": 255.37222222222223,
+          "yield_strength_Pa": null,
+          "youngs_modulus_Pa": 70188629244.45392
+        },
+        "physical_feasibility": "not_established",
+        "qualified_allowable_stress_Pa": null,
+        "ready_for_full_propeller_screen": false,
+        "reference_yield_status": "unqualified report input; excluded from the partial card",
+        "reported_reference_yield_Pa": 279237670.3733186,
+        "schema_version": "nasa6061-partial-reference/1.0.0",
+        "source": {
+          "authors": [
+            "T. Muraki",
+            "F. M. Pattee",
+            "K. Masubuchi"
+          ],
+          "context_locator": "Section 2.5 printed page 12 and Section 3.2 printed page 15",
+          "document_id": "19760006409",
+          "metadata_checked_date": "2026-11-16",
+          "metadata_reuse_notice": "Work of the US Gov. Public Use Permitted.",
+          "metadata_url": "https://ntrs.nasa.gov/citations/19760006409",
+          "pdf_bytes": 1834490,
+          "pdf_sha256": "d2902fdc3da952453e0eeb2822095a2df3011578f8234f38f89784f87ec8e318",
+          "pdf_url": "https://ntrs.nasa.gov/api/citations/19760006409/downloads/19760006409.pdf",
+          "property_locator": "Table 1; printed page 14; PDF page 19 (one-based)",
+          "report": "NASA-CR-144074; MIT Report 74-12",
+          "report_date": "1974-06-30",
+          "title": "Analysis of thermal stresses and metal movement during welding"
+        },
+        "strength_assessment": "not_available",
+        "temperature_F": 0.0,
+        "temperature_K": 255.37222222222223
+      },
+      "source_temperature_F": 0,
+      "strength_and_full_propeller_assessment": "withheld_unqualified_allowable"
+    },
+    {
+      "illustrative_unprestressed_tip_deflection_m": 0.011404285960163772,
+      "reference": {
+        "calculation_sha256": "1002efab1f09a97a0f21445038581d42373a00e9932c1cb00a6e7b95e6744390",
+        "complete_propeller_material_card": null,
+        "evidence_class": "sourced_report_parameterization",
+        "flight_authority": "none",
+        "identity": {
+          "alloy": "6061",
+          "lot_or_heat": "not_specified",
+          "material_direction": "not_specified",
+          "product_form": "not_specified_for_property_table",
+          "temper": "T6"
+        },
+        "implementation_sha256": "6a80927a7b519aaa6f7127ea5210cc160b451ffc23b4740e651f357742192d51",
+        "input_sha256": "bd538f900a6f0d6ffb3a484e6bd20c92858653f00c8350b63b9fe8f7dc91385b",
+        "interpolation": {
+          "domain_F": [
+            0,
+            100
+          ],
+          "extrapolation": "reject",
+          "method": "authored_linear_between_two_reported_English_unit_knots",
+          "provenance": "Interpolation is a new modeling choice; the report supplies the knots, not this interpolant."
+        },
+        "interpolation_prediction_uncertainty": null,
+        "isotropic_model_status": "consumer modeling assumption; not a validation of the source material",
+        "limitations": [
+          "Report Section 2.5 states that material properties were taken from existing data, with no elevated-temperature property measurements performed by that study.",
+          "The report context includes 0.25-inch-thick cylindrical-shell experiments, but this does not qualify a stock form, direction, lot or property-test basis for the table.",
+          "Only the English-unit values are transcribed. Inconsistent parenthetical SI labels and values in the scanned table are not used.",
+          "Reported yield is an unqualified reference input; it is not a rotor design allowable or a bound on a new specimen.",
+          "No error band, fit residual or specimen-to-specimen uncertainty is established by this extraction.",
+          "No fatigue, fracture, corrosion, manufacturing, anisotropy or blade thermal qualification is provided."
+        ],
+        "measurement_uncertainty": null,
+        "new_measurements": 0,
+        "parameter_file_sha256": "0e523cabe19f9cbf2a11ab87769b0e610bf633a41410127f5fc1f9ac05f699ef",
+        "parameterization_id": "nasa-cr144074-6061-t6-partial-reference/1.0.0",
+        "partial_material_card": {
+          "density_kg_m3": 2698.7907092448045,
+          "id": "nasa-cr144074-6061-t6-partial-reference/1.0.0",
+          "model": "linear_elastic_isotropic",
+          "temperature_max_K": 310.9277777777778,
+          "temperature_min_K": 255.37222222222223,
+          "yield_strength_Pa": null,
+          "youngs_modulus_Pa": 69361258369.27371
+        },
+        "physical_feasibility": "not_established",
+        "qualified_allowable_stress_Pa": null,
+        "ready_for_full_propeller_screen": false,
+        "reference_yield_status": "unqualified report input; excluded from the partial card",
+        "reported_reference_yield_Pa": 276824505.3207097,
+        "schema_version": "nasa6061-partial-reference/1.0.0",
+        "source": {
+          "authors": [
+            "T. Muraki",
+            "F. M. Pattee",
+            "K. Masubuchi"
+          ],
+          "context_locator": "Section 2.5 printed page 12 and Section 3.2 printed page 15",
+          "document_id": "19760006409",
+          "metadata_checked_date": "2026-11-16",
+          "metadata_reuse_notice": "Work of the US Gov. Public Use Permitted.",
+          "metadata_url": "https://ntrs.nasa.gov/citations/19760006409",
+          "pdf_bytes": 1834490,
+          "pdf_sha256": "d2902fdc3da952453e0eeb2822095a2df3011578f8234f38f89784f87ec8e318",
+          "pdf_url": "https://ntrs.nasa.gov/api/citations/19760006409/downloads/19760006409.pdf",
+          "property_locator": "Table 1; printed page 14; PDF page 19 (one-based)",
+          "report": "NASA-CR-144074; MIT Report 74-12",
+          "report_date": "1974-06-30",
+          "title": "Analysis of thermal stresses and metal movement during welding"
+        },
+        "strength_assessment": "not_available",
+        "temperature_F": 50.0,
+        "temperature_K": 283.15
+      },
+      "source_temperature_F": 50,
+      "strength_and_full_propeller_assessment": "withheld_unqualified_allowable"
+    },
+    {
+      "illustrative_unprestressed_tip_deflection_m": 0.011541963456664743,
+      "reference": {
+        "calculation_sha256": "e0c96efc215fe17b2876829fd5cc055cb08b24f2fa31eb66566f397ade065e0f",
+        "complete_propeller_material_card": null,
+        "evidence_class": "sourced_report_parameterization",
+        "flight_authority": "none",
+        "identity": {
+          "alloy": "6061",
+          "lot_or_heat": "not_specified",
+          "material_direction": "not_specified",
+          "product_form": "not_specified_for_property_table",
+          "temper": "T6"
+        },
+        "implementation_sha256": "6a80927a7b519aaa6f7127ea5210cc160b451ffc23b4740e651f357742192d51",
+        "input_sha256": "7855a3745f34c763f740b106615f301a5029e0fc737b22b5509e1335894e1264",
+        "interpolation": {
+          "domain_F": [
+            0,
+            100
+          ],
+          "extrapolation": "reject",
+          "method": "authored_linear_between_two_reported_English_unit_knots",
+          "provenance": "Interpolation is a new modeling choice; the report supplies the knots, not this interpolant."
+        },
+        "interpolation_prediction_uncertainty": null,
+        "isotropic_model_status": "consumer modeling assumption; not a validation of the source material",
+        "limitations": [
+          "Report Section 2.5 states that material properties were taken from existing data, with no elevated-temperature property measurements performed by that study.",
+          "The report context includes 0.25-inch-thick cylindrical-shell experiments, but this does not qualify a stock form, direction, lot or property-test basis for the table.",
+          "Only the English-unit values are transcribed. Inconsistent parenthetical SI labels and values in the scanned table are not used.",
+          "Reported yield is an unqualified reference input; it is not a rotor design allowable or a bound on a new specimen.",
+          "No error band, fit residual or specimen-to-specimen uncertainty is established by this extraction.",
+          "No fatigue, fracture, corrosion, manufacturing, anisotropy or blade thermal qualification is provided."
+        ],
+        "measurement_uncertainty": null,
+        "new_measurements": 0,
+        "parameter_file_sha256": "0e523cabe19f9cbf2a11ab87769b0e610bf633a41410127f5fc1f9ac05f699ef",
+        "parameterization_id": "nasa-cr144074-6061-t6-partial-reference/1.0.0",
+        "partial_material_card": {
+          "density_kg_m3": 2684.950756889703,
+          "id": "nasa-cr144074-6061-t6-partial-reference/1.0.0",
+          "model": "linear_elastic_isotropic",
+          "temperature_max_K": 310.9277777777778,
+          "temperature_min_K": 255.37222222222223,
+          "yield_strength_Pa": null,
+          "youngs_modulus_Pa": 68533887494.09351
+        },
+        "physical_feasibility": "not_established",
+        "qualified_allowable_stress_Pa": null,
+        "ready_for_full_propeller_screen": false,
+        "reference_yield_status": "unqualified report input; excluded from the partial card",
+        "reported_reference_yield_Pa": 274411340.2681008,
+        "schema_version": "nasa6061-partial-reference/1.0.0",
+        "source": {
+          "authors": [
+            "T. Muraki",
+            "F. M. Pattee",
+            "K. Masubuchi"
+          ],
+          "context_locator": "Section 2.5 printed page 12 and Section 3.2 printed page 15",
+          "document_id": "19760006409",
+          "metadata_checked_date": "2026-11-16",
+          "metadata_reuse_notice": "Work of the US Gov. Public Use Permitted.",
+          "metadata_url": "https://ntrs.nasa.gov/citations/19760006409",
+          "pdf_bytes": 1834490,
+          "pdf_sha256": "d2902fdc3da952453e0eeb2822095a2df3011578f8234f38f89784f87ec8e318",
+          "pdf_url": "https://ntrs.nasa.gov/api/citations/19760006409/downloads/19760006409.pdf",
+          "property_locator": "Table 1; printed page 14; PDF page 19 (one-based)",
+          "report": "NASA-CR-144074; MIT Report 74-12",
+          "report_date": "1974-06-30",
+          "title": "Analysis of thermal stresses and metal movement during welding"
+        },
+        "strength_assessment": "not_available",
+        "temperature_F": 100.0,
+        "temperature_K": 310.9277777777778
+      },
+      "source_temperature_F": 100,
+      "strength_and_full_propeller_assessment": "withheld_unqualified_allowable"
+    }
+  ],
+  "scheduled_temperature_checks": 3,
+  "source_sha256": {
+    "assess.py": "27cb04bb1f8d071ec1e50874a45c8adad3fa0cb9aa82ad633d70df81f3ef48cd",
+    "assessment-protocol.json": "3f3b0842863234651ec5547a88ef37e4bb018f86bd42ddc7397b681a193d1e79",
+    "parameters.json": "0e523cabe19f9cbf2a11ab87769b0e610bf633a41410127f5fc1f9ac05f699ef",
+    "src/nasa6061_reference.py": "6a80927a7b519aaa6f7127ea5210cc160b451ffc23b4740e651f357742192d51",
+    "tests/test_reference.py": "d2786fd58c7d772281a708903b49ab88cc6964c976cdaa59a96799961d65c2e0"
+  },
+  "stage": "exploratory_source_parameterization_check"
+}

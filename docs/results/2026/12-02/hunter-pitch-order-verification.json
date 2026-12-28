@@ -1,0 +1,50 @@
+{
+  "byte_identical_replay": true,
+  "denial_probes_per_process": 6,
+  "files_sha256": {
+    "docs/results/2026/12-02/hunter-twisted-blade-verification.json": "3e4ddda6c613af978de61d0cd0f500f4172659793c6fdfb6a152737baf067ece",
+    "successors/blade-modes-v1/spectral.py": "da06a5668b97fa834655d05ae211bf0608071b9e7be53352ac584430a7e0351d",
+    "successors/hunter-pitch-order-v1/README.md": "20977ef1324149a818e3882fde0f294852e7a5e505f60450983d2ccab299f14d",
+    "successors/hunter-pitch-order-v1/freeze.json": "d0e44fbcf0416855f206bc7910a2413019e2cbc9dc2507842912277e5b3c6c32",
+    "successors/hunter-pitch-order-v1/protocol.json": "72334e5feb1bf725e351d4a06447e5600edf3a455605a45b4fc576cb6a5cb2be",
+    "successors/hunter-pitch-order-v1/results/first-attempt.json": "5913d8d77a6b16b81149bcaf0af94d075048e2ccc902454dde60f8ed04ab1e4e",
+    "successors/hunter-pitch-order-v1/results/study.json": "bf3eb458dd3ebe25fea664eba8b90481f2174b193ec5d80838e9b48d813af29b",
+    "successors/hunter-pitch-order-v1/run.py": "5585dc6e28ec24d69a3eacd2e3b375b1323f8cd63e66990a382eb1979a2edb2a",
+    "successors/hunter-twisted-blade-v1/README.md": "8477066e90677fb1b8627e67876808ee2a0bf60bd5c5dc540804969260257d9f",
+    "successors/hunter-twisted-blade-v1/audit.py": "d4fc9d2c01d7bcf9f11ef362223d7ef5c5116991cb8a696603d08e983ea4981e",
+    "successors/hunter-twisted-blade-v1/beam.py": "b2a13b0448de4f87b39961b936fe96cbe3db17d916c8ed9c3e5f26c4cd33b8d1",
+    "successors/hunter-twisted-blade-v1/freeze.json": "1dc54838d2deae486a8e5f6e560c55129fc901612a4cfdd997ee4ce607cf8f7d",
+    "successors/hunter-twisted-blade-v1/observations.csv": "c8037451e4551a79261040ad424fb379e2d1e2cee5612093dc666c3f87ccb387",
+    "successors/hunter-twisted-blade-v1/protocol.json": "8ff2c83608eae9ae106b69795d98f52b0bc28a81236457ce1df3f108340139a5",
+    "successors/hunter-twisted-blade-v1/results/first-attempt.json": "6b53e727e039c6a0246c4d3d6d9d559ae5a1c3629714a59cbd0e5967af5417ac",
+    "successors/hunter-twisted-blade-v1/results/study.json": "0483a8fd9b0e5424f0ae56d9f3afb54cf6c0851af84bd879dfa0bb4e50c7189c",
+    "successors/hunter-twisted-blade-v1/ritz.py": "07ddfa41c8c108067b5eceed5c7b50fc429d9eee511722fa94d6c9b991f5ad4c",
+    "successors/hunter-twisted-blade-v1/run.py": "d4f467809cb43152cb8568003f968e54e322c12af2a6bae084033cae3f615f2f",
+    "successors/hunter-twisted-blade-v1/sections.csv": "920d1a5a9c70a8c95c6612cc73e400736532042162d3d50c59939fa26413c657",
+    "tools/verify_blade_domain_export.py": "acb30372c137c9aae169cde5368f4b65f2d3d4c2856b5d776aa700c134594505",
+    "tools/verify_hunter_pitch_order_export.py": "974627a2024e4d95c8ccfb66990e860067ba4832bed32be5bc3981d7932ce20c",
+    "tools/verify_hunter_twisted_export.py": "e8c6386c8f8c5f8446c6a7717de8093724a6401b752c8959a2f162d45ec6c2c2"
+  },
+  "freeze_sha256": "d0e44fbcf0416855f206bc7910a2413019e2cbc9dc2507842912277e5b3c6c32",
+  "gitless": true,
+  "independent_audit": {
+    "exact_certificates": 8,
+    "observation_fit_checks": 92,
+    "status": "PASS",
+    "study_sha256": "bf3eb458dd3ebe25fea664eba8b90481f2174b193ec5d80838e9b48d813af29b"
+  },
+  "logical_source_bytes": 70694,
+  "payload_bytes_copied": 0,
+  "runtimes": {
+    "audit": "Python 3.12.14",
+    "replay": "Python 3.11.16"
+  },
+  "source_files": 22,
+  "status": "PASS",
+  "study_sha256": "bf3eb458dd3ebe25fea664eba8b90481f2174b193ec5d80838e9b48d813af29b",
+  "temporary_export_removed": true,
+  "wrong_pin_controls": {
+    "audit": "study",
+    "replay": "freeze"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "before_first_complete_adaptive_capture": true,
+  "development_controls_exposed": true,
+  "external_preregistration": false,
+  "files_sha256": {
+    "README.md": "1ea8d2c20b4e30d15101b92f944524abc684441351a62cc7cad603ad930fa850",
+    "audit.py": "f8991328c40fd64f1538351594776e4e8ffe5d98affee086622b6a93d9dfa254",
+    "derivation.md": "ae99fc57baee8644ce2934a5b451314e6d4fb0c917ea7a73a23e891ccb2329cc",
+    "deviation.md": "89ee159b1d1f021783d0f8720491427f89c3dc60a3fc53afa4e927fafa17e1d2",
+    "geometry.py": "c55e4f5cb24d6cde5c20972b248ed0cddbd13e53b92b259fb133ac00edf896bd",
+    "inherited.py": "2d4233427ad7ff89e24438a92319b08dffc4fb3b549c701f34a6f572861eff5c",
+    "protocol.json": "53b29d6ccb2f0ae98857a5ae1aa585a1bc7f4bbd0731c88b030098a14dcf8968",
+    "record.py": "083a20abfd9e593731d232ca9c9b6b9ec9fe51cf8b3cc1344f7a81565cafb66a",
+    "source-binding.json": "1903b88a8fe85717b3fe5a7c5816db910c1b33c048058775cedb25a301154e04",
+    "study.py": "38bc066c45336a70afa1669856ba758ea2644225b55651622055f14fa61bbb73",
+    "tests/README.md": "2e59dbda2765507fb60b8eeece4f59ce44580e138c831adea8132986e9e16f5c",
+    "tests/unit/test_refinement.py": "f1aa042d870bad9c7e7f339a4bec052ecb6078e73ec831ecb0a9f09143a58e2b"
+  },
+  "recorded_at": "2026-11-20T11:28:43.285334+00:00",
+  "source_authored_cases_already_exposed": 8,
+  "version": "ae03/graded-rotating/1.0.0"
+}

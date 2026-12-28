@@ -1,0 +1,7 @@
+{
+  "cases": 13,
+  "eigenpairs": 117,
+  "freeze_sha256": "384d4aa359c56941215e82e5851b0fd9eea8d5077a517942617def7d605ab984",
+  "mesh_solves": 39,
+  "version": "ae03/blade-modes/1.0.0"
+}

@@ -1,0 +1,73 @@
+{
+  "study": "ae03/blade-balanced-mass/1.0.0",
+  "status": "PASS",
+  "freeze_sha256": "6cc3fa0677d604bbfcc92f4ea9a1040077fb82ca01f9f1bd91201fb47a4ea37c",
+  "source": {
+    "spanwise_receipt_sha256": "ab6ae5d7d86c54d10c54de3e20d8fe524f03c8c723783c7564456ac2ad16ca34",
+    "spanwise_freeze_sha256": "e3d22eef2994c3953573565d554069a2393ed4b5cb9fd4643d0c0eafbfde8fdb",
+    "spanwise_fixture_sha256": "de4732013df2974bd174298fa6aa55333eee02bdf934ecccdadc078a7e204170",
+    "physical_reference": "https://ntrs.nasa.gov/citations/19930081038",
+    "geometry_and_material_evidence": "authored sensitivity",
+    "span_m": "9/20",
+    "root_radius_m": "1/20",
+    "structural_mass_kg": "729/2500",
+    "registered_nonstructural_mass_kg": "729/12500",
+    "nonstructural_density_cap_relative_to_uniform": 2
+  },
+  "primary": {
+    "station_coefficient_moment_roles": 20,
+    "root_centrifugal_force_per_omega_squared_kg_m": "24057/250000",
+    "root_bending_moment_per_acceleration_kg_m": "19683/250000",
+    "three_quarter_span_centrifugal_maximum_increase_percent": {
+      "fixed_mass_and_balance_exact": "50/3",
+      "also_fixed_polar_inertia_display_enclosure": [8.394, 8.692]
+    },
+    "sharp_midspan_bending_maximum_increase_fraction": {
+      "fixed_mass_and_balance": "1/12",
+      "also_fixed_polar_inertia": "(sqrt(5)-2)/12"
+    },
+    "largest_numerical_endpoint_gap_percentage_points_upper_display": 0.742,
+    "analytic_follow_up_after_numerical_capture": true
+  },
+  "checks": {
+    "capture_python": "3.12.14",
+    "direct_si_root_or_tip_controls": 8,
+    "independent_discrete_dual_and_continuous_checks": 48,
+    "midspan_band_moments_and_symbolic_optima_inside_numerical_enclosures": true,
+    "focused_units_per_python": 5,
+    "native_unit_tests": 28,
+    "native_disjoint_v2_sizing_ledgers": 3536,
+    "native_maximum_integrated_energy_residual": 1.1107545858997438e-14,
+    "native_maximum_mass_sum_residual": 2.4145766220648064e-16,
+    "native_independent_diagnostic_intervals": 30400,
+    "native_sealed_spanwise_replays": 8,
+    "native_analysis_and_export": "PASS",
+    "native_fnd01_envelopes": 45,
+    "native_fnd01_linked_arm_bundles": 34,
+    "native_fnd01_tamper_refusals": 3,
+    "native_source_archive_commands": 11,
+    "native_source_archive_preserved_receipt_sha256": "3bad79fbde6cb465afa90fb438653ca8d68ed4fe5b971d7749804d57ca44c3ec",
+    "study_gitless": {
+      "replay_python": "3.11.16",
+      "independent_audit_python": "3.12.14",
+      "files": 27,
+      "logical_bytes": 167297,
+      "sha256_manifest_sha256": "f0122e2976e848f3eb372da0a7a6701bb7d195f995c6343c2de8d7f9c3aac937",
+      "source_and_staged_digests_agree": true,
+      "byte_identical_numerical_and_analytic_replays": true,
+      "denial_probes": ["socket creation", "DNS", "original checkout read", "file write", "directory creation"],
+      "tamper_refusals": ["wrong freeze pin", "changed spanwise fixture", "changed first attempt", "density outside the cap"]
+    },
+    "git_diff_check": "PASS"
+  },
+  "files_sha256": {
+    "successors/blade-balanced-mass-v1/freeze.json": "6cc3fa0677d604bbfcc92f4ea9a1040077fb82ca01f9f1bd91201fb47a4ea37c",
+    "successors/blade-balanced-mass-v1/results/first-attempt.json": "9204a080e53cafb5ea8127c2f38588aad76129a2cf2fd71866ead327bbb3d3e2",
+    "successors/blade-balanced-mass-v1/results/study.json": "162f3b7450d13191975c42031d06e540396c58f9569fd7a1fc3454ff75a454b2",
+    "successors/blade-balanced-mass-v1/midspan.md": "67c22b47aa40d863a2e86e75e06e627162cfe8d8c2485d0f053cecad35a8ba88",
+    "successors/blade-balanced-mass-v1/midspan.py": "1f877e140eb4fbd3114327b929f407f9f6c47919c0f8ed2dfb2e110559170623",
+    "successors/blade-balanced-mass-v1/results/midspan.json": "0b553feedc2f90aff791a0ba6dc2a968e5d4025e7ec7e1da83c73c56199e6472",
+    "docs/results/2026/11-27/blade-balanced-mass-findings.md": "ecd68c283ba66833ed4acd4daedf34cf55335605b8a839bedb35a92f0c8fe106"
+  },
+  "scope": "Ideal stationary internal resultants of one authored radial beam with a bounded nonstructural mass distribution. Moment constraints, section geometry and structural stock are fixed. Attachments, aeroelastic response, fatigue and physical qualification remain open."
+}

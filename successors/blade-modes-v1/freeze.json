@@ -1,0 +1,16 @@
+{
+  "files": {
+    "README.md": "7415693ebe16ae9bbd0f57cfb2c81c694f31fcaebf5fc1ec391abcb002805548",
+    "development.json": "3cfd2c5918eec030fc04b6ade1fe55e011632b53b03b89e48f02ac0cc439a71c",
+    "independent_check.py": "1d153fdb8ff4433bfff54c60e351422c00138da0572b89e24994e256bab40224",
+    "matrix.json": "d51f60324d6e71452e378d379a303b1798251a8c5326b462180dc3d23f179892",
+    "modal.py": "b86508189363762dc488e075f8765112cea537596fc020c0f3acfd55d04680d3",
+    "protocol.json": "bc301fbdc8b07456b1ddf412d71cdf5cd17e3ba1e1192d9bcf6cd0b0ec9d0e3c",
+    "reference.md": "7832d4467b0cdcc3c78d3728b0cb162c4eb0818ae80f9ce34c82cd7d134ec76d",
+    "source-contract.json": "35f6facd99d139f830f9352ea6e4b2cfe01cdd8018a67652181d114a622bf1a6",
+    "spectral.py": "da06a5668b97fa834655d05ae211bf0608071b9e7be53352ac584430a7e0351d",
+    "study.py": "bf4859c00081858a8d8b14f906d619ad8b5acd958fa1619ee430a46a62e09686",
+    "tests/unit/test_modal.py": "e42eb58043e20464ffb366ff855988a1da1a73a3f8d1958a10e5d28db4e8fe7f"
+  },
+  "version": "ae03/blade-modes/1.0.0"
+}

@@ -1,0 +1,35 @@
+{
+  "artifact_id": "ae03-blade-count-theorem-v1",
+  "artifact_type": "ConditionalContinuumCountProofGuards",
+  "evidence_class": "derived",
+  "limitations": [
+    "Analytic followup derived after exposed numeric results; no independent empirical confirmation.",
+    "README contains the universal mathematical argument; exact rational software guards and finite unit tests are not a formal proof assistant.",
+    "Certificate concerns the specified uniform unloaded Euler-Bernoulli model and recorded central inputs, not actual material/rotor properties.",
+    "Fine root point estimates remain numerical; no measured forcing/damping or physical resonance/safety qualification.",
+    "FND validates envelope/raw payload integrity only, not mathematical proof,physics or source authenticity."
+  ],
+  "payload_path": "results/count-proof.json",
+  "payload_schema": "ae03/blade-count-theorem/1.0.0",
+  "payload_sha256": "4c4703659e606af4fa3be263224f26cb213e1cfd0f2032e9d18744efe357fd2a",
+  "producer_version": "1.0.0",
+  "project_id": "AE-03",
+  "provenance": {
+    "created_at": "2026-11-17T18:55:58.526312+00:00",
+    "parent_artifact_ids": [
+      "ae03-blade-critical-speeds-v1"
+    ],
+    "producer_revision": "sha256:f282c70d9881ec189d19aaf560b27f8f6b5da25a5914ed27e1e14ae709aab27d",
+    "source_refs": [
+      "urn:sha256:5ff340a6e908c75370f0349c9f7cdc70ba26bce07c9d6273ec899af40e044221",
+      "urn:sha256:2f893ffb6c3953cdcf8ae67ec513375497774c2b2b9d31886a3be6a5e42acaa6"
+    ]
+  },
+  "schema_version": "0.1.0",
+  "units": {
+    "frequency": "Hz",
+    "kappa": "dimensionless",
+    "rotational_speed": "RPM",
+    "shape": "dimensionless arbitrary amplitude"
+  }
+}

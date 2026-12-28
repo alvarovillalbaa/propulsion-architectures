@@ -1,0 +1,127 @@
+{
+  "boundary_units": {
+    "molar_energy": "J/mol H2",
+    "molar_entropy": "J/(mol H2 K)",
+    "pressure": "Pa",
+    "temperature": "K"
+  },
+  "case_order": [
+    "T500-reference",
+    "T500-all_low",
+    "T500-all_high",
+    "T500-hydrogen_high",
+    "T500-oxygen_high",
+    "T500-water_high",
+    "T700-reference",
+    "T700-all_low",
+    "T700-all_high",
+    "T700-hydrogen_high",
+    "T700-oxygen_high",
+    "T700-water_high",
+    "T1000-reference",
+    "T1000-all_low",
+    "T1000-all_high",
+    "T1000-hydrogen_high",
+    "T1000-oxygen_high",
+    "T1000-water_high"
+  ],
+  "consumer_imports_producer_Python": false,
+  "files": {
+    "propulsion-architectures/successors/pressure-conditioning-v1/freeze.json": {
+      "bytes": 3515,
+      "sha256": "90b715d47615a123a98302da17c4bf741f7afae139ee8178661d3a31d78def43"
+    },
+    "propulsion-architectures/successors/pressure-conditioning-v1/input-contract.json": {
+      "bytes": 23863,
+      "sha256": "711189baf5990e17e8e0686b1036666696e59f99fcf30aec74296659a6c30eff"
+    },
+    "propulsion-architectures/successors/pressure-conditioning-v1/pressure_conditioning.py": {
+      "bytes": 18653,
+      "sha256": "2a3da0b98138c3c9fa54cda32deeb66549e360d1856630490d3c33033d6dbd99"
+    },
+    "propulsion-architectures/successors/pressure-conditioning-v1/results/study.json": {
+      "bytes": 332537,
+      "sha256": "904ee45b76a007936a0f9a3ed86954ef5ace464bfe058fefd551e44160d7c1aa"
+    },
+    "storage-density/docs/results/2026/11-17/cubic-gas-thermodynamics-v1-verification.json": {
+      "bytes": 42564,
+      "sha256": "20be636217d8e2ce1802828cb04b95412a672b1f4875515a1ce9a92c44ba84b6"
+    },
+    "storage-density/successors/cubic-gas-thermodynamics-v1/README.md": {
+      "bytes": 1972,
+      "sha256": "2f23283afa09340265d6ec5be75183a6d67babd3ecc201eab63e15801ef8f3dd"
+    },
+    "storage-density/successors/cubic-gas-thermodynamics-v1/development.json": {
+      "bytes": 1544,
+      "sha256": "130d97e15f393c83527372205d1a2d796279adff10785e466d6d8a9c791f892f"
+    },
+    "storage-density/successors/cubic-gas-thermodynamics-v1/eos.py": {
+      "bytes": 5755,
+      "sha256": "5b2dc088467ade337a351e6524b273d438487c52f5baf9160e314e9272ba3851"
+    },
+    "storage-density/successors/cubic-gas-thermodynamics-v1/freeze.json": {
+      "bytes": 1276,
+      "sha256": "5438d530ae4357ff95c96558484ef118c29cdb9bb23c2c604d13a28955fb2d0d"
+    },
+    "storage-density/successors/cubic-gas-thermodynamics-v1/independent.py": {
+      "bytes": 10912,
+      "sha256": "7db635c7d72cfa35ac6715f86bdd75c386ee827c7e1b1b4c2a92b552f198fff2"
+    },
+    "storage-density/successors/cubic-gas-thermodynamics-v1/parameters.json": {
+      "bytes": 1032,
+      "sha256": "4e6b6d692242d1008fc36224ced85f6a08d2d2b0c1bc1fe15432c88b08afe5e1"
+    },
+    "storage-density/successors/cubic-gas-thermodynamics-v1/protocol.json": {
+      "bytes": 4338,
+      "sha256": "a1a7dc4a0afb0259ea31fc0cf2da7139ec60043f9c8b10faf640fbe6fd19eb3e"
+    },
+    "storage-density/successors/cubic-gas-thermodynamics-v1/reference.md": {
+      "bytes": 3891,
+      "sha256": "f2717f0443627ccd8efd1d6ff314aa2618d64a3ee0fcb1feb26640ec00d7f5bb"
+    },
+    "storage-density/successors/cubic-gas-thermodynamics-v1/results/independent.json": {
+      "bytes": 2685,
+      "sha256": "862baedfe2335c7926deba6079f8954a852bd8066b3cd43a26a379c4b1238789"
+    },
+    "storage-density/successors/cubic-gas-thermodynamics-v1/results/study.json": {
+      "bytes": 118583,
+      "sha256": "c01658f6fa88016467d201f9c3cdba7717e4826e0b282a0c34816972b39ac66e"
+    },
+    "storage-density/successors/cubic-gas-thermodynamics-v1/results/study.json.artifact.json": {
+      "bytes": 1821,
+      "sha256": "537d28c61477ceca6b855f9297f9bef812118ad2c6d645d7d4ee2a9120dab7e2"
+    },
+    "storage-density/successors/cubic-gas-thermodynamics-v1/source-contract.json": {
+      "bytes": 5740,
+      "sha256": "7e37ef725d21a43cf2457edb9180cf5bdd7d75490a52aeb32ef2dcd21c8122ba"
+    },
+    "storage-density/successors/cubic-gas-thermodynamics-v1/sources/CoolProp-LICENSE": {
+      "bytes": 1103,
+      "sha256": "9bf835333ef602af4cb19338b9f9d43671e174fa029b00280e9bdba6ea4719b2"
+    },
+    "storage-density/successors/cubic-gas-thermodynamics-v1/sources/GeneralizedCubic.cpp": {
+      "bytes": 34594,
+      "sha256": "43879b30a5c9c635c2de88df5fb229915b95b93ce042bc9b3aaa4b2c2ed09e7f"
+    },
+    "storage-density/successors/cubic-gas-thermodynamics-v1/sources/all_cubic_fluids.json": {
+      "bytes": 115014,
+      "sha256": "8aac1bc9d41d64e2847a6776a3a6bcad0275b4c39d951a62325db3143f3c29ef"
+    },
+    "storage-density/successors/cubic-gas-thermodynamics-v1/study.py": {
+      "bytes": 9714,
+      "sha256": "1b67b1b4898eeaf98e5cadd70e119b743bc5ff0c854ca6fc7a858a5833f696e4"
+    },
+    "storage-density/successors/cubic-gas-thermodynamics-v1/tests/unit/test_eos.py": {
+      "bytes": 4152,
+      "sha256": "ae4d5e86d7ed1f693d0ff9d14bdd5e152c4457e2ce28f3c1c0cddcfd2188f883"
+    },
+    "storage-density/successors/gas-thermodynamics-v1/reference.json": {
+      "bytes": 5524,
+      "sha256": "b7572fcab0ab06146c669eac1f6fd7bdfbb74d172fc54546f2e048381052379e"
+    }
+  },
+  "producer_version": "en02/cubic-gas-thermodynamics/1.0.0",
+  "rights": "Selected NIST factual coefficients and preserved provider MIT data/source; no new copying of producer code/data trees. No redistribution license assigned to original code.",
+  "schema_id": "ae03/cubic-conditioning-source-contract/1.0.0",
+  "source_status": "Previously exposed PR and ideal conditions; new conditioning calculation, no new measurement or independent physical confirmation."
+}

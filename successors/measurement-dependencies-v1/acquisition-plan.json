@@ -1,0 +1,15 @@
+{
+  "version": "ae03/measurement-dependencies/acquisition/1.0.0",
+  "source_exposure": "Four exact source URLs and methods/correction excerpts already inspected through web. Descriptive source review,not untouched empirical confirmation.",
+  "maximum_GETs": 4,
+  "maximum_total_body_bytes": 8388608,
+  "per_request": "One HTTPS GET,45s,zero redirects/retries,8MiB hard cap;retain body,headers and complete execution metadata,including failures. No prior data file downloaded again.",
+  "sources": [
+    {"id":"methods2011","url":"https://m-selig.ae.illinois.edu/pubs/BrandtSelig-2011-AIAA-2011-1255-LRN-Propellers.pdf","path":"source/methods2011.pdf"},
+    {"id":"fixture2015","url":"https://m-selig.ae.illinois.edu/props/volume-1/uiuc-props-wind-tunnel-correction-new.pdf","path":"source/fixture2015.pdf"},
+    {"id":"volume1","url":"https://m-selig.ae.illinois.edu/props/volume-1/propDB-volume-1.html","path":"source/volume1.html"},
+    {"id":"release_notes","url":"https://m-selig.ae.illinois.edu/props/volume-1/releaseNotes.html","path":"source/release_notes.html"}
+  ],
+  "rights": "Publicly accessible author/institution sources,local analytical retention only;redistribution license and publisher authenticity beyond retrieved HTTPS bytes remain unverified.",
+  "new_measurements": 0
+}

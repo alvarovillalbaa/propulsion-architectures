@@ -1,0 +1,391 @@
+{
+  "schema_version": "ae03-spanwise-blade-v1-verification/1.0.0",
+  "recorded_date": "2026-11-16",
+  "status": "NUMERICAL_CHECKS_PASS_SOURCE_EXPORT_PENDING_STORAGE",
+  "scope": "Additive nominal spanwise blade mechanics under caller-prescribed loads; no aerodynamic, material-strength or full rotor qualification",
+  "model_version": "spanwise-blade-mechanics/1.0.0",
+  "local_git": {
+    "head": "706a1f20b20a37187501c6e6fcbd86d8dce1156e",
+    "tree": "51ec88680e37180379cf19c9e47053c49bc0928a",
+    "publication_or_new_commit": false,
+    "scope": "Original Git identity; new work remains local and source-manifest-bound"
+  },
+  "entrypoint": "python3.12 -B successors/spanwise-blade-v1/study.py --input successors/spanwise-blade-v1/examples/beam.json",
+  "source_freeze": "successors/spanwise-blade-v1/freeze.json",
+  "first_diagnostic": "successors/spanwise-blade-v1/results/diagnostic.json",
+  "diagnostic": {
+    "scheduled_cases": 8,
+    "attempted_cases": 8,
+    "status_counts": {
+      "computed_within_declared_1D_domain": 5,
+      "outside_declared_1D_domain": 3
+    },
+    "new_measurements": 0,
+    "independent_holdout": false,
+    "qualified_allowable_stress_Pa": null,
+    "strength_assessment": "not_available",
+    "physical_feasibility": "not_established",
+    "flight_authority": "none"
+  },
+  "model_boundary": {
+    "geometry": "straight radial, piecewise-prismatic rectangular sections, clamped root/free tip",
+    "loading": "nonnegative piecewise-linear prescribed per-blade aerodynamic flap load plus optional nonnegative equivalent static force-per-mass acceleration",
+    "equilibrium": "exact segment polynomial integrals of outboard centrifugal force, shear and bending moment",
+    "interfaces": "both one-sided stress limits, continuous resultants/slope/displacement",
+    "stress_location": "inboard-segment maxima justified only by nonnegative r,total q,N,V,M and constant segment section/material; uniqueness not asserted",
+    "deflection": "unprestressed Euler-Bernoulli; centrifugal force contributes stress but not geometric stiffness",
+    "normal_strain": "maximum linearized surface normal strain (N/A + Mh/(2I))/E; geometric applicability criterion, not an allowable or qualified elastic limit",
+    "shear_strain": "not_assessed",
+    "material": "pinned NASA6061 partial rho/E producer or joint authored sensitivity; all strength allowables remain null"
+  },
+  "independent_identities": {
+    "equal_total_outward_triangular_root_moment_ratio": "4/3",
+    "equal_total_outward_triangular_tip_deflection_ratio": "22/15",
+    "outer_half_quarter_thickness_bending_at_join_relative_to_root": "4",
+    "outer_half_quarter_thickness_tip_deflection_vs_uniform": "79/16",
+    "manufactured_unit_reciprocal_work": "13/180"
+  },
+  "primary_sources": [
+    {
+      "title": "NACA-TN-238 (1926)",
+      "url": "https://ntrs.nasa.gov/citations/19930081038",
+      "PDF": "https://ntrs.nasa.gov/api/citations/19930081038/downloads/19930081038.pdf",
+      "locator": "PDF pp4-7",
+      "use": "Outboard centrifugal-force and cantilever load/shear/moment construction; independently stated SI equations, no historical material/design table copied",
+      "rights_metadata": "NTRS marks US Government work, public use permitted"
+    },
+    {
+      "title": "MIT Deflections due to Bending",
+      "url": "https://ocw.mit.edu/courses/1-050-solid-mechanics-fall-2004/f9a4d5764b9b0f51ffaacbdf69f7aed8_emech10_04.pdf",
+      "locator": "PDF pp1-2",
+      "use": "Small-rotation moment/curvature relation; segment recurrences independently integrated",
+      "redistributed_PDF_or_prose": false
+    },
+    {
+      "title": "MIT Beam Stresses",
+      "url": "https://web.mit.edu/emech/admin/OldFiles/dontindex-build/full-text/emechbk_7.pdf",
+      "use": "Nominal rectangular-section relations implemented by pinned prior numerical helper"
+    },
+    {
+      "title": "Existing NASA6061 partial material adapter",
+      "owner_path": "successors/nasa6061-reference-v1",
+      "use": "Exact producer code and parameters pinned; unchanged source parameterization at common material temperature, unqualified reference yield never consumed as allowable"
+    },
+    {
+      "title": "UIUC Propeller Database",
+      "url": "https://m-selig.ae.illinois.edu/props/propDB.html",
+      "volume1": "https://m-selig.ae.illinois.edu/props/volume-1/propDB-volume-1.html",
+      "use": "Assessed future measured aerodynamic route only; no file, geometry, figure or full database imported and no redistribution license inferred"
+    }
+  ],
+  "checks": [
+    {
+      "command": "PYTHONPATH=successors/spanwise-blade-v1/src:successors/spanwise-blade-v1 python3.12 -B -m unittest discover -s successors/spanwise-blade-v1/tests",
+      "status": "PASS",
+      "tests": 18,
+      "python": "Python 3.12.14"
+    },
+    {
+      "command": "PYTHONPATH=successors/spanwise-blade-v1/src:successors/spanwise-blade-v1 python3.11 -B -m unittest discover -s successors/spanwise-blade-v1/tests",
+      "status": "PASS",
+      "tests": 18,
+      "python": "Python 3.11.16"
+    },
+    {
+      "command": "python3.12 -B successors/spanwise-blade-v1/study.py --freeze",
+      "status": "PASS",
+      "exclusive_first_manifest": true,
+      "independent_parent_review_preceded_freeze": true
+    },
+    {
+      "command": "python3.12 -B successors/spanwise-blade-v1/study.py --record",
+      "status": "PASS",
+      "exclusive_first_outcome": true,
+      "scheduled_cases": 8,
+      "attempted_cases": 8
+    },
+    {
+      "command": "python3.12 -B successors/spanwise-blade-v1/study.py --check",
+      "status": "PASS",
+      "exact_serialized_JSON": true
+    },
+    {
+      "command": "python3.11 -B successors/spanwise-blade-v1/study.py --check",
+      "status": "PASS",
+      "exact_serialized_JSON": true
+    },
+    {
+      "command": "Public input CLI subprocess compared to spanwise_blade.evaluate on examples/beam.json",
+      "status": "PASS",
+      "CLI_equals_API": true,
+      "source_copies": 0
+    },
+    {
+      "command": "python3.12 -B successors/spanwise-blade-v1/source_manifest.py --write and --check (separate calls)",
+      "status": "MANIFEST_MATCH_ONLY",
+      "file_count": 13,
+      "source_bytes": 84288,
+      "files_copied": 0,
+      "gitless_execution": "NOT_RUN_STORAGE_GATE",
+      "scope": "Public evaluate/input CLI and18 test paths are planned in this closure; full historical/diagnostic replay from an exported directory is not claimed."
+    },
+    {
+      "command": "PYTHONPATH=src python3.12 -B -m unittest discover -s tests/unit",
+      "status": "PASS",
+      "original_tests": 28
+    },
+    {
+      "command": "PYTHONPATH=src python3.12 -B scripts/verify.py",
+      "status": "PASS",
+      "all_sizing_ledgers_accounted": 3536,
+      "pilot_cases": 8,
+      "pilot_runs": 272,
+      "main_cases": 96,
+      "main_runs": 3264,
+      "maximum_integrated_energy_residual": 1.1107545858997438e-14,
+      "maximum_mass_sum_residual": 2.4145766220648064e-16,
+      "old_frozen_source_bindings_verified": 23,
+      "v1_archive_and_preservation_hashes_verified": true
+    },
+    {
+      "command": "PYTHONPATH=src python3.12 -B scripts/study.py replay pilot",
+      "status": "PASS",
+      "scheduled": 272,
+      "conditional": 199,
+      "infeasible": 73
+    },
+    {
+      "command": "PYTHONPATH=src python3.12 -B scripts/study.py replay main",
+      "status": "PASS",
+      "scheduled": 3264,
+      "conditional": 2240,
+      "infeasible": 1024
+    },
+    {
+      "command": "PYTHONPATH=src python3.12 -B scripts/analyze.py pilot --check",
+      "status": "PASS",
+      "H2": "not supported at preregistered2percent threshold",
+      "H3": "conditional taxonomy supported; empirical hypothesis inconclusive"
+    },
+    {
+      "command": "PYTHONPATH=src python3.12 -B scripts/analyze.py main --check",
+      "status": "PASS",
+      "H2": "not supported at preregistered2percent threshold",
+      "H3": "conditional taxonomy supported; empirical hypothesis inconclusive",
+      "main_H2_mean_percent": 0.7805165965209286
+    },
+    {
+      "command": "PYTHONPATH=src python3.12 -B scripts/diagnostics.py --check",
+      "status": "PASS",
+      "independent_Decimal_intervals": 30400,
+      "maximum_normalized_energy_residual": 2.601391919513645e-16,
+      "maximum_normalized_mass_error": 2.7001095861827147e-16,
+      "maximum_refinement_energy_error": 0.000024171028556421184
+    },
+    {
+      "command": "PYTHONPATH=src python3.12 -B scripts/export.py --check",
+      "status": "PASS",
+      "original_exported_system_cards": 5,
+      "original_FND01_result_arms": 34
+    },
+    {
+      "command": "PYTHONDONTWRITEBYTECODE=1 PYTHONPATH=src:../research-contracts/src EXISTING_PYTHON -B scripts/check_contracts.py --contracts-repo ../research-contracts",
+      "status": "PASS",
+      "original_FND01_envelopes": 45,
+      "linked_arm_bundles": 34,
+      "tamper_rejections": 3,
+      "domain_cards_structural_and_semantic": 5,
+      "schema_pins_verified": true,
+      "dependencies": {
+        "jsonschema": "4.24.0",
+        "referencing": "0.30.2"
+      },
+      "environment": "existing compatible interpreter, read only; no install or mutation"
+    },
+    {
+      "command": "PYTHONPATH=src:successors/ramp-envelope-v1/src python3.12 -B successors/ramp-envelope-v1/diagnose.py --check",
+      "status": "PASS",
+      "first_result_and_sources_unchanged": true
+    },
+    {
+      "command": "python3.12 -B successors/propeller-material-v1/study.py --check (stdout captured in memory)",
+      "status": "PASS",
+      "scheduled": 54,
+      "attempted": 54,
+      "status_counts": {
+        "passes_declared_screen": 20,
+        "fails_declared_screen": 10,
+        "outside_model_domain": 24
+      },
+      "first_result_and_sources_unchanged": true
+    },
+    {
+      "command": "python3.12 -B successors/nasa6061-reference-v1/assess.py --check (stdout captured in memory)",
+      "status": "PASS",
+      "scheduled_temperature_checks": 3,
+      "attempted_temperature_checks": 3,
+      "qualified_strength_allowable": false,
+      "first_result_and_sources_unchanged": true
+    },
+    {
+      "command": "git diff --check",
+      "status": "PASS"
+    }
+  ],
+  "numerical_verification_details": [
+    "Exact uniform reduction to the frozen prismatic screen; both radial interface stress limits retained.",
+    "Independent Fraction/Decimal manufactured identities, including nonroot hotspot and reciprocal work.",
+    "Independent q->V->M inward and curvature->slope->deflection outward trapezoid reference at16/32/64cells per source segment, errors decrease more than12x fromfirst tolast and finalrelativeerrors below0.0002.",
+    "Physical-model subdivision invariance at2/8/16 subdivisions per original segment; dense through-thickness VM grids.",
+    "Independent Decimal mass/centroid plus static inertial moment and centrifugal-force balance.",
+    "Input/domain/identity rejection, exact input/source hashes, private fully specified NASA Decimal context, and direct execution of hashed source bytes with bytecode-loader path disabled."
+  ],
+  "preserved_failures": [
+    {
+      "command": "python3 STORAGE_GUARD preflight --need-gib 0.001",
+      "exit_code": 2,
+      "display": "Free:3.6GiB; required including reserve:30.0GiB",
+      "approximate_shortfall_GiB": 26.4,
+      "action": "No source-export copies or historical archive extraction executed; retain gate and pending verification",
+      "evidence": "successors/spanwise-blade-v1/results/storage-gate.json"
+    },
+    {
+      "command": "python3.12 -B successors/ramp-envelope-v1/diagnose.py --check",
+      "exit_code": 1,
+      "error": "ModuleNotFoundError: No module named propulsion_ramp_envelope",
+      "cause": "Invocation omitted the documented nested source path",
+      "resolution": "Retained failure; corrected PYTHONPATH=src:successors/ramp-envelope-v1/src. No dependency installation or source changes."
+    },
+    {
+      "operation": "NTRS PDF screenshot request, page5",
+      "error": "Cache miss",
+      "resolution": "No visual transcription claimed. PDF text and independently derived mathematical relations used; no measured table/graph copied."
+    }
+  ],
+  "source_and_artifact_sha256": {
+    "docs/results/2026/11-16/ramp-envelope-v1.json": {
+      "bytes": 6488,
+      "sha256": "a54cbb2ec1e6fb35a929d91a85f51c2aeb07c22b82eab5490a4fad572fc74860"
+    },
+    "experiments/history/v1-source.tar.gz": {
+      "bytes": 819022,
+      "sha256": "c083b737aa53587e460e9aa272cbd4335a7dcd5f9241cef9ab63b9431bb5765d"
+    },
+    "experiments/main-v2-protocol.json": {
+      "bytes": 6078,
+      "sha256": "58392e5e27f71ac810fe9808061629f756264d8827ed8570efdfee42f789936d"
+    },
+    "experiments/pilot-v2-protocol.json": {
+      "bytes": 5374,
+      "sha256": "664bf031194a65249c868ee210269b0e553f505b3bcf71522cb4127d5245226a"
+    },
+    "results/main-v2/study.json.gz": {
+      "bytes": 662253,
+      "sha256": "9b369661e35241f8694a12877df5e38860fb22c99f1be12dca78d5d3c9e9dcec"
+    },
+    "results/pilot-v2/study.json.gz": {
+      "bytes": 56929,
+      "sha256": "403d3ace25737d559e5f91a99cf3c840542e9a2f33230fd801aaf6ea1f4ca359"
+    },
+    "successors/nasa6061-reference-v1/results/reference-assessment.json": {
+      "bytes": 13999,
+      "sha256": "7a37fd12456f6f028c14001ce35def82c4c64ceef2323dcc06ce1785c06aea32"
+    },
+    "successors/propeller-material-v1/results/census.json": {
+      "bytes": 279293,
+      "sha256": "a00e26335306c597e6b7515bb3d73e82094c72dd7e8143a516fced81b87e399b"
+    },
+    "successors/spanwise-blade-v1/README.md": {
+      "bytes": 9027,
+      "sha256": "de2c85a278e3ab354c19e13830c47e501fe0b8bbacba8809b1b3c1c0d8f9f6ae"
+    },
+    "successors/spanwise-blade-v1/examples/beam.json": {
+      "bytes": 1607,
+      "sha256": "de4732013df2974bd174298fa6aa55333eee02bdf934ecccdadc078a7e204170"
+    },
+    "successors/spanwise-blade-v1/fixtures.py": {
+      "bytes": 2226,
+      "sha256": "11ea3be6403d55d08f1fe36c1b64a05f970e16bacb210c40386620eb194e0eb4"
+    },
+    "successors/spanwise-blade-v1/freeze.json": {
+      "bytes": 1872,
+      "sha256": "e3d22eef2994c3953573565d554069a2393ed4b5cb9fd4643d0c0eafbfde8fdb"
+    },
+    "successors/spanwise-blade-v1/protocol.json": {
+      "bytes": 2464,
+      "sha256": "4ea218fa34c9d6c29a21067eea9fcaba906a9c81ea587415ec1ec0b7079dbea8"
+    },
+    "successors/spanwise-blade-v1/results/diagnostic.json": {
+      "bytes": 100369,
+      "sha256": "297174b0865c34e286290d36a748fa7e5caab1421f5ed7a9611c4f0f6a815bcd"
+    },
+    "successors/spanwise-blade-v1/results/source-manifest.json": {
+      "bytes": 2329,
+      "sha256": "d57222969c9200247c8e85bf6fd3d150ac111cc492f6323391120c627bbd2a6b"
+    },
+    "successors/spanwise-blade-v1/results/storage-gate.json": {
+      "bytes": 1039,
+      "sha256": "2196edaf0ce8ddd344fdebfd12a3201f997d7366276550507b4bf6828bf69295"
+    },
+    "successors/spanwise-blade-v1/source-audit.md": {
+      "bytes": 3292,
+      "sha256": "176f4c71cb1fdfddaf28013254710b8486002b719067bff22fdb2725baaaf53c"
+    },
+    "successors/spanwise-blade-v1/source_manifest.py": {
+      "bytes": 2696,
+      "sha256": "6ab3c20f7fe22f14726e37811da226ac89c1175f238e0598e036675c5619e945"
+    },
+    "successors/spanwise-blade-v1/src/spanwise_blade.py": {
+      "bytes": 18229,
+      "sha256": "e2e80f65eff60f1245895fb49c6ebb19618f0592e2c1696732ade6288f2ed7fb"
+    },
+    "successors/spanwise-blade-v1/study.py": {
+      "bytes": 5022,
+      "sha256": "9c54150b7943aa9008de46f6f9b1d516c15b17b642b1ac3253e091af2a7ff5b8"
+    },
+    "successors/spanwise-blade-v1/tests/test_spanwise.py": {
+      "bytes": 16897,
+      "sha256": "9c828c14ac5285dc6433961308b010f2824819209818111243f5e1201a60a98a"
+    },
+    "validation/diagnostics-v2.json": {
+      "bytes": 69671,
+      "sha256": "e544ef5b792b3d493ef0302051943d6060cbb1ac400a40229daf2b84605e1a75"
+    }
+  },
+  "source_export_gate": {
+    "status": "NOT_RUN_STORAGE_GATE",
+    "current_source_manifest": "successors/spanwise-blade-v1/results/source-manifest.json",
+    "intended_runtime_test_CLI_source_files": 13,
+    "intended_source_bytes": 84288,
+    "files_copied": 0,
+    "actual_export_execution": false,
+    "historical_v1_archive_reexecution": "not repeated because extraction copies are gated; integrity verified",
+    "old_source_export_receipts": "preserved; not evidence of these new files",
+    "next_action": "After storage reserve passes, run the exact explicit runtime/CLI/test closure gitless with sockets/DNS denied, retaining a new receipt. Never overwrite this gate."
+  },
+  "review": {
+    "independent_parent_review": "Equilibrium/compliance coefficients, Fubini integrals, both interface limits, monotonicity hypotheses, ledgers, partial material semantics and private numerical context approved before first freeze/result.",
+    "post_review_source_binding_hardening": "Compile exactly the hashed owner-module bytes, bypassing timestamp-selected pyc. Tested on both interpreters before freeze.",
+    "strength_unknowns_preserved": true
+  },
+  "proof_limits": [
+    "Prescribed nonnegative static flap loads on idealized straight radial piecewise-prismatic sections; no aerodynamic load/airfoil/pitch/torque/thrust-capability solution.",
+    "Nominal one-dimensional stresses and unprestressed compliance only: no three-dimensional step/retention concentration, centrifugal geometric stiffness, shear strain/deflection, torsion, gyroscopic/dynamic response, fatigue, thermal gradient or qualified failure criterion.",
+    "Normal-strain and geometric limits are authored applicability choices; they do not qualify actual material elasticity, yield or service life.",
+    "NASA density/modulus are existing report parameterization plus explicit authored interpolation, not new specimens or measured prediction accuracy. Reference yield is not consumed as strength.",
+    "Eight cases are exploratory constructed mechanisms, not an empirical material comparison, population estimate or independent holdout. Manufactured out-of-domain numerical fixtures are not practical blades.",
+    "All original studies, protocols, prior successor sources and first outcomes remain retained. Shared README navigation is coordinated separately from frozen numerical source.",
+    "No package/environment installation, large dataset, hardware actuation, flight, provider call, commit or publication. Fresh gitless/network-denied export remains unverified behind storage reserve."
+  ],
+  "temporary_resources": {
+    "source_export_directories_created": 0,
+    "source_export_files_copied": 0,
+    "archive_extractions": 0,
+    "retained_downloads": 0,
+    "live_process_handles": 0
+  },
+  "physical_feasibility": "not_established",
+  "qualified_allowable_stress_Pa": null,
+  "strength_assessment": "not_available",
+  "flight_authority": "none"
+}

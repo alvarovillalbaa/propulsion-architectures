@@ -1,0 +1,15 @@
+{
+  "files": {
+    "README.md": "afffd6cc85b14fe0e6b7bd2b8a158552faf21b59805b3a8e263560653a59d48c",
+    "audit.py": "b4ff128c117125cbabce17bfe6c5333d552811ecfeb7d51bc44be10452eaa980",
+    "development.json": "159c49f2e07279cf2d1f20183af0521e25308b1053af2e0aa2ad73cf4040e780",
+    "identify.py": "dfeb9cdc4a0d08b7e9361e94f8961686b1b157506d9a9837d013b3420e4a7e7a",
+    "protocol.json": "b8dfab71c446d2216f3fea369c591c27dc96927fa9da52b0b19c13c57582ec84",
+    "reference.md": "56d9e14e81aa172a257462fc5acb827e3752eac0fb2a3a203c7cfda473c5e29c",
+    "reference.py": "49c11ee343b67fb9dfd0684e1390676abbaac91b098b23aa6be2a0d6ad8dead4",
+    "source-contract.json": "bbc30abd036978ccf9315e9ac23e815b1c833fdcc0b4d4db1b1bbf649c5629d7",
+    "study.py": "614fe43ecbc830a9641dcc660dbf02b3de46f389d002de8d152538ed596be90c",
+    "tests/unit/test_identify.py": "c41704ffe4cfcd87320ecba783e7a327da03b817901c073e95561769d94f6ef4"
+  },
+  "version": "ae03/blade-identifiability/1.0.0"
+}

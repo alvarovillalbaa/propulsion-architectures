@@ -1,0 +1,172 @@
+{
+  "recorded_on": "2026-11-16",
+  "status": "PASS_BOUNDED_STANDARD_STATE_SUBLEDGER",
+  "entrypoint": "successors/thermochemical-chain-v1/README.md",
+  "model_version": "ae03/thermochemical-chain/1.0.0",
+  "scope": "EN-02 immutable reaction data consumed by a separate AE-03 scientific subledger; original installed-system sizing and frozen outcomes are unchanged.",
+  "source_and_result_bindings": {
+    "successors/thermochemical-chain-v1/freeze.json": "f5239a7165dde22943cf2d581c2f0a2e74661c2808d15bc153b77c57588397f9",
+    "successors/thermochemical-chain-v1/protocol.json": "1276fdb4efe005ea52a010c27a3012c9728a3157d79899d9a0379b69487a7a7c",
+    "successors/thermochemical-chain-v1/thermochemical_chain.py": "f0a98895e8e26f9d03a9d797520416bd019057bf4c2777c5ed29a59742c79a19",
+    "successors/thermochemical-chain-v1/test_chain.py": "62ee5837f4afacf14371a11730b8eeab4bb4e5fa06a1f011d74cf67901e094f3",
+    "successors/thermochemical-chain-v1/study.py": "16eea81ce5c54476efbab14209e6a34df5af1334fe9322647334510963cc633c",
+    "successors/thermochemical-chain-v1/inputs/producer-bindings.json": "c35bd4bc34667d00cd4200011bc520e89852244e1a08294e5d81c0294161dce5",
+    "successors/thermochemical-chain-v1/inputs/producer-provenance.json": "d35277c9d8ccbe21a552b5ef9cd9a0aaa5c7949bbbee2166b893bdd1d22f9f11",
+    "successors/thermochemical-chain-v1/results/study.json": "898c2b9dd44b4b46bd98f093e15f720e623e010d324dc3c0fe430a716498afed",
+    "successors/thermochemical-chain-v1/results/first-case.json": "352c8fd33c2f7a6b208c1e13ea1157b67920e6cd9e05b5d57dff53cde24746f7",
+    "successors/thermochemical-chain-v1/artifact.json": "f712b2ab0406380543e6e9b2089db793711fa2728f92c638f1de0d194159cb9d",
+    "docs/results/2026/11-16/check_thermochemical_chain_v1.py": "072518bc61c64a45bdb77ad9be44057c63f9f7dacd6c412bfce548e1226522d5"
+  },
+  "producer": {
+    "project_id": "EN-02",
+    "version": "en02/standard-thermodynamics/1.0.0",
+    "verification": "../storage-density/successors/standard-thermodynamics-v1/verification.json",
+    "verification_sha256": "53a0a461cea1794f33ea8f7a79e394ca26b3bc0924d1f3dfa181978bc509f6e6",
+    "reference_transcription_sha256": "73905059084b61a8cd8efb12e612a6d01ab31200f50094316b8f25df2cbdbc19",
+    "data_files_copied": 4,
+    "data_bytes_copied": 19214,
+    "package_imported": false,
+    "source_or_dependency_export_copied": false,
+    "copy_boundary": "Four selected immutable JSON payloads only, with raw-byte SHA/size and separately pinned canonical JSON SHA; no repository, source, history, environment or cache copy."
+  },
+  "registration": {
+    "frozen_files": 11,
+    "seal_preceded_first_main_execution": true,
+    "cases": 72,
+    "axes": "3 authored power profiles x2 water phases x2 oxygen supply boundaries x3 product-retention fractions x2 exactly equivalent LHV/HHV efficiency representations",
+    "independent_confirmatory_units": 0,
+    "measurements": 0,
+    "claim": "Local exclusive source/input seal following source inspection, analytic fixtures and independent review; not committed or independent empirical preregistration."
+  },
+  "checks": [
+    {
+      "command": "PYTHONPATH=successors/thermochemical-chain-v1 python3.12 -B -m unittest discover -s successors/thermochemical-chain-v1 -v",
+      "status": "PASS",
+      "tests": 13,
+      "covers": "One-mole exact mass/energy/entropy identities; linear power and subdivision; phase heat difference; retained-water and external/onboard oxygen trajectories; equivalent efficiency bases; Gibbs-work denials; producer arithmetic and independent identity pins; malformed and hostile Decimal-context inputs."
+    },
+    {
+      "command": "PYTHONPATH=successors/thermochemical-chain-v1 python3.11 -B -m unittest discover -s successors/thermochemical-chain-v1 -v",
+      "status": "PASS",
+      "tests": 13
+    },
+    {
+      "command": "python3.12 -B successors/thermochemical-chain-v1/study.py --check",
+      "status": "PASS",
+      "scheduled_cases": 72,
+      "completed_cases": 72,
+      "failed_cases": 0,
+      "comparisons": 108,
+      "comparison_failures": 0,
+      "expected_second_law_refusals": 2,
+      "replay_scope": "Entire stored scientific JSON plus artifact payload/identity binding."
+    },
+    {
+      "command": "python3.11 -B successors/thermochemical-chain-v1/study.py --check",
+      "status": "PASS",
+      "replay_scope": "Entire stored scientific JSON equals the first Python3.12 capture."
+    },
+    {
+      "name": "independent-scientific-review",
+      "status": "PASS",
+      "analytic_cases": 64,
+      "scope": "Independent reviewer checked equation signs, exact reactive mass/heat/entropy balances and a 2phase x2supply x4retention x2drive x2basis analytic sweep. The review found and then verified closure of the coherent-forgery identity gap before freezing."
+    },
+    {
+      "command": "PYTHONDONTWRITEBYTECODE=1 python3.12 docs/results/2026/11-16/check_thermochemical_chain_v1.py",
+      "status": "PASS",
+      "post_capture_verification": true,
+      "independently_recomputed_cases": 72,
+      "numeric_fields": 3840,
+      "unique_comparisons": 108,
+      "frozen_files": 11,
+      "producer_copy_equalities": 4,
+      "maximum_normalized_serialization_error": "4.12430554389491369e-70",
+      "arithmetic_support_tolerance": "1e-68",
+      "scope": "Separate Fraction calculations from the declared protocol and species Hf/S values, including energy/heat/entropy/exergy, complete reactive-mass/segment histories, peaks and216 efficiency-limit fields. Does not import consumer, study or producer code. Pins exact reviewed freeze/result/artifact bytes and checks stored denial inequalities; writes zero files. This is arithmetic verification, not a new experiment, uncertainty model or independent empirical confirmation."
+    },
+    {
+      "name": "isolated-path-network-denied-unit-run",
+      "status": "PASS",
+      "tests": 13,
+      "method": "Python3.12 -I -B invoked from a temporary working directory with only this consumer directory added to sys.path and socket/DNS use denied; no producer module imported.",
+      "source_export": false,
+      "new_environment": false
+    },
+    {
+      "name": "isolated-public-input-CLI",
+      "status": "PASS",
+      "method": "Network-denied isolated runpy execution of the public CLI with results/first-case.json and the four explicit data files; output equals the first registered result. Existing-output refusal and no producer-package import checked; temporary directory removed.",
+      "first_case_is_new_experiment": false
+    },
+    {
+      "name": "FND01-artifact-and-payload-integrity",
+      "status": "PASS",
+      "method": "Existing compatible read-only FND-01 validator interpreter; artifact schema/semantics and actual payload bytes pass, altered payload SHA is denied. No installation."
+    },
+    {
+      "name": "frozen-source-and-producer-exchange",
+      "status": "PASS",
+      "frozen_files": 11,
+      "producer_raw_and_canonical_payload_bindings": 4,
+      "copied_payload_bytes_equal_producer": true,
+      "first_case_canonical_hash_equals_registered_case": true
+    },
+    {
+      "command": "git diff --check",
+      "status": "PASS"
+    }
+  ],
+  "scientific_findings": [
+    "Equivalent LHV eta=1/2 and HHV eta=120913/285830 produce identical energy/mass histories in all36 matched comparisons; equal numerical efficiency percentages would specify different assumptions.",
+    "Changing liquid to hypothetical ideal-gas water changes rejected heat by44004J per mole water at the fixed reference state in all36 phase comparisons.",
+    "Changing oxygen from onboard to external changes the onboard boundary, not the total consumed oxygen, in all36 supply comparisons.",
+    "A one-mole analytic fixture with external oxygen and full water retention starts with0.00201588kg hydrogen, takes up0.01599940kg oxygen, and ends with0.01801528kg water. Onboard reactive mass can rise while hydrogen is consumed."
+  ],
+  "shared_original_AE03_checks": {
+    "receipt": "docs/results/2026/11-16/spanwise-blade-v1-verification.json",
+    "receipt_sha256": "ab6ae5d7d86c54d10c54de3e20d8fe524f03c8c723783c7564456ac2ad16ca34",
+    "status": "PASS",
+    "original_unit_tests": 28,
+    "sizing_ledgers": 3536,
+    "pilot_replays": 272,
+    "main_replays": 3264,
+    "independent_Decimal_intervals": 30400,
+    "original_FND01_envelopes": 45,
+    "linked_bundles": 34,
+    "tamper_rejections": 3,
+    "system_cards": 5,
+    "old_study_outcomes": "H2 mass improvement remains below its preregistered threshold; H3 empirical applicability remains inconclusive.",
+    "scope": "Shared current-turn checks of unchanged original code and studies; do not infer that old source exports contain the new consumer."
+  },
+  "prefreeze_development_findings": [
+    "Independent review showed that coherently changing species thermochemistry and recomputing case-supplied hashes could retain a claimed NIST identity. Added an independently fixed producer-binding manifest; public evaluate now refuses the forgery. Corrected before first source freeze/results.",
+    "An early test incorrectly expected maximum_for_declared_basis to be the same numerical value under LHV and HHV. Corrected that fixture before freeze: effective efficiencies and physical work/mass agree, while basis-specific maximum percentages differ.",
+    "A reaction-equivalence comparison initially included the supply-boundary metadata; excluded supply from the physical species comparison before first test execution. No historical result was changed."
+  ],
+  "primary_sources": [
+    "https://janaf.nist.gov/tables/H-050.html",
+    "https://janaf.nist.gov/tables/O-029.html",
+    "https://janaf.nist.gov/tables/H-063.html",
+    "https://janaf.nist.gov/tables/H-064.html",
+    "https://www.netl.doe.gov/sites/default/files/netl-file/FCHandbook7.pdf"
+  ],
+  "source_export_gate": {
+    "status": "NOT_RUN_STORAGE_GATE",
+    "retained_preflight": "successors/spanwise-blade-v1/results/storage-gate.json",
+    "retained_free_GiB_display": 3.6,
+    "required_GiB_including_reserve_display": 30.0,
+    "source_export_copies": 0,
+    "archive_extractions": 0,
+    "scope": "Isolated in-place execution above is not a gitless copied export or fresh installation. Old export receipts are historical and do not verify this new code.",
+    "next_action": "When reserve passes, run a bounded explicit consumer source/test/input closure with network denied and retain a new receipt; do not overwrite this gate."
+  },
+  "proof_limits": [
+    "Only298.15K,100000Pa,unitactivities,standard-gas reactants and a reference-temperature heat sink. Ideal-gas water is a hypothetical reference, not stable one-bar steam.",
+    "External oxygen is pure standard-state oxygen, not actual air or free processing. No Nernst, feed conditioning, cryogenic hydrogen, kinetics, startup/ramp/rating or measured efficiency.",
+    "No tank, cooling hardware, volume, installed mass, reserve, leakage or unreacted-fuel model. Constant declared efficiency and retention, nonnegative powers, all loaded reactants consumed.",
+    "Exact rational conservation and rounded decimal output do not supply uncertainty distributions or measurement precision. No measured devices or independent confirmatory experimental units.",
+    "Aircraft feasibility, operating authority, fresh installation and publication remain unestablished. No commit, branch, push, PR, provider, hardware or environment creation."
+  ],
+  "temporary_resources": "Only small CLI temporary files, removed by TemporaryDirectory; no remaining process or environment."
+}

@@ -1,0 +1,9 @@
+{
+  "version":"ae03/blade-modes-matrix/1.0.0",
+  "rpm_values":["0","250","500","750","1000","1250","1500","1750","2000","2250","2500","2750","3000"],
+  "elements":[16,32,64],
+  "modes":[1,2,3],
+  "harmonics":[1,2,3],
+  "transverse_load_N":"0",
+  "interpretation":"13 speed alternatives of one authored geometry/partial material card, not independent specimens; no parent load-shape duplicates. Infinitesimal free vibration around unloaded straight centrifugal state."
+}

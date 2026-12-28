@@ -1,0 +1,146 @@
+{
+  "exact_analytic_guard_report_replays": [
+    "Python3.12.14",
+    "Python3.11.16"
+  ],
+  "exact_numeric_report_replays": {
+    "Python3.11.16": [
+      "primary",
+      "independent"
+    ],
+    "Python3.12.14": [
+      "primary",
+      "independent"
+    ]
+  },
+  "proof_timing": "Separate analytic successor after numeric result exposure; no relabeling of frozen numeric reports.",
+  "scientific_source_or_first_outcome_changed": false,
+  "stage_files_after_replay": {
+    "successors/blade-count-theorem-v1/README.md": {
+      "bytes": 3909,
+      "mtime_ns": "1794941524501410206",
+      "sha256": "e63ddb18718ba589cf47cffcb53cfb3a2bbb3be2d4ebb49f1a66c2e497499c10"
+    },
+    "successors/blade-count-theorem-v1/freeze.json": {
+      "bytes": 521,
+      "mtime_ns": "1794941614546084663",
+      "sha256": "5ff340a6e908c75370f0349c9f7cdc70ba26bce07c9d6273ec899af40e044221"
+    },
+    "successors/blade-count-theorem-v1/protocol.json": {
+      "bytes": 2333,
+      "mtime_ns": "1794941614291264809",
+      "sha256": "2367512d5ff326b67c4888522404a5534970f22fc6e6aca159d1923dfa81d542"
+    },
+    "successors/blade-count-theorem-v1/prove.py": {
+      "bytes": 6427,
+      "mtime_ns": "1794941614270872377",
+      "sha256": "f282c70d9881ec189d19aaf560b27f8f6b5da25a5914ed27e1e14ae709aab27d"
+    },
+    "successors/blade-count-theorem-v1/results/count-proof.json": {
+      "bytes": 3034,
+      "mtime_ns": "1794941637594027479",
+      "sha256": "4c4703659e606af4fa3be263224f26cb213e1cfd0f2032e9d18744efe357fd2a"
+    },
+    "successors/blade-count-theorem-v1/results/count-proof.json.artifact.json": {
+      "bytes": 1669,
+      "mtime_ns": "1794941758526485421",
+      "sha256": "1620a81f1158f0e39a9cd2664dcf0e159be4f521c23a298518a392d2e2a10444"
+    },
+    "successors/blade-count-theorem-v1/results/first-attempt.json": {
+      "bytes": 90,
+      "mtime_ns": "1794941637592424805",
+      "sha256": "666a00ff85e1c10a7d8991eedc9a70147f3fded160e62c311cd13521f4fdb758"
+    },
+    "successors/blade-count-theorem-v1/source-contract.json": {
+      "bytes": 1341,
+      "mtime_ns": "1794941524813371668",
+      "sha256": "2f893ffb6c3953cdcf8ae67ec513375497774c2b2b9d31886a3be6a5e42acaa6"
+    },
+    "successors/blade-count-theorem-v1/tests/unit/test_bound.py": {
+      "bytes": 2056,
+      "mtime_ns": "1794941524572143672",
+      "sha256": "68136c875eedd0d1def88f23d65c122f85a62c5f8e238a4c083c872ca7737d5c"
+    },
+    "successors/blade-critical-speeds-v1/README.md": {
+      "bytes": 1688,
+      "mtime_ns": "1794940807837254904",
+      "sha256": "24b1fdedce0ff580e152e049a1d8c8d4f2a1e3153ff863b8d64fbbdeca26238a"
+    },
+    "successors/blade-critical-speeds-v1/audit.py": {
+      "bytes": 8941,
+      "mtime_ns": "1794940893941413986",
+      "sha256": "f6f0dec4401a1e5eb3181b29e459c36a771a638ad026d5f0a71285c45fd370b4"
+    },
+    "successors/blade-critical-speeds-v1/critical.py": {
+      "bytes": 5632,
+      "mtime_ns": "1794940807784797250",
+      "sha256": "95de82be885261ad26f483d62f25a94681b76a3a27ca55f8926bfe29aa70bcde"
+    },
+    "successors/blade-critical-speeds-v1/development.json": {
+      "bytes": 1465,
+      "mtime_ns": "1794940932588765344",
+      "sha256": "66903777055d0a9b0e543b33b5cf9f566b9974b342accc67c363afc1a3eb676c"
+    },
+    "successors/blade-critical-speeds-v1/freeze.json": {
+      "bytes": 972,
+      "mtime_ns": "1794940933084090983",
+      "sha256": "073509b9a4cd13d8f7dd9e6289eb7b35ff21d5d37c663e8c818e14cded601a40"
+    },
+    "successors/blade-critical-speeds-v1/protocol.json": {
+      "bytes": 5820,
+      "mtime_ns": "1794940807802815464",
+      "sha256": "1092afffac2ecd7067493078219bcbaf2d17e158601ac128e9d7d73315e9881f"
+    },
+    "successors/blade-critical-speeds-v1/reference.md": {
+      "bytes": 3275,
+      "mtime_ns": "1794940807820278641",
+      "sha256": "fc9768f81f7aceaec8c99eec6380f5a33df778d6509376f47e954aa5c74dd918"
+    },
+    "successors/blade-critical-speeds-v1/reference_solver.py": {
+      "bytes": 3918,
+      "mtime_ns": "1794940610435259736",
+      "sha256": "ae67d57d3107158c14c1d7660a5dfd316ba28da8fb068c6f2420034c3fab1cb6"
+    },
+    "successors/blade-critical-speeds-v1/results/first-attempt.json": {
+      "bytes": 114,
+      "mtime_ns": "1794940985870012805",
+      "sha256": "310d5eff7f2afcc8aae6a84c820c601b92e17e21ca0d7a500d5a85c53a7e48b3"
+    },
+    "successors/blade-critical-speeds-v1/results/first-audit-attempt.json": {
+      "bytes": 176,
+      "mtime_ns": "1794941000895029034",
+      "sha256": "59ecae1ece7c7d5ab5cd609e480c59ea30d8d7303e861de84928b3eb7940e47f"
+    },
+    "successors/blade-critical-speeds-v1/results/independent.json": {
+      "bytes": 40297,
+      "mtime_ns": "1794941001836493448",
+      "sha256": "ac6f42a6b14c91ee9ea6c6d06c4661054886ec7ce3bb29439089150dcaa689df"
+    },
+    "successors/blade-critical-speeds-v1/results/study.json": {
+      "bytes": 49564,
+      "mtime_ns": "1794940986415968854",
+      "sha256": "f089e5dbe03b8b8256ebe881df91347e54afe6f2f98000a4f63ec43a1b0aa95b"
+    },
+    "successors/blade-critical-speeds-v1/results/study.json.artifact.json": {
+      "bytes": 1473,
+      "mtime_ns": "1794941758526251545",
+      "sha256": "cef7e2e01dd0328ca94e0cb255d7989eaa193ef9f3a728e2098e002f896cd9d6"
+    },
+    "successors/blade-critical-speeds-v1/source-contract.json": {
+      "bytes": 7916,
+      "mtime_ns": "1794940808030434881",
+      "sha256": "bb591bc353a796c0f64b795cc43a281af8b76ad9e3a57867ab134341367b2b1b"
+    },
+    "successors/blade-critical-speeds-v1/study.py": {
+      "bytes": 7979,
+      "mtime_ns": "1794940676011169995",
+      "sha256": "216e82674dadde46a224fccb7f2101f5e027fbe303bcc9674caa786fc6f5a1e9"
+    },
+    "successors/blade-critical-speeds-v1/tests/unit/test_critical.py": {
+      "bytes": 3885,
+      "mtime_ns": "1794940807890788010",
+      "sha256": "6abfab64881c9785d193c24bf00b13d39b2a8b4f20255397fb3d3f296f74b8fa"
+    }
+  },
+  "status": "PASS"
+}

@@ -1,0 +1,19 @@
+{
+  "version": "ae03/periodic-spin/1.0.0",
+  "question": "Can prescribed periodic centrifugal stiffening destabilize unforced bending when each fixed-speed span is damped?",
+  "registration": "Exploratory reduced-order mechanism test using a previously exposed straight-blade card. The dwell grids are centered on approximate quarter periods. Freeze the grids, bases, damping levels, classification rules and independent audit before any full two-speed spectra.",
+  "source_card_sha256": "619cde67a6eb511deab250d7f9a4db67cfd083349fb5445e8c1f15d66d760db6",
+  "source_freeze_sha256": "2b81a2ae6928639bff3b3349ad85dd5aba363d17c57777a5812d3afbfe079fe5",
+  "pi_decimal": "3.1415926535897932384626433832795028841971693993751",
+  "basis_dimensions": [1, 2, 3],
+  "low_speed_and_dwells": {"0": ["3/8", "7/16", "1/2"], "1500": ["1/4", "5/16", "3/8"]},
+  "high_speed_rpm": 3000,
+  "high_speed_dwells": ["1/8", "3/16", "1/4"],
+  "mass_damping_dimensionless": ["0", "1/4", "1", "2"],
+  "frozen_speed_controls": {"damping_dimensionless": "1/4", "dwell": "1/2", "speeds_rpm": [0, 1500, 3000]},
+  "arithmetic": {"dyadic_bits": 160, "taylor_order": 36, "scaled_infinity_norm_limit": "1/2"},
+  "model": "Project the uniform clamped flap beam to span-coordinate powers x^2 through x^(d+1), time scaled by sqrt(EI/(rho*A*L^4)). Integrate mass, bending and centrifugal form entries exactly. Solve the homogeneous second-order system with dimensionless mass-proportional damping. Each period follows the low-speed span by the high-speed span. Displacement and velocity are continuous at jumps, and the coefficient of the centrifugal form is replaced instantly. No transverse forcing, spin acceleration term, gyroscopic term, lag or torsion.",
+  "classification": "Bound entries of the phase exponentials by a dyadic outward Taylor enclosure and scale-and-square. Multiplication yields the period map. A strict negative characteristic polynomial at a real z of +1 or -1 proves a real multiplier outside the unit disk; bound at least one such multiplier magnitude further by certified sign changes. Strict Schur reductions prove all multipliers inside the unit disk. Retain all unresolved roles rather than using approximate eigenvalues to close them. Include fixed-speed controls with the same positive damping.",
+  "primary": "At 1500 to 3000 RPM and positive damping 1/4, count the three-term Galerkin schedules with a certified real growing multiplier. Check whether every fixed-speed control certifies decay, and report model-order concurrence. Keep all 216 switching roles and nine fixed-speed controls.",
+  "limits": "Finite-dimensional exploratory calculation for a prescribed stiffness history. No continuum convergence, real drive acceleration, measured damping, rotor validation, stress, fatigue life, operating limits or flight qualification. The speed labels identify source scenario inputs and do not specify an operating procedure."
+}

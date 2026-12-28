@@ -1,0 +1,12 @@
+{
+  "all_physical_parameters_profiles_and_numerical_frequencies_byte_equal": true,
+  "matched_cases": 36,
+  "meshes": 72,
+  "new_observations": 0,
+  "old17_frozen_files_preserved_hash_bytes_string_ns": true,
+  "proof_code_or_tolerances_changed": false,
+  "status": "PASS",
+  "trial_coefficient_change_count": 0,
+  "trial_coefficient_changes": [],
+  "v1_cross_runtime_primary_replay_remains_failed": true
+}

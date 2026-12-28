@@ -1,0 +1,51 @@
+{
+  "canonical_outputs_modified": false,
+  "denials": 6,
+  "independent_solver_cache": "18 actual spectra and216 actual forced polynomial solves checked on pristine baseline; memoized only across adversarial variants. All FE/field/identity checks rerun.",
+  "pristine_baseline_checks": 3087,
+  "registered_forgeries": [
+    {
+      "denied": true,
+      "errors": [
+        "root_RPM_gap:full_rayleigh2"
+      ],
+      "forgery": "root_RPM_changed"
+    },
+    {
+      "denied": true,
+      "errors": [
+        "field_energy_rotary_kinetic"
+      ],
+      "forgery": "rotary_energy_zeroed"
+    },
+    {
+      "denied": true,
+      "errors": [
+        "field_energy_section_spin_potential"
+      ],
+      "forgery": "spin_energy_sign_reversed"
+    },
+    {
+      "denied": true,
+      "errors": [
+        "regime_readback"
+      ],
+      "forgery": "regime_flag_changed"
+    },
+    {
+      "denied": true,
+      "errors": [
+        "response_coverage"
+      ],
+      "forgery": "case_removed"
+    },
+    {
+      "denied": true,
+      "errors": [
+        "proof_limits"
+      ],
+      "forgery": "continuum_theorem_transferred_true"
+    }
+  ],
+  "status": "PASS"
+}

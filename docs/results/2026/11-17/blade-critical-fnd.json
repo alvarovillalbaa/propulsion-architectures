@@ -1,0 +1,24 @@
+{
+  "base3_11_FND_executed": false,
+  "envelopes": 2,
+  "new_environments": 0,
+  "physics_or_mathematical_derivation_verified_by_FND": false,
+  "records": [
+    {
+      "artifact_sha256": "cef7e2e01dd0328ca94e0cb255d7989eaa193ef9f3a728e2098e002f896cd9d6",
+      "envelopes": 1,
+      "stage": "blade-critical-speeds-v1",
+      "tamper_denials": 3
+    },
+    {
+      "artifact_sha256": "1620a81f1158f0e39a9cd2664dcf0e159be4f521c23a298518a392d2e2a10444",
+      "envelopes": 1,
+      "stage": "blade-count-theorem-v1",
+      "tamper_denials": 3
+    }
+  ],
+  "runtime": "existing Python3.12.14",
+  "status": "PASS",
+  "tamper_denials": 6,
+  "temporary_payloads_removed": true
+}

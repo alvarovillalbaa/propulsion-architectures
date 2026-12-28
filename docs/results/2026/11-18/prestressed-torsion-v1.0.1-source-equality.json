@@ -1,0 +1,16 @@
+{
+  "original_v1_outputs_preserved": true,
+  "pinned_source_files": 182,
+  "reused_cases_are_independent_confirmation": false,
+  "same_physical_inputs_and_tolerances": true,
+  "solver_delta": "Only sum(terms) -> math.fsum(terms) in projection reduction",
+  "status": "PASS",
+  "study_delta": "Version identifier only",
+  "unchanged_local_files": {
+    "arithmetic.py": "6bb35ec161e1ac7e83780b70d1495bdc087cfff8806e27e7f33397f05bdec221",
+    "audit.py": "92487c695fd31c6a5cdbc88ea9e471912f5d0a4bfc124dcb57c313c0d10b94e2",
+    "reference.md": "853946e81ed0d6836cd05a331f754a63129fd39571e0bbc612e45ca8f582d7dd",
+    "reference.py": "0b6f3719b390b0bd90b8c52ea59a856a2622d404278956c61045d5996d7b9d5f",
+    "tests/unit/test_prestress.py": "72dcd732befe3661103a6f6fb030463ec33786419badc545949957d6df3561ee"
+  }
+}

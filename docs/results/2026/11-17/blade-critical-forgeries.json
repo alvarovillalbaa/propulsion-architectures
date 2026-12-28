@@ -1,0 +1,42 @@
+{
+  "registered_forgeries": [
+    {
+      "case": "root_rpm_plus10",
+      "denied": true,
+      "reason": [
+        "2P/16/rpm"
+      ]
+    },
+    {
+      "case": "root_removed",
+      "denied": true,
+      "reason": "crossing denominator/inertia differs"
+    },
+    {
+      "case": "geometric_form_erased",
+      "denied": true,
+      "reason": [
+        "2P/16/1/geometric_form_unit_kappa"
+      ]
+    },
+    {
+      "case": "uniform_overlap_erased",
+      "denied": true,
+      "reason": [
+        "2P/16/1/uniform_load_overlap"
+      ]
+    },
+    {
+      "case": "root_count_changed",
+      "denied": true,
+      "reason": "crossing denominator/inertia differs"
+    },
+    {
+      "case": "empirical_header_forged",
+      "denied": true,
+      "reason": "evidence or authority differs"
+    }
+  ],
+  "scientific_source_or_first_output_changed": false,
+  "status": "PASS"
+}

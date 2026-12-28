@@ -1,0 +1,29 @@
+{
+  "CSV_rows": {
+    "spin-load-orders.csv": 786,
+    "spin-load-prestress.csv": 9,
+    "spin-load-transport.csv": 40
+  },
+  "audit_sha256": "e38623e8924317fb03974ae5b6bce32b8e532aa92634f15adb00f53984f13e7f",
+  "continuous_order_justification": "written_negative_part_and_convex_influence_proof;not_node_sampling",
+  "counterexample_split_minus_central": "-365/7077888",
+  "counts": {
+    "inherited_outside_domain_cases": 3,
+    "order_status_counts": {
+      "EXACT_EQUALITY": 12,
+      "STRICT_ORDER": 774
+    },
+    "prestress_cells": 9,
+    "profile_order_slots": 780,
+    "reused_continuum_cases": 6,
+    "root_moment_order_slots": 6,
+    "source_cases": 8,
+    "source_load_classes": 40
+  },
+  "freeze_sha256": "db9ed1c61685d7022c23266e1d790a5f8918359d1f6f1d659f39ece506fa5169",
+  "new_continuum_solves": 0,
+  "new_spinning_optimum_values_evaluated": false,
+  "physical_validation": false,
+  "status": "PASS",
+  "study_sha256": "4b25a6732680b1efbe035e11feedc7bada5c7d9b03d2b7414529651539516296"
+}

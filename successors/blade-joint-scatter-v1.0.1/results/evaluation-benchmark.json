@@ -1,0 +1,14 @@
+{
+  "study": "ae03/blade-joint-scatter/1.0.1",
+  "freeze_sha256": "aa430990bf0c79a9cd0b8993896951f7350291f0d2418805d3354ade991ce7cc",
+  "nominal_root_stiffness_N_m_per_rad": 1792,
+  "trial_families_per_method": 24,
+  "selection": "Four passes through the three stationary trial modes and the three modes from the middle speed band of the pinned cohort. No result caching.",
+  "python": "3.12.14",
+  "timer": "time.process_time",
+  "cpu_seconds": {
+    "repeated_exact_integration_and_interpolation": 3.21024,
+    "direct_exact_polynomial_construction": 1.53226
+  },
+  "interpretation": "Single local run measuring the construction of the residual family. Excludes the trial generator, parameter search, audit, and file operations."
+}

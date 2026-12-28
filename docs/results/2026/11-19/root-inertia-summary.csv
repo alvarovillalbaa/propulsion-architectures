@@ -1,0 +1,6 @@
+mu_exact,cases,massless_pair_admitted,massless_pair_incompatible,massless_pair_unresolved,first_frequency_ratio_min_outward,first_frequency_ratio_max_outward,admitted_G_ratio_min_outward,admitted_G_ratio_max_outward
+0,7,7,0,0,1.000000,1.000000,0.999999,1.000001
+1/16,7,7,0,0,0.971925,1.000000,1.000000,11.339459
+1/4,7,6,1,0,0.899661,1.000000,1.000000,1.433187
+1,7,5,2,0,0.715859,1.000000,1.000000,1.046209
+4,7,5,2,0,0.454348,1.000000,1.000000,1.389917

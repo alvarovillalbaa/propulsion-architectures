@@ -1,0 +1,10 @@
+{
+  "owner_files": {
+    "docs/results/2026/11-20/bending-dynamics-analysis.json": "17275772bca6e62c6814baa29553f50ca8b45f41a8a1ccaf2073154cc57d4790",
+    "docs/results/2026/11-20/bending-dynamics-operators.csv": "4738b67145e8429de03f4a05919038f242237eb868aaa836c0383b6bca3fdcbf",
+    "successors/bending-dynamics-v1/freeze.json": "c4a38b0332b72183fda7373af45795c20bb4cac55e1ac50aa8ed1fb47832cb63",
+    "successors/bending-dynamics-v1/results/audit.json": "bf8c8b7e224bbba16e21e24ca286cc05059c0267c2c8b79f0ac42d4148226cca",
+    "successors/bending-dynamics-v1/results/study.json": "64e69c2f635101ac7941a75fb91c6b89207f1ddb5062fe9ff6f297fde78797cc",
+    "tools/analyze_bending_dynamics.py": "aba4b95dfa75896ab0965c5e2668f71028e68b356997a5e41041ae34eeb43cd6"
+  }
+}

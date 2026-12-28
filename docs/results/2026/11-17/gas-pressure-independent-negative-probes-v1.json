@@ -1,0 +1,44 @@
+{
+  "classification": "Expected-denial mutations of exposed unit data, not main outcomes or defects found in current implementation",
+  "consumer_checker_sha256": "d4c017e353ea1dc5c8ee985df31ed5c746e6aa9a3d01c0f3092433a856fb4a4d",
+  "consumer_unit_raw_sha256": "0546a7f1c1c1189074893152fee9b4804c5cc4fe308e7ebf4db549924f670636",
+  "full_matrix_run": false,
+  "implementation_imports": false,
+  "oracle_sha256": "2314cb6ae105176b2a03fb7dd21f40f17d04bda40b688da652177f41df8e9139",
+  "probes": [
+    {
+      "denied_by_independent_math": true,
+      "first_mismatch": "H2O_g.h_J_mol",
+      "mismatch_count": 1,
+      "probe": "omit_water_fixed298_enthalpy_anchor",
+      "rehash_valid": true
+    },
+    {
+      "denied_by_independent_math": true,
+      "first_mismatch": "H2_g.s_actual_J_mol_K",
+      "mismatch_count": 3,
+      "probe": "omit_pressure_entropy_correction",
+      "rehash_valid": true
+    },
+    {
+      "denied_by_independent_math": true,
+      "first_mismatch": "units",
+      "mismatch_count": 1,
+      "probe": "replace_J_by_kJ_unit",
+      "rehash_valid": true
+    },
+    {
+      "aggregate_conditioning_loss_still_positive": true,
+      "aggregate_energy_residual_J_mol": "-4.00E-65",
+      "aggregate_entropy_residual_J_mol_K": "2.00000000004E-68",
+      "denied_by_independent_math": true,
+      "first_mismatch": "H2O_g.actual_work_input_J_mol",
+      "mismatch_count": 10,
+      "probe": "divide_negative_expansion_work_by_eta",
+      "reason": "Aggregate closure alone does not validate direction-aware work efficiency.",
+      "rehash_valid": true
+    }
+  ],
+  "result": "PASS",
+  "source_unit_raw_sha256": "d8ede6449c1bed6263003509482475064fea9956764b4b609f711b4f5bd64dfc"
+}

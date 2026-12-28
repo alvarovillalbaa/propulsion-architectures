@@ -1,0 +1,13 @@
+{
+  "status": "FAIL",
+  "phase": "prefreeze exposed development controls",
+  "command": "/opt/homebrew/bin/python3.11 -B -m unittest discover -s successors/root-inertia-v1/tests",
+  "returncode": 1,
+  "tests": 23,
+  "failures": 1,
+  "test": "test_negative_angle_parity",
+  "reason": "The test used unary minus on a Decimal endpoint outside the directed kernel. That operation rounded to the default28-digit context before comparing with a60-digit enclosure.",
+  "correction": "Use Decimal.copy_negate()in the parity comparison so the test preserves the endpoint exactly. No physical equation,interval implementation,input,mesh or gate changed.",
+  "new_matrix_captured": false,
+  "scientific_inputs_or_numerical_limits_changed": false
+}

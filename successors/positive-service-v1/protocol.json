@@ -1,0 +1,29 @@
+{
+  "version": "ae03/positive-service/1.0.0",
+  "question": "What is the exact continuous J*CT service capacity of each accepted source class,and what full-curve efficiency enclosures survive four strictly positive service floors?",
+  "registration": "Retrospective successor on the same432source queries,six exposed UIUC sweeps and106signed rows. The four positive floors are authored dimensionless sensitivity inputs,not physical mission requirements. Freeze code,theory and30authored controls before the full1728-view matrix. Preserve every prior protocol,outcome,failure and unit-supremum result. No new measurements or untouched holdout.",
+  "class": "Unchanged printed positive-J support,source cone envelopes,coefficient printing boxes/error allowances and both Lipschitz shape classes,with ideal disk power everywhere and globally strictly positive CP. Service q=J*CT is required at the efficiency evaluation point,not at every J or across a mission.",
+  "capacity": "Every admitted T<=Thi,so q<=max_J J*Thi(J). On each affine Thi piece the product is quadratic;endpoints and a possible interior concave vertex give the exact rational maximum. At a maximizing x,the accepted anchored Tmin through Thi(x),with P=Phi,provides a full admitted strict-positive-power curve attaining the same capacity. Recheck its complete support. Thus0<sigma<=capacity is exactly the existence domain for at least one positive-service point in a full curve;greater floors are refused,including all incompatible source classes separately.",
+  "efficiency_bound": "At q=J*T>=sigma>0 and J<=Jmax,the ideal gate gives eta<=2/(1+sqrt(1+8*sigma/(pi*Jmax^3)))<1. Enclose this analytic cap with rational pi and128bit root bounds. The actual class supremum upper is the minimum of that cap upper and the accepted parent upper. The analytic cap interval is not an enclosure of the actual optimum by itself.",
+  "complete_lower_witness": "Use only the exact service-capacity maximizing x,with smallest x for ties. For each admitted sigma,set t=max(Tlo(x),sigma/x),and minimize anchor p within[max(0,Plo(x)),Phi(x)] by complete-function gate bisection to2^-24CP. The upper bracket is an actual full curve with globally positive CP;the lower bracket has a strict obstruction or is the exact source lower endpoint. The rational efficiency at the actual anchor is a lower bound on the whole-class service-constrained peak supremum,not its global optimum. Retain all remaining gaps.",
+  "audit": "No new primary constructor,capacity optimizer,root solver or accepted primary gate import. Reconstruct accepted source geometry separately,check quadratic dual nonnegativity on each entire cell and a complete capacity-attaining curve. Verify every positive-service upper curve,source endpoint/shape/continuity/anchor checks,strict lower duals,root enclosure inequalities,strict subunit bound and actual efficiency. Accepted source/cone proofs,pi/gate arithmetic and written theory remain shared;not a formal proof checker or independent physical validation.",
+  "service_floors": ["1/10000","1/1000","1/100","1/20"],
+  "power_tolerance": "1/16777216",
+  "phase_wall_seconds": 1000,
+  "maximum_new_evidence_bytes": 33554432,
+  "limits": {
+    "new_measurements": 0,
+    "dimensionless_authored_service_floors": true,
+    "exact_continuous_service_capacity_claimed": true,
+    "service_floor_at_evaluation_point_only": true,
+    "full_curve_lower_witnesses": true,
+    "global_efficiency_optimum_claimed": false,
+    "physical_mission_service_qualified": false,
+    "physical_uncertainty": false,
+    "physical_validation": false,
+    "RPM_or_material_attribution": false,
+    "native_component_map_admitted": false,
+    "formal_proof_checker": false,
+    "operating_authority": "none"
+  }
+}

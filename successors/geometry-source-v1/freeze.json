@@ -1,0 +1,21 @@
+{
+  "before_managed_raw_retention_and_first_comparison": true,
+  "files_sha256": {
+    "README.md": "57db0b9bf8aa2a0cc6325e3200a05af34b20f9e6e8ee5add644ae52c5fc7e598",
+    "audit.py": "98aeb31d087630ada76db4874813abe6cd5e437479e2ca7d9b04dadcef7a8564",
+    "model.py": "d5223b2d1e3d802dc9a7ed3b3d735a7ccb38d931c517750bd70ec7a44b9d13f5",
+    "protocol.json": "59e3fd94eae272ae4fba8224fa56bafc216ef2b9946fc15695217cc52e54e52f",
+    "record.py": "580e2c9febd62a34d34c4b9a77330ce4ac483eb85f84d7ab913d572e374fad4b",
+    "reference.md": "2ebc4745b8169b64247f48d741c9b4bcaf4531558d391cd06dcf7fc837eb4557",
+    "requests.json": "49c5a91da644eea4c0e363effdafa42c9fb74f44108442494e3f717790211d48",
+    "source-binding.json": "671564a29b867cf135d591405b9f4260e950d5bbc6be386e72c68953a247beba",
+    "source-review.json": "841f7f6bdb54ae36b93813fad6794c6ac1d85af348fc138984a95cb04ca70617",
+    "study.py": "e4eef9eeee91d43d6812b4959ed7059c08ce7d337732d7f0ba4a650914fd30de",
+    "tests/test_geometry.py": "ae0a545986cfb0242b0627fae6038fb5d3b19ad9e5767cd6e93c3ef20d240bd8",
+    "transfer.py": "7bdcf648610cf36953a0e3b788d9f96de098d6d4bf8455d23926292fb140df26"
+  },
+  "recorded_at": "2026-11-19T06:30:56.666928+00:00",
+  "source_tables_browser_exposed_before_freeze": true,
+  "untouched_holdout": false,
+  "version": "ae03/geometry-source/1.0.0"
+}

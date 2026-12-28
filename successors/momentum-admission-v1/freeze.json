@@ -1,0 +1,18 @@
+{
+  "before_first_complete_matrix": true,
+  "external_preregistration": false,
+  "files_sha256": {
+    "README.md": "8cb1c44f884418f262782b9da5a11a9398167a2783d35ec81b5ad3bde5d03c89",
+    "audit.py": "aeb99dbbd623cc128ebfca836052169887a8a8ddb78a81632120f691b3c9f103",
+    "momentum_audit.py": "71e285445533e58dc2c6bcec6c4391655e1aed4c9b56f95f5afaa8c9140a28cf",
+    "momentum_model.py": "27878d6c7bfd3ff53d2cd7f5b269694685bd92386cfd8dc8dd91862947543f99",
+    "momentum_records.py": "23d29f74a5fa9e89c6561a028681da79068f400bddcf291fb3aa544954563492",
+    "protocol.json": "d9e22e5e55ff4452a9739acb93dee15d5150295b65881dc6d6fca948c306bc53",
+    "reference.md": "6b308edc7b5ffe51063afd19607f57930fdcabf21ade5e090f46fe8a1d7e8ccb",
+    "source-binding.json": "be157a1848718f69b306388da635ece4254c391b045e664f1aa0c327b6a095f2",
+    "study.py": "2a19015d14195717ca7797fe2b9eb5eb614b3c46b712a26ee143ee541413aaa9",
+    "tests/unit/test_momentum.py": "047b68beb60fc5ea6728ae7a7b85e5295ad5adf0e0ddcd1e20988957bd33dd5d"
+  },
+  "recorded_at": "2026-11-19T20:53:14.517622+00:00",
+  "version": "ae03/momentum-admission/1.0.0"
+}

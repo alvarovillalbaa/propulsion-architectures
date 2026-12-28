@@ -1,0 +1,19 @@
+{
+  "checks": [
+    {
+      "command": [
+        "git",
+        "diff",
+        "--check"
+      ],
+      "returncode": 0,
+      "stderr": "",
+      "stdout": ""
+    }
+  ],
+  "frozen_and_transitive_new_source_reopened": true,
+  "legacy_native_source_inventory_guard_bypassed": false,
+  "new_text_files_checked": 40,
+  "prior_owner_non_navigation_sha256_bytes_mtime_preserved": 976,
+  "status": "PASS_NEW_STUDY_PRESERVATION"
+}

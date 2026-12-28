@@ -1,0 +1,102 @@
+{
+  "canonical_outputs_modified": false,
+  "checks": [
+    {
+      "denied": true,
+      "forgery": "axial_stiffness_erased",
+      "structured_errors": [
+        "mass_normalization_and_parameter_readback"
+      ]
+    },
+    {
+      "denied": true,
+      "forgery": "mass_normalization_erased",
+      "structured_errors": [
+        "mass_normalization_and_parameter_readback"
+      ]
+    },
+    {
+      "denied": true,
+      "forgery": "matrix_entry_forged",
+      "structured_errors": [
+        "exact_nested_matrix_projection",
+        "exact_nested_matrix_projection",
+        "case_refused:ArithmeticError:point not isolated at declared matrix tolerance:(0, 0, 0)"
+      ]
+    },
+    {
+      "denied": true,
+      "forgery": "matrix_asymmetry",
+      "structured_errors": [
+        "exact_nested_matrix_projection",
+        "exact_nested_matrix_projection",
+        "positive_diagonal_axial_block",
+        "case_refused:ValueError:matrix not symmetric"
+      ]
+    },
+    {
+      "denied": true,
+      "forgery": "wrong_eigenvalue",
+      "structured_errors": [
+        "case_refused:ArithmeticError:point not isolated at declared matrix tolerance:(24, 24, 0)"
+      ]
+    },
+    {
+      "denied": true,
+      "forgery": "wrong_vector",
+      "structured_errors": [
+        "vector_normalization",
+        "exact_vector_residual",
+        "axial_mass_participation"
+      ]
+    },
+    {
+      "denied": true,
+      "forgery": "axial_participation_forged",
+      "structured_errors": [
+        "axial_mass_participation"
+      ]
+    },
+    {
+      "denied": true,
+      "forgery": "massless_comparator_forged",
+      "structured_errors": [
+        "case_refused:ArithmeticError:point not isolated at declared matrix tolerance:(12, 12, 0)"
+      ]
+    },
+    {
+      "denied": true,
+      "forgery": "space_erased",
+      "structured_errors": [
+        "nested_space_coverage",
+        "exact_nested_matrix_projection",
+        "case_refused:IndexError:list index out of range"
+      ]
+    },
+    {
+      "denied": true,
+      "forgery": "case_erased",
+      "structured_errors": [
+        "case_coverage"
+      ]
+    },
+    {
+      "denied": true,
+      "forgery": "physical_admission_promoted",
+      "structured_errors": [
+        "unsupported_claim:physical_operating_points_admitted"
+      ]
+    },
+    {
+      "denied": true,
+      "forgery": "full_rotor_promoted",
+      "structured_errors": [
+        "unsupported_claim:full_rotor_model"
+      ]
+    }
+  ],
+  "negative_payloads": 12,
+  "pristine_selected_case_checks": 122,
+  "scope": "One exposed nonlinear centralnu6000RPM45degree case with all three spaces;every proof/matrix/shape check reruns. Full36-case audit is separate.",
+  "status": "PASS"
+}

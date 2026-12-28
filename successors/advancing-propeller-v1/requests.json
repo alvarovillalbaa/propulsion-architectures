@@ -1,0 +1,13 @@
+{
+  "index": "https://m-selig.ae.illinois.edu/props/volume-1/propDB-volume-1.html",
+  "index_version": "Volume1 Version3 2015-02-03",
+  "selection": "Lowest and highest listed RPM for the same three nominal labels previously selected for static analysis. Six data bodies were browser-exposed for format/scope before local freeze. Descriptive, not untouched holdout. Different file tokens and labels do not authenticate specimen identity or common environment.",
+  "curves": [
+    {"id": "apce_10x5_4005", "label": "APC 10x5 Thin Electric", "RPM_label": 4005, "url": "https://m-selig.ae.illinois.edu/props/volume-1/data/apce_10x5_pg0820_4005.txt"},
+    {"id": "apce_10x5_6710", "label": "APC 10x5 Thin Electric", "RPM_label": 6710, "url": "https://m-selig.ae.illinois.edu/props/volume-1/data/apce_10x5_kt0826_6710.txt"},
+    {"id": "apce_10x7_4007", "label": "APC 10x7 Thin Electric", "RPM_label": 4007, "url": "https://m-selig.ae.illinois.edu/props/volume-1/data/apce_10x7_pg0812_4007.txt"},
+    {"id": "apce_10x7_6531", "label": "APC 10x7 Thin Electric", "RPM_label": 6531, "url": "https://m-selig.ae.illinois.edu/props/volume-1/data/apce_10x7_pg0817_6531.txt"},
+    {"id": "apcsf_10x7_3008", "label": "APC 10x7 Slow Flyer", "RPM_label": 3008, "url": "https://m-selig.ae.illinois.edu/props/volume-1/data/apcsf_10x7_kt0828_3008.txt"},
+    {"id": "apcsf_10x7_6014", "label": "APC 10x7 Slow Flyer", "RPM_label": 6014, "url": "https://m-selig.ae.illinois.edu/props/volume-1/data/apcsf_10x7_kt0834_6014.txt"}
+  ]
+}

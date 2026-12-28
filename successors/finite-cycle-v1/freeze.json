@@ -1,0 +1,19 @@
+{
+  "before_first_complete_matrix": true,
+  "external_preregistration": false,
+  "files_sha256": {
+    "README.md": "6719c488e7d67f268b40afac69d16b38ddd85559028b974b4ad4c87bd791adfa",
+    "audit.py": "df639bd6a52493c88651b9ecb5edb90241efa2f9f7a784c2cf27269dfac081db",
+    "derivation.md": "f91210a3deb13469036f45f89a058307deafe6fc4418a2b8f32b2bfeae3bbb46",
+    "kernel.py": "de296e4040c7ef748e74a2b8620e5c7f25ecac0b67bcad6f9a36f10f506a460c",
+    "protocol.json": "dea0a1223c195124a122d03be8de481eb4996193f5aa8c4d56c641696bc839fc",
+    "record.py": "f364e32afc8d22a86f116465cbd9e94a8f583527e53bcfa346d21f4b144a6678",
+    "source-binding.json": "a1182d247703247cd98d6fb25d65a1c307f7b810b47d7a3b2438bcd353d83667",
+    "source-review.md": "646d2eca75d87b08e649809379d799fe22a3e06863c4d2ec381b55d78c011b59",
+    "study.py": "678655a1e9a3774af021554548003b712cd039f65f283ee8858a89b4e35a0570",
+    "tests/test_cycles.py": "bae4adf4461d3c423a654b9598224e28aa363f8b1fb94a8147a138908816b866"
+  },
+  "old_outcomes_and_authored_controls_exposed": true,
+  "recorded_at": "2026-11-21T11:10:49.196242+00:00",
+  "version": "ae03/finite-cycle/1.0.0"
+}

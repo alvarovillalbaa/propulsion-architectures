@@ -1,0 +1,23 @@
+{
+  "protocol_id": "ae03-thermochemical-chain-v1",
+  "model_version": "ae03/thermochemical-chain/1.0.0",
+  "question": "How do equivalent LHV/HHV representations, water-product reference phase and open-system oxidizer/product mass boundaries alter a fixed shaft-work subledger?",
+  "study_type": "Exploratory finite reference calculation, not a new empirical or independent confirmatory study",
+  "producer": "Four immutable EN-02 standard-thermodynamics1.0.0 payloads copied as selected data artifacts, independently pinned in inputs/producer-bindings.json; no producer package import",
+  "conditions": {"temperature_K": "298.15", "standard_pressure_Pa": "100000", "activities": "unity", "feed_state": "standard_gases", "heat_sink_temperature_K": "298.15"},
+  "efficiency": "Matched physical DC work per mole =0.5 times gas-water reaction enthalpy release. LHV value1/2; HHV value120913/285830 exactly. Gross fuel-cell DC boundary precedes drive/explicit auxiliary loads, with complete reaction utilization.",
+  "axes": {"profiles": ["one_kWh_shaft", "climb_cruise", "pulse"], "water_phase": ["liquid", "ideal_gas"], "oxygen_supply": ["onboard", "external"], "product_retained_fraction": ["0", "0.5", "1"], "efficiency_basis": ["LHV", "HHV"]},
+  "scheduled_cases": 72,
+  "profiles": {
+    "one_kWh_shaft": {"drive_efficiency": "0.95", "segments": [{"segment_id": "steady", "duration_s": "3600", "shaft_power_W": ["1000", "1000"], "auxiliary_power_W": ["0", "0"]}]},
+    "climb_cruise": {"drive_efficiency": "0.9", "segments": [{"segment_id": "high", "duration_s": "300", "shaft_power_W": ["20000", "10000"], "auxiliary_power_W": ["200", "100"]}, {"segment_id": "steady", "duration_s": "1800", "shaft_power_W": ["5000", "5000"], "auxiliary_power_W": ["100", "100"]}, {"segment_id": "down", "duration_s": "300", "shaft_power_W": ["10000", "0"], "auxiliary_power_W": ["100", "0"]}]},
+    "pulse": {"drive_efficiency": "0.95", "segments": [{"segment_id": "rise", "duration_s": "30", "shaft_power_W": ["0", "50000"], "auxiliary_power_W": ["0", "500"]}, {"segment_id": "fall", "duration_s": "60", "shaft_power_W": ["50000", "5000"], "auxiliary_power_W": ["500", "100"]}, {"segment_id": "steady", "duration_s": "300", "shaft_power_W": ["5000", "5000"], "auxiliary_power_W": ["100", "100"]}]}
+  },
+  "comparisons": ["36 exact cross-basis physical-output equalities", "36 phase comparisons: heat difference =44004J times reaction extent", "Same complete consumed mass across oxidizer supply modes", "Monotone inventory peak includes retained product/external oxygen", "Two phase-specific LHV efficiency1 refusals"],
+  "numerical_method": "Exact Fraction core and analytic integration of nonnegative linear endpoint power; private70digit formatting; reported residual witnesses exactlyzero before serialization",
+  "independent_checks": "Direct JANAF Hf/S reaction recomputation, selected raw producer-byte equality, one-mol integer ledger, independent integration/entropy/mass checks, subdivision and equivalent-basis invariance",
+  "failure_policy": "Retain all72case rows and failures; comparisons require all intended pairs. No replacing rejected cases or inferring benefit from omission. Source/input change after first diagnostic requires a successor version preserving first outputs.",
+  "limits": "Pure standard-state gas reactants/ideal reference bath only. Ideal-gas water is not stable1bar steam at298.15K. No LH2 conditioning/actualair/Nernst/kinetics/ramp/rating/tank/compressor/cooling/structure/installation/mission-feasibility claim. Product retention is a declared mass-inventory assumption with no storage-volume feasibility proof. Central source values carry no invented uncertainty distribution.",
+  "new_measurements": 0,
+  "independent_confirmatory_units": 0
+}

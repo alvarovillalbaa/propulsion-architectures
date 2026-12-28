@@ -1,0 +1,10 @@
+{
+  "version": "ae03/prestressed-torsion/1.0.0",
+  "parent": "ae03/spinning-torsion/1.0.0",
+  "change": "Add the quasistatically eliminated axial-strain energy under prescribed reference tension,including tension-torsion and cubic rigidity;derive continuous variable-rigidity first-frequency bounds and a separate authored normal-strain screen.",
+  "reused": "Same36 exposed nu/speed/pitch conditions,geometry,partial NASA E/density,parent J enclosure and source strain threshold. Parent frequencies are pinned comparisons,not new independent controls.",
+  "new_physical_observations": 0,
+  "old_scientific_files_modified": false,
+  "axial_inertia_or_extension_load_feedback_added": false,
+  "first_outputs_exclusive": true
+}

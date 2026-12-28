@@ -1,0 +1,13 @@
+{
+  "schema_version": "ae03-coolant-development/1.0.0",
+  "stage": "pre-freeze T2 analytical development",
+  "source_outcomes_already_exposed": "All parent continuous energy/resource outcomes; no new thermal matrix outcomes before freeze",
+  "authored_controls": 12,
+  "runtimes_checked": ["CPython 3.11.16", "CPython 3.12.14"],
+  "control_result": "12 PASS on each runtime",
+  "controls": ["Exponential independent values including zero and scaling", "Invalid exponent rejection", "Constant forcing closed solution", "Stationary equilibrium", "Zero-input cooling", "Signed environmental heating", "Interior pulse exceeds endpoint screen", "State carry across ambient jump", "Positive thermal integration weights", "Signed integrated heat balance", "Invalid duration/capacity/conductance/Kelvin", "Separate Decimal80 thermal comparison contained"],
+  "pre_freeze_correction": "Use Decimal.copy_negate for Taylor remainder lower endpoint; unary negation would use ambient precision. No temperature matrix was captured before correction.",
+  "coefficient_policy": "Freeze native executed binary64 operation order, not ideal-real recomputation",
+  "new_measurements": 0,
+  "physical_validation": false
+}

@@ -1,0 +1,27 @@
+{
+  "status": "PASS",
+  "refusals": [
+    {
+      "probe": "omitted_condition",
+      "refused": true,
+      "reason": "incomplete accepted conditions"
+    },
+    {
+      "probe": "wrong_partition",
+      "refused": true,
+      "reason": "partition/quantity identity differs"
+    },
+    {
+      "probe": "narrowed_peak",
+      "refused": true,
+      "reason": "reference level not contained:('native_light', 0.4, 'source_ambient', 1, 'maximum_temperature_K')"
+    },
+    {
+      "probe": "cleared_resource_unknown",
+      "refused": true,
+      "reason": "derived screen differs:inherited_buffer_resource_assessment"
+    }
+  ],
+  "primary_sources_mutated": false,
+  "reference_cache": "Pure reference outputs cached within diagnostic only;first independent audit used no cache or modified input"
+}

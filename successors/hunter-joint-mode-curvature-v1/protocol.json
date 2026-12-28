@@ -1,0 +1,9 @@
+{
+  "study": "ae03/hunter-joint-mode-curvature/1.0.0",
+  "parent_receipt_sha256": "2f78526336a747503ea3514549589dca6e0d0bd171fe39edd7738d5c7e0a314a",
+  "frequency_halfwidths_Hz": ["0", "0.005"],
+  "rpm_policy": "Retain each native printed speed exactly. Form the union of native measured speeds within each pitch and use latent squared modes where a row has only one measurement.",
+  "primary": "At fixed pitch, certify the minimum common worst-point relative frequency discrepancy for ordered first and second squared modes, with both the lowest mode and the sum of the two modes concave in squared speed. Compare with the pinned first-mode-only bound at the same frequency allowance and printed speeds.",
+  "controls": "Verify primal feasibility at every native read and latent breakpoint and independently validate the dual optimum. Keep all 23 measured rows, and preserve the original calculated-only stationary rows by source reference. Check a crossing two-mode fixture and a constrained convex middle trace.",
+  "scope": "Necessary shape of the lowest two eigenvalues of a symmetric form affine in squared speed with fixed mass and boundary conditions. Published bending-mode labels are assumed to identify the lowest two in the studied displacement space. Piecewise linear shape witnesses show sufficiency for this shape class."
+}

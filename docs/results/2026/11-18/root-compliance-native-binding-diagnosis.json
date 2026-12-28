@@ -1,0 +1,10 @@
+{
+  "added_files_already_bound_by_previous_workspace_receipt": true,
+  "additional_unfrozen_current_script_bindings": {
+    "scripts/analyze_delivered_coolant.py": "ba5ed8c472ada762ac1b8583fd98c95da19d18a4515ee4935ada1c18b960cdfb"
+  },
+  "all_original_frozen_bindings_unchanged": 23,
+  "changed_or_missing_original_bindings": {},
+  "policy": "Preserve the existing helper and every old receipt. Do not bypass the legacy source inventory guard, relocate a prior bound file or rewrite frozen protocols. Native replay and full native verifier remain refused; current-source export remains storage-gated.",
+  "status": "PREEXISTING_NATIVE_BINDING_REFUSAL_CONFIRMED"
+}

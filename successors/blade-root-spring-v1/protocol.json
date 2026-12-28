@@ -1,0 +1,13 @@
+{
+  "study": "ae03/blade-root-spring/1.0.0",
+  "rigidity_receipt_sha256": "7467ae99b15bb447581bfa7eb1c2aa3e5f7b6fa40a0ec149e3f310d5dd385c1f",
+  "root_stiffness_KL_over_EI": ["1/4", "1", "4", "16", "64"],
+  "rpm_points": [0, 1500, 3000],
+  "rpm_band_edges": [0, 500, 1000, 1500, 2000, 2500, 3000],
+  "maximum_speed_refinement_depth": 3,
+  "anchor_frequency_reference": "Compare to the exact inherited clamped bounds at the same three speeds with the same densities and centrifugal tension.",
+  "hypothesis": "A common finite rotational spring at the root reduces all first flap frequencies. Check whether the ascending clamped order among the three moment-matched profiles persists, at each declared spring value, throughout the same continuous common speed domain.",
+  "model": "Keep root translation fixed and add the root slope as a free generalized coordinate. Elastic energy is the original curvature norm plus (K L/EI) times squared root slope. The mass and steady axial tension act on the full deflection and its derivative including root rotation. Independent rotation-frame terms, shear, rotary inertia and dynamic support mass are absent.",
+  "proof": "Generate root-and-curvature polynomial Ritz trials. Bound the second inverse eigenvalue by the trace of the stationary inverse-mass operator minus a stationary trial lower bound. Apply a Temple residual enclosure in the spring-and-bending energy norm. At fixed spring, the affine ordered gap less the convex residual defect has its minimum at a speed-squared endpoint. Bisect uncertain speed bands only to the registered limit and keep every terminal verdict.",
+  "scope": "Five authored common spring stiffnesses and three synthetic line densities at 0–3000 rpm. No fitted attachment compliance, stiffness between the tested levels, coupled aircraft loads, resonance exclusion, rotor qualification or operation."
+}

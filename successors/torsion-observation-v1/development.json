@@ -1,0 +1,14 @@
+{
+  "schema_version":"torsion-observation-development/1",
+  "performed_before_seal_and_registered_geometry_evaluation":true,
+  "registered_section_or_augmented_design_evaluated_in_development":false,
+  "parent_crossing_information_exposed":true,
+  "pseudo_geometry":{"chord_m":"0.03","thickness_m":"0.01","span_m":"0.5","E_Pa":"75000000000","rho_kg_m3":"2500","nu":"0.2","series_terms":[8,16],"Fourier_order":16},
+  "synthetic_sensitivities":["1/100","1/50"],
+  "coverage":["Machin alternating enclosure and exact tangent identity","Independent section intersection,positive/nested tails and geometric scaling","Known-Q exact inverse and8/16 vertices","Common material-scale null and restored unknown-Q null","Distinct3x3 condition algorithms","Invalid inputs,private Decimal context,strict JSON and6/720 source counts"],
+  "initial_runtime_tests":{"3.12":{"tests":8,"failures":0}},
+  "final_preseal_runtime_tests":{"3.12":{"tests":10,"failures":0},"3.11":{"tests":10,"failures":0}},
+  "source_scope":{"Chen_Howell2018":"Eq2 and nearby definitions read,no mechanism data","Russell_Penn_State":"Theory section read,no animation or frequency-data import","Tefft_Spinner1961":"Abstract/introduction read,no steel data reanalysis"},
+  "new_dependencies_or_environments":0,
+  "empirical_validation":false
+}

@@ -1,0 +1,20 @@
+{
+  "cause": "The1e-7 FE/reference root-RPM gate was applied to all three meshes. Four16-element comparisons exceed it; maximum1.965525596532292e-7. Forced response,energy and power gates passed.",
+  "correction": "Refine crossing elements from16/32/64 to32/64/128. Keep root1e-7 gate and polynomial12/18/24 unchanged. Keep response elements16/32/64,all72 exposed conditions and original forced gates. Reuse unchanged frozen physics kernel.",
+  "first_audit_checks": 3087,
+  "first_audit_status": "FAIL",
+  "first_failures": [
+    "root_RPM_gap:full_rayleigh2",
+    "root_RPM_gap:full_rayleigh3",
+    "root_RPM_gap:rotary_mass_only2",
+    "root_RPM_gap:rotary_mass_only3"
+  ],
+  "outcome_reuse": "32/64 crossing results and all response conditions were exposed in v1. The128 crossing mesh is new; this is refinement and paired replay,not independent empirical confirmation.",
+  "predecessor_audit_sha256": "2e67900347f0936ec6b2b0d3545d54c6d6e5021aed136871e6f9236a9d7a50fe",
+  "predecessor_freeze_sha256": "f50386a17585cff9a5d6d8894d2a7e9fd9e3e87b80a4d29c794ea6dce3ee2f25",
+  "predecessor_source_or_first_results_overwritten": false,
+  "predecessor_study_sha256": "81823371c00a990cc2ddc8efb34e5cf098f58b8ad03bf636030ce0aec511791c",
+  "predecessor_version": "ae03/blade-rayleigh/1.0.0",
+  "schema_version": "ae03/rayleigh-deviation/1",
+  "successor_version": "ae03/blade-rayleigh/1.0.1"
+}

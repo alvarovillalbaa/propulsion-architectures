@@ -1,0 +1,18 @@
+{
+  "before_first_complete_matrix": true,
+  "external_preregistration": false,
+  "files_sha256": {
+    "README.md": "705bc0c290b4908dee5bd7b931252c89d0e8423b68dede73ebbb12ccf4459b41",
+    "audit.py": "629c6da4a4c5d7ee576192014392f2cdd1c0f7d5374c7dee6a6b5133b7d5df48",
+    "protocol.json": "9c7869575069625f7b5c01dd36f5ef821c94d7a6c7db6bfe3d4ba8c1661de8f6",
+    "reference.md": "924e3bec08ff294483f7c9e9b5262e177af459932558da1fad22b9a7a25a8107",
+    "service_audit.py": "e201a989e2fc3c84aa65e47581a122fe3ab39846ad6f09e25e5aa68c555b8ba3",
+    "service_model.py": "73cf01a773fabf623a3ca0b709437fadaf1c60c6e6fb418256190a3d00465140",
+    "service_records.py": "536aaa47ef7f9ae6f40c88f3715727bba4652c4a30e269b6823bf58ed6e06999",
+    "source-binding.json": "2f5188f6e5559b67360f1d3723a5aa17150cb75b056c09ba544b48dbc39ceafe",
+    "study.py": "e2a7df4dc1f8b01eb1742d252591e3ab2d1a73efe9876056a3dedc07b766dde3",
+    "tests/unit/test_service.py": "3be762be078acfac005e67ad3e66b24b799712867cb8f4cf6b04536ddafce9e9"
+  },
+  "recorded_at": "2026-11-19T23:12:28.994833+00:00",
+  "version": "ae03/positive-service/1.0.0"
+}

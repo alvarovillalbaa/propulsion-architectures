@@ -1,0 +1,17 @@
+{
+  "version": "ae03/intermittent-viscosity/1.0.0",
+  "question": "Can the fixed-spin beam retain uniform energy decay when material viscosity can switch off and the sufficient damping time in each window is fragmented?",
+  "registration": "Exploratory successor with exposed parent outcomes. The active-set rule, fractions and arithmetic are frozen before the complete matrix.",
+  "source_files_sha256": {
+    "successors/variable-damping-v1/results/study.json": "781240a2146dec227c4d88b20a6fc75e2928a357bd50612abe0deaf0407ab0b3"
+  },
+  "cohort": {"families":204,"views":312,"targets":936,"viscosity_families":136,"viscosity_targets":624,"pure_viscosity_families":34},
+  "window_s": "1/4",
+  "active_fractions": ["1/2","51/100","3/5","3/4","9/10"],
+  "target_powers": [1,10,20],
+  "fixed_mix_fractions": ["1/8","1/4","1/2"],
+  "adaptive_mix": "(2 rho - 1) / (4 rho) for rho > 1/2",
+  "frequency_root_bits": 64,
+  "bounds": "Keep both upper rates, allow both lower rates to fall to zero, and count times with alpha + tau beta >= alpha_old_min + tau_old_min beta. The histories are piecewise constant with finitely many jumps on every compact interval.",
+  "limits": "Fixed geometry, mass, stiffness and spin. Prescribed damping histories and homogeneous finite-energy data. Sufficient rates and times over the registered class with no physical coefficient identification."
+}

@@ -1,0 +1,31 @@
+{
+  "checks": [
+    {
+      "exit_code": 0,
+      "runtime": "3.12.14",
+      "seconds": 2.778,
+      "stderr": ".......................\n----------------------------------------------------------------------\nRan 23 tests in 2.633s\n\nOK\n",
+      "stdout": ""
+    },
+    {
+      "exit_code": 0,
+      "runtime": "3.11.16",
+      "seconds": 2.785,
+      "stderr": ".......................\n----------------------------------------------------------------------\nRan 23 tests in 2.645s\n\nOK\n",
+      "stdout": ""
+    }
+  ],
+  "fixture": "Original distinct rod plus order12 primary2048/Gauss512 control;not registered blade input.",
+  "new_dependencies_or_environments": 0,
+  "new_physical_observations": 0,
+  "original_preseal_failures_preserved": [
+    "../../docs/results/2026/11-18/centrifugal-feedback-development-failure-01.json",
+    "../../docs/results/2026/11-18/centrifugal-feedback-development-failure-02.json"
+  ],
+  "registered_corrected_cases_evaluated_before_freeze": 0,
+  "source_cases_already_exposed": true,
+  "stage": "preseal",
+  "status": "PASS",
+  "tests_per_runtime": 23,
+  "version": "ae03/centrifugal-feedback/1.0.1"
+}

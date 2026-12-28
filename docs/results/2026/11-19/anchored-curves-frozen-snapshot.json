@@ -1,0 +1,60 @@
+{
+  "files": {
+    "README.md": {
+      "bytes": 1061,
+      "mtime_ns": "1795123481068684394",
+      "sha256": "3e61d07dd81260c8cc3fa7b557c43af38d088ec55dd6304febd5696928b53ccd"
+    },
+    "anchor_audit.py": {
+      "bytes": 9267,
+      "mtime_ns": "1795123332410833955",
+      "sha256": "167cd6be64557226fac60904569a246063271429f86f4063ea4c2a920dd1793c"
+    },
+    "anchor_model.py": {
+      "bytes": 4625,
+      "mtime_ns": "1795123332392439362",
+      "sha256": "5d07af46fd84c3ece4090ae76cba3b0148b33517e1f8a98bfc782f7f4e2c14c2"
+    },
+    "anchor_records.py": {
+      "bytes": 2235,
+      "mtime_ns": "1795123332345667958",
+      "sha256": "be9de5b0c8d5bb2ca0de1564e4ef80a3c9db7b1e15d1ba1c148d0de098aba42e"
+    },
+    "audit.py": {
+      "bytes": 1723,
+      "mtime_ns": "1795123481244557622",
+      "sha256": "9255b03f27c92d8c71f68bc5aa0b1b9e3de050a304c45bf9440cf35354ee28d6"
+    },
+    "freeze.json": {
+      "bytes": 1101,
+      "mtime_ns": "1795123505342769267",
+      "sha256": "6e5ab8e507817c24ec1d35e315a8a684bb4f16220a4c791b06769de95b98d27e"
+    },
+    "protocol.json": {
+      "bytes": 4748,
+      "mtime_ns": "1795123481026850134",
+      "sha256": "2a32a3b9bbcbb376bd25c66b9dbe5374dc976a1eddcef60479cc3829ff88adc3"
+    },
+    "reference.md": {
+      "bytes": 4372,
+      "mtime_ns": "1795123481048043600",
+      "sha256": "5466baa0ff0fb17958f9f01f4a2ff018cafd59f392d3124abd2bbf9d26397b60"
+    },
+    "source-binding.json": {
+      "bytes": 206593,
+      "mtime_ns": "1795123505340940078",
+      "sha256": "08f91c2708fca653485a1f1fa174d6009171bcd38b680af456ff660e8dede315"
+    },
+    "study.py": {
+      "bytes": 3858,
+      "mtime_ns": "1795123481006100798",
+      "sha256": "dcbeb1e5c2fe41a7cdf59e77887bfd00aba85169c79885a7f2772d1d9381a86b"
+    },
+    "tests/unit/test_anchor.py": {
+      "bytes": 4053,
+      "mtime_ns": "1795123481125996385",
+      "sha256": "8e435d4929e3426a8fe15737db1de983c1c678569697e45e494ea0e8714d0034"
+    }
+  },
+  "freeze_sha256": "6e5ab8e507817c24ec1d35e315a8a684bb4f16220a4c791b06769de95b98d27e"
+}

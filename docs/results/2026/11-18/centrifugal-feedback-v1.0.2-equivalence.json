@@ -1,0 +1,9 @@
+{
+  "corrected_verification_scope": "Analytic zero-spin continuum root inclusion replaces literal cross-resolution whole-matrix parity;finite ratio uncertainty retained.",
+  "earlier_v1_and_v1_0_1_first_audits_remain": "FAIL",
+  "new_independent_confirmation": false,
+  "physical_inputs_or_tolerances_changed": false,
+  "same_full_numerical_case_rows_as_v1_0_1": 36,
+  "same_static_proofs_and_screens_as_v1_0_1": 36,
+  "status": "PASS"
+}

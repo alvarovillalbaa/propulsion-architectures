@@ -1,0 +1,5 @@
+damping_card,roles,robust_certificates,all_rate_uniform_refutations,some_rate_uniform_refutations,unresolved,not_below_first_mode,old_certificates_without_new_robust_certificate
+undamped,468,264,101,0,1,102,0
+rate_0p1_to_1,468,264,101,0,1,102,0
+rate_1_to_10,468,263,101,0,2,102,1
+rate_10_to_100,468,245,101,19,1,102,19

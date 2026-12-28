@@ -1,0 +1,10 @@
+{
+  "cause": "The auxiliary exact check used the wrong comparison for a lower endpoint rounded outward;it also omitted the admitted min-max intersection. A valid outward lower endpoint may lie slightly below the exact Temple expression. Frozen model/audit unchanged.",
+  "command": "existing-python3.12 -B check_spinning_torsion.py exact",
+  "correction": "Check conservative direction against max(exact Temple,exact minmax lower),and proximity within1e-55;check upper direction independently.",
+  "exit_code": 1,
+  "failed_assertion": "low >= rl-v/(B-rh)",
+  "frozen_scientific_files_modified": false,
+  "helper_sha256_before_correction": "0cf595b2d858abd6693be834975f01b3c2b4883dbeb8d5eb280ccded287fdcf4",
+  "status": "RETAINED_HARNESS_FAILURE"
+}

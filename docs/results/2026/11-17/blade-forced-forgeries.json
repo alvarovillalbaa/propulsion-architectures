@@ -1,0 +1,52 @@
+{
+  "baseline_checks": 2583,
+  "canonical_outputs_modified": false,
+  "denials": 6,
+  "independent_reference_cache": "180 actual global-polynomial solves freshly checked on pristine baseline; exact condition results memoized only for adversarial variants. Field/identity/coverage checks rerun for each variant.",
+  "registered_forgeries": [
+    {
+      "denied": true,
+      "errors": [
+        "tip_probe_identity:0"
+      ],
+      "forgery": "tip_probe_changed"
+    },
+    {
+      "denied": true,
+      "errors": [
+        "field_form_mass:0"
+      ],
+      "forgery": "mass_form_changed"
+    },
+    {
+      "denied": true,
+      "errors": [
+        "finite_field_regimes:0"
+      ],
+      "forgery": "regime_flag_changed"
+    },
+    {
+      "denied": true,
+      "errors": [
+        "coverage"
+      ],
+      "forgery": "case_removed"
+    },
+    {
+      "denied": true,
+      "errors": [
+        "field_power_input:0",
+        "positive_power:0"
+      ],
+      "forgery": "power_input_sign_reversed"
+    },
+    {
+      "denied": true,
+      "errors": [
+        "proof_limits"
+      ],
+      "forgery": "empirical_validation_true"
+    }
+  ],
+  "status": "PASS"
+}

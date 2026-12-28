@@ -1,0 +1,31 @@
+{
+  "version":"ae03/shared-geometry/1.0.0",
+  "question":"How do shared span,thickness,chord and hub-radius errors alter the local material information in exposed2P/3P crossings and a separate nonrotating torsion observable?",
+  "registration":"All parent material/geometry inputs and baseline eigenvectors are exposed.Freeze new geometry derivatives,box profiles,Prandtl derivative checks and fresh shifted-geometry controls before registered evaluation.No measured calibration or independent confirmation is claimed.",
+  "poisson_ratios":["0.25","1/3","0.4"],
+  "harmonics":[2,3],
+  "FE_elements":[32,64,128],
+  "reference_orders":[12,18,24],
+  "source_spaces":["FE128","polynomial24"],
+  "shear_factor":"5/6",
+  "Saint_Venant_terms":[128,256],
+  "Prandtl_orders":[64,128],
+  "log_frequency_budgets":["0.000001","0.00001","0.0001"],
+  "geometry_profiles":[{"name":"exact_geometry","log_budget":"0"},{"name":"common_scale","log_budget":"0.001"},{"name":"independent_dimensions","log_budget":"0.001"},{"name":"common_scale_plus_shape","log_budget":"0.001"}],
+  "finite_difference_log_steps":["0.001","0.0005"],
+  "counts":"18 exposed FE vector readbacks and18 independent polynomial vector readbacks.6 augmented designs*4 geometry profiles*3 reading budgets=72 boxes.Primary stores8 attaining witnesses/box;independent audit enumerates5040 vertices without duplicating all vertices in output.8 geometry/harmonic controls*2steps*2signs=32 fresh polynomial12 spectra at centralnu,not new physical observations.",
+  "shared_geometry":"L,t,c,r0 enter every applicable observable jointly.Central reference shape is reused.Span and hub are independent physical lengths.Uniform calibration multiplies all four lengths by the same factor;shape profile adds independent log(t/L),log(c/L),log(r0/L) errors to common logL.No probability,metrology data or cross-device calibration is assumed.",
+  "primary":"Differentiate K=B+sigmaQ and H=h^2M-Geff with tau=I/(AL^2),eta=r0/L,sigma=kappa_sG/(E tau).Use the parent FE vector and banded quadratic forms for s=dlnRPM/dlnsigma,u=dlnRPM/dlntau,v=dlnRPM/dlneta.Then geometry rows in L,t,c,r0 are(-2+2s-2u-v,1-2s+2u,0,v).Torsion thickness derivative is obtained by differentiating the rectangular tanh series;chord derivative is its negative.Exact saved numerical Jacobians propagate group and localnu errors.",
+  "independent":"Exact rational global-polynomial matrix integrals of exposed vectors reconstruct s,u,v separately.Positive Prandtl double-series derivative gives an enclosure for the section derivative.Fresh geometry-shifted order12 spectra and two-step Richardson check all four dimension derivatives for both harmonics.Gauss-Jordan and all-vertex enumeration verify inverse and radii.",
+  "gates":{"FE_geometry_absolute_gap":"0.00000001","section_128_256_gap":"0.0000000001","Richardson_geometry_gap":"0.0000000001","complete_coverage":true,"exact_uniform_scale_nu_cancellation":true,"exact_full_nulls_and_box_vertices":true},
+  "forgeries":["hub_derivative_erased","chord_torsion_derivative_erased","shared_scale_treated_as_independent","nu_radius_zeroed","design_omitted","material_identification_claimed"],
+  "limits":[
+    "Local geometry/information study of inherited numerical beam models,not measurements,nonlinear inverse confidence bounds or a continuum sensitivity certificate.",
+    "Common length calibration and independent dimension budgets are authored alternatives,not measured distributions;shared scale plus shape is a different set from independent dimensions.",
+    "A common uniform length scale cancels from the local isotropicnu ratio,but changes both E/rho and G/rho;it does not determine absolute material scale.",
+    "Free geometry leaves additional exact material/geometry ambiguities;clamp,warping,section nonuniformity and general model discrepancy remain absent.",
+    "Torsion remains a separate stationary1D observable,not a coupled rotating torsional mode.No force,damping,strength,fatigue,hardware or operating qualification follows.",
+    "Fresh shifted geometries are numerical derivative controls of an exposed parent model,not unseen materials or empirical validation.",
+    "No new environment,dependency,source export or fresh-install acceptance under failed Storage Guard."
+  ]
+}

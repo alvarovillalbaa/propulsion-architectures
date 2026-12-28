@@ -1,0 +1,15 @@
+{
+  "files": {
+    "README.md": "ba98298d55e37a33935120d1d30d6ebcb87f9b7bb469c0b79c7d55566d2ff5af",
+    "audit.py": "a04000610912194821c237eb55133040f4687be6e835be07286483270bd07cb7",
+    "development.json": "6c61af0f4afde21f6a887ead4817201c952dba1d13f29d94d1aadd04f7dcc0b1",
+    "deviation.json": "8f46e2e613fd0d40dd2db09fe00281201ab160d17ec9284ac859269cbdb121a0",
+    "engine.py": "9d2ab776340fcaa468837b66678b72c660632c9c214f88ab371f4effda01e2a1",
+    "protocol.json": "bbc9ab4fe781533132afffc5693449fcab4299d90255829c7d9260dfb292c2ef",
+    "reference.md": "ff2c14444d52867ae3eb7b1bd9da31dbfa72f17eab47aa3267a6f1b7b7fe2bd0",
+    "source-contract.json": "47314a0b20a02bebf8c674697aac51632e4261c027cfba0ee717b4482a22f75b",
+    "study.py": "956789416f386db7f2bb36a9afb84c2506ffeb463bcdd09ae7c5c1817894e45c",
+    "tests/unit/test_rayleigh.py": "d5fc7e7b3502683233e39ba236a2501c3c4754259430bffdf2d8ac3a1075ae11"
+  },
+  "version": "ae03/blade-rayleigh/1.0.1"
+}

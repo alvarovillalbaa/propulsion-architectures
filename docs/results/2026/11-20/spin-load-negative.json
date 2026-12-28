@@ -1,0 +1,130 @@
+{
+  "checker_sha256": "672f5a7565cac17476474c630199104f8d3ffbb3dfb20fb296fe8740dac2f0ee",
+  "checks": [
+    {
+      "case": "drop_order_slot",
+      "rejected": true,
+      "structured_errors": [
+        {
+          "code": "spin_load_domain_refused",
+          "reason": "whole interval matrix differs"
+        }
+      ]
+    },
+    {
+      "case": "change_source_interval",
+      "rejected": true,
+      "structured_errors": [
+        {
+          "code": "spin_load_domain_refused",
+          "reason": "independent integer interval order differs"
+        }
+      ]
+    },
+    {
+      "case": "false_order_status",
+      "rejected": true,
+      "structured_errors": [
+        {
+          "code": "spin_load_domain_refused",
+          "reason": "independent integer interval order differs"
+        }
+      ]
+    },
+    {
+      "case": "false_gap",
+      "rejected": true,
+      "structured_errors": [
+        {
+          "code": "spin_load_domain_refused",
+          "reason": "independent integer interval order differs"
+        }
+      ]
+    },
+    {
+      "case": "drop_load_class",
+      "rejected": true,
+      "structured_errors": [
+        {
+          "code": "spin_load_domain_refused",
+          "reason": "source load classes differ"
+        }
+      ]
+    },
+    {
+      "case": "claim_spinning_endpoint",
+      "rejected": true,
+      "structured_errors": [
+        {
+          "code": "spin_load_domain_refused",
+          "reason": "extremizer transport boundary differs"
+        }
+      ]
+    },
+    {
+      "case": "false_prestress",
+      "rejected": true,
+      "structured_errors": [
+        {
+          "code": "spin_load_domain_refused",
+          "reason": "quadratic centrifugal identity differs"
+        }
+      ]
+    },
+    {
+      "case": "false_stiffness",
+      "rejected": true,
+      "structured_errors": [
+        {
+          "code": "spin_load_domain_refused",
+          "reason": "source stiffness/mass/cell differs"
+        }
+      ]
+    },
+    {
+      "case": "erase_source_domain",
+      "rejected": true,
+      "structured_errors": [
+        {
+          "code": "spin_load_domain_refused",
+          "reason": "source hypothesis/domain differs"
+        }
+      ]
+    },
+    {
+      "case": "erase_counterexample",
+      "rejected": true,
+      "structured_errors": [
+        {
+          "code": "spin_load_domain_refused",
+          "reason": "independent ordinary-density counterexample differs"
+        }
+      ]
+    },
+    {
+      "case": "claim_new_solves",
+      "rejected": true,
+      "structured_errors": [
+        {
+          "code": "spin_load_domain_refused",
+          "reason": "theorem/evidence boundary differs"
+        }
+      ]
+    },
+    {
+      "case": "claim_physical_validation",
+      "rejected": true,
+      "structured_errors": [
+        {
+          "code": "spin_load_domain_refused",
+          "reason": "theorem/evidence boundary differs"
+        }
+      ]
+    }
+  ],
+  "complete_report_corruptions_refused": 12,
+  "positive_baseline_verified": true,
+  "scope": "In-memory domain tests after trusted original file pins;not a substitution for raw-byte integrity or formal proof.",
+  "status": "PASS",
+  "study_sha256": "4b25a6732680b1efbe035e11feedc7bada5c7d9b03d2b7414529651539516296"
+}

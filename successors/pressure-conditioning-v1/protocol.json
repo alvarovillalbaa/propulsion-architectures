@@ -1,0 +1,76 @@
+{
+  "admission": "Raw producer bytes plus externally trusted SHA; exact producer source/card/schema/protocol/request contract; complete18-case producer receipt externally pinned after both computational freezes. Self-described payload seals are insufficient authenticity.",
+  "arithmetic": "Independent rational ShomateCp/H and DecimalS/log at privately specified70digit context. Numeric input tokens decimal strings\u2264128characters, magnitude\u22641e30; packet\u2264256000bytes. Relative per-field support1e-60*max(1,abs(expected)); closure/paired residual absolute1e-60 in declared unit. Precision is not physical uncertainty.",
+  "boundary": "Pure separated ideal-gas H2/O2 at commonT,p0=100000Pa before reaction and watergas returned to that sameT,p0. Fixed1H2+.5O2\u2192H2O,n=2. No heating, actualair, phase/equilibrium, device, tank, installed system or environmental-exergy assumptions.",
+  "case_order": [
+    "T500-reference",
+    "T500-all_low",
+    "T500-all_high",
+    "T500-hydrogen_high",
+    "T500-oxygen_high",
+    "T500-water_high",
+    "T700-reference",
+    "T700-all_low",
+    "T700-all_high",
+    "T700-hydrogen_high",
+    "T700-oxygen_high",
+    "T700-water_high",
+    "T1000-reference",
+    "T1000-all_low",
+    "T1000-all_high",
+    "T1000-hydrogen_high",
+    "T1000-oxygen_high",
+    "T1000-water_high"
+  ],
+  "classification": "Sourced ideal-gas state-function calculation plus authored work-loss sensitivity; zero newly measured devices/independent confirmatory units; exposed software unit fixtures are not blinded confirmation.",
+  "comparison_plan": {
+    "authored_loss_penalty": 18,
+    "reversible_pressure_invariance": 18,
+    "rule": "Each reversible net or lossy net+L compared with sameT reference reversible net; fixedabsolute1e-60J/mol arithmetic support. Missing result yields unavailable comparison, never passed.",
+    "scheduled": 36
+  },
+  "conditioning": "Signed w*=nRTln(pout/pin), reactants p0\u2192pi/productpW\u2192p0. Compressionw*/etaC; expansionetaE*w*. No throttle axis. Work efficiencies are authored isothermal work parameters, not measured/isentrope maps.",
+  "control_authority": "none",
+  "development_boundary": "Two exposed producer unit packets plus4 selected consumer unit calculations and analytic helper tests precede local source freeze; no empirical acceptance or general physical validation follows.",
+  "domain_proof": {
+    "path": "docs/research/2026/2026-11-17/pressure-conditioning-boundary-v1.md",
+    "raw_sha256": "8eb95d33a82354abf7ab7769352ef41d53136eb21ebb469bc04f9386b076d199"
+  },
+  "enthalpy_datum": "Published Shomate increment plus the same fit H coefficient*1000; gas-water anchor\u2212241826.4J/mol. Elemental sensible h(T) retained; no mixing old JANAF or rounded summary anchors.",
+  "failure_policy": "Freeze full reviewed computational source/protocol/fixtures before first18 producer outputs; register actual raw pins after producer capture before first36 consumer outcomes. Retain all36 rows including upstream/consumer errors and all36 comparisons including unavailable. Main writes exclusive; any postfreeze scientific fix requires preserved new version.",
+  "independent_confirmatory_units": 0,
+  "input_contract_raw_sha256": "711189baf5990e17e8e0686b1036666696e59f99fcf30aec74296659a6c30eff",
+  "new_measurements": 0,
+  "ordering": "Producer case order, then reversible/lossy; no omission, replacement, retry or tuning after first capture.",
+  "physical_uncertainty_model": null,
+  "protocol_id": "ae03-pressure-conditioning-v1",
+  "question": "For identical same-temperature1bar reactant/product endpoints, does gross reversible ideal-gas pressure work survive complete signed feed/product conditioning, and what penalty do authored directional work efficiencies introduce?",
+  "replay": "Exact canonical scientific result bytes, complete fixed denominator and artifact identity/source/parent/evidence checks. No global hardware feasibility or device operating authority.",
+  "reported_ledger": [
+    "full verified species/reaction/mass",
+    "signed per-leg work/heat/loss/Sgen",
+    "gross/standard/net work",
+    "conditioning work and loss",
+    "cell/conditioning/total rejected heat",
+    "first/second law residuals"
+  ],
+  "rights": "Selected factual coefficient data/citations from NIST SRD69; no blanket open-license claim or bulk source-page copy.",
+  "scheduled_cases": 36,
+  "scheduled_producer_cases": 18,
+  "schema_version": "ae03/pressure-conditioning-study/1.0.0",
+  "source_fit_domain": "500..1000K;O2upper branch at700,H2lower including1000; no extrapolation or uncertainty interpretation of fit-knot jumps.",
+  "work_profile_order": [
+    "reversible",
+    "lossy"
+  ],
+  "work_profiles": {
+    "lossy": {
+      "compression": "0.8",
+      "expansion": "0.8"
+    },
+    "reversible": {
+      "compression": "1",
+      "expansion": "1"
+    }
+  }
+}

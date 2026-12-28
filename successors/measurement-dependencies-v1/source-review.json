@@ -1,0 +1,36 @@
+{
+  "review_date": "2026-11-21",
+  "reviewer": "Codex source reading;not independent human metrology review",
+  "methods2011": {
+    "source": "source/methods2011.pdf",
+    "visually_inspected_pages": [6,7],
+    "claims": [
+      {"id":"acquisition_order","page":6,"finding":"RPM precedes the other simultaneous channels;reported sampling rates differ.","anchors":["20,000 Hz","1,000 Hz"]},
+      {"id":"rpm_fluctuation","page":6,"finding":"Reported RPM fluctuation is not a per-row confidence interval or instrument calibration.","anchors":["fluctuations below 0.1%"]},
+      {"id":"derived_power","page":7,"finding":"Power derives from rotation and torque;it is not independent of them.","anchors":["P = 2πnQ"]},
+      {"id":"coefficient_definitions","page":7,"finding":"Coefficient definitions share density,diameter and rotation;velocity also has reduction corrections.","anchors":["wind tunnel wall and blockage effects","propeller inflow"]}
+    ],
+    "per_row_calibration_or_covariance_transferred": false
+  },
+  "fixture2015": {
+    "source": "source/fixture2015.pdf",
+    "visually_inspected_pages": [1,2],
+    "claims": [
+      {"id":"net_force","page":1,"finding":"Reported correction separates net axial force and fixture drag.","anchors":["net axial force"]},
+      {"id":"momentum_assumption","page":2,"finding":"The drag correction uses an assumed induced-velocity model.","anchors":["classical momentum theory assumptions"]},
+      {"id":"fixture_drag_parameter","page":2,"finding":"A drag coefficient near one is suggested approximately;no specimen calibration is imported.","anchors":["approximate CD value of 1"]}
+    ],
+    "correction_reapplied": false
+  },
+  "index_and_release": {
+    "sources": ["source/volume1.html","source/release_notes.html"],
+    "version": "Volume1 Version3 2015-02-03",
+    "selected_model_group_annotation": "[1] on all three nominal groups;not a specimen,serial,run-date or calibration certificate",
+    "rpm_anchor_meaning": "Four-digit link labels denote run RPM values;no actual per-point RPM history is supplied by the retained coefficient table.",
+    "lineage": "Online correction supersedes thesis values;Version2 was removed. Existing retained coefficients are not corrected again.",
+    "wording_conflict": "Index note6 mentions torque coefficient and advance ratio for CP. The paper equations imply CP=2*pi*CQ under CQ=Q/(rho*n^2*D^5). We retain both source statements and use the explicit equations,not a silent textual repair."
+  },
+  "admission": {"status":"NO_PHYSICAL_UNCERTAINTY_ADMISSION","reason":"The retained cohort lacks a source-bound joint set of raw signals,calibration coefficients,correction parameters,covariances and per-row environmental/specimen records. This review and authored sensitivity cannot supply them."},
+  "rights": "Local analytical retention only;redistribution license not established.",
+  "new_measurements": 0
+}

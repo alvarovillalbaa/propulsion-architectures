@@ -1,0 +1,20 @@
+{
+  "before_first_complete_786comparison_matrix": true,
+  "development_controls_exposed": true,
+  "external_preregistration": false,
+  "files_sha256": {
+    "README.md": "213c4868b8f5e2c65144bc29b69076ff15a449ae483535e69d7221cbc3f0c071",
+    "audit.py": "3dcd484a888ab72eb3201f6fc8452d156c28d87deeacb0d27d5defe1d1e3e4df",
+    "derivation.md": "aa7f57ddd762551f6c5cb40187998d8efd1f054fde48600f515c13e302426985",
+    "protocol.json": "dc39dbb6d945506f03fc9b0789649b91da426b29133995a0ab481508fc010a91",
+    "record.py": "2393d11647444f9e141a07bac5f7dc080be7de0e0140ab021ccf4e09f1f58a78",
+    "science.py": "28c5c4de384420b15675800fd691f294f9120f0cc00752ad47baa0518b06412d",
+    "source-binding.json": "760a57c71d5d0c735420a478dac323aefb335bff93a45fc933aa1d965b9f92d4",
+    "study.py": "896385275b77d7f4f2a99a1a81564aefd1b1328af8b5bfdd145dc70d5c5e8738",
+    "tests/README.md": "577c44b5b61d14963ac4a252ad7ce612af365614ffed04029fa89e06604efc4a",
+    "tests/unit/test_theorem.py": "d87f002b6be2593e4a7d8f7955065dca5b2a80aacb7a578ab2e061aa6e04db40"
+  },
+  "recorded_at": "2026-11-20T10:33:13.887166+00:00",
+  "source_authored_cases_already_exposed": 8,
+  "version": "ae03/spin-load-order/1.0.0"
+}

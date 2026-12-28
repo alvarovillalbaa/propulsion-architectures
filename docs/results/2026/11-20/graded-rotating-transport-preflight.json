@@ -1,0 +1,9 @@
+{
+  "initial_runtime": "/opt/homebrew/bin/python3.11",
+  "command": "python3.11 -B tools/check_graded_rotating.py contracts",
+  "initial_status": "FAILED_IMPORT",
+  "error": "ModuleNotFoundError: No module named 'jsonschema'",
+  "scope": "FND transport validation imports an existing research-contracts dependency; numerical study and audit remain standard-library only.",
+  "resolution": "Reuse existing Python3.12 environment that already provides jsonschema. No dependency installation or environment creation.",
+  "initial_attempt_created_artifacts": false
+}

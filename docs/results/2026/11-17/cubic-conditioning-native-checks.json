@@ -1,0 +1,142 @@
+{
+  "checks": [
+    {
+      "command": "PYTHONPATH=src EXISTING_PYTHON_3_12 -B scripts/study.py replay pilot",
+      "exit_code": 0,
+      "result": {
+        "counts": {
+          "conditional": 199,
+          "infeasible": 73
+        },
+        "replay": "pilot",
+        "scheduled": 272,
+        "status": "PASS"
+      }
+    },
+    {
+      "command": "PYTHONPATH=src EXISTING_PYTHON_3_12 -B scripts/study.py replay main",
+      "exit_code": 0,
+      "result": {
+        "counts": {
+          "conditional": 2240,
+          "infeasible": 1024
+        },
+        "replay": "main",
+        "scheduled": 3264,
+        "status": "PASS"
+      }
+    },
+    {
+      "command": "PYTHONPATH=src EXISTING_PYTHON_3_12 -B scripts/analyze.py main --check",
+      "exit_code": 0,
+      "result": {
+        "H1": {
+          "denominator": "All sized baseline pairs, including infeasible systems; not an operational ranking",
+          "outcome": "supported as boundary-accounting sensitivity",
+          "rank_reversal_case_count": 96,
+          "rank_reversal_pair_count": 480,
+          "scheduled_cases": 96
+        },
+        "H2": {
+          "effect": {
+            "groups": 8,
+            "interpretation": "Conditional synthetic group-resampling interval; no empirical population coverage claim",
+            "interval_95_percent": [
+              0,
+              2.341549789562786
+            ],
+            "mean_percent": 0.7805165965209286
+          },
+          "fixed_conditional_cases": 48,
+          "grid_conditional_cases": 48,
+          "outcome": "not supported at the preregistered 2% threshold",
+          "paired_cases": 48,
+          "scheduled_cases": 96
+        },
+        "H3": {
+          "outcome": "conditional taxonomy supported; empirical hypothesis inconclusive",
+          "reason": "SAF shares engine cards by construction; no selected approved blend/engine or measured engineering-change data."
+        },
+        "counts": {
+          "conditional": 2240,
+          "infeasible": 1024
+        },
+        "scheduled": 3264,
+        "stage": "main"
+      }
+    },
+    {
+      "command": "PYTHONPATH=src EXISTING_PYTHON_3_12 -B scripts/diagnostics.py --check",
+      "exit_code": 0,
+      "result": {
+        "independent_decimal_intervals": 30400,
+        "maximum_normalized_energy_residual": 2.601391919513645e-16,
+        "maximum_normalized_mass_error": 2.7001095861827147e-16,
+        "maximum_refinement_energy_error": 2.4171028556421184e-05,
+        "physical_validation": false,
+        "purpose": "Numerical solution verification only"
+      }
+    },
+    {
+      "command": "PYTHONPATH=src EXISTING_PYTHON_3_12 -B scripts/export.py --check",
+      "exit_code": 0,
+      "result": {
+        "FND01_result_arms": 34,
+        "check": true,
+        "exported_system_cards": 5
+      }
+    },
+    {
+      "command": "PYTHONPATH=src EXISTING_PYTHON_3_12 -B scripts/check_contracts.py --contracts-repo ../research-contracts",
+      "exit_code": 0,
+      "result": {
+        "FND01_envelopes": 45,
+        "dependencies": {
+          "jsonschema": "4.24.0",
+          "referencing": "0.30.2"
+        },
+        "domain_cards_structural_and_semantic": 5,
+        "linked_arm_bundles": 34,
+        "schema_pins_verified": true,
+        "tamper_rejections": 3,
+        "validator_revision_note": "FND-01 released checkout, read-only; no environment installed or modified"
+      }
+    }
+  ],
+  "native_tests": 28,
+  "native_verify": {
+    "all_sizing_ledgers_accounted": 3536,
+    "disjoint_pilot_main": true,
+    "fresh_installation": false,
+    "maximum_integrated_energy_residual": 1.1107545858997438e-14,
+    "maximum_mass_sum_residual": 2.4145766220648064e-16,
+    "physical_validation": false,
+    "stages": {
+      "main": {
+        "cases": 96,
+        "counts": {
+          "conditional": 2240,
+          "infeasible": 1024
+        },
+        "groups": 16,
+        "scheduled": 3264
+      },
+      "pilot": {
+        "cases": 8,
+        "counts": {
+          "conditional": 199,
+          "infeasible": 73
+        },
+        "groups": 4,
+        "scheduled": 272
+      }
+    }
+  },
+  "new_environments": 0,
+  "new_installations": 0,
+  "runtime": "existing Python3.12",
+  "source_export_executed": false,
+  "status": "PASS",
+  "unit_test_exit": 0,
+  "unit_test_output": "............................\n----------------------------------------------------------------------\nRan 28 tests in 0.035s\n\nOK\n"
+}

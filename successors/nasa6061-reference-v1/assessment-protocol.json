@@ -1,0 +1,14 @@
+{
+  "protocol_id": "ae03-nasa6061-partial-reference-check-v1",
+  "stage": "exploratory_source_parameterization_check",
+  "temperatures_F": [0, 50, 100],
+  "question": "Reproduce two visually transcribed English-unit knots and expose the explicitly authored midpoint without promoting reference yield into a qualified strength card.",
+  "beam_example": {"thrust_N": 100, "blade_count": 2, "span_m": 0.45, "chord_m": 0.04, "thickness_m": 0.006},
+  "beam_interpretation": "Identical authored uniform loading and prismatic geometry at each temperature; unprestressed Euler-Bernoulli deflection only. No full rotor or strength assessment.",
+  "beam_equation": "delta = thrust_N * span_m**3 / (8 * blade_count * E_Pa * (chord_m * thickness_m**3 / 12))",
+  "source_parameters": "parameters.json",
+  "fresh_measurements": 0,
+  "independent_holdout": false,
+  "unknowns": ["qualified allowable", "measurement uncertainty", "interpolation prediction uncertainty", "stock form", "direction", "lot"],
+  "failure_policy": "Reject out-of-domain or malformed temperatures; preserve first assessment and version later parameter/equation changes."
+}

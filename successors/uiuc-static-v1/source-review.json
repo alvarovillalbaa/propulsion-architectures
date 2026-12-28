@@ -1,0 +1,14 @@
+{
+  "version": "ae03/uiuc-static/1.0.0",
+  "primary_sources_inspected": [
+    {"url": "https://m-selig.ae.illinois.edu/props/propDB.html", "scope": "Database provenance,thrust/torque measurement context,coefficient convention,citation request and copyright. No redistribution license inferred."},
+    {"url": "https://m-selig.ae.illinois.edu/props/volume-1/propDB-volume-1.html", "scope": "Version3dated2015-02-03,static-sweep metadata,online corrections superseding thesis values,three exact source filenames. A bounded HTMLindex request selected URLs only;temporary index file removed. No selected numerical table or plot opened."},
+    {"url": "https://m-selig.ae.illinois.edu/pubs/BrandtSelig-2011-AIAA-2011-1255-LRN-Propellers.pdf", "scope": "Methods and coefficient equations on PDFpage7,including visual screenshot inspection;published broad low-Re/RPMtrends are exposed context,not a new discovery here. No PDFcopy or numerical figure transcription."},
+    {"url": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/propeller-thrust/", "scope": "Simplified momentum/actuator-disk context;the static FMsubstitution is derived here,not a physical-model validation."}
+  ],
+  "source_data_acquired_before_freeze": false,
+  "new_primary_measurements": 0,
+  "rights_status": "unresolved_for_redistribution",
+  "citation": "Brandt,Deters,Ananda,Dantsker,andSelig,UIUCPropellerDatabase,Vols1-4,UniversityofIllinoisatUrbana-Champaign,DepartmentofAerospaceEngineering;accessed2026-11-19",
+  "uncertainty": "No per-row source covariance or measurement-coverage interval imported. Exact decimal arithmetic is not metrological accuracy."
+}

@@ -1,0 +1,97 @@
+{
+  "canonical_outputs_modified": false,
+  "checks": [
+    {
+      "denied": true,
+      "forgery": "spin_parameter_erased",
+      "structured_errors": [
+        "dimensional_parameter_readback"
+      ]
+    },
+    {
+      "denied": true,
+      "forgery": "profile_node_erased",
+      "structured_errors": [
+        "profile_coverage",
+        "case_refused:ValueError:integration grid must refine profile grid"
+      ]
+    },
+    {
+      "denied": true,
+      "forgery": "unclosed_tip_promoted",
+      "structured_errors": [
+        "continuous_profile_error_gate",
+        "positive_narrow_spectrum",
+        "profile_refinement"
+      ]
+    },
+    {
+      "denied": true,
+      "forgery": "eigenvalue_forged",
+      "structured_errors": [
+        "numerical_shoot_inside_enclosure_with_declared_control_tolerance",
+        "frequency_point_conversion"
+      ]
+    },
+    {
+      "denied": true,
+      "forgery": "frequency_conversion_forged",
+      "structured_errors": [
+        "frequency_point_conversion"
+      ]
+    },
+    {
+      "denied": true,
+      "forgery": "coarse_refinement_forged",
+      "structured_errors": [
+        "profile_refinement"
+      ]
+    },
+    {
+      "denied": true,
+      "forgery": "case_erased",
+      "structured_errors": [
+        "complete_case_count"
+      ]
+    },
+    {
+      "denied": true,
+      "forgery": "case_duplicated",
+      "structured_errors": [
+        "complete_case_count"
+      ]
+    },
+    {
+      "denied": true,
+      "forgery": "physical_validation_promoted",
+      "structured_errors": [
+        "unsupported_claim:empirical_validation"
+      ]
+    },
+    {
+      "denied": true,
+      "forgery": "full_rotor_model_promoted",
+      "structured_errors": [
+        "unsupported_claim:coupled_spinning_blade_model"
+      ]
+    },
+    {
+      "denied": true,
+      "forgery": "operating_authority_promoted",
+      "structured_errors": [
+        "authority_and_limits"
+      ]
+    },
+    {
+      "denied": true,
+      "forgery": "iteration_cap_ignored",
+      "structured_errors": [
+        "iteration_cap"
+      ]
+    }
+  ],
+  "negative_payloads": 12,
+  "pristine_selected_case_checks": 27,
+  "scope": "One exposed nonlinear45-degree central-nu12000RPM case;all numeric/continuous checks rerun for each variant. Full36-case baseline is separately audited.",
+  "status": "PASS"
+}

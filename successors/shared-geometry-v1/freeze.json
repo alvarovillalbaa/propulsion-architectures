@@ -1,0 +1,15 @@
+{
+  "files": {
+    "README.md": "c50ae5616342f2a8dcedcc2d5309ce0c377e7230b03dc0dc1cf347360c32b063",
+    "audit.py": "4e1cdc07193b15ced63e6b264903562f7710850c70c42179cb0adf52b00606fb",
+    "development.json": "b28b6064428289220ffd002a4721b030739f3583431d4f5e09d1ba37d7e12241",
+    "geometry.py": "5e393171c4037342ccd1670b7c51435aa9a30c5ced14cb1a9156597a879becf3",
+    "protocol.json": "23182c216748ba783f0af402a1739103fe166ab2be0042a48889a1ad61bb0916",
+    "reference.md": "a493408d089287590b2031bc0e06953473efe02678cabb4f38cd836309f299b7",
+    "reference.py": "7c39228cc440e4b4891d6aa4056ae2b2c279fdbfb96a8fda07b0b312189854a0",
+    "source-contract.json": "70bba5ad108fbccee261b54f8f1d4182d0805bae17b8d6d88900cc1ce98235f4",
+    "study.py": "c5f9def76ee9b9231e7f939282f5691f94c4ca58cf1e2c0609777d4aed4aa16b",
+    "tests/unit/test_geometry.py": "c00fb97369dba677579754a4c5f8adddaddb2cd9748a8954416c69e67abf8ebd"
+  },
+  "version": "ae03/shared-geometry/1.0.0"
+}

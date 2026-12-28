@@ -1,0 +1,20 @@
+{
+  "before_first_complete_40slot_matrix": true,
+  "development_controls_exposed": true,
+  "external_preregistration": false,
+  "files_sha256": {
+    "README.md": "179405fde1c36c2983327a954bee4a27cf616999dc96503814e2fe8d0b1b3ae5",
+    "audit.py": "b7623e541d4a9ede746a995fd6360afc4eb49bbd208c458d37a716d9ba8e22c8",
+    "derivation.md": "c917ea3cff450e5c93b33dae0e43e2cacf7b905aa000b524b2f8f8a2285eaf1d",
+    "model.py": "56129503ea5a2c8e3d4c0d0efb4f3120f1fa5584795f8d8e7ee286cb4070570c",
+    "protocol.json": "c4081624c4d3bead797b55ddfb7e69223d4ecc7c4a22a6882744bb3354b7741c",
+    "record.py": "a42a8e4dc62b5e4fdd3b90dcdfed3a8eb6d98797443810f55a82a0dffce40718",
+    "source-binding.json": "1ce6964aeaabd82a02bef82db748fcd5459106b7d8f2eb674d34c8b00088456b",
+    "study.py": "d73e2b416566c177d672f553ddc242542eb2510bc9e84b1eb6f3f79d80592ff1",
+    "tests/README.md": "ce88be976cc8cae166d1c3978d87bf42728f23d3e83cf3f71aebf4ceb7db81c1",
+    "tests/unit/test_bounds.py": "85c56f89439043b93e56d28ecead420ac1d82557c375cb32d667b601c33ac2f2"
+  },
+  "recorded_at": "2026-11-20T10:14:50.510872+00:00",
+  "source_authored_cases_already_exposed": 8,
+  "version": "ae03/load-shape-bounds/1.0.0"
+}

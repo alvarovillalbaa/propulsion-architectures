@@ -1,0 +1,13 @@
+{
+  "accessed_on": "2026-11-19",
+  "sources": [
+    {"url":"https://m-selig.ae.illinois.edu/props/volume-1/propDB-volume-1.html","inspected":"Volume1Version3,2015-02-03: some geometries are approximately digitized; index links exact selected geometry and static labels. Does not authenticate a common specimen between geometry and static records."},
+    {"url":"https://m-selig.ae.illinois.edu/props/propDB.html","inspected":"Points to manufacturer geometry files; coefficient and Reynolds-number context. No metrological error band or redistribution license imported."},
+    {"url":"https://www.apcprop.com/propeller-technical-data/","inspected":"Manufacturer geometry includes stationwise chord,pitch,thickness and direct individualPE0 links. Six selected raw tables were exposed in browser before local registration."},
+    {"url":"https://www.apcprop.com/technical-information/engineering/","inspected":"Manufacturer aerodynamic/structural computational context. Geometry and material input fields are not new measurements of the old UIUC specimens."},
+    {"url":"https://www.nas.nasa.gov/assets/nas/pdf/ams/2018/AMS_20181127_Chiew.pdf","inspected":"Search excerpt exposed a coarse10x5E/10x7Egeometry table before freeze. No source copy,digitization or independent geometry validation used."}
+  ],
+  "prior_exposure": "UIUC18station tables and APC table headers/many numerical rows/version2025-1001/simulation date2026-02-24 were browser-exposed. No blinding or newly separated empirical holdout.",
+  "rights_status": "Unresolved for redistribution; local analytical retention only. No raw-data publication authorization inferred.",
+  "new_primary_measurements": 0
+}

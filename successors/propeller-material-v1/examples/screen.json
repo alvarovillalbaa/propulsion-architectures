@@ -1,0 +1,18 @@
+{
+  "schema_version": "propeller-material-screen/1.0.0",
+  "screen_id": "authored-isotropic-prism-example-v1",
+  "units": {"length": "m", "mass": "kg", "force": "N", "power": "W", "stress": "Pa", "temperature": "K", "rotation": "rpm", "time": "s"},
+  "geometry": {"radius_m": 0.5, "root_radius_m": 0.05, "blade_count": 2, "chord_m": 0.04, "thickness_m": 0.006},
+  "operation": {"thrust_N": 100.0, "rpm": 3000.0, "available_shaft_power_W": 1500.0},
+  "fluid": {"density_kg_m3": 1.225, "temperature_K": 288.15, "axial_speed_m_s": 0.0, "gamma": 1.4, "gas_constant_J_kgK": 287.05},
+  "material": {"id": "unnamed-isotropic-sensitivity-A", "model": "linear_elastic_isotropic", "density_kg_m3": 1600.0, "youngs_modulus_Pa": 50000000000.0, "yield_strength_Pa": 300000000.0, "temperature_min_K": 273.15, "temperature_max_K": 313.15},
+  "criteria": {"safety_factor": 2.0, "max_tip_mach": 0.65, "max_disk_axial_mach": 0.3, "min_slenderness": 10.0, "max_deflection_span_fraction": 0.05},
+  "provenance": {
+    "geometry": "Authored uniform rectangular prism sensitivity; no airfoil or manufactured geometry.",
+    "loading": "Authored specified thrust; equal thrust per blade and constant load per unit span.",
+    "material": "All three material properties and their common temperature domain are invented together; no named material, alloy or composite.",
+    "fluid": "Authored constant-density ideal-gas atmosphere; no measured weather record.",
+    "rights": "Original authored fixture; no third-party material-property table reproduced.",
+    "evidence_class": "authored_sensitivity"
+  }
+}

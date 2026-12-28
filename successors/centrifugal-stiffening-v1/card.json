@@ -1,0 +1,22 @@
+{
+  "criteria": {
+    "max_deflection_span_fraction": "0.05",
+    "max_normal_strain": "0.005",
+    "max_slope_rad": "0.1",
+    "min_slenderness": "10"
+  },
+  "geometry": {
+    "chord_m": "0.04",
+    "root_radius_m": "0.05",
+    "span_m": "0.45",
+    "thickness_m": "0.006"
+  },
+  "material": {
+    "density_kg_m3": "2696.299517820886",
+    "provenance": "Sealed spanwise-blade-v1 nasa_uniform resolved NASA-CR-144074 6061-T6 partial reference at59F; authored interpolation and isotropic consumer assumption, not new measurements or an allowable.",
+    "qualified_allowable_Pa": null,
+    "temperature_K": "288.15",
+    "youngs_modulus_Pa": "69212331611.74127"
+  },
+  "schema": "ae03-centrifugal-stiffening-card/1.0.0"
+}

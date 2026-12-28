@@ -1,0 +1,408 @@
+{
+  "CSV_scalar_endpoint_readbacks": 1224,
+  "comparison_to_required_demand": [
+    {
+      "ambient_condition": "source_ambient",
+      "display_temperature_difference_K": [
+        -7.777507017760545e-08,
+        0.07369512685423633
+      ],
+      "fc_fraction": 0.4,
+      "profile_id": "native_light",
+      "relation": "overlap"
+    },
+    {
+      "ambient_condition": "hot_320K",
+      "display_temperature_difference_K": [
+        -0.004278745068955069,
+        0.004278745068955069
+      ],
+      "fc_fraction": 0.4,
+      "profile_id": "native_light",
+      "relation": "overlap"
+    },
+    {
+      "ambient_condition": "source_ambient",
+      "display_temperature_difference_K": [
+        -0.00719154755338003,
+        0.007192015741520148
+      ],
+      "fc_fraction": 0.6,
+      "profile_id": "native_light",
+      "relation": "overlap"
+    },
+    {
+      "ambient_condition": "hot_320K",
+      "display_temperature_difference_K": [
+        -0.0042893101286860325,
+        0.004289430717767181
+      ],
+      "fc_fraction": 0.6,
+      "profile_id": "native_light",
+      "relation": "overlap"
+    },
+    {
+      "ambient_condition": "source_ambient",
+      "display_temperature_difference_K": [
+        -0.06956512499806136,
+        0.06957424340815262
+      ],
+      "fc_fraction": 1.0,
+      "profile_id": "native_light",
+      "relation": "overlap"
+    },
+    {
+      "ambient_condition": "hot_320K",
+      "display_temperature_difference_K": [
+        -0.024997668757055582,
+        0.025000299430566572
+      ],
+      "fc_fraction": 1.0,
+      "profile_id": "native_light",
+      "relation": "overlap"
+    },
+    {
+      "ambient_condition": "source_ambient",
+      "display_temperature_difference_K": [
+        -0.18174981853374245,
+        -0.05174116298779835
+      ],
+      "fc_fraction": 0.4,
+      "profile_id": "falling_30s",
+      "relation": "provably_lower"
+    },
+    {
+      "ambient_condition": "hot_320K",
+      "display_temperature_difference_K": [
+        -0.18174981853374245,
+        -0.05174116298779835
+      ],
+      "fc_fraction": 0.4,
+      "profile_id": "falling_30s",
+      "relation": "provably_lower"
+    },
+    {
+      "ambient_condition": "source_ambient",
+      "display_temperature_difference_K": [
+        -0.18232465347863847,
+        -0.02887849846254922
+      ],
+      "fc_fraction": 0.6,
+      "profile_id": "falling_30s",
+      "relation": "provably_lower"
+    },
+    {
+      "ambient_condition": "hot_320K",
+      "display_temperature_difference_K": [
+        -0.18232465347863847,
+        -0.02887849846254922
+      ],
+      "fc_fraction": 0.6,
+      "profile_id": "falling_30s",
+      "relation": "provably_lower"
+    },
+    {
+      "ambient_condition": "source_ambient",
+      "display_temperature_difference_K": [
+        -0.18848081101256978,
+        0.01111523626812722
+      ],
+      "fc_fraction": 1.0,
+      "profile_id": "falling_30s",
+      "relation": "overlap"
+    },
+    {
+      "ambient_condition": "hot_320K",
+      "display_temperature_difference_K": [
+        -0.18848081101256978,
+        0.01111523626812722
+      ],
+      "fc_fraction": 1.0,
+      "profile_id": "falling_30s",
+      "relation": "overlap"
+    },
+    {
+      "ambient_condition": "source_ambient",
+      "display_temperature_difference_K": [
+        -0.13829103625166916,
+        -0.011313563998871588
+      ],
+      "fc_fraction": 0.4,
+      "profile_id": "rising_30s",
+      "relation": "provably_lower"
+    },
+    {
+      "ambient_condition": "hot_320K",
+      "display_temperature_difference_K": [
+        -0.13829103625166916,
+        -0.011313563998871588
+      ],
+      "fc_fraction": 0.4,
+      "profile_id": "rising_30s",
+      "relation": "provably_lower"
+    },
+    {
+      "ambient_condition": "source_ambient",
+      "display_temperature_difference_K": [
+        -0.10136698472613476,
+        0.05545891355450668
+      ],
+      "fc_fraction": 0.6,
+      "profile_id": "rising_30s",
+      "relation": "overlap"
+    },
+    {
+      "ambient_condition": "hot_320K",
+      "display_temperature_difference_K": [
+        -0.10136698472613476,
+        0.05545891355450668
+      ],
+      "fc_fraction": 0.6,
+      "profile_id": "rising_30s",
+      "relation": "overlap"
+    },
+    {
+      "ambient_condition": "source_ambient",
+      "display_temperature_difference_K": [
+        -0.10689388454649297,
+        0.10689388454649297
+      ],
+      "fc_fraction": 1.0,
+      "profile_id": "rising_30s",
+      "relation": "overlap"
+    },
+    {
+      "ambient_condition": "hot_320K",
+      "display_temperature_difference_K": [
+        -0.10689388454649297,
+        0.10689388454649297
+      ],
+      "fc_fraction": 1.0,
+      "profile_id": "rising_30s",
+      "relation": "overlap"
+    },
+    {
+      "ambient_condition": "source_ambient",
+      "display_temperature_difference_K": [
+        -0.3038927810039041,
+        0.00726913607846389
+      ],
+      "fc_fraction": 0.4,
+      "profile_id": "reversal_60s",
+      "relation": "overlap"
+    },
+    {
+      "ambient_condition": "hot_320K",
+      "display_temperature_difference_K": [
+        -0.3038927810039041,
+        0.00726913607846389
+      ],
+      "fc_fraction": 0.4,
+      "profile_id": "reversal_60s",
+      "relation": "overlap"
+    },
+    {
+      "ambient_condition": "source_ambient",
+      "display_temperature_difference_K": [
+        -0.2852761069921431,
+        0.09401018511332007
+      ],
+      "fc_fraction": 0.6,
+      "profile_id": "reversal_60s",
+      "relation": "overlap"
+    },
+    {
+      "ambient_condition": "hot_320K",
+      "display_temperature_difference_K": [
+        -0.2852761069921431,
+        0.09401018511332007
+      ],
+      "fc_fraction": 0.6,
+      "profile_id": "reversal_60s",
+      "relation": "overlap"
+    },
+    {
+      "ambient_condition": "source_ambient",
+      "display_temperature_difference_K": [
+        -0.34984714600455913,
+        0.17947881352428724
+      ],
+      "fc_fraction": 1.0,
+      "profile_id": "reversal_60s",
+      "relation": "overlap"
+    },
+    {
+      "ambient_condition": "hot_320K",
+      "display_temperature_difference_K": [
+        -0.34984714600455913,
+        0.17947881352428724
+      ],
+      "fc_fraction": 1.0,
+      "profile_id": "reversal_60s",
+      "relation": "overlap"
+    },
+    {
+      "ambient_condition": "source_ambient",
+      "display_temperature_difference_K": [
+        -0.04287612997326101,
+        0.05457096498181387
+      ],
+      "fc_fraction": 0.4,
+      "profile_id": "steps_45s",
+      "relation": "overlap"
+    },
+    {
+      "ambient_condition": "hot_320K",
+      "display_temperature_difference_K": [
+        -0.04287612997326101,
+        0.05457096498181387
+      ],
+      "fc_fraction": 0.4,
+      "profile_id": "steps_45s",
+      "relation": "overlap"
+    },
+    {
+      "ambient_condition": "source_ambient",
+      "display_temperature_difference_K": [
+        -0.06073888278053489,
+        0.08192402644349502
+      ],
+      "fc_fraction": 0.6,
+      "profile_id": "steps_45s",
+      "relation": "overlap"
+    },
+    {
+      "ambient_condition": "hot_320K",
+      "display_temperature_difference_K": [
+        -0.06073888278053489,
+        0.08192402644349502
+      ],
+      "fc_fraction": 0.6,
+      "profile_id": "steps_45s",
+      "relation": "overlap"
+    },
+    {
+      "ambient_condition": "source_ambient",
+      "display_temperature_difference_K": [
+        -0.0842608811102188,
+        0.11743050994365054
+      ],
+      "fc_fraction": 1.0,
+      "profile_id": "steps_45s",
+      "relation": "overlap"
+    },
+    {
+      "ambient_condition": "hot_320K",
+      "display_temperature_difference_K": [
+        -0.0842608811102188,
+        0.11743050994365054
+      ],
+      "fc_fraction": 1.0,
+      "profile_id": "steps_45s",
+      "relation": "overlap"
+    },
+    {
+      "ambient_condition": "source_ambient",
+      "display_temperature_difference_K": [
+        -0.0020393582719783047,
+        0.12168568516972489
+      ],
+      "fc_fraction": 0.4,
+      "profile_id": "constant_300s",
+      "relation": "overlap"
+    },
+    {
+      "ambient_condition": "hot_320K",
+      "display_temperature_difference_K": [
+        -0.0020393582719783047,
+        0.12168568516972489
+      ],
+      "fc_fraction": 0.4,
+      "profile_id": "constant_300s",
+      "relation": "overlap"
+    },
+    {
+      "ambient_condition": "source_ambient",
+      "display_temperature_difference_K": [
+        -0.0030074936553692406,
+        0.18479804795761362
+      ],
+      "fc_fraction": 0.6,
+      "profile_id": "constant_300s",
+      "relation": "overlap"
+    },
+    {
+      "ambient_condition": "hot_320K",
+      "display_temperature_difference_K": [
+        -0.0030074936553692406,
+        0.18479804795761362
+      ],
+      "fc_fraction": 0.6,
+      "profile_id": "constant_300s",
+      "relation": "overlap"
+    },
+    {
+      "ambient_condition": "source_ambient",
+      "display_temperature_difference_K": [
+        -0.004106234826719738,
+        0.2850454383947436
+      ],
+      "fc_fraction": 1.0,
+      "profile_id": "constant_300s",
+      "relation": "overlap"
+    },
+    {
+      "ambient_condition": "hot_320K",
+      "display_temperature_difference_K": [
+        -0.004106234826719738,
+        0.2850454383947436
+      ],
+      "fc_fraction": 1.0,
+      "profile_id": "constant_300s",
+      "relation": "overlap"
+    }
+  ],
+  "condition_count": 36,
+  "counts": {
+    "requested_service_screen": {
+      "FAIL": 18,
+      "INDETERMINATE": 16,
+      "PASS": 2
+    },
+    "service_and_temperature_screen": {
+      "FAIL": 19,
+      "INDETERMINATE": 15,
+      "PASS": 2
+    },
+    "temperature_screen": {
+      "FAIL": 1,
+      "PASS": 35
+    },
+    "temperature_width_diagnostic": {
+      "RESOLVED": 4,
+      "UNRESOLVED": 32
+    },
+    "unmet_width_diagnostic": {
+      "RESOLVED": 36
+    }
+  },
+  "exact_rational_readback_predicates": 3780,
+  "interpretation": "Finite exposed T2 scenarios; service/temperature only; unknown full aircraft validity.",
+  "new_holdout": false,
+  "physical_validation": false,
+  "source_case_count": 18,
+  "source_case_level_cells": 156060,
+  "status": "PASS",
+  "thermal_failures": [
+    {
+      "ambient_condition": "hot_320K",
+      "fc_fraction": 1.0,
+      "maximum_temperature_K": [
+        "355.549646346478554566016706940943689068478746384377054618829",
+        "355.836349089842582513329898845185027462621240283157003565425"
+      ],
+      "profile_id": "constant_300s"
+    }
+  ],
+  "thermal_updates": 312120
+}

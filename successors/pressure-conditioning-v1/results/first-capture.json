@@ -1,0 +1,22 @@
+{
+  "command": [
+    "python3.12",
+    "-B",
+    "successors/pressure-conditioning-v1/study.py",
+    "record",
+    "--expected-input-seal-sha256",
+    "dd6230c0e159c4f8e89d1cb19d196c553bc585809c2c59057293a9eb7afff2a0"
+  ],
+  "consumer_freeze_raw_sha256": "90b715d47615a123a98302da17c4bf741f7afae139ee8178661d3a31d78def43",
+  "elapsed_seconds_metadata_only": 0.10478249998413958,
+  "exit_code": 0,
+  "first36_absent_before_capture": true,
+  "input_seal_raw_sha256": "dd6230c0e159c4f8e89d1cb19d196c553bc585809c2c59057293a9eb7afff2a0",
+  "new_environments": 0,
+  "registered_capture_attempt": 1,
+  "source_code_closure_copies": 0,
+  "started_at": "2026-11-17T01:35:21.927644+00:00",
+  "stderr": "",
+  "stdout": "{\"comparisons_failed\":0,\"comparisons_unavailable\":0,\"completed\":36,\"failed\":0,\"producer_diagnostic_failed\":0,\"producer_failed\":0,\"raw_sha256\":\"904ee45b76a007936a0f9a3ed86954ef5ace464bfe058fefd551e44160d7c1aa\",\"scheduled\":36,\"status\":\"FIRST_CAPTURE_RETAINED\"}\n",
+  "working_directory": "propulsion-architectures"
+}

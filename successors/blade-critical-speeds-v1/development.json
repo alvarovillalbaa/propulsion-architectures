@@ -1,0 +1,13 @@
+{
+  "classification":"Prefreeze authored pencil/shape checks; no registered source-card crossing sweep",
+  "registered_crossing_sweep_evaluated":false,
+  "authored_tests_per_runtime":10,
+  "runtimes":["existing Python3.12.14","existing Python3.11.16"],
+  "authored_test_status":"PASS",
+  "development_test_failures_observed":0,
+  "controls":"Indefinite diagonal pencil, repeated-root multiplicity, refusal at singular cap, exact midpoint alternative splits, manufactured quadratic overlap/energy, zero-hub1P no-crossing, dimensional scaling, private Decimal context and independent FE/polynomial convergence at eta1/5,cap70.",
+  "source_gate":{"upstream_raw_bindings":44,"frozen_parent_modal_files":11,"protected_preexisting_owner_files":404,"prior_workspace_raw_bindings_verified":1106},
+  "native_checks":{"tests":28,"independent_sizing_ledgers":3536,"pilot_replayed":272,"main_replayed":3264,"analysis":"PASS","diagnostics_independent_Decimal_intervals":30400,"diagnostics":"PASS","export_check":"PASS five cards and34 result arms","FND_envelopes":45,"linked_arm_bundles":34,"FND_tamper_denials":3,"source_export_executed":false},
+  "storage":{"free_GiB_observed":17.4,"required_GiB":34.0,"preflight_exit":2,"new_environments":0,"installations":0,"source_exports":0},
+  "limits":"No prescribed root count, new measured modal/material/forcing data, physical resonance qualification, continuum completeness certificate, fresh install or recovered-laptop merge."
+}

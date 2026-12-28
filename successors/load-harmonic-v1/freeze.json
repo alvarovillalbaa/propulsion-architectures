@@ -1,0 +1,19 @@
+{
+  "before_first_complete_matrix": true,
+  "external_preregistration": false,
+  "files_sha256": {
+    "README.md": "c79b9c593c1e868091bfb83a93bdac215d07d828d8a4a0c07628d2f088f048a4",
+    "audit.py": "22665c586470a948df631e0758544e7343569b6993278f4056e3be4f4ee012e3",
+    "derivation.md": "b94e372d58aebb27a6c8e63ec0ea3981c3f96ed47736476cecc902e619576625",
+    "driver.py": "dc5cbcce6c90125f8ea0cfe07e6b34b2e2eba97af43e33f697371011faac0fc8",
+    "model.py": "b97054df5a0dab526c7a663a51fc93e4f26fcd5ae6cb78be466043bdd48ccf9d",
+    "protocol.json": "34ea6a58f68f9a294a50ff0f0ad8a0db872cdbb3d52347bf2811c933a5523ac8",
+    "record.py": "d253b7bfd769cdf6fe92af75477a09fefedecde1094f3f81eb3df3373cdeaabf",
+    "source-binding.json": "e2768b123a4a409ee90698948c7d1d877505ddb4f3805f2600aba6a52ae297d5",
+    "study.py": "be5f50c919191bce3360cab06e916771fdb61c4aa6da7152cb66e62a8aae9036",
+    "tests/unit/test_harmonic.py": "f1020a0b7027c1f0f14dc6c297675b7cacf5f31731323f967dc51473eef29ee8"
+  },
+  "parent_outcomes_exposed": true,
+  "recorded_at": "2026-11-20T18:07:38.835185+00:00",
+  "version": "ae03/load-harmonic/1.0.0"
+}

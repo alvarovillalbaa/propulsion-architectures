@@ -1,0 +1,15 @@
+{
+  "kind": "additive_continuous_policy_extension",
+  "native_card_or_light_reference_changed": false,
+  "new_authored_profiles": 5,
+  "new_empirical_confirmation": false,
+  "parent_code_or_first_results_changed": false,
+  "postfreeze_deviations": [],
+  "reason": "The historical FC/shaft model integrates constant midpoint demands and uses converter efficiency at average FC output. The earlier successor bounds power only. This successor bounds the continuous ramp equations,including energy and conditional buffer resource mass.",
+  "schema_version": "continuous-buffer-energy-deviation/1.0.0",
+  "scope_limits": [
+    "No complete installation mass/volume reranking or original optimizer correction.",
+    "No continuous coolant-temperature/thermal feasibility,aircraft mass feedback or physical FC response.",
+    "No empirical battery-parameter transfer,flight operation or hardware authority."
+  ]
+}

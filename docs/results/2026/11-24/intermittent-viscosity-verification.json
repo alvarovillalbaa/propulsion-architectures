@@ -1,0 +1,44 @@
+{
+  "counts": {
+    "certified_scenario_targets": 2496,
+    "families": 204,
+    "inconclusive_scenario_targets": 624,
+    "pure_viscosity_families": 34,
+    "targets": 936,
+    "views": 312,
+    "viscosity_families": 136,
+    "viscosity_targets": 624
+  },
+  "files_sha256": {
+    "propulsion-architectures/docs/results/2026/11-24/intermittent-viscosity-development.json": "50b1e4711b26b2708bb8974a47e32e555fc0cfb832601814dc37cf90e60dde98",
+    "propulsion-architectures/docs/results/2026/11-24/intermittent-viscosity-findings.md": "edff23185580c7a120721fe751df48a71232850bef6e673ec03dd5f56898bae1",
+    "propulsion-architectures/docs/results/2026/11-24/intermittent-viscosity-first.json": "a04f6f39f1dd50ec3233b42af4a936620bcaa600e94bbad596489673ee677040",
+    "propulsion-architectures/docs/results/2026/11-24/intermittent-viscosity-native.json": "ea728c43807bf7f3328934c0ae993c54524c20e4a4b56361d78208ab7aee710f",
+    "propulsion-architectures/docs/results/2026/11-24/intermittent-viscosity-python311.json": "eb6e6323fc5cc5c2ff867320e07e9f5ed69062ec5a3c4f1cbe592bd6f8f2c521",
+    "propulsion-architectures/docs/results/2026/11-24/intermittent-viscosity-python312.json": "90ac9ca868dd29ef7fd658193ca72b29c3f4c817230d9ccbfa325414ecce6587",
+    "propulsion-architectures/docs/results/2026/11-24/intermittent-viscosity-workspace.json": "4c7e1dbefaf082b22181ea5247e6dfbbbae3cdf1ac62bc4d06e8da8240e8ab98",
+    "propulsion-architectures/successors/intermittent-viscosity-v1/README.md": "a8b2eb29794aaee9562fbd06600981730950e53ccdf8854f5d1dab4622b93e3a",
+    "propulsion-architectures/successors/intermittent-viscosity-v1/audit.py": "b363b0cda635bc77b05231472a2cfec2c18e4ee06108f61b81111808e647b3b3",
+    "propulsion-architectures/successors/intermittent-viscosity-v1/freeze.json": "f3dcb7ca4f0eb0749ab0a079bfe9f93794f338755ef23e415fb5a26ad919a1a5",
+    "propulsion-architectures/successors/intermittent-viscosity-v1/kernel.py": "e76aa848fa6d46c524133df25e6cd72f67bb96866de431c88f41a1cf8ceb7696",
+    "propulsion-architectures/successors/intermittent-viscosity-v1/protocol.json": "f1f26a386c34c6235b3b8a8504f30144439754de3c55785b3969682b4d4b0d9b",
+    "propulsion-architectures/successors/intermittent-viscosity-v1/reference.md": "182fb91f0f08c60628e54afab8b8d55fe5fc03d65e9b4c7efec9b311b6c2b4f4",
+    "propulsion-architectures/successors/intermittent-viscosity-v1/results/audit.json": "b5a938e3d6c71b8454c2776ffa8ea28af2694ff8ebbc40b7ac140ff2947346e9",
+    "propulsion-architectures/successors/intermittent-viscosity-v1/results/first-attempt.json": "632776b23ff7148866057bdd75dfa09fac24788c57dbbe4c0ebb08e3b728a6ac",
+    "propulsion-architectures/successors/intermittent-viscosity-v1/results/study.json": "fcb1f47b39e091998ddd3baf4a6a68973e99356d762ddae5f077bc6444862ade",
+    "propulsion-architectures/successors/intermittent-viscosity-v1/run.py": "a4cfb72143698ecf207535661b8fd1b810baeee83b3685a086624d4ca3213c51",
+    "propulsion-architectures/successors/intermittent-viscosity-v1/tests/test_witnesses.py": "0cf3d98d41a8ff45603ce2e8776867368f5e88685f8c2ebe5c0ddeb2ad0b44ad"
+  },
+  "freeze_sha256": "f3dcb7ca4f0eb0749ab0a079bfe9f93794f338755ef23e415fb5a26ad919a1a5",
+  "fresh_installation": false,
+  "material_damping_identified": false,
+  "new_measurements": 0,
+  "operating_authority": "none",
+  "physical_validation": false,
+  "preexisting_owner_files_preserved_except_readme": 2502,
+  "scientific_sha256": {
+    "audit": "b5a938e3d6c71b8454c2776ffa8ea28af2694ff8ebbc40b7ac140ff2947346e9",
+    "study": "fcb1f47b39e091998ddd3baf4a6a68973e99356d762ddae5f077bc6444862ade"
+  },
+  "status": "PASS"
+}

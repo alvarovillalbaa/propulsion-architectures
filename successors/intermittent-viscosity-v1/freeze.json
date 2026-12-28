@@ -1,0 +1,18 @@
+{
+  "before_first_complete_matrix": true,
+  "files_sha256": {
+    "README.md": "a8b2eb29794aaee9562fbd06600981730950e53ccdf8854f5d1dab4622b93e3a",
+    "audit.py": "b363b0cda635bc77b05231472a2cfec2c18e4ee06108f61b81111808e647b3b3",
+    "kernel.py": "e76aa848fa6d46c524133df25e6cd72f67bb96866de431c88f41a1cf8ceb7696",
+    "protocol.json": "f1f26a386c34c6235b3b8a8504f30144439754de3c55785b3969682b4d4b0d9b",
+    "reference.md": "182fb91f0f08c60628e54afab8b8d55fe5fc03d65e9b4c7efec9b311b6c2b4f4",
+    "run.py": "a4cfb72143698ecf207535661b8fd1b810baeee83b3685a086624d4ca3213c51",
+    "tests/test_witnesses.py": "0cf3d98d41a8ff45603ce2e8776867368f5e88685f8c2ebe5c0ddeb2ad0b44ad"
+  },
+  "recorded_at": "2026-11-24T22:24:16.329534+00:00",
+  "source_and_parent_exposed": true,
+  "source_files_sha256": {
+    "successors/variable-damping-v1/results/study.json": "781240a2146dec227c4d88b20a6fc75e2928a357bd50612abe0deaf0407ab0b3"
+  },
+  "version": "ae03/intermittent-viscosity/1.0.0"
+}

@@ -1,0 +1,57 @@
+{
+  "study": "ae03/blade-rigidity-tolerance/1.0.0",
+  "status": "PASS",
+  "freeze_sha256": "1a7b281d73e1421ef16d512042f182d4ad181cb0718dd2b44abfdc18ebd96f8e",
+  "source": {
+    "steady_spin_receipt_sha256": "60f6b22d9272ddd1cae4bcb748707558498a999c8d143d606052195e979324f5",
+    "steady_spin_result_sha256": "3f2b200a5d1679b0b6f5efbb3ffe00dfb3ef162d029044e546b87d32e7b51795",
+    "stationary_result_sha256": "80b5f7319e943872bee72b446d874b2fc1f92757033e2b3dd362525bb7c2605e",
+    "beam_fixture_sha256": "de4732013df2974bd174298fa6aa55333eee02bdf934ecccdadc078a7e204170",
+    "material_card_youngs_modulus_Pa": 70000000000,
+    "evidence_class": "authored sensitivity"
+  },
+  "primary": {
+    "tolerance_bracket_ppm_of_nominal": [2805, 2806],
+    "ordered_throughout_rpm": [0, 3000],
+    "profiles_in_ascending_nominal_order": ["outboard_force_witness", "uniform", "complement"],
+    "lower_endpoint_guaranteed_ordered": true,
+    "upper_endpoint_strict_reversal": {
+      "steady_rpm": 0,
+      "higher_rigidity_profile": "uniform",
+      "lower_rigidity_profile": "complement",
+      "rise_and_fall_about_nominal_ppm": 2806,
+      "reversed_squared_frequency_gap_Hz2_strictly_exceeds": "0.00058622"
+    },
+    "certified_pair_speed_bands": 26,
+    "positive_squared_frequency_gap_Hz2_strictly_exceeds": "0.00035983"
+  },
+  "checks": {
+    "capture_python": "3.12.14",
+    "independently_covered_adjacent_pairs": 2,
+    "independent_local_polynomial_trial_checks": 54,
+    "strict_reversal_witnesses_verified": 1,
+    "focused_unit_tests_per_runtime": 3,
+    "native_unit_tests": 28,
+    "native_exact_replay": {"pilot": 272, "main": 3264},
+    "native_sizing_ledgers_accounted": 3536,
+    "native_analysis_diagnostics_and_export_checks": "PASS",
+    "native_diagnostic_intervals": 30400,
+    "gitless": {
+      "primary_replay_python": "3.11.16",
+      "independent_audit_python": "3.12.14",
+      "files": 41,
+      "bytes": 590348,
+      "denial_probes": ["socket creation", "DNS", "original checkout reads", "file writes", "directory creation"],
+      "tamper_refusals": ["wrong freeze pin", "changed producer result", "changed first attempt", "false reversed gap"]
+    }
+  },
+  "files_sha256": {
+    "successors/blade-rigidity-tolerance-v1/freeze.json": "1a7b281d73e1421ef16d512042f182d4ad181cb0718dd2b44abfdc18ebd96f8e",
+    "successors/blade-rigidity-tolerance-v1/results/first-attempt.json": "7ff041b5e43db5233d64672ed2871e652c3d4fa70c205a26f87f05bf934bc1b6",
+    "successors/blade-rigidity-tolerance-v1/results/study.json": "90a8031cdf3edc4ecaf78809baf3aad105eecca66aca363c3e8ceeb8382c903a",
+    "successors/blade-rigidity-tolerance-v1/results/audit.json": "7c73d10124c55603099400fb2a76a42bae5a259f7d8d8b3ec90c26551de457f8",
+    "successors/blade-rigidity-tolerance-v1/results/export-manifest.json": "81be002f6c7c89c0326e0e7c181faaa35e68da6c6b0fc139e3ab38713f55977d",
+    "docs/results/2026/11-27/blade-rigidity-tolerance-findings.md": "4f77d357bdbb512ab2d9cc8345ff1d5695780f5f4badd98ae75698fc61c51d6c"
+  },
+  "remaining_scientific_evidence": "Measured material stiffness variation and its relation to density and geometry. Validation of higher or coupled modes, forcing, fatigue and operation of physical rotors."
+}

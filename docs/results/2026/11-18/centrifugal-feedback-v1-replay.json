@@ -1,0 +1,120 @@
+{
+  "checks": [
+    {
+      "action": "replay",
+      "exit_code": 0,
+      "runtime": "3.11.16",
+      "seconds": 1.917,
+      "stderr": "0.25 0 0 captured\n0.25 0 1/4 captured\n0.25 0 1/2 captured\n0.25 1200 0 captured\n0.25 1200 1/4 captured\n0.25 1200 1/2 captured\n0.25 6000 0 captured\n0.25 6000 1/4 captured\n0.25 6000 1/2 captured\n0.25 12000 0 captured\n0.25 12000 1/4 captured\n0.25 12000 1/2 captured\n1/3 0 0 captured\n1/3 0 1/4 captured\n1/3 0 1/2 captured\n1/3 1200 0 captured\n1/3 1200 1/4 captured\n1/3 1200 1/2 captured\n1/3 6000 0 captured\n1/3 6000 1/4 captured\n1/3 6000 1/2 captured\n1/3 12000 0 captured\n1/3 12000 1/4 captured\n1/3 12000 1/2 captured\n0.4 0 0 captured\n0.4 0 1/4 captured\n0.4 0 1/2 captured\n0.4 1200 0 captured\n0.4 1200 1/4 captured\n0.4 1200 1/2 captured\n0.4 6000 0 captured\n0.4 6000 1/4 captured\n0.4 6000 1/2 captured\n0.4 12000 0 captured\n0.4 12000 1/4 captured\n0.4 12000 1/2 captured\n",
+      "stdout": "PASS exact replay c9a6790c1a04c4016f483b093a9b25c1f43072a70ecb1bb7342d543358b711cc\n"
+    },
+    {
+      "action": "audit-replay",
+      "exit_code": 0,
+      "runtime": "3.11.16",
+      "seconds": 95.804,
+      "stderr": "0.25 0 0 verified\n0.25 0 1/4 verified\n0.25 0 1/2 verified\n0.25 1200 0 verified\n0.25 1200 1/4 verified\n0.25 1200 1/2 verified\n0.25 6000 0 verified\n0.25 6000 1/4 verified\n0.25 6000 1/2 verified\n0.25 12000 0 ['independent_unexpanded_Gauss_matrix']\n0.25 12000 1/4 ['independent_unexpanded_Gauss_matrix']\n0.25 12000 1/2 ['independent_unexpanded_Gauss_matrix']\n1/3 0 0 verified\n1/3 0 1/4 verified\n1/3 0 1/2 verified\n1/3 1200 0 verified\n1/3 1200 1/4 verified\n1/3 1200 1/2 verified\n1/3 6000 0 verified\n1/3 6000 1/4 verified\n1/3 6000 1/2 verified\n1/3 12000 0 ['independent_unexpanded_Gauss_matrix']\n1/3 12000 1/4 ['independent_unexpanded_Gauss_matrix']\n1/3 12000 1/2 ['independent_unexpanded_Gauss_matrix']\n0.4 0 0 verified\n0.4 0 1/4 verified\n0.4 0 1/2 verified\n0.4 1200 0 verified\n0.4 1200 1/4 verified\n0.4 1200 1/2 verified\n0.4 6000 0 verified\n0.4 6000 1/4 ['independent_unexpanded_Gauss_matrix']\n0.4 6000 1/2 verified\n0.4 12000 0 ['independent_unexpanded_Gauss_matrix']\n0.4 12000 1/4 ['independent_unexpanded_Gauss_matrix']\n0.4 12000 1/2 ['independent_unexpanded_Gauss_matrix']\n",
+      "stdout": "PASS exact audit-replay 18f43e7bc330b325f5b7224fc896450df1a5a666da5e817d798e4f4829ac72f1\n"
+    }
+  ],
+  "exact_primary_and_audit_cross_runtime_replays": 2,
+  "new_dependencies_or_environments": 0,
+  "original_scientific_audit_status": "FAIL",
+  "producer_runtime": "3.12.14",
+  "replay_runtime": "3.11.16",
+  "scope": "Original first matrix-gate failure reproduced exactly;this does not turn its audit PASS.",
+  "source_export_or_fresh_install": false,
+  "stage_files_preserved_hash_bytes_string_ns": {
+    "README.md": {
+      "bytes": 2190,
+      "mtime_ns": "1794975082057891656",
+      "sha256": "21326d71fccf9538b64484263048d84d50dd0d64f529a0c2609c48438518ef37"
+    },
+    "audit.py": {
+      "bytes": 9407,
+      "mtime_ns": "1794975081972245611",
+      "sha256": "ed698a22b36d01e57b707f48220942b28bebbc03a3308ff4c40aa50ad89ddc6e"
+    },
+    "bounds.py": {
+      "bytes": 6326,
+      "mtime_ns": "1794974718695482315",
+      "sha256": "24119c95746442a1403dc5de5956cbe4db679a8b412438cb07f2f196cb25d12e"
+    },
+    "control.py": {
+      "bytes": 3826,
+      "mtime_ns": "1794974695232875792",
+      "sha256": "04d2f46b6f74713e99ab70f0264fbcc830fcc9cb6a2ac3df2ae5aaeb9d808958"
+    },
+    "development.json": {
+      "bytes": 1535,
+      "mtime_ns": "1794974844356668415",
+      "sha256": "7bad25a60367d2e5699f518340efb71b3955b99eb9cec7697f78c4f2589992d4"
+    },
+    "deviation.json": {
+      "bytes": 824,
+      "mtime_ns": "1794975082167003228",
+      "sha256": "13d724c39d3340bf58de7fe0ddc3393bfff0a1f0bfccc02a2c012e117ed4c671"
+    },
+    "feedback.py": {
+      "bytes": 3577,
+      "mtime_ns": "1794974590282820607",
+      "sha256": "153acbfaadb22f1026240b411b4f4bf1f6eaf99728ef81a42c5f5a401168c1e9"
+    },
+    "freeze.json": {
+      "bytes": 1134,
+      "mtime_ns": "1794975113022456383",
+      "sha256": "684c11d1973f592bb4b34b150ef88c8d56437a4b5deaa1753d493e3cf86c1a00"
+    },
+    "protocol.json": {
+      "bytes": 2865,
+      "mtime_ns": "1794975082166832480",
+      "sha256": "8f37fe4ea374dc79cf9d8b36d0c5c3ae510fe7c6a2975508247e9099fb87dba5"
+    },
+    "reference.md": {
+      "bytes": 8167,
+      "mtime_ns": "1794975082029260586",
+      "sha256": "6043186849ebedea1d518ba3c1f7df72ea8c4a695bdb173e5e588f8e66bead3f"
+    },
+    "results/first-attempt.json": {
+      "bytes": 124,
+      "mtime_ns": "1794975113135709756",
+      "sha256": "940c154b7b238fe89e8d1c968c00983959312ee3ad4edc75e386b85a39d88111"
+    },
+    "results/first-audit-attempt.json": {
+      "bytes": 184,
+      "mtime_ns": "1794975154802729650",
+      "sha256": "6f0e1a27fb109cb9a568bef31039af918da57cb905789dbd6a0158913b83ea20"
+    },
+    "results/independent.json": {
+      "bytes": 258253,
+      "mtime_ns": "1794975243806713929",
+      "sha256": "18f43e7bc330b325f5b7224fc896450df1a5a666da5e817d798e4f4829ac72f1"
+    },
+    "results/study.json": {
+      "bytes": 1070156,
+      "mtime_ns": "1794975114730906410",
+      "sha256": "c9a6790c1a04c4016f483b093a9b25c1f43072a70ecb1bb7342d543358b711cc"
+    },
+    "source-contract.json": {
+      "bytes": 36985,
+      "mtime_ns": "1794975082166587732",
+      "sha256": "3ed4fe7756d419dc2a4b3b987f0a409d04ad664dffb231e90b7a707bc0c87860"
+    },
+    "study.py": {
+      "bytes": 7365,
+      "mtime_ns": "1794975082000720515",
+      "sha256": "84593e6b3a1b083c3f0e3342b005345fc106071ba40cc33c6e93f97ab61f5aa4"
+    },
+    "tests/unit/test_feedback.py": {
+      "bytes": 5555,
+      "mtime_ns": "1794974838969048156",
+      "sha256": "e838f25a93fb0332b79417f9b4dfb4f2a579e2a64644ff0bcd917d0e93b91b02"
+    },
+    "upstream.py": {
+      "bytes": 680,
+      "mtime_ns": "1794974590254539825",
+      "sha256": "a593dbbd18279b14406f1e8a30633d914416c6af1f5626c6c72b832638dcd051"
+    }
+  },
+  "status": "PASS"
+}

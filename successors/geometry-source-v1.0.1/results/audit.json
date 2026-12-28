@@ -1,0 +1,28 @@
+{
+  "acquisition_sha256": "9b517417beac19c2e3ec150efce281fe302c0dcc55c17a7107e1e3a3e8f6cc68",
+  "additional_GETs_or_raw_copies": 0,
+  "counts": {
+    "comparison_cells": 176,
+    "comparison_knots": 179,
+    "pair_statuses": {
+      "COMPARED": 3
+    },
+    "pairs": 3,
+    "source_rows": 207,
+    "source_statuses": {
+      "ADMITTED": 6
+    },
+    "sources": 6
+  },
+  "exact_Boole_discrepancy_integrals": 528,
+  "exact_Boole_moment_integrals": 1408,
+  "freeze_sha256": "bfb46578f28491376e84174ac1b76df9408f3a0237cf64e17f9815dcc23a4857",
+  "original_source_lines_preserved": true,
+  "physical_validation": false,
+  "primary_physics_invoked_by_audit": false,
+  "shared_slot_driver_and_metadata": true,
+  "source_numeric_fields_checked": 2304,
+  "status": "PASS",
+  "study_sha256": "dad1da3169523da1a21e8ec7400d975f756e1d98d1a8bffd6ad3e09b89cc9b94",
+  "version": "ae03/geometry-source/1.0.1"
+}

@@ -1,0 +1,120 @@
+{
+  "checks": [
+    {
+      "action": "replay",
+      "exit_code": 0,
+      "runtime": "3.11.16",
+      "seconds": 6.035,
+      "stderr": "0.25 0 0 captured\n0.25 0 1/4 captured\n0.25 0 1/2 captured\n0.25 1200 0 captured\n0.25 1200 1/4 captured\n0.25 1200 1/2 captured\n0.25 6000 0 captured\n0.25 6000 1/4 captured\n0.25 6000 1/2 captured\n0.25 12000 0 captured\n0.25 12000 1/4 captured\n0.25 12000 1/2 captured\n1/3 0 0 captured\n1/3 0 1/4 captured\n1/3 0 1/2 captured\n1/3 1200 0 captured\n1/3 1200 1/4 captured\n1/3 1200 1/2 captured\n1/3 6000 0 captured\n1/3 6000 1/4 captured\n1/3 6000 1/2 captured\n1/3 12000 0 captured\n1/3 12000 1/4 captured\n1/3 12000 1/2 captured\n0.4 0 0 captured\n0.4 0 1/4 captured\n0.4 0 1/2 captured\n0.4 1200 0 captured\n0.4 1200 1/4 captured\n0.4 1200 1/2 captured\n0.4 6000 0 captured\n0.4 6000 1/4 captured\n0.4 6000 1/2 captured\n0.4 12000 0 captured\n0.4 12000 1/4 captured\n0.4 12000 1/2 captured\n",
+      "stdout": "PASS exact replay 322f56cd9221d2a0ea911a403331bb4ed0b4f97b2685bc63d67194d4d8d8195e\n"
+    },
+    {
+      "action": "audit-replay",
+      "exit_code": 0,
+      "runtime": "3.11.16",
+      "seconds": 94.693,
+      "stderr": "0.25 0 0 ['exact_zero_spin_matrix_parity', 'exact_zero_spin_matrix_parity', 'exact_zero_spin_matrix_parity']\n0.25 0 1/4 ['exact_zero_spin_matrix_parity', 'exact_zero_spin_matrix_parity', 'exact_zero_spin_matrix_parity']\n0.25 0 1/2 ['exact_zero_spin_matrix_parity', 'exact_zero_spin_matrix_parity', 'exact_zero_spin_matrix_parity']\n0.25 1200 0 verified\n0.25 1200 1/4 verified\n0.25 1200 1/2 verified\n0.25 6000 0 verified\n0.25 6000 1/4 verified\n0.25 6000 1/2 verified\n0.25 12000 0 verified\n0.25 12000 1/4 verified\n0.25 12000 1/2 verified\n1/3 0 0 ['exact_zero_spin_matrix_parity', 'exact_zero_spin_matrix_parity', 'exact_zero_spin_matrix_parity']\n1/3 0 1/4 ['exact_zero_spin_matrix_parity', 'exact_zero_spin_matrix_parity', 'exact_zero_spin_matrix_parity']\n1/3 0 1/2 ['exact_zero_spin_matrix_parity', 'exact_zero_spin_matrix_parity', 'exact_zero_spin_matrix_parity']\n1/3 1200 0 verified\n1/3 1200 1/4 verified\n1/3 1200 1/2 verified\n1/3 6000 0 verified\n1/3 6000 1/4 verified\n1/3 6000 1/2 verified\n1/3 12000 0 verified\n1/3 12000 1/4 verified\n1/3 12000 1/2 verified\n0.4 0 0 ['exact_zero_spin_matrix_parity', 'exact_zero_spin_matrix_parity', 'exact_zero_spin_matrix_parity']\n0.4 0 1/4 ['exact_zero_spin_matrix_parity', 'exact_zero_spin_matrix_parity', 'exact_zero_spin_matrix_parity']\n0.4 0 1/2 ['exact_zero_spin_matrix_parity', 'exact_zero_spin_matrix_parity', 'exact_zero_spin_matrix_parity']\n0.4 1200 0 verified\n0.4 1200 1/4 verified\n0.4 1200 1/2 verified\n0.4 6000 0 verified\n0.4 6000 1/4 verified\n0.4 6000 1/2 verified\n0.4 12000 0 verified\n0.4 12000 1/4 verified\n0.4 12000 1/2 verified\n",
+      "stdout": "PASS exact audit-replay a0e95be6f3d79d841541d86783b70d3ea09a8dc3a0b760321d1a62fcf8f3cca2\n"
+    }
+  ],
+  "exact_primary_and_audit_cross_runtime_replays": 2,
+  "new_dependencies_or_environments": 0,
+  "original_scientific_audit_status": "FAIL",
+  "producer_runtime": "3.12.14",
+  "replay_runtime": "3.11.16",
+  "scope": "Intermediate zero-spin literal matrix-parity failure reproduced exactly;its audit remains FAIL.",
+  "source_export_or_fresh_install": false,
+  "stage_files_preserved_hash_bytes_string_ns": {
+    "README.md": {
+      "bytes": 2571,
+      "mtime_ns": "1794975448941552538",
+      "sha256": "efcc265f9389de829f9a4de5698ef9b798a173c718a2fc889b57871115514461"
+    },
+    "audit.py": {
+      "bytes": 9407,
+      "mtime_ns": "1794975448851740108",
+      "sha256": "ed698a22b36d01e57b707f48220942b28bebbc03a3308ff4c40aa50ad89ddc6e"
+    },
+    "bounds.py": {
+      "bytes": 6326,
+      "mtime_ns": "1794975448851129946",
+      "sha256": "24119c95746442a1403dc5de5956cbe4db679a8b412438cb07f2f196cb25d12e"
+    },
+    "control.py": {
+      "bytes": 3826,
+      "mtime_ns": "1794975448851365028",
+      "sha256": "04d2f46b6f74713e99ab70f0264fbcc830fcc9cb6a2ac3df2ae5aaeb9d808958"
+    },
+    "development.json": {
+      "bytes": 1145,
+      "mtime_ns": "1794975490783348245",
+      "sha256": "0ee17995aca41f2421c8361185c380f56932e731f35df07968ed4cfd917d879c"
+    },
+    "deviation.json": {
+      "bytes": 1187,
+      "mtime_ns": "1794975449060445076",
+      "sha256": "fa7bc5d36dea2bd7bb0656ad7d60289f6ff1dd706662c3895ea16f7ef180035c"
+    },
+    "feedback.py": {
+      "bytes": 3577,
+      "mtime_ns": "1794975448850771157",
+      "sha256": "153acbfaadb22f1026240b411b4f4bf1f6eaf99728ef81a42c5f5a401168c1e9"
+    },
+    "freeze.json": {
+      "bytes": 1134,
+      "mtime_ns": "1794975490895157129",
+      "sha256": "1f4a8bc33d0e7764d49847664c7a0f502222db519160760b97b26f15e06452d6"
+    },
+    "protocol.json": {
+      "bytes": 2866,
+      "mtime_ns": "1794975449059153711",
+      "sha256": "07c0314a042c03c8aab4bb257ea90a2a6c1c29c19eb4457df875c6e8fc1b5647"
+    },
+    "reference.md": {
+      "bytes": 8167,
+      "mtime_ns": "1794975448850281494",
+      "sha256": "6043186849ebedea1d518ba3c1f7df72ea8c4a695bdb173e5e588f8e66bead3f"
+    },
+    "results/first-attempt.json": {
+      "bytes": 124,
+      "mtime_ns": "1794975491017902262",
+      "sha256": "c7c4750cd5f08dd9013b93c3f55283ab6ae2726e506504ab28d7a6b6770d875d"
+    },
+    "results/first-audit-attempt.json": {
+      "bytes": 184,
+      "mtime_ns": "1794975566970811465",
+      "sha256": "c6579655a68e867ae26a3281a4db73e892a6b23c70c16933fd77fa79a267154c"
+    },
+    "results/independent.json": {
+      "bytes": 259197,
+      "mtime_ns": "1794975693275941467",
+      "sha256": "a0e95be6f3d79d841541d86783b70d3ea09a8dc3a0b760321d1a62fcf8f3cca2"
+    },
+    "results/study.json": {
+      "bytes": 1070373,
+      "mtime_ns": "1794975494437696295",
+      "sha256": "322f56cd9221d2a0ea911a403331bb4ed0b4f97b2685bc63d67194d4d8d8195e"
+    },
+    "source-contract.json": {
+      "bytes": 39984,
+      "mtime_ns": "1794975449060276411",
+      "sha256": "be35c2d56730cf445a7393100dc00797f35a0cb274536fa4e945cddf96bb2693"
+    },
+    "study.py": {
+      "bytes": 7365,
+      "mtime_ns": "1794975448913136550",
+      "sha256": "6559c01f56fe5b1b64a39df00836e98d5b8c9a5422a207451290dd122d118093"
+    },
+    "tests/unit/test_feedback.py": {
+      "bytes": 5898,
+      "mtime_ns": "1794975448969738153",
+      "sha256": "a1a414f688ffc2f0c16105c3b474534081c564910ebc097a5605c6353887322b"
+    },
+    "upstream.py": {
+      "bytes": 680,
+      "mtime_ns": "1794975448850536701",
+      "sha256": "a593dbbd18279b14406f1e8a30633d914416c6af1f5626c6c72b832638dcd051"
+    }
+  },
+  "status": "PASS"
+}

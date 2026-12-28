@@ -1,0 +1,65 @@
+{
+  "study": "ae03/blade-root-spring/1.0.1",
+  "status": "PASS",
+  "source": {
+    "rigidity_receipt_sha256": "7467ae99b15bb447581bfa7eb1c2aa3e5f7b6fa40a0ec149e3f310d5dd385c1f",
+    "span_m": "9/20",
+    "flap_rigidity_N_m2": "252/5",
+    "matched_dimensionless_mass_moments": ["6/5", "3/5", "2/5"],
+    "profiles_in_ascending_order": ["outboard_force_witness", "uniform", "complement"]
+  },
+  "primary": {
+    "common_root_stiffness_N_m_per_rad": [28, 112, 448, 1792, 7168],
+    "closed_common_speed_range_rpm": [0, 3000],
+    "all_five_levels_preserve_full_first_flap_order": true,
+    "all_45_finite_spring_point_frequencies_below_clamped_bounds": true,
+    "1500_rpm_outward_frequency_enclosures_Hz": {
+      "uniform_clamped": [36.582347, 36.582348],
+      "uniform_at_28_N_m_per_rad": [27.514001, 27.514002],
+      "complementary_profile_gap_clamped": [0.094520, 0.094522],
+      "complementary_profile_gap_at_28_N_m_per_rad": [0.002029, 0.002031]
+    }
+  },
+  "checks": {
+    "capture_python": "3.12.14",
+    "focused_python_versions": ["3.11.16", "3.12.14"],
+    "original_method_tests_each": 3,
+    "corrected_input_tests_each": 1,
+    "original_frozen_key_error_reproduced": true,
+    "corrected_capture": "Rational rpm strings normalized in a versioned adapter",
+    "independent_continuum_trial_integrations": 150,
+    "independent_point_frequency_ranges": 45,
+    "independent_pair_order_roles": 135,
+    "closed_speed_intervals": 30,
+    "unresolved_terminal_bands": 0,
+    "reverse_pair_intervals": 0,
+    "isolated_paths": 62,
+    "isolated_logical_bytes": 1535809,
+    "isolated_byte_exact_replay_python": "3.11.16",
+    "isolated_independent_audit_python": "3.12.14",
+    "isolated_denial_probes": 5,
+    "isolated_tamper_refusals": 4,
+    "native_unit_tests": 28,
+    "native_pilot_main_replayed_attempts": [272, 3264],
+    "native_decimal_accounting_intervals": 30400,
+    "native_gitless_commands": 11,
+    "native_history_source_export_preserved_sha256": "3bad79fbde6cb465afa90fb438653ca8d68ed4fe5b971d7749804d57ca44c3ec",
+    "native_fnd01_envelopes": 45,
+    "native_fnd01_linked_bundles": 34,
+    "native_fnd01_tamper_refusals": 3,
+    "workspace_unit_tests": 18,
+    "git_diff_check": "PASS"
+  },
+  "files_sha256": {
+    "successors/blade-root-spring-v1/freeze.json": "5769d206caaaea9994d7d4d17105ec6ce0e78f004af3653bf35d33e43dfd2758",
+    "successors/blade-root-spring-v1/results/first-attempt.json": "74e0724d2f88efb25cd0be9d67e437fc8c47b81487403cff73108352ac192cdb",
+    "successors/blade-root-spring-v1/results/failure.json": "6899012a69d06d6cea29249db92cc55e2f372e714071946aca03b2f6e5a3e24b",
+    "successors/blade-root-spring-v1.0.1/freeze.json": "ec92493d288aadb301f0ca8e9273249f6d3cf4028852d16ad9294515af9dd2d2",
+    "successors/blade-root-spring-v1.0.1/results/first-attempt.json": "90fe34dbcfe45c699adac41049ae8276d3cfd20a0f1c9524dfce4f6f79749514",
+    "successors/blade-root-spring-v1.0.1/results/study.json": "4fc9691c1518a9c19ac9e07e2adc3121d764decf067f3d1a2198b2e382de5e3b",
+    "successors/blade-root-spring-v1.0.1/results/audit.json": "0f5afb71662086e518d91f9450bb147f656275d3b4a4c8a89df3f3fe97d83cc1",
+    "successors/blade-root-spring-v1.0.1/results/export-manifest.json": "d964170cdbbc9f1db996a7f29521deb7157f10a2a61603df8847e879665bcf6f",
+    "docs/results/2026/11-27/blade-root-spring-findings.md": "cb935ac37172b4d6495d924453dd4d09c6f7919050d9db718dc5faf9e8594fc6"
+  },
+  "scope": "First undamped flap mode of a beam with fixed root translation and authored elastic rotation. The order covers the entire speed range for five discrete stiffness values. Physical attachment stiffness, aerodynamic coupling, loading and qualification remain open."
+}

@@ -1,0 +1,11 @@
+{
+  "study": "ae03/hunter-single-reading/1.0.0",
+  "speed_window_receipt_sha256": "debf1849498327f533069556d530c4e370f377a9d5225a9904b0643211dbb462",
+  "frequency_halfwidth_Hz": "0.005",
+  "independent_speed_halfwidth_rpm": "0.5",
+  "question": "Can the joint shape discrepancy at each pitch be reconciled by changing a single frequency observation? Test every measured row in turn while preserving its speed knot and the allowances on every other reading.",
+  "method": "Check the printed placement first. Use the existing independent-speed relaxation after removing the row for exclusion, and the published first-mode bound when omitting a second-mode row at 20 degrees. For unresolved candidates test the prior attaining speed placement, then up to two coordinate sweeps over the registered endpoints. Retain every unresolved case.",
+  "secondary": "For every compatible omission, find the smallest extra correction beyond the frequency display interval at its attaining speed placement. Recover the exact squared-frequency optimum by a translated nonnegative linear program. A fixed-placement correction is an attainable upper bound over speed windows.",
+  "controls": "Check all original labels and the omitted knot from the literal CSV. Independently validate relaxed exclusion certificates, concavity at the full native roster, and primal and dual arithmetic for each fixed-placement correction.",
+  "scope": "A sensitivity to modifying one measured frequency in the stated necessary shape class, with unchanged mode labels. A compatible change identifies a candidate for inspection. It does not identify a bad reading or its physical cause."
+}

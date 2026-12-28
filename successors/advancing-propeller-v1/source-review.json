@@ -1,0 +1,12 @@
+{
+  "reviewed_at": "2026-11-19",
+  "sources": [
+    {"url": "https://m-selig.ae.illinois.edu/props/volume-1/propDB-volume-1.html", "read": "Version3 metadata, correction note, APC labels and listed RPM links", "supports": "Published wind-tunnel coefficient sweeps; source revision and correction distinction; descriptive source selection"},
+    {"url": "https://m-selig.ae.illinois.edu/pubs/BrandtSelig-2011-AIAA-2011-1255-LRN-Propellers.pdf", "read": "Coefficient definitions on page7, apparatus/uncertainty discussion excerpts and conclusions", "supports": "Nondimensional definitions and finite test scope", "not_imported": "No numeric uncertainty, Reynolds threshold or raw apparatus calibration"},
+    {"url": "https://m-selig.ae.illinois.edu/props/volume-1/uiuc-props-wind-tunnel-correction-new.pdf", "read": "January22,2015 header and equations1-7", "supports": "Definition and fixture-corrected online data lineage", "not_imported": "No second fixture correction"},
+    {"url": "https://www.grc.nasa.gov/www/k-12/airplane/propanl.html", "read": "Axial disk continuity and momentum explanation", "supports": "Ideal momentum derivation only"}
+  ],
+  "data_exposure": "All six exact requests in requests.json opened through web for format and scope before local freezing. Includes negative-thrust rows and a curve ending while efficiency still rises. This is descriptive source processing, not a new holdout.",
+  "rights": "Public access observed; redistribution license not established. No publication authorized.",
+  "identity": "Model and RPM labels do not authenticate specimen identity, revision, temperature, density, actual per-point RPM or shared run conditions. No comparison attributing differences solely to RPM or material is admitted."
+}

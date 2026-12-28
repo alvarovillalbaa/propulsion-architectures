@@ -1,0 +1,35 @@
+{
+  "version": "ae03/transient-energy/1.0.0",
+  "question": "What uniform all-future energy contraction horizons follow for arbitrary finite-energy homogeneous initial perturbations of the same fixed-spin Kelvin beam?",
+  "registration": "Before first complete transient matrix. All parent spectra,phasor,onset and window outcomes exposed. Exploratory source reuse,not external preregistration,independent confirmation or a novelty claim.",
+  "cohort": {"source_views":26,"operator_speed_pairs":17,"parameter_rectangles":12,"operator_families":204,"view_parameter_roles":312,"energy_target_roles":936,"lyapunov_candidates":561,"candidate_target_certificates":1683,"source_kelvin_rows_retained":1872,"source_kelvin_decisions_retained":5616},
+  "mass_cards": [
+    {"id":"undamped","alpha_interval_s_minus1":["0","0"]},
+    {"id":"rate_0p1_to_1","alpha_interval_s_minus1":["1/10","1"]},
+    {"id":"rate_1_to_10","alpha_interval_s_minus1":["1","10"]},
+    {"id":"rate_10_to_100","alpha_interval_s_minus1":["10","100"]}
+  ],
+  "material_cards": [
+    {"id":"no_material_viscosity","tau_interval_s":["0","0"]},
+    {"id":"tau_1e_minus5_to_1e_minus3","tau_interval_s":["1/100000","1/1000"]},
+    {"id":"tau_1e_minus3_to_1e_minus2","tau_interval_s":["1/1000","1/100"]}
+  ],
+  "lyapunov_mixes": ["1/8","1/4","1/2"],
+  "energy_fraction_powers": [1,10,20],
+  "model": "M*u_tt+C*u_t+K*u=0, K=K0+Omega2*G, C=alpha*M+tau*K0. Constant spin and one constant alpha,tau pair in a closed rectangle. All clamped-root H2/free-natural-tip finite-energy states. Equivalently a difference of two solutions with identical forcing and parameters;no forced initial state is supplied.",
+  "form_constants": "Reuse source L<=lambda1(K,M),L0<=lambda1(K0,M),eta with K0>=(1-eta)K and K0<=K. Set beta=max(L0,(1-eta)*L),d=alpha_min+tau_min*beta,c=alpha_max/L+tau_max. Thus C>=d*M and C<=c*K over each entire parameter rectangle. No modal commutation assumption.",
+  "Lyapunov": "E=(M(v,v)+K(u,u))/2;X=M(u,v)+C(u,u)/2 gives E'=-C(v,v),X'=M(v,v)-K(u,u). Use l<=sqrt(L),epsilon=theta*min(d,l),a=1-epsilon/l,U=1+epsilon/l+epsilon*c. Then a*E<=F=E+epsilon*X<=U*E and F'<=-2epsilon*E<=-(2epsilon/U)*F. E(t)<=P*exp(-r*t)*E(0),P=U/a,r=2epsilon/U;also E(t)<=E(0). Classical identities extend through the dissipative energy solution closure.",
+  "horizons": "For target2^-n let k be the smallest nonnegative integer with P<=2^k,m=k+n and T=m/r. Since exp(1)>2,for every real t>=T,E(t)/E(0)<2^-n for nonzero initial energy. Select the least of the three registered sufficient T values,breaking ties by mix order. No logarithm approximation,time grid,eigenmode cutoff or actual minimum settling claim. Zero initial energy stays zero. Energy fraction is not amplitude fraction or relative steady-error budget.",
+  "undamped": "If d=0 the rectangle contains alpha=tau=0. That member conserves any nonzero initial energy,so no finite horizon guarantees a target below1 uniformly over all members and initial states. This is a genuine uniform-contraction obstruction,not an instability claim.",
+  "root_bits":80,
+  "audit": "No primary kernel,source or study import. Independently integrate17centrifugal bounds by Simpson/Fubini exact cubics;rebuild112bit binary-search roots and80bit enclosures,561Lyapunov witnesses,1683candidate horizons and936view-target joins. Complete report equality after independent reconstruction. Fraction,strict record I/O,parent data and written form identities shared;not independent formal or human proof review.",
+  "units": {"mass_rate":"1/s","bending_viscosity_time":"s","squared_frequency":"1/s2","energy_prefactor":"1","energy_rate":"1/s","horizon":"s","relative_total_transient_energy":"1","rotation":"rpm"},
+  "limits": [
+    "Same authored positive beam coefficients and hypothetical damping rectangles;no material damping identification,physical uncertainty coverage,new measurement or empirical validation.",
+    "Homogeneous energy or difference between identically forced solutions only. Initial energy,actual forcing onset,pointwise stress,tip displacement,relative steady response error and physical settling remain unidentified. All-future contraction is uniform over initial energy states and constant parameter members,not time-varying coefficients.",
+    "Fixed-spin uncoupled flap continuum with elastic centrifugal stiffness. No spinup,aerodynamic feedback,Coriolis/shear/rotary inertia,gyroelastic stability,fatigue,actuator or full-rotor qualification.",
+    "Sufficient horizons are minima among three declared conservative Lyapunov bounds,not sharp semigroup rates,optimal physical times or empirical damping measurements. Energy fractions differ from displacement amplitudes and all old phasor budgets.",
+    "All old source domains,1872Kelvin rows/5616decisions,numerical benchmark discrepancies,failures and first outcomes remain immutable. No native/consumer admission,hardware,operating authority,publication,installation,source-tree copy or recovered-laptop merge. Fresh source export/install remain storage-gated."
+  ],
+  "failure_policy": "Exclusive first attempts and outcomes. Preserve negative and unresolved source evidence. Any frozen mathematical or input change requires a successor and deviation record."
+}

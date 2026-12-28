@@ -1,0 +1,19 @@
+{
+  "protocol_id": "ae03-propeller-material-census-v1",
+  "stage": "authored_analytic_sensitivity",
+  "question": "How do uniform blade geometry, density, stiffness, strength, rotation and prescribed thrust interact under ideal disk and nominal static beam assumptions?",
+  "model_version": "propeller-material-screen/1.0.0",
+  "base_input": "examples/screen.json",
+  "grid": {"thickness_m": [0.003, 0.006, 0.009], "rpm": [1500, 3000, 6000], "thrust_N": [25, 100, 400]},
+  "material_cards": [
+    {"id": "unnamed-isotropic-sensitivity-A", "density_kg_m3": 1600, "youngs_modulus_Pa": 50000000000, "yield_strength_Pa": 300000000},
+    {"id": "unnamed-isotropic-sensitivity-B", "density_kg_m3": 2700, "youngs_modulus_Pa": 70000000000, "yield_strength_Pa": 250000000}
+  ],
+  "available_shaft_power_W": 6000,
+  "scheduled_count": 54,
+  "failure_policy": "Retain all out-of-domain and failed criteria; malformed input aborts rather than silently removing a case.",
+  "selection_policy": "No selected material, optimizer, empirical ranking or independent holdout. Report the complete authored Cartesian sensitivity grid.",
+  "constraints": "Use all base-input applicability limits and criteria unchanged; material triples are jointly authored alternatives, not independent best-case draws.",
+  "evidence_boundary": "Known analytic mechanics on unnamed hypothetical materials; no specimens, airfoil or pitch solution, operational recommendation, fatigue, hardware or flight qualification.",
+  "immutability": "First local result is retained. Any later equation, protocol or input change requires a successor record; --check only recomputes and compares."
+}

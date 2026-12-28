@@ -1,0 +1,16 @@
+{
+  "cases": 36,
+  "exact_rational_predicates": 1216,
+  "model_enclosures": 72,
+  "paired_resolution_counts": {
+    "EXACT_ZERO_SPIN_CONTINUUM": 9,
+    "RESOLVED_CONTINUUM_INCREASE": 27
+  },
+  "refinement_records": 144,
+  "scope": "Exact norms,midpoint allowances,coercivity/second-gap bounds,Temple endpoint inequalities,refinement intersections,time/frequency units and paired ratio readback. Differential residual integration is independently rerun by the frozen audit;this is not a formal checker.",
+  "source_static_screen_counts": {
+    "FAIL": 9,
+    "PASS": 27
+  },
+  "status": "PASS"
+}

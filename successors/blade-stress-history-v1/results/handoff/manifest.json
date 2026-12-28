@@ -1,0 +1,150 @@
+{
+  "freeze_sha256": "147095bde6227da2a278f4d28333171511e70c116e7464b8aaf0ca7728cb7e79",
+  "matrix_sha256": "a13f117406715fda37edc28238a4d7429b4f8f5e7113659058904e168186ae7a",
+  "new_measurements": 0,
+  "origin_authenticity": "hashes do not authenticate caller provenance declarations",
+  "physical_validation": false,
+  "producer_source_sha256": "328a4a06aecc0146d8f251e43c6c2c3a43ca1dfd07089ea03045064739c05675",
+  "producer_version": "nominal-blade-stress-history/1.0.0",
+  "schema_version": "blade-history-handoff/1.0.0",
+  "slots": [
+    {
+      "file": "00.json",
+      "history_id": "constant",
+      "pin": {
+        "component_id": "authored-blade-A",
+        "configuration_sha256": "2e7b9344b94a2f80d6c30437450e1a000a78b3b078b8ca4b4ac41460d36d5a1d",
+        "history_id": "constant",
+        "material_point_sha256": "dd5e267cc305cb72bd1af35084cc8f5ff72696c4ce7873e2ff9cb2de3fa34a8f",
+        "payload_bytes": 13534,
+        "payload_sha256": "9d137c6ace32387d8e892473e31db4261289070e726f79567f721328efb15d9d",
+        "producer_version": "nominal-blade-stress-history/1.0.0",
+        "source_sha256": {
+          "successors/blade-stress-history-v1/src/blade_stress_history.py": "328a4a06aecc0146d8f251e43c6c2c3a43ca1dfd07089ea03045064739c05675",
+          "successors/nasa6061-reference-v1/parameters.json": "0e523cabe19f9cbf2a11ab87769b0e610bf633a41410127f5fc1f9ac05f699ef",
+          "successors/nasa6061-reference-v1/src/nasa6061_reference.py": "6a80927a7b519aaa6f7127ea5210cc160b451ffc23b4740e651f357742192d51",
+          "successors/propeller-material-v1/src/propeller_materials.py": "3f0134d78908d0456b065743def6ec03094d85979dc7ff99769a6a593cc37de9",
+          "successors/spanwise-blade-v1/src/spanwise_blade.py": "e2e80f65eff60f1245895fb49c6ebb19618f0592e2c1696732ade6288f2ed7fb"
+        }
+      },
+      "request_locator": "matrix.json#/0",
+      "request_sha256": "52efed74850806428041516b0374439470cb54d3ab5071cf39c884fdccf87a40",
+      "status": "produced"
+    },
+    {
+      "file": "01.json",
+      "history_id": "simple",
+      "pin": {
+        "component_id": "authored-blade-A",
+        "configuration_sha256": "2e7b9344b94a2f80d6c30437450e1a000a78b3b078b8ca4b4ac41460d36d5a1d",
+        "history_id": "simple",
+        "material_point_sha256": "dd5e267cc305cb72bd1af35084cc8f5ff72696c4ce7873e2ff9cb2de3fa34a8f",
+        "payload_bytes": 13510,
+        "payload_sha256": "842fbe7238095e469960fed63f2c14858dedbd6efd755fef0a00208789235cf8",
+        "producer_version": "nominal-blade-stress-history/1.0.0",
+        "source_sha256": {
+          "successors/blade-stress-history-v1/src/blade_stress_history.py": "328a4a06aecc0146d8f251e43c6c2c3a43ca1dfd07089ea03045064739c05675",
+          "successors/nasa6061-reference-v1/parameters.json": "0e523cabe19f9cbf2a11ab87769b0e610bf633a41410127f5fc1f9ac05f699ef",
+          "successors/nasa6061-reference-v1/src/nasa6061_reference.py": "6a80927a7b519aaa6f7127ea5210cc160b451ffc23b4740e651f357742192d51",
+          "successors/propeller-material-v1/src/propeller_materials.py": "3f0134d78908d0456b065743def6ec03094d85979dc7ff99769a6a593cc37de9",
+          "successors/spanwise-blade-v1/src/spanwise_blade.py": "e2e80f65eff60f1245895fb49c6ebb19618f0592e2c1696732ade6288f2ed7fb"
+        }
+      },
+      "request_locator": "matrix.json#/1",
+      "request_sha256": "16b057523f3aa1ec6c528cb19452137f080aff3593b31ec872290ec4cdb90799",
+      "status": "produced"
+    },
+    {
+      "file": "02.json",
+      "history_id": "nested",
+      "pin": {
+        "component_id": "authored-blade-A",
+        "configuration_sha256": "2e7b9344b94a2f80d6c30437450e1a000a78b3b078b8ca4b4ac41460d36d5a1d",
+        "history_id": "nested",
+        "material_point_sha256": "dd5e267cc305cb72bd1af35084cc8f5ff72696c4ce7873e2ff9cb2de3fa34a8f",
+        "payload_bytes": 14943,
+        "payload_sha256": "7358a53e6f605aa7f7f7f9ec9c05ce4a159adb7a68d5dbcbb87d5223f8bc2e54",
+        "producer_version": "nominal-blade-stress-history/1.0.0",
+        "source_sha256": {
+          "successors/blade-stress-history-v1/src/blade_stress_history.py": "328a4a06aecc0146d8f251e43c6c2c3a43ca1dfd07089ea03045064739c05675",
+          "successors/nasa6061-reference-v1/parameters.json": "0e523cabe19f9cbf2a11ab87769b0e610bf633a41410127f5fc1f9ac05f699ef",
+          "successors/nasa6061-reference-v1/src/nasa6061_reference.py": "6a80927a7b519aaa6f7127ea5210cc160b451ffc23b4740e651f357742192d51",
+          "successors/propeller-material-v1/src/propeller_materials.py": "3f0134d78908d0456b065743def6ec03094d85979dc7ff99769a6a593cc37de9",
+          "successors/spanwise-blade-v1/src/spanwise_blade.py": "e2e80f65eff60f1245895fb49c6ebb19618f0592e2c1696732ade6288f2ed7fb"
+        }
+      },
+      "request_locator": "matrix.json#/2",
+      "request_sha256": "b97137964fde4fcfbc8c07c2a99c0a8f06f76ad09fdafc2d510055c2e3b1c699",
+      "status": "produced"
+    },
+    {
+      "file": "03.json",
+      "history_id": "plateau",
+      "pin": {
+        "component_id": "authored-blade-A",
+        "configuration_sha256": "2e7b9344b94a2f80d6c30437450e1a000a78b3b078b8ca4b4ac41460d36d5a1d",
+        "history_id": "plateau",
+        "material_point_sha256": "dd5e267cc305cb72bd1af35084cc8f5ff72696c4ce7873e2ff9cb2de3fa34a8f",
+        "payload_bytes": 18473,
+        "payload_sha256": "a943edb7416ef16558a9f924d19fbb3dcfda763a726700b1e70a3a25c69a8b73",
+        "producer_version": "nominal-blade-stress-history/1.0.0",
+        "source_sha256": {
+          "successors/blade-stress-history-v1/src/blade_stress_history.py": "328a4a06aecc0146d8f251e43c6c2c3a43ca1dfd07089ea03045064739c05675",
+          "successors/nasa6061-reference-v1/parameters.json": "0e523cabe19f9cbf2a11ab87769b0e610bf633a41410127f5fc1f9ac05f699ef",
+          "successors/nasa6061-reference-v1/src/nasa6061_reference.py": "6a80927a7b519aaa6f7127ea5210cc160b451ffc23b4740e651f357742192d51",
+          "successors/propeller-material-v1/src/propeller_materials.py": "3f0134d78908d0456b065743def6ec03094d85979dc7ff99769a6a593cc37de9",
+          "successors/spanwise-blade-v1/src/spanwise_blade.py": "e2e80f65eff60f1245895fb49c6ebb19618f0592e2c1696732ade6288f2ed7fb"
+        }
+      },
+      "request_locator": "matrix.json#/3",
+      "request_sha256": "9a3a6c29b3fa6c36ef139271c9bc6d55cdf989fe9dc84e982f3c8833cfad729d",
+      "status": "produced"
+    },
+    {
+      "file": "04.json",
+      "history_id": "repeated",
+      "pin": {
+        "component_id": "authored-blade-A",
+        "configuration_sha256": "2e7b9344b94a2f80d6c30437450e1a000a78b3b078b8ca4b4ac41460d36d5a1d",
+        "history_id": "repeated",
+        "material_point_sha256": "dd5e267cc305cb72bd1af35084cc8f5ff72696c4ce7873e2ff9cb2de3fa34a8f",
+        "payload_bytes": 14913,
+        "payload_sha256": "e134f76d787703f00a7769d1e08fb13e0e088199b37cb49fc3f54cc609296c75",
+        "producer_version": "nominal-blade-stress-history/1.0.0",
+        "source_sha256": {
+          "successors/blade-stress-history-v1/src/blade_stress_history.py": "328a4a06aecc0146d8f251e43c6c2c3a43ca1dfd07089ea03045064739c05675",
+          "successors/nasa6061-reference-v1/parameters.json": "0e523cabe19f9cbf2a11ab87769b0e610bf633a41410127f5fc1f9ac05f699ef",
+          "successors/nasa6061-reference-v1/src/nasa6061_reference.py": "6a80927a7b519aaa6f7127ea5210cc160b451ffc23b4740e651f357742192d51",
+          "successors/propeller-material-v1/src/propeller_materials.py": "3f0134d78908d0456b065743def6ec03094d85979dc7ff99769a6a593cc37de9",
+          "successors/spanwise-blade-v1/src/spanwise_blade.py": "e2e80f65eff60f1245895fb49c6ebb19618f0592e2c1696732ade6288f2ed7fb"
+        }
+      },
+      "request_locator": "matrix.json#/4",
+      "request_sha256": "c231438c89b7933cd4d5283d61f518a9a99d4fa442d41c624a319e81f4c6a701",
+      "status": "produced"
+    },
+    {
+      "file": "05.json",
+      "history_id": "phase",
+      "pin": {
+        "component_id": "authored-blade-A",
+        "configuration_sha256": "2e7b9344b94a2f80d6c30437450e1a000a78b3b078b8ca4b4ac41460d36d5a1d",
+        "history_id": "phase",
+        "material_point_sha256": "dd5e267cc305cb72bd1af35084cc8f5ff72696c4ce7873e2ff9cb2de3fa34a8f",
+        "payload_bytes": 14932,
+        "payload_sha256": "f1b318c863192e4b22d1518d85f6a2b9836b0c50e109cde5b7ecd002fb0fa741",
+        "producer_version": "nominal-blade-stress-history/1.0.0",
+        "source_sha256": {
+          "successors/blade-stress-history-v1/src/blade_stress_history.py": "328a4a06aecc0146d8f251e43c6c2c3a43ca1dfd07089ea03045064739c05675",
+          "successors/nasa6061-reference-v1/parameters.json": "0e523cabe19f9cbf2a11ab87769b0e610bf633a41410127f5fc1f9ac05f699ef",
+          "successors/nasa6061-reference-v1/src/nasa6061_reference.py": "6a80927a7b519aaa6f7127ea5210cc160b451ffc23b4740e651f357742192d51",
+          "successors/propeller-material-v1/src/propeller_materials.py": "3f0134d78908d0456b065743def6ec03094d85979dc7ff99769a6a593cc37de9",
+          "successors/spanwise-blade-v1/src/spanwise_blade.py": "e2e80f65eff60f1245895fb49c6ebb19618f0592e2c1696732ade6288f2ed7fb"
+        }
+      },
+      "request_locator": "matrix.json#/5",
+      "request_sha256": "76f7a168e842c1370a98dc087bf4b6f499e0dab89515371a3db867abc1b856dc",
+      "status": "produced"
+    }
+  ]
+}

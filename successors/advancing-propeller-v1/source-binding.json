@@ -1,0 +1,12 @@
+{
+  "owner_files": {
+    "AGENTS.md": "638d8551c9bfe82596e1547223efdfe4d49fec23dfeb08d4a653df30d048eb33",
+    "docs/references/model.md": "df56a4619f54ac3fb94b8b33b26b34d45b87a36fde278433594a863f645b049d",
+    "docs/results/2026/11-19/geometry-source-findings.md": "9a1361133e791c893c0348c3b8e299f557f58451acbfc3d94fde67e44d2e484d",
+    "docs/results/2026/11-19/static-propeller-findings.md": "479d050e76a11979b571185147fe5e18ef69930af44095bbc767f3ad2c6110b6",
+    "docs/sources/AE-03-propulsion-architectures.md": "3f1d4ae7f795f0d3ca92d574ca9ae9169f11b9f5d428c48eafc2cc877f973d1d",
+    "successors/geometry-source-v1.0.1/protocol.json": "27287e2e4b1778d151fd7527f604209e043f3ee546faf8ca322832ad3485829f",
+    "successors/uiuc-static-v1/protocol.json": "244f17a3500fe201f6ceb8e1c1cb97fc80f9882d8b61bba063b55d60af5a73ee"
+  },
+  "scope": "Boundary references only; no static fit, geometry, material card or specimen correspondence is imported."
+}

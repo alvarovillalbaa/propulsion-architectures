@@ -1,0 +1,32 @@
+{
+  "version": "ae03/prestressed-torsion/1.0.1",
+  "question": "How do quasistatically eliminated axial strain,tension-torsion and cubic rigidity change the same36 reduced-model equilibria/frequencies,and which cases fail the inherited authored small-normal-strain screen?",
+  "registration": "All source conditions and v1 outcomes,including its Python3.11 byte-replay failure,are exposed. Portability correction only:math.fsum replaces built-in float sum in trial projection. Freeze successor before recapture;inputs,derivation,independent audit and tolerances unchanged. Reused cases are not independent physical confirmation.",
+  "poisson_ratios": ["0.25", "1/3", "0.4"],
+  "rotation_RPM": ["0", "1200", "6000", "12000"],
+  "root_pitch_over_pi": ["0", "1/4", "1/2"],
+  "profile_elements": [64, 128],
+  "primary_eigen_RK4_steps": 1024,
+  "independent_BVP_RK4_steps": 1024,
+  "integration_cells": 512,
+  "max_uniform_profile_error_rad": "0.00001",
+  "max_relative_frequency_enclosure_width": "0.0005",
+  "max_profile_refinement_gap_rad": "0.00002",
+  "max_relative_frequency_refinement_gap": "0.00002",
+  "numerical_lambda_control_tolerance": "0.000002",
+  "numerical_BVP_control_tolerance_rad": "0.0000000001",
+  "authored_max_abs_normal_strain": "0.005",
+  "maximum_report_bytes": 8388608,
+  "counts": "36 matched exposed cases;two numerical profile meshes each. Parent frequencies/profile bounds are reused pinned comparisons,not freshly recalculated baselines or independent observations.",
+  "strain_admission": "FAIL when the rigorous root-corner strain witness lower bound exceeds the inherited authored0.005 threshold;PASS when the global absolute normal-strain upper bound is within it;otherwiseINDETERMINATE. Numerical/continuum verification does not require every strain screen to pass. A passed screen does not qualify physical operation.",
+  "limits": [
+    "Uniform initially untwisted radial rectangle with prescribed root pitch,spin and reference centrifugal tension. Small-strain finite-angle axial/section kinematics with quasistatic elimination and inherited Saint-Venant shear rigidity.",
+    "Reference tension is evaluated at undeformed radii and treated as a prescribed dead load. Axial inertia,centrifugal feedback through extension,restrained warping/inertia,flap/lag/gyroscopic and aeroelastic coupling,root compliance and damping remain absent.",
+    "Continuous monotone-law equilibrium and variable-rigidity Rayleigh/Temple bounds apply only to this mathematical model. Derivation,inherited directed scalar arithmetic and parent section are trusted;no independent formal proof checker or physical error bound.",
+    "The small-normal-strain threshold is an inherited authored approximation screen,not a material yield limit,allowable,safety margin or operating qualification. Preserve failed/indeterminate cases without converting solvability into admission.",
+    "All source conditions,partial NASA E/density,authored isotropic nu and earlier outputs are exposed. No new measurement,parameter fit,holdout,metrology or physical confidence interval. Matched parent comparisons remain reused evidence.",
+    "Numerical shooting/refinement tolerances concern controls only and do not widen the independent continuous enclosure. Static and dynamic numerical controls share the point cubic inverse;the proof uses a separate monotonic residual bound.",
+    "No material identification,qualified strength/fatigue,complete rotor stability,flight capability or control authority. Existing AE05 histories and all earlier source/first outcomes retain their old scope.",
+    "Failed Storage Guard permits only bounded stdlib computation and existing read-only runtimes. No installation,source export,fresh-installation or publication."
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "schema": "ae03-centrifugal-descriptive-analysis-checks/1.0.0",
+  "scope": "Post-capture descriptive analysis; no solver invocation or new case selection.",
+  "output": {
+    "path": "propulsion-architectures/docs/results/2026/11-17/centrifugal-stiffening-derived-comparisons.json",
+    "sha256": "d78021bab71e62c11e8b5efd6b0ccd0db20e3f617bfc369f615fc69498218a39",
+    "bytes": 14192,
+    "rows": 6
+  },
+  "checks": [
+    {
+      "runtime": "Python3.12.14",
+      "command": "PYTHONDONTWRITEBYTECODE=1 EXISTING_PYTHON -B docs/results/2026/11-17/analyze_centrifugal_stiffening.py --check",
+      "working_directory": "propulsion-architectures",
+      "exit_code": 0,
+      "combined_output": "{\"bytes\": 14192, \"root_stress_counterexample\": {\"compared_rpm\": [\"0\", \"3000\"], \"root_positive_normal_stress_strictly_higher\": true, \"same_load_shape\": \"uniform\", \"scope\": \"Numerical continuum-model root-surface contrast, not a global stress bound, physical measurement or material-strength assessment.\", \"stress_percent_increase\": [\"1.052111469776491801446922201907207809089676488455103115074604207582869\", \"1.052111469776491801446922201907354826500227415918106468361243628257067\"], \"tip_deflection_strictly_lower\": true}, \"rows\": 6, \"sha256\": \"d78021bab71e62c11e8b5efd6b0ccd0db20e3f617bfc369f615fc69498218a39\", \"status\": \"PASS_DESCRIPTIVE_REPLAY\"}\n"
+    },
+    {
+      "runtime": "Python3.11.16",
+      "command": "PYTHONDONTWRITEBYTECODE=1 EXISTING_PYTHON -B docs/results/2026/11-17/analyze_centrifugal_stiffening.py --check",
+      "working_directory": "propulsion-architectures",
+      "exit_code": 0,
+      "combined_output": "{\"bytes\": 14192, \"root_stress_counterexample\": {\"compared_rpm\": [\"0\", \"3000\"], \"root_positive_normal_stress_strictly_higher\": true, \"same_load_shape\": \"uniform\", \"scope\": \"Numerical continuum-model root-surface contrast, not a global stress bound, physical measurement or material-strength assessment.\", \"stress_percent_increase\": [\"1.052111469776491801446922201907207809089676488455103115074604207582869\", \"1.052111469776491801446922201907354826500227415918106468361243628257067\"], \"tip_deflection_strictly_lower\": true}, \"rows\": 6, \"sha256\": \"d78021bab71e62c11e8b5efd6b0ccd0db20e3f617bfc369f615fc69498218a39\", \"status\": \"PASS_DESCRIPTIVE_REPLAY\"}\n"
+    }
+  ],
+  "assertions": [
+    "Exact first derived-output bytes on both runtimes.",
+    "Positive-denominator interval quotients and outward stress sums use retained rigorous reference intervals.",
+    "Zero-speed self ratios use the exact same-case identity rather than treating duplicate intervals as independent uncertainty.",
+    "All six cases remain present; the root-surface contrast was identified after capture and is descriptive."
+  ],
+  "limits": [
+    "Numerical model bounds do not quantify physical inputs or material variability.",
+    "This is a root-point normal-stress statement, not a global maximum or a qualified allowable.",
+    "No primary or independent first result was edited."
+  ]
+}

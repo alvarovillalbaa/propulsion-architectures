@@ -1,0 +1,636 @@
+[
+  {
+    "assumptions": {
+      "dynamics_validation": "not_established",
+      "frame": "fixed_blade_material_point",
+      "history_kind": "authored_closed_periodic_load_block",
+      "interpolation": "piecewise_linear_load_scale",
+      "quasi_static": true
+    },
+    "base_beam": {
+      "blade_count": 2,
+      "case_id": "authored-uniform-split-beam",
+      "criteria": {
+        "max_deflection_span_fraction": 0.03,
+        "max_normal_strain": 0.005,
+        "max_slope_rad": 0.05,
+        "min_slenderness": 10.0
+      },
+      "equivalent_transverse_acceleration_m_s2": 0.0,
+      "material_temperature_K": 288.15,
+      "materials": [
+        {
+          "kind": "nasa6061_partial_reference",
+          "material_id": "nasa6061-partial"
+        }
+      ],
+      "provenance": {
+        "evidence_class": "authored_sensitivity",
+        "geometry": "Authored uniform rectangular blade split at midspan; not an identified propeller.",
+        "loading": "Authored uniform positive flap loading of 50 N per blade at unit scale.",
+        "rights": "Original sensitivity fixture; no measured load data."
+      },
+      "rpm": 1500.0,
+      "schema_version": "spanwise-blade-mechanics/1.0.0",
+      "segments": [
+        {
+          "aerodynamic_load_inner_N_m": 111.11111111111111,
+          "aerodynamic_load_outer_N_m": 111.11111111111111,
+          "chord_m": 0.04,
+          "material_id": "nasa6061-partial",
+          "r_inner_m": 0.05,
+          "r_outer_m": 0.275,
+          "thickness_m": 0.006
+        },
+        {
+          "aerodynamic_load_inner_N_m": 111.11111111111111,
+          "aerodynamic_load_outer_N_m": 111.11111111111111,
+          "chord_m": 0.04,
+          "material_id": "nasa6061-partial",
+          "r_inner_m": 0.275,
+          "r_outer_m": 0.5,
+          "thickness_m": 0.006
+        }
+      ],
+      "units": {
+        "acceleration": "m/s2",
+        "angle": "rad",
+        "density": "kg/m3",
+        "distributed_load": "N/m",
+        "force": "N",
+        "length": "m",
+        "mass": "kg",
+        "moment": "N*m",
+        "rotation": "rpm",
+        "stress": "Pa",
+        "temperature": "K"
+      }
+    },
+    "component_id": "authored-blade-A",
+    "history_id": "constant",
+    "load_knots": [
+      {
+        "flap_load_scale": 0.5,
+        "time_s": 0.0
+      },
+      {
+        "flap_load_scale": 0.5,
+        "time_s": 20.0
+      },
+      {
+        "flap_load_scale": 0.5,
+        "time_s": 40.0
+      }
+    ],
+    "point": {
+      "interface_index": 1,
+      "point_id": "midspan-fixed-surface",
+      "side": "outboard_section_limit",
+      "surface_normalized_y": -1
+    },
+    "provenance": {
+      "evidence_class": "authored_sensitivity",
+      "identity": "One authored blade, one fixed side and material surface; no measured aircraft or rotor identity.",
+      "loading": "Authored piecewise-linear nonnegative flap scale; snapshots assumed quasi-static, dynamics unvalidated.",
+      "rights": "Original authored fixture; NASA source supplies partial rho/E only."
+    },
+    "schema_version": "blade-stress-history-request/1.0.0"
+  },
+  {
+    "assumptions": {
+      "dynamics_validation": "not_established",
+      "frame": "fixed_blade_material_point",
+      "history_kind": "authored_closed_periodic_load_block",
+      "interpolation": "piecewise_linear_load_scale",
+      "quasi_static": true
+    },
+    "base_beam": {
+      "blade_count": 2,
+      "case_id": "authored-uniform-split-beam",
+      "criteria": {
+        "max_deflection_span_fraction": 0.03,
+        "max_normal_strain": 0.005,
+        "max_slope_rad": 0.05,
+        "min_slenderness": 10.0
+      },
+      "equivalent_transverse_acceleration_m_s2": 0.0,
+      "material_temperature_K": 288.15,
+      "materials": [
+        {
+          "kind": "nasa6061_partial_reference",
+          "material_id": "nasa6061-partial"
+        }
+      ],
+      "provenance": {
+        "evidence_class": "authored_sensitivity",
+        "geometry": "Authored uniform rectangular blade split at midspan; not an identified propeller.",
+        "loading": "Authored uniform positive flap loading of 50 N per blade at unit scale.",
+        "rights": "Original sensitivity fixture; no measured load data."
+      },
+      "rpm": 1500.0,
+      "schema_version": "spanwise-blade-mechanics/1.0.0",
+      "segments": [
+        {
+          "aerodynamic_load_inner_N_m": 111.11111111111111,
+          "aerodynamic_load_outer_N_m": 111.11111111111111,
+          "chord_m": 0.04,
+          "material_id": "nasa6061-partial",
+          "r_inner_m": 0.05,
+          "r_outer_m": 0.275,
+          "thickness_m": 0.006
+        },
+        {
+          "aerodynamic_load_inner_N_m": 111.11111111111111,
+          "aerodynamic_load_outer_N_m": 111.11111111111111,
+          "chord_m": 0.04,
+          "material_id": "nasa6061-partial",
+          "r_inner_m": 0.275,
+          "r_outer_m": 0.5,
+          "thickness_m": 0.006
+        }
+      ],
+      "units": {
+        "acceleration": "m/s2",
+        "angle": "rad",
+        "density": "kg/m3",
+        "distributed_load": "N/m",
+        "force": "N",
+        "length": "m",
+        "mass": "kg",
+        "moment": "N*m",
+        "rotation": "rpm",
+        "stress": "Pa",
+        "temperature": "K"
+      }
+    },
+    "component_id": "authored-blade-A",
+    "history_id": "simple",
+    "load_knots": [
+      {
+        "flap_load_scale": 0.0,
+        "time_s": 0.0
+      },
+      {
+        "flap_load_scale": 1.0,
+        "time_s": 20.0
+      },
+      {
+        "flap_load_scale": 0.0,
+        "time_s": 40.0
+      }
+    ],
+    "point": {
+      "interface_index": 1,
+      "point_id": "midspan-fixed-surface",
+      "side": "outboard_section_limit",
+      "surface_normalized_y": -1
+    },
+    "provenance": {
+      "evidence_class": "authored_sensitivity",
+      "identity": "One authored blade, one fixed side and material surface; no measured aircraft or rotor identity.",
+      "loading": "Authored piecewise-linear nonnegative flap scale; snapshots assumed quasi-static, dynamics unvalidated.",
+      "rights": "Original authored fixture; NASA source supplies partial rho/E only."
+    },
+    "schema_version": "blade-stress-history-request/1.0.0"
+  },
+  {
+    "assumptions": {
+      "dynamics_validation": "not_established",
+      "frame": "fixed_blade_material_point",
+      "history_kind": "authored_closed_periodic_load_block",
+      "interpolation": "piecewise_linear_load_scale",
+      "quasi_static": true
+    },
+    "base_beam": {
+      "blade_count": 2,
+      "case_id": "authored-uniform-split-beam",
+      "criteria": {
+        "max_deflection_span_fraction": 0.03,
+        "max_normal_strain": 0.005,
+        "max_slope_rad": 0.05,
+        "min_slenderness": 10.0
+      },
+      "equivalent_transverse_acceleration_m_s2": 0.0,
+      "material_temperature_K": 288.15,
+      "materials": [
+        {
+          "kind": "nasa6061_partial_reference",
+          "material_id": "nasa6061-partial"
+        }
+      ],
+      "provenance": {
+        "evidence_class": "authored_sensitivity",
+        "geometry": "Authored uniform rectangular blade split at midspan; not an identified propeller.",
+        "loading": "Authored uniform positive flap loading of 50 N per blade at unit scale.",
+        "rights": "Original sensitivity fixture; no measured load data."
+      },
+      "rpm": 1500.0,
+      "schema_version": "spanwise-blade-mechanics/1.0.0",
+      "segments": [
+        {
+          "aerodynamic_load_inner_N_m": 111.11111111111111,
+          "aerodynamic_load_outer_N_m": 111.11111111111111,
+          "chord_m": 0.04,
+          "material_id": "nasa6061-partial",
+          "r_inner_m": 0.05,
+          "r_outer_m": 0.275,
+          "thickness_m": 0.006
+        },
+        {
+          "aerodynamic_load_inner_N_m": 111.11111111111111,
+          "aerodynamic_load_outer_N_m": 111.11111111111111,
+          "chord_m": 0.04,
+          "material_id": "nasa6061-partial",
+          "r_inner_m": 0.275,
+          "r_outer_m": 0.5,
+          "thickness_m": 0.006
+        }
+      ],
+      "units": {
+        "acceleration": "m/s2",
+        "angle": "rad",
+        "density": "kg/m3",
+        "distributed_load": "N/m",
+        "force": "N",
+        "length": "m",
+        "mass": "kg",
+        "moment": "N*m",
+        "rotation": "rpm",
+        "stress": "Pa",
+        "temperature": "K"
+      }
+    },
+    "component_id": "authored-blade-A",
+    "history_id": "nested",
+    "load_knots": [
+      {
+        "flap_load_scale": 0.0,
+        "time_s": 0.0
+      },
+      {
+        "flap_load_scale": 1.0,
+        "time_s": 10.0
+      },
+      {
+        "flap_load_scale": 0.25,
+        "time_s": 20.0
+      },
+      {
+        "flap_load_scale": 0.75,
+        "time_s": 30.0
+      },
+      {
+        "flap_load_scale": 0.0,
+        "time_s": 40.0
+      }
+    ],
+    "point": {
+      "interface_index": 1,
+      "point_id": "midspan-fixed-surface",
+      "side": "outboard_section_limit",
+      "surface_normalized_y": -1
+    },
+    "provenance": {
+      "evidence_class": "authored_sensitivity",
+      "identity": "One authored blade, one fixed side and material surface; no measured aircraft or rotor identity.",
+      "loading": "Authored piecewise-linear nonnegative flap scale; snapshots assumed quasi-static, dynamics unvalidated.",
+      "rights": "Original authored fixture; NASA source supplies partial rho/E only."
+    },
+    "schema_version": "blade-stress-history-request/1.0.0"
+  },
+  {
+    "assumptions": {
+      "dynamics_validation": "not_established",
+      "frame": "fixed_blade_material_point",
+      "history_kind": "authored_closed_periodic_load_block",
+      "interpolation": "piecewise_linear_load_scale",
+      "quasi_static": true
+    },
+    "base_beam": {
+      "blade_count": 2,
+      "case_id": "authored-uniform-split-beam",
+      "criteria": {
+        "max_deflection_span_fraction": 0.03,
+        "max_normal_strain": 0.005,
+        "max_slope_rad": 0.05,
+        "min_slenderness": 10.0
+      },
+      "equivalent_transverse_acceleration_m_s2": 0.0,
+      "material_temperature_K": 288.15,
+      "materials": [
+        {
+          "kind": "nasa6061_partial_reference",
+          "material_id": "nasa6061-partial"
+        }
+      ],
+      "provenance": {
+        "evidence_class": "authored_sensitivity",
+        "geometry": "Authored uniform rectangular blade split at midspan; not an identified propeller.",
+        "loading": "Authored uniform positive flap loading of 50 N per blade at unit scale.",
+        "rights": "Original sensitivity fixture; no measured load data."
+      },
+      "rpm": 1500.0,
+      "schema_version": "spanwise-blade-mechanics/1.0.0",
+      "segments": [
+        {
+          "aerodynamic_load_inner_N_m": 111.11111111111111,
+          "aerodynamic_load_outer_N_m": 111.11111111111111,
+          "chord_m": 0.04,
+          "material_id": "nasa6061-partial",
+          "r_inner_m": 0.05,
+          "r_outer_m": 0.275,
+          "thickness_m": 0.006
+        },
+        {
+          "aerodynamic_load_inner_N_m": 111.11111111111111,
+          "aerodynamic_load_outer_N_m": 111.11111111111111,
+          "chord_m": 0.04,
+          "material_id": "nasa6061-partial",
+          "r_inner_m": 0.275,
+          "r_outer_m": 0.5,
+          "thickness_m": 0.006
+        }
+      ],
+      "units": {
+        "acceleration": "m/s2",
+        "angle": "rad",
+        "density": "kg/m3",
+        "distributed_load": "N/m",
+        "force": "N",
+        "length": "m",
+        "mass": "kg",
+        "moment": "N*m",
+        "rotation": "rpm",
+        "stress": "Pa",
+        "temperature": "K"
+      }
+    },
+    "component_id": "authored-blade-A",
+    "history_id": "plateau",
+    "load_knots": [
+      {
+        "flap_load_scale": 0.0,
+        "time_s": 0.0
+      },
+      {
+        "flap_load_scale": 0.0,
+        "time_s": 4.0
+      },
+      {
+        "flap_load_scale": 1.0,
+        "time_s": 8.0
+      },
+      {
+        "flap_load_scale": 1.0,
+        "time_s": 12.0
+      },
+      {
+        "flap_load_scale": 0.25,
+        "time_s": 16.0
+      },
+      {
+        "flap_load_scale": 0.25,
+        "time_s": 20.0
+      },
+      {
+        "flap_load_scale": 0.75,
+        "time_s": 24.0
+      },
+      {
+        "flap_load_scale": 0.75,
+        "time_s": 28.0
+      },
+      {
+        "flap_load_scale": 0.0,
+        "time_s": 32.0
+      },
+      {
+        "flap_load_scale": 0.0,
+        "time_s": 40.0
+      }
+    ],
+    "point": {
+      "interface_index": 1,
+      "point_id": "midspan-fixed-surface",
+      "side": "outboard_section_limit",
+      "surface_normalized_y": -1
+    },
+    "provenance": {
+      "evidence_class": "authored_sensitivity",
+      "identity": "One authored blade, one fixed side and material surface; no measured aircraft or rotor identity.",
+      "loading": "Authored piecewise-linear nonnegative flap scale; snapshots assumed quasi-static, dynamics unvalidated.",
+      "rights": "Original authored fixture; NASA source supplies partial rho/E only."
+    },
+    "schema_version": "blade-stress-history-request/1.0.0"
+  },
+  {
+    "assumptions": {
+      "dynamics_validation": "not_established",
+      "frame": "fixed_blade_material_point",
+      "history_kind": "authored_closed_periodic_load_block",
+      "interpolation": "piecewise_linear_load_scale",
+      "quasi_static": true
+    },
+    "base_beam": {
+      "blade_count": 2,
+      "case_id": "authored-uniform-split-beam",
+      "criteria": {
+        "max_deflection_span_fraction": 0.03,
+        "max_normal_strain": 0.005,
+        "max_slope_rad": 0.05,
+        "min_slenderness": 10.0
+      },
+      "equivalent_transverse_acceleration_m_s2": 0.0,
+      "material_temperature_K": 288.15,
+      "materials": [
+        {
+          "kind": "nasa6061_partial_reference",
+          "material_id": "nasa6061-partial"
+        }
+      ],
+      "provenance": {
+        "evidence_class": "authored_sensitivity",
+        "geometry": "Authored uniform rectangular blade split at midspan; not an identified propeller.",
+        "loading": "Authored uniform positive flap loading of 50 N per blade at unit scale.",
+        "rights": "Original sensitivity fixture; no measured load data."
+      },
+      "rpm": 1500.0,
+      "schema_version": "spanwise-blade-mechanics/1.0.0",
+      "segments": [
+        {
+          "aerodynamic_load_inner_N_m": 111.11111111111111,
+          "aerodynamic_load_outer_N_m": 111.11111111111111,
+          "chord_m": 0.04,
+          "material_id": "nasa6061-partial",
+          "r_inner_m": 0.05,
+          "r_outer_m": 0.275,
+          "thickness_m": 0.006
+        },
+        {
+          "aerodynamic_load_inner_N_m": 111.11111111111111,
+          "aerodynamic_load_outer_N_m": 111.11111111111111,
+          "chord_m": 0.04,
+          "material_id": "nasa6061-partial",
+          "r_inner_m": 0.275,
+          "r_outer_m": 0.5,
+          "thickness_m": 0.006
+        }
+      ],
+      "units": {
+        "acceleration": "m/s2",
+        "angle": "rad",
+        "density": "kg/m3",
+        "distributed_load": "N/m",
+        "force": "N",
+        "length": "m",
+        "mass": "kg",
+        "moment": "N*m",
+        "rotation": "rpm",
+        "stress": "Pa",
+        "temperature": "K"
+      }
+    },
+    "component_id": "authored-blade-A",
+    "history_id": "repeated",
+    "load_knots": [
+      {
+        "flap_load_scale": 0.0,
+        "time_s": 0.0
+      },
+      {
+        "flap_load_scale": 1.0,
+        "time_s": 20.0
+      },
+      {
+        "flap_load_scale": 0.0,
+        "time_s": 40.0
+      },
+      {
+        "flap_load_scale": 1.0,
+        "time_s": 60.0
+      },
+      {
+        "flap_load_scale": 0.0,
+        "time_s": 80.0
+      }
+    ],
+    "point": {
+      "interface_index": 1,
+      "point_id": "midspan-fixed-surface",
+      "side": "outboard_section_limit",
+      "surface_normalized_y": -1
+    },
+    "provenance": {
+      "evidence_class": "authored_sensitivity",
+      "identity": "One authored blade, one fixed side and material surface; no measured aircraft or rotor identity.",
+      "loading": "Authored piecewise-linear nonnegative flap scale; snapshots assumed quasi-static, dynamics unvalidated.",
+      "rights": "Original authored fixture; NASA source supplies partial rho/E only."
+    },
+    "schema_version": "blade-stress-history-request/1.0.0"
+  },
+  {
+    "assumptions": {
+      "dynamics_validation": "not_established",
+      "frame": "fixed_blade_material_point",
+      "history_kind": "authored_closed_periodic_load_block",
+      "interpolation": "piecewise_linear_load_scale",
+      "quasi_static": true
+    },
+    "base_beam": {
+      "blade_count": 2,
+      "case_id": "authored-uniform-split-beam",
+      "criteria": {
+        "max_deflection_span_fraction": 0.03,
+        "max_normal_strain": 0.005,
+        "max_slope_rad": 0.05,
+        "min_slenderness": 10.0
+      },
+      "equivalent_transverse_acceleration_m_s2": 0.0,
+      "material_temperature_K": 288.15,
+      "materials": [
+        {
+          "kind": "nasa6061_partial_reference",
+          "material_id": "nasa6061-partial"
+        }
+      ],
+      "provenance": {
+        "evidence_class": "authored_sensitivity",
+        "geometry": "Authored uniform rectangular blade split at midspan; not an identified propeller.",
+        "loading": "Authored uniform positive flap loading of 50 N per blade at unit scale.",
+        "rights": "Original sensitivity fixture; no measured load data."
+      },
+      "rpm": 1500.0,
+      "schema_version": "spanwise-blade-mechanics/1.0.0",
+      "segments": [
+        {
+          "aerodynamic_load_inner_N_m": 111.11111111111111,
+          "aerodynamic_load_outer_N_m": 111.11111111111111,
+          "chord_m": 0.04,
+          "material_id": "nasa6061-partial",
+          "r_inner_m": 0.05,
+          "r_outer_m": 0.275,
+          "thickness_m": 0.006
+        },
+        {
+          "aerodynamic_load_inner_N_m": 111.11111111111111,
+          "aerodynamic_load_outer_N_m": 111.11111111111111,
+          "chord_m": 0.04,
+          "material_id": "nasa6061-partial",
+          "r_inner_m": 0.275,
+          "r_outer_m": 0.5,
+          "thickness_m": 0.006
+        }
+      ],
+      "units": {
+        "acceleration": "m/s2",
+        "angle": "rad",
+        "density": "kg/m3",
+        "distributed_load": "N/m",
+        "force": "N",
+        "length": "m",
+        "mass": "kg",
+        "moment": "N*m",
+        "rotation": "rpm",
+        "stress": "Pa",
+        "temperature": "K"
+      }
+    },
+    "component_id": "authored-blade-A",
+    "history_id": "phase",
+    "load_knots": [
+      {
+        "flap_load_scale": 0.5,
+        "time_s": 0.0
+      },
+      {
+        "flap_load_scale": 1.0,
+        "time_s": 10.0
+      },
+      {
+        "flap_load_scale": 0.5,
+        "time_s": 20.0
+      },
+      {
+        "flap_load_scale": 0.0,
+        "time_s": 30.0
+      },
+      {
+        "flap_load_scale": 0.5,
+        "time_s": 40.0
+      }
+    ],
+    "point": {
+      "interface_index": 1,
+      "point_id": "midspan-fixed-surface",
+      "side": "outboard_section_limit",
+      "surface_normalized_y": -1
+    },
+    "provenance": {
+      "evidence_class": "authored_sensitivity",
+      "identity": "One authored blade, one fixed side and material surface; no measured aircraft or rotor identity.",
+      "loading": "Authored piecewise-linear nonnegative flap scale; snapshots assumed quasi-static, dynamics unvalidated.",
+      "rights": "Original authored fixture; NASA source supplies partial rho/E only."
+    },
+    "schema_version": "blade-stress-history-request/1.0.0"
+  }
+]

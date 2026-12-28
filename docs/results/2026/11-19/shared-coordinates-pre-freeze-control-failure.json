@@ -1,0 +1,14 @@
+{
+  "status": "FAILED_DEVELOPMENT_CONTROLS_BEFORE_FREEZE",
+  "command": ["/opt/homebrew/bin/python3.11", "-B", "-m", "unittest", "discover", "-s", "propulsion-architectures/successors/shared-coordinates-v1/tests/unit"],
+  "returncode": 1,
+  "tests_run": 24,
+  "errors": 2,
+  "failing_tests": ["test_04_original_coordinate_certificate", "test_24_certificate_grid"],
+  "error": "ValueError: zip() argument 2 is shorter than argument 1",
+  "location": "successors/shared-coordinates-v1/audit.py:109",
+  "correction": "Pair nodes[:-1] with nodes[1:] and arcs under strict zip; validate one gap per consecutive path link.",
+  "freeze_existed": false,
+  "full_scientific_matrix_executed": false,
+  "frozen_code_or_first_scientific_outcomes_changed": false
+}

@@ -1,0 +1,21 @@
+{
+  "version": "ae03/measurement-dependencies/1.0.0",
+  "question": "How do shared reduced-variable dependencies change coefficient/efficiency sensitivity, and which parts remain inadmissible as physical measurement uncertainty?",
+  "registration": "Freeze theory,sources,review,code and small controls before the complete154row sensitivity matrix. Parent coefficients/results and selected methods are exposed. No empirical holdout,calibration fit or independent confirmation.",
+  "source_curves": 9,
+  "source_rows": 154,
+  "source_numeric_lexemes": 568,
+  "reduced_variables": ["V", "T", "Q", "n", "rho", "D"],
+  "authored_relative_halfwidths": {"single_V":"1/1000","single_T":"1/1000","single_Q":"1/1000","single_n":"1/1000","single_rho":"1/1000","single_D":"1/1000","all_0p1percent":"1/1000","all_1percent":"1/100"},
+  "factor_model": "Independent positive multiplicative factors on the post-reduction tuple(V,T,Q,n,rho,D),with P=2*pi*n*Q derived rather than independent. Jfactor=V/(n*D),CTfactor=T/(rho*n^2*D^4),CPfactor=Q/(rho*n^2*D^5),etafactor=V*T/(n*Q). These are exact conditional sensitivity boxes,not measured errors,probability distributions or a joint uncertainty model of the actual rig.",
+  "critical_scope": "V and T here are already corrected variables. The source reduction derives V from pressure/density and corrects inflow/wall/fixture effects. Consequently cancellation of rho or D at fixed corrected V,T is not cancellation of their influence through the complete measurement/reduction chain. No raw-voltage/correction Jacobian or physical coverage is supplied.",
+  "pitot_proxy": "Separate uncorrected proxy V0=sqrt(2*q_dyn*R*T_air/p_atm),rho=p_atm/(R*T_air). With fixed thrust/torque/n and no inflow/wall/fixture correction,eta0factor=sqrt(qfactor*Tairfactor/pfactor). Enclose three single-input1percent boxes. This is not the actual corrected source eta and is not applied to its rows;it illustrates why density cancellation is conditional.",
+  "source_handling": "Parse all48static rows and106advancing rows,including8negative-thrust rows. Use exact serialized J*CT/CP as the algebraic center;retain the source printed eta separately without overwriting it. Static J=0 has zero propulsive eta in this multiplicative model and no useful relative efficiency claim. Signed advancing rows remain algebraic diagnostics outside positive-thrust propulsion.",
+  "coefficient_box_relaxation": "Combine separate J,CT,CP factor extrema as though independently selectable. The resulting interval is an outer relaxation of the shared-factor eta image,not a jointly attainable set or probabilistic confidence interval. Report strict excess width and exact cancellations without calling either a physical error bar.",
+  "source_review": "Retain2011methods,2015fixture correction,current Volume1index/release notes,selected-page renders and9existing exact curve URL/hash bindings. Report generic acquisition timing/fluctuation and correction lineage without transferring them to per-row calibration. Preserve the index note6 wording conflict with paper equations as a source ambiguity;no source repair or re-correction.",
+  "primary": {"sqrt_bits":96,"method":"Exact Fraction monomial endpoint boxes;integer-isqrt brackets for the separate Pitot proxy. Strict headers and complete row grammar;HTMLParser validates exact selected anchor URLs/labels."},
+  "audit": {"sqrt_bits":128,"method":"No primary kernel/study imports. Decimal-lexeme source reconstruction;enumerate all distinct corners of each reduced-variable factor box and evaluate normalized source definitions with derived power. Verify every signed output/relaxation,source anchor and summary. Separate Decimal root proposals certified by integer inequalities for the Pitot proxy. Shared conventions,IO and source review are explicit."},
+  "maximum_report_bytes": 8388608,
+  "phase_wall_seconds": 300,
+  "limits": {"new_measurements":0,"physical_uncertainty_admitted":false,"physical_validation":false,"complete_raw_reduction_propagated":false,"fixture_correction_reapplied":false,"native_map_changed":false,"material_or_RPM_causal_effect":false,"operating_authority":"none"}
+}

@@ -1,0 +1,15 @@
+{
+  "study": "ae03/blade-domain-reversal/1.0.0",
+  "three_way_receipt_sha256": "92157a03ea961f0463a3b76141bff51ef451e81fbd46974602b0f96cfbeb6699",
+  "cases": [[3, 0], [4, 0], [4, 1000]],
+  "common_rigidity_factor": ["9/10", "11/10"],
+  "speed_domain_rpm": [0, 3000],
+  "target_bracket_ppm": 128,
+  "maximum_queries_per_case": 22,
+  "maximum_cells_per_query": 192,
+  "maximum_additional_depth_per_tile": 9,
+  "primary": "Bracket the smallest symmetric blade-to-blade relative joint half-width allowing simultaneous strict first-flap reversal anywhere on the common bending-rigidity and speed domain. The lower endpoint must exclude every outer reversal on the full domain. The upper endpoint must allow all three reversed comparisons at one point with compatible settings.",
+  "search": "Start from the inherited positive tiling and witnessed full reversal. Bisect the widest untried subinterval between current signed endpoints and retained unsigned queries, with lower-first ties. At each query check the attaining point from the previous upper certificate and the four domain corners. If there is no full reversal, try a complete positive tiling with warm trials, midpoint trials and bounded subdivision. A strict outer reversal without enough adjacent evidence remains unsigned for the full-reversal upper bound.",
+  "audit": "Verify the final complete tiling, all three upper inequalities and their joint admissibility by independent local-coordinate integration. Reconstruct the query sequence and close the final bounds by monotonicity. Retain the classifications, work counts and digest of each sampled certificate.",
+  "scope": "A sensitivity study of the inherited continuous centrifugally prestressed beam with authored moment-matched mass profiles and a linear rotational spring. The results are conditional on the model, not measured materials limits or operating guidance."
+}

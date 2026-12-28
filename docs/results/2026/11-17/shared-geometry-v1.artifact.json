@@ -1,0 +1,36 @@
+{
+  "artifact_id": "ae03-shared-geometry-v1",
+  "artifact_type": "SharedGeometryMaterialInformation",
+  "evidence_class": "derived",
+  "limitations": [
+    "Local geometry/information study of inherited numerical beam models,not measurements,nonlinear inverse confidence bounds or a continuum sensitivity certificate.",
+    "Common length calibration and independent dimension budgets are authored alternatives,not measured distributions;shared scale plus shape is a different set from independent dimensions.",
+    "A common uniform length scale cancels from the local isotropicnu ratio,but changes both E/rho and G/rho;it does not determine absolute material scale.",
+    "Free geometry leaves additional exact material/geometry ambiguities;clamp,warping,section nonuniformity and general model discrepancy remain absent.",
+    "Torsion remains a separate stationary1D observable,not a coupled rotating torsional mode.No force,damping,strength,fatigue,hardware or operating qualification follows.",
+    "Fresh shifted geometries are numerical derivative controls of an exposed parent model,not unseen materials or empirical validation.",
+    "No new environment,dependency,source export or fresh-install acceptance under failed Storage Guard.",
+    "FND validates raw integrity only."
+  ],
+  "payload_path": "successors/shared-geometry-v1/results/study.json",
+  "payload_schema": "ae03/shared-geometry/1.0.0",
+  "payload_sha256": "a1ed4147818fc1c9a586b9765e46e9be8bfdd84798ad06c0444fa204ef6421e1",
+  "producer_version": "1.0.0",
+  "project_id": "AE-03",
+  "provenance": {
+    "created_at": "2026-11-17T22:39:40.889622+00:00",
+    "parent_artifact_ids": [
+      "ae03-torsion-observation-v1"
+    ],
+    "producer_revision": "sha256:c5f9def76ee9b9231e7f939282f5691f94c4ca58cf1e2c0609777d4aed4aa16b",
+    "source_refs": [
+      "urn:sha256:37a1c0b1e3f7da362a57006b234a55ae44fba3a3670ba7950ee023eff26ac7c6",
+      "urn:sha256:70bba5ad108fbccee261b54f8f1d4182d0805bae17b8d6d88900cc1ce98235f4"
+    ]
+  },
+  "schema_version": "0.1.0",
+  "units": {
+    "log_error": "dimensionless",
+    "log_sensitivity": "dimensionless"
+  }
+}

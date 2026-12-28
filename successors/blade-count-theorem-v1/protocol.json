@@ -1,0 +1,12 @@
+{
+  "version":"ae03/blade-count-theorem/1.0.0",
+  "timing":"Analytic followup derived after the exposed numerical0/1/1 crossing counts. This is a mathematical sufficient-condition proof on recorded parameters, not preregistered empirical confirmation. The earlier frozen numerical reports remain unchanged and retain their own no-continuum-certificate fields.",
+  "question":"Do exact weighted-energy inequalities and rational source-parameter checks establish continuum-model counts0/1/1 for1P/2P/3P on0..3000RPM?",
+  "model":"Same uniform unloaded Euler-Bernoulli flap problem and recorded finite decimal pi for RPM conversion. No forcing/damping or qualification is added.",
+  "max_rpm":"3000",
+  "hypotheses":["Positive uniform E,rho,L,chord,thickness and nonnegative root radius","Ground-state identity gives G>=M for eta>=0","Clamped bending obeys Kb>=12M","Analytic clamped-free second beta exceeds23/5, proved using a Machin pi enclosure, cosh lower bound and sine bound","(23/5)^4-8*kappa_cap>0 excludes every mode2+ crossing for harmonics1..3","Trial phi=s^2 has Kb=4,M=1/5,G=eta/3+4/15 and gives a negative dynamic form at the cap for2P and3P","Concavity/continuity of first Rayleigh eigenvalue gives exactly one crossing for each of2P and3P, while G>=M excludes1P"],
+  "arithmetic":"Fraction only for every guard and squared-RPM bound; directed decimal square-root bounds use integer isqrt. No floating tolerances or sampled-field sign inference.",
+  "source_preservation":"Separate successor and five-file freeze before first source guard evaluation. Does not edit, relabel or replace numeric-study source, inputs, outcomes or audit claims.",
+  "failure_policy":"Exclusive first claim/report. Retain PASS_EXACT_MODEL_COUNT or INDETERMINATE with every guard; never tune/overwrite first outcomes. A proof defect or changed assumptions require successor/deviation.",
+  "limits":["The universal argument is the derivation in README, not finite polynomial unit tests","Exact checks concern recorded central parameter renderings, not calibrated uncertainty or actual material properties","Count certificate is for this mathematical continuum model; root point estimates from numerical studies are not rigorous local root intervals","No measured forcing/damping, physical resonance,fatigue,rotor or operating qualification"]
+}

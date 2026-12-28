@@ -1,0 +1,431 @@
+[
+  {
+    "source": "docs/results/2026/11-24/intermittent-mass-first.json",
+    "original_sha256": "53c1262e00637866340670a7c29e2d01be220be40b80d8f48d12d35fb9169068",
+    "content": {
+      "checks": [
+        {
+          "command": [
+            "{bin}/python3.11",
+            "-B",
+            "{workspace}/propulsion-architectures/successors/intermittent-mass-v1/run.py",
+            "capture",
+            "--freeze-sha256",
+            "d3be0e151e7d75af6500209695901c0dac802c4fd7c49849a6440425b3182688"
+          ],
+          "cwd": "propulsion-architectures",
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "{\"audit_sha256\": \"5a984486ec1cc29ab42b4745e9a243261e7433feb4d43e0444e769357715df69\", \"counts\": {\"certified_scenario_families\": 102, \"certified_scenario_targets\": 468, \"families\": 204, \"mass_only_no_damping_families\": 17, \"mass_only_positive_families\": 51, \"nonzero_material_viscosity_families\": 136, \"parent_targets\": 936, \"views\": 312}, \"status\": \"PASS\", \"study_sha256\": \"1fdbe583da2e1cef77d746db2874c032eef6e52240dd68aff47ce2b8c12c70ba\"}\n"
+        }
+      ],
+      "status": "PASS"
+    }
+  },
+  {
+    "source": "docs/results/2026/11-24/intermittent-mass-native.json",
+    "original_sha256": "098ed8002621394bfb9eefc92f7392f4328370f58c8def2adb0f6e01b3d90de5",
+    "content": {
+      "checks": [
+        {
+          "command": [
+            "{bin}/python3.11",
+            "-B",
+            "-m",
+            "unittest",
+            "discover",
+            "-s",
+            "tests/unit"
+          ],
+          "cwd": "propulsion-architectures",
+          "returncode": 0,
+          "stderr": "............................\n----------------------------------------------------------------------\nRan 28 tests in 0.108s\n\nOK\n",
+          "stdout": ""
+        },
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "-m",
+            "unittest",
+            "discover",
+            "-s",
+            "tests/unit"
+          ],
+          "cwd": "propulsion-architectures",
+          "returncode": 0,
+          "stderr": "............................\n----------------------------------------------------------------------\nRan 28 tests in 0.095s\n\nOK\n",
+          "stdout": ""
+        },
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "scripts/verify.py"
+          ],
+          "cwd": "propulsion-architectures",
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "{\"stages\": {\"pilot\": {\"groups\": 4, \"cases\": 8, \"scheduled\": 272, \"counts\": {\"conditional\": 199, \"infeasible\": 73}}, \"main\": {\"groups\": 16, \"cases\": 96, \"scheduled\": 3264, \"counts\": {\"conditional\": 2240, \"infeasible\": 1024}}}, \"all_sizing_ledgers_accounted\": 3536, \"maximum_integrated_energy_residual\": 1.1107545858997438e-14, \"maximum_mass_sum_residual\": 2.4145766220648064e-16, \"disjoint_pilot_main\": true, \"physical_validation\": false, \"fresh_installation\": false}\n"
+        },
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "scripts/study.py",
+            "replay",
+            "pilot"
+          ],
+          "cwd": "propulsion-architectures",
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "{\"replay\": \"pilot\", \"scheduled\": 272, \"counts\": {\"conditional\": 199, \"infeasible\": 73}, \"status\": \"PASS\"}\n"
+        },
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "scripts/study.py",
+            "replay",
+            "main"
+          ],
+          "cwd": "propulsion-architectures",
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "{\"replay\": \"main\", \"scheduled\": 3264, \"counts\": {\"conditional\": 2240, \"infeasible\": 1024}, \"status\": \"PASS\"}\n"
+        },
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "scripts/analyze.py",
+            "main",
+            "--check"
+          ],
+          "cwd": "propulsion-architectures",
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "{\"stage\": \"main\", \"scheduled\": 3264, \"counts\": {\"conditional\": 2240, \"infeasible\": 1024}, \"H1\": {\"outcome\": \"supported as boundary-accounting sensitivity\", \"rank_reversal_pair_count\": 480, \"rank_reversal_case_count\": 96, \"scheduled_cases\": 96, \"denominator\": \"All sized baseline pairs, including infeasible systems; not an operational ranking\"}, \"H2\": {\"outcome\": \"not supported at the preregistered 2% threshold\", \"paired_cases\": 48, \"scheduled_cases\": 96, \"fixed_conditional_cases\": 48, \"grid_conditional_cases\": 48, \"effect\": {\"mean_percent\": 0.7805165965209286, \"interval_95_percent\": [0.0, 2.341549789562786], \"groups\": 8, \"interpretation\": \"Conditional synthetic group-resampling interval; no empirical population coverage claim\"}}, \"H3\": {\"outcome\": \"conditional taxonomy supported; empirical hypothesis inconclusive\", \"reason\": \"SAF shares engine cards by construction; no selected approved blend/engine or measured engineering-change data.\"}}\n"
+        },
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "scripts/diagnostics.py",
+            "--check"
+          ],
+          "cwd": "propulsion-architectures",
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "{\"independent_decimal_intervals\": 30400, \"maximum_normalized_energy_residual\": 2.601391919513645e-16, \"maximum_normalized_mass_error\": 2.7001095861827147e-16, \"maximum_refinement_energy_error\": 2.4171028556421184e-05, \"physical_validation\": false, \"purpose\": \"Numerical solution verification only\"}\n"
+        },
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "scripts/export.py",
+            "--check"
+          ],
+          "cwd": "propulsion-architectures",
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "{\"exported_system_cards\": 5, \"FND01_result_arms\": 34, \"check\": true}\n"
+        },
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "scripts/check_contracts.py",
+            "--contracts-repo",
+            "../research-contracts"
+          ],
+          "cwd": "propulsion-architectures",
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "{\"FND01_envelopes\": 45, \"linked_arm_bundles\": 34, \"tamper_rejections\": 3, \"domain_cards_structural_and_semantic\": 5, \"dependencies\": {\"jsonschema\": \"4.24.0\", \"referencing\": \"0.30.2\"}, \"validator_revision_note\": \"FND-01 released checkout, read-only; no environment installed or modified\", \"schema_pins_verified\": true}\n"
+        }
+      ],
+      "status": "PASS"
+    }
+  },
+  {
+    "source": "docs/results/2026/11-24/intermittent-mass-python311.json",
+    "original_sha256": "ab8a3b152847ed893ebc3b79179a702257b6b443315e62e46393bf7aaf538e13",
+    "content": {
+      "checks": [
+        {
+          "command": [
+            "{bin}/python3.11",
+            "-B",
+            "{workspace}/propulsion-architectures/successors/intermittent-mass-v1/run.py",
+            "replay",
+            "--freeze-sha256",
+            "d3be0e151e7d75af6500209695901c0dac802c4fd7c49849a6440425b3182688"
+          ],
+          "cwd": "propulsion-architectures",
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "{\"audit_sha256\": \"5a984486ec1cc29ab42b4745e9a243261e7433feb4d43e0444e769357715df69\", \"counts\": {\"certified_scenario_families\": 102, \"certified_scenario_targets\": 468, \"families\": 204, \"mass_only_no_damping_families\": 17, \"mass_only_positive_families\": 51, \"nonzero_material_viscosity_families\": 136, \"parent_targets\": 936, \"views\": 312}, \"status\": \"PASS\", \"study_sha256\": \"1fdbe583da2e1cef77d746db2874c032eef6e52240dd68aff47ce2b8c12c70ba\"}\n"
+        }
+      ],
+      "status": "PASS"
+    }
+  },
+  {
+    "source": "docs/results/2026/11-24/intermittent-mass-python312.json",
+    "original_sha256": "747224f21fc3f242d7c7101059b5251d10b370ab2e9fed99ab9ebb0e559766de",
+    "content": {
+      "checks": [
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "{workspace}/propulsion-architectures/successors/intermittent-mass-v1/run.py",
+            "replay",
+            "--freeze-sha256",
+            "d3be0e151e7d75af6500209695901c0dac802c4fd7c49849a6440425b3182688"
+          ],
+          "cwd": "propulsion-architectures",
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "{\"audit_sha256\": \"5a984486ec1cc29ab42b4745e9a243261e7433feb4d43e0444e769357715df69\", \"counts\": {\"certified_scenario_families\": 102, \"certified_scenario_targets\": 468, \"families\": 204, \"mass_only_no_damping_families\": 17, \"mass_only_positive_families\": 51, \"nonzero_material_viscosity_families\": 136, \"parent_targets\": 936, \"views\": 312}, \"status\": \"PASS\", \"study_sha256\": \"1fdbe583da2e1cef77d746db2874c032eef6e52240dd68aff47ce2b8c12c70ba\"}\n"
+        }
+      ],
+      "status": "PASS"
+    }
+  },
+  {
+    "source": "docs/results/2026/11-24/intermittent-viscosity-development.json",
+    "original_sha256": "50b1e4711b26b2708bb8974a47e32e555fc0cfb832601814dc37cf90e60dde98",
+    "content": {
+      "checks": [
+        {
+          "command": [
+            "{bin}/python3.11",
+            "-B",
+            "-m",
+            "unittest",
+            "discover",
+            "-s",
+            "{workspace}/propulsion-architectures/successors/intermittent-viscosity-v1/tests"
+          ],
+          "cwd": "propulsion-architectures",
+          "returncode": 0,
+          "stderr": "....\n----------------------------------------------------------------------\nRan 4 tests in 0.008s\n\nOK\n",
+          "stdout": ""
+        },
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "-m",
+            "unittest",
+            "discover",
+            "-s",
+            "{workspace}/propulsion-architectures/successors/intermittent-viscosity-v1/tests"
+          ],
+          "cwd": "propulsion-architectures",
+          "returncode": 0,
+          "stderr": "....\n----------------------------------------------------------------------\nRan 4 tests in 0.007s\n\nOK\n",
+          "stdout": ""
+        }
+      ],
+      "status": "PASS"
+    }
+  },
+  {
+    "source": "docs/results/2026/11-24/intermittent-viscosity-first.json",
+    "original_sha256": "a04f6f39f1dd50ec3233b42af4a936620bcaa600e94bbad596489673ee677040",
+    "content": {
+      "checks": [
+        {
+          "command": [
+            "{bin}/python3.11",
+            "-B",
+            "{workspace}/propulsion-architectures/successors/intermittent-viscosity-v1/run.py",
+            "capture",
+            "--freeze-sha256",
+            "f3dcb7ca4f0eb0749ab0a079bfe9f93794f338755ef23e415fb5a26ad919a1a5"
+          ],
+          "cwd": "propulsion-architectures",
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "{\"counts\": {\"certified_scenario_targets\": 2496, \"families\": 204, \"inconclusive_scenario_targets\": 624, \"pure_viscosity_families\": 34, \"targets\": 936, \"views\": 312, \"viscosity_families\": 136, \"viscosity_targets\": 624}, \"scientific_sha256\": {\"audit\": \"b5a938e3d6c71b8454c2776ffa8ea28af2694ff8ebbc40b7ac140ff2947346e9\", \"study\": \"fcb1f47b39e091998ddd3baf4a6a68973e99356d762ddae5f077bc6444862ade\"}, \"status\": \"PASS\"}\n"
+        }
+      ],
+      "status": "PASS"
+    }
+  },
+  {
+    "source": "docs/results/2026/11-24/intermittent-viscosity-native.json",
+    "original_sha256": "ea728c43807bf7f3328934c0ae993c54524c20e4a4b56361d78208ab7aee710f",
+    "content": {
+      "checks": [
+        {
+          "command": [
+            "{bin}/python3.11",
+            "-B",
+            "-m",
+            "unittest",
+            "discover",
+            "-s",
+            "tests/unit"
+          ],
+          "cwd": "propulsion-architectures",
+          "returncode": 0,
+          "stderr": "............................\n----------------------------------------------------------------------\nRan 28 tests in 0.048s\n\nOK\n",
+          "stdout": ""
+        },
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "-m",
+            "unittest",
+            "discover",
+            "-s",
+            "tests/unit"
+          ],
+          "cwd": "propulsion-architectures",
+          "returncode": 0,
+          "stderr": "............................\n----------------------------------------------------------------------\nRan 28 tests in 0.046s\n\nOK\n",
+          "stdout": ""
+        },
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "scripts/verify.py"
+          ],
+          "cwd": "propulsion-architectures",
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "{\"stages\": {\"pilot\": {\"groups\": 4, \"cases\": 8, \"scheduled\": 272, \"counts\": {\"conditional\": 199, \"infeasible\": 73}}, \"main\": {\"groups\": 16, \"cases\": 96, \"scheduled\": 3264, \"counts\": {\"conditional\": 2240, \"infeasible\": 1024}}}, \"all_sizing_ledgers_accounted\": 3536, \"maximum_integrated_energy_residual\": 1.1107545858997438e-14, \"maximum_mass_sum_residual\": 2.4145766220648064e-16, \"disjoint_pilot_main\": true, \"physical_validation\": false, \"fresh_installation\": false}\n"
+        },
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "scripts/study.py",
+            "replay",
+            "pilot"
+          ],
+          "cwd": "propulsion-architectures",
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "{\"replay\": \"pilot\", \"scheduled\": 272, \"counts\": {\"conditional\": 199, \"infeasible\": 73}, \"status\": \"PASS\"}\n"
+        },
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "scripts/study.py",
+            "replay",
+            "main"
+          ],
+          "cwd": "propulsion-architectures",
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "{\"replay\": \"main\", \"scheduled\": 3264, \"counts\": {\"conditional\": 2240, \"infeasible\": 1024}, \"status\": \"PASS\"}\n"
+        },
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "scripts/analyze.py",
+            "main",
+            "--check"
+          ],
+          "cwd": "propulsion-architectures",
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "{\"stage\": \"main\", \"scheduled\": 3264, \"counts\": {\"conditional\": 2240, \"infeasible\": 1024}, \"H1\": {\"outcome\": \"supported as boundary-accounting sensitivity\", \"rank_reversal_pair_count\": 480, \"rank_reversal_case_count\": 96, \"scheduled_cases\": 96, \"denominator\": \"All sized baseline pairs, including infeasible systems; not an operational ranking\"}, \"H2\": {\"outcome\": \"not supported at the preregistered 2% threshold\", \"paired_cases\": 48, \"scheduled_cases\": 96, \"fixed_conditional_cases\": 48, \"grid_conditional_cases\": 48, \"effect\": {\"mean_percent\": 0.7805165965209286, \"interval_95_percent\": [0.0, 2.341549789562786], \"groups\": 8, \"interpretation\": \"Conditional synthetic group-resampling interval; no empirical population coverage claim\"}}, \"H3\": {\"outcome\": \"conditional taxonomy supported; empirical hypothesis inconclusive\", \"reason\": \"SAF shares engine cards by construction; no selected approved blend/engine or measured engineering-change data.\"}}\n"
+        },
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "scripts/diagnostics.py",
+            "--check"
+          ],
+          "cwd": "propulsion-architectures",
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "{\"independent_decimal_intervals\": 30400, \"maximum_normalized_energy_residual\": 2.601391919513645e-16, \"maximum_normalized_mass_error\": 2.7001095861827147e-16, \"maximum_refinement_energy_error\": 2.4171028556421184e-05, \"physical_validation\": false, \"purpose\": \"Numerical solution verification only\"}\n"
+        },
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "scripts/export.py",
+            "--check"
+          ],
+          "cwd": "propulsion-architectures",
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "{\"exported_system_cards\": 5, \"FND01_result_arms\": 34, \"check\": true}\n"
+        },
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "scripts/check_contracts.py",
+            "--contracts-repo",
+            "../research-contracts"
+          ],
+          "cwd": "propulsion-architectures",
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "{\"FND01_envelopes\": 45, \"linked_arm_bundles\": 34, \"tamper_rejections\": 3, \"domain_cards_structural_and_semantic\": 5, \"dependencies\": {\"jsonschema\": \"4.24.0\", \"referencing\": \"0.30.2\"}, \"validator_revision_note\": \"FND-01 released checkout, read-only; no environment installed or modified\", \"schema_pins_verified\": true}\n"
+        }
+      ],
+      "status": "PASS"
+    }
+  },
+  {
+    "source": "docs/results/2026/11-24/intermittent-viscosity-python311.json",
+    "original_sha256": "eb6e6323fc5cc5c2ff867320e07e9f5ed69062ec5a3c4f1cbe592bd6f8f2c521",
+    "content": {
+      "checks": [
+        {
+          "command": [
+            "{bin}/python3.11",
+            "-B",
+            "{workspace}/propulsion-architectures/successors/intermittent-viscosity-v1/run.py",
+            "replay",
+            "--freeze-sha256",
+            "f3dcb7ca4f0eb0749ab0a079bfe9f93794f338755ef23e415fb5a26ad919a1a5"
+          ],
+          "cwd": "propulsion-architectures",
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "{\"counts\": {\"certified_scenario_targets\": 2496, \"families\": 204, \"inconclusive_scenario_targets\": 624, \"pure_viscosity_families\": 34, \"targets\": 936, \"views\": 312, \"viscosity_families\": 136, \"viscosity_targets\": 624}, \"scientific_sha256\": {\"audit\": \"b5a938e3d6c71b8454c2776ffa8ea28af2694ff8ebbc40b7ac140ff2947346e9\", \"study\": \"fcb1f47b39e091998ddd3baf4a6a68973e99356d762ddae5f077bc6444862ade\"}, \"status\": \"PASS\"}\n"
+        }
+      ],
+      "status": "PASS"
+    }
+  },
+  {
+    "source": "docs/results/2026/11-24/intermittent-viscosity-python312.json",
+    "original_sha256": "90ac9ca868dd29ef7fd658193ca72b29c3f4c817230d9ccbfa325414ecce6587",
+    "content": {
+      "checks": [
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "{workspace}/propulsion-architectures/successors/intermittent-viscosity-v1/run.py",
+            "replay",
+            "--freeze-sha256",
+            "f3dcb7ca4f0eb0749ab0a079bfe9f93794f338755ef23e415fb5a26ad919a1a5"
+          ],
+          "cwd": "propulsion-architectures",
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "{\"counts\": {\"certified_scenario_targets\": 2496, \"families\": 204, \"inconclusive_scenario_targets\": 624, \"pure_viscosity_families\": 34, \"targets\": 936, \"views\": 312, \"viscosity_families\": 136, \"viscosity_targets\": 624}, \"scientific_sha256\": {\"audit\": \"b5a938e3d6c71b8454c2776ffa8ea28af2694ff8ebbc40b7ac140ff2947346e9\", \"study\": \"fcb1f47b39e091998ddd3baf4a6a68973e99356d762ddae5f077bc6444862ade\"}, \"status\": \"PASS\"}\n"
+        }
+      ],
+      "status": "PASS"
+    }
+  }
+]

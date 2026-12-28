@@ -1,0 +1,33 @@
+{
+  "artifact_id": "ae03-centrifugal-stiffening-study-v1",
+  "artifact_type": "StaticCentrifugalStiffeningStudy",
+  "evidence_class": "derived",
+  "limitations": [
+    "Authored prescribed-load static beam mechanism with source-parameterized partial material properties.",
+    "FND validates envelope/payload integrity, not continuum mechanics, material qualification or physical performance.",
+    "No qualified strength, fatigue life, aerodynamic feedback, rotor readiness or operating authority."
+  ],
+  "payload_path": "results/study.json",
+  "payload_schema": "ae03-centrifugal-stiffening-study/1.0.0",
+  "payload_sha256": "85df5f0cd3e9a675ff2901f5f0fea9e948458d050ca4e9c1c14e4f287fb71029",
+  "producer_version": "1.0.0",
+  "project_id": "AE-03",
+  "provenance": {
+    "created_at": "2026-11-17T07:32:45.937058+00:00",
+    "parent_artifact_ids": [],
+    "producer_revision": "sha256:44e80d368a74c712a9446e20eea13df89ccfaad613068a6306fb88213904b62c",
+    "source_refs": [
+      "urn:sha256:2b81a2ae6928639bff3b3349ad85dd5aba363d17c57777a5812d3afbfe079fe5",
+      "urn:sha256:6d79dc9310a64023a1805f16e5cde6e36847dcd9cc086a4c040cb37e7b65376e"
+    ]
+  },
+  "schema_version": "0.1.0",
+  "units": {
+    "angle": "rad",
+    "energy": "J",
+    "force": "N",
+    "length": "m",
+    "moment": "N*m",
+    "stress": "Pa"
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "files": {
+    "docs/references/model.md": {
+      "bytes": 7790,
+      "sha256": "df56a4619f54ac3fb94b8b33b26b34d45b87a36fde278433594a863f645b049d"
+    },
+    "docs/results/2026/11-16/ramp-envelope-verification.md": {
+      "bytes": 2169,
+      "sha256": "f6a48efe989cf9ea0985d36715e6e7071ddea033730a7dcb6fc8f62d089a4eea"
+    },
+    "examples/optimize-buffer.json": {
+      "bytes": 8424,
+      "sha256": "6f6ae7704d7e2bdd6313805e294379d55fba09dc5fa70a0208c3e27e8d9ff1c4"
+    },
+    "src/propulsion_architectures/__init__.py": {
+      "bytes": 262,
+      "sha256": "b54c23450b8b57f0e6acf50950d00178ce2706f4b319b737f50e9fafbe38d723"
+    },
+    "src/propulsion_architectures/model.py": {
+      "bytes": 19933,
+      "sha256": "3c39f179b797551acdca998a048a5ee07edcc1a5ecbc5b97997b8ab10437eb75"
+    },
+    "successors/ramp-envelope-v1/README.md": {
+      "bytes": 5767,
+      "sha256": "d59f7518a4bd8eebe0fb2fa2801bf4ef21a088d963853d2bae0ca97bc2e7028b"
+    },
+    "successors/ramp-envelope-v1/diagnose.py": {
+      "bytes": 3272,
+      "sha256": "b1c1c0680ea7e95929bf5af05ca15171ffa731833398d9bd3f580524999abbaa"
+    },
+    "successors/ramp-envelope-v1/src/propulsion_ramp_envelope/__init__.py": {
+      "bytes": 7636,
+      "sha256": "47816fed934ddde6e5fa6f36531190336a25497e9a8cee3dfd53096f90eb4ead"
+    },
+    "successors/ramp-envelope-v1/src/propulsion_ramp_envelope/__main__.py": {
+      "bytes": 748,
+      "sha256": "f443bbbccdfe9290b06bc56d685d0498168e4b5b10fd7c606a21674985128ba9"
+    },
+    "successors/ramp-envelope-v1/tests/test_envelope.py": {
+      "bytes": 7812,
+      "sha256": "6d9440a775e32c29c0e95b9274a6320a8739a811849e47ac62bfbd08739a60b5"
+    }
+  },
+  "schema_version": "continuous-buffer-energy-source-contract/1.0.0",
+  "scope": "Native source/card/reference and prior power-only screen; no mutable owner navigation,physical calibration or cyclic imports."
+}

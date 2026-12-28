@@ -1,0 +1,15 @@
+{
+  "study": "ae03/blade-joint-scatter/1.0.0",
+  "parent_receipt_sha256": "78e7f499b52d94478f88cf552233270e0b529f7173f398bac73cd1a6159fe836",
+  "common_rigidity_factor": ["9/10", "11/10"],
+  "speed_range_rpm": [0, 3000],
+  "spring_alpha": ["1/4", "1", "4", "16", "64"],
+  "fraction_scale": 1000000,
+  "differential_rigidity_ppm": [0, 1000, 2000],
+  "maximum_joint_scatter_ppm": 500000,
+  "initial_cover_offset_ppm": 4,
+  "maximum_rectangle_depth": 14,
+  "model": "Keep all three matched continuous blade mass distributions and the inherited centrifugal tension law. At each shared bending rigidity A, bound arbitrary independent blade deviations d(r) in a relative band about A. Independently vary each blade's fixed physical rotational root spring in a relative band about its nominal spring. No inertia, damping or mass parameter varies.",
+  "primary": "For each of three differential rigidity allowances and five root springs, bound the largest independent joint-stiffness scatter preserving strict first-flap order at every common speed and shared A. Find a strict reversal at the registered stationary A values 0.9, 1, 1.1, or report absence of a witness. Independently attempt continuous covers, using exact subdivisions and retaining any gap between proved order and reversal. A nominally uniform test and both original order pairs remain in the denominator.",
+  "audit": "Reintegrate decisive mode polynomials in local coordinates, check the boundary stiffness and common rigidity reductions, prove complete continuous coverage, and recompute all strict reversals. No assumed location for the true first ordering loss."
+}

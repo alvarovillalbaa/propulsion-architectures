@@ -1,0 +1,19 @@
+{
+  "all_prior_results_exposed": true,
+  "before_first_complete_onset_matrix": true,
+  "external_preregistration": false,
+  "files_sha256": {
+    "README.md": "9c9b91b5d72eaa441bac870d16e4dadc9e4a7843fdab684b3aadf1afd9db1d1f",
+    "audit.py": "81cfccb2c8c1ca805ed4e318342887cf2663d5a564e9a58c532df3f81aa85915",
+    "derivation.md": "4587151af2e67b9a22aa084ea5fe9d901acdb514076fbb7e0491050eec214a8b",
+    "kernel.py": "c5273400856fe5b32908f15bb785be83851830e5e9f449f55c7f8a02092846df",
+    "protocol.json": "2c1151d087573a59efb9609c51c22f1b0effed3dabf6dc4e1dfe99dbd1916847",
+    "record.py": "e33c54728c7d2634d527c62a5154083fd5211be2eb10e8d17736e5fbcedb4030",
+    "source-binding.json": "ec2504cbae400bc0bb38d0cf88dbd4babba844056d43d0c6d8507dd3046c936b",
+    "source-review.md": "47fe6ba6ba44ad96581071eed93548a0a2342011bde0ca314a5be00ae01b5a0c",
+    "study.py": "2d5655c8a775ff99659d8be1acb6fec86ba1b6b0e7cfe1bc4551f92c3db4b3e5",
+    "tests/unit/test_onset.py": "9715d71897f8c42ec5ba74e67e62215fdbd14c41fff8c34446b1bd89756596c6"
+  },
+  "recorded_at": "2026-11-21T00:40:18.770881+00:00",
+  "version": "ae03/sine-onset/1.0.0"
+}

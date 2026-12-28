@@ -1,0 +1,14 @@
+{
+  "study": "ae03/blade-three-way-order/1.0.0",
+  "crossing_receipt_sha256": "a5cf10155cf73ef6fcbf8ee765ef3768d5ed292e2159e182ba3eee031fff0b4e",
+  "roles": [[3, 0], [4, 0], [4, 1000]],
+  "common_rigidity_factor": ["9/10", "11/10"],
+  "speed_domain_rpm": [0, 3000],
+  "maximum_cover_depth": 10,
+  "point_speed_rpm": 3000,
+  "maximum_point_joint_ppm": 500000,
+  "primary": "Certify the sign of the extremal outer-profile gap on the full common rigidity and speed rectangle for each inherited rotating reversal case. Retain every unresolved subrectangle.",
+  "secondary": "At each inherited witness common rigidity and 3000 rpm, certify the nominal order and each adjacent swap at the inherited scatter. Bisect in integer ppm for the full-reversal threshold, with strict endpoint signs and retained unresolved comparisons. If the required signs cannot be certified, report an open bracket.",
+  "model": "Use the inherited rotating first-flap beam, centrifugal law, and exact rational enclosures. Give each blade one independent admissible bending-rigidity function and physical rotational root stiffness. All three profiles share speed and common rigidity. First eigenvalues are ordered through the same positive conversion to hertz.",
+  "audit": "Check the complete rectangle tiling and re-integrate the mode certificates in local coordinates. Recover point order, bisection sequence, bracket and three-way feasibility from the independently checked signs."
+}

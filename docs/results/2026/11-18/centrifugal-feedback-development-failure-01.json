@@ -1,0 +1,14 @@
+{
+  "correction": "Use I(1)/co because the inherited interval class has no scalar reflected division. No physics,inputs,tolerances or gates changed.",
+  "errors": 1,
+  "exception": "TypeError: unsupported operand type(s) for /: int and I",
+  "exit_code": 1,
+  "failed_bounds_sha256": "a0a9188eb2766defe16864bee4d5f08bb31587ec72ef32d3d3133e12bf119e65",
+  "failed_expression": "1/co",
+  "failed_test": "test_06_rod_closed_form_interval",
+  "registered_blade_cases_executed": 0,
+  "runtime": "3.12.14",
+  "stage": "preseal_distinct_fixture_unit_test",
+  "status": "FAIL",
+  "tests": 20
+}

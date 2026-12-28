@@ -1,0 +1,1271 @@
+{
+  "acquisition_sha256": "9b517417beac19c2e3ec150efce281fe302c0dcc55c17a7107e1e3a3e8f6cc68",
+  "aerodynamic_or_structural_prediction": false,
+  "counts": {
+    "comparison_cells": 0,
+    "comparison_knots": 0,
+    "pair_statuses": {
+      "UNAVAILABLE_SOURCE": 3
+    },
+    "pairs": 3,
+    "source_rows": 54,
+    "source_statuses": {
+      "ADMITTED": 3,
+      "GRAMMAR_REFUSED": 3
+    },
+    "sources": 6
+  },
+  "freeze_sha256": "d29ccb33b9e3303a50d728a90ba8c11469db39d552bb9b21a24511810b795fb7",
+  "metrology_or_specimen_correspondence_verified": false,
+  "new_primary_measurements": 0,
+  "old_static_coefficients_or_mechanics_changed": false,
+  "operating_authority": "none",
+  "pairs": [
+    {
+      "pair": "apce_10x5",
+      "source_ids": [
+        "uiuc_10x5e",
+        "apc_10x5e"
+      ],
+      "status": "UNAVAILABLE_SOURCE"
+    },
+    {
+      "pair": "apce_10x7",
+      "source_ids": [
+        "uiuc_10x7e",
+        "apc_10x7e"
+      ],
+      "status": "UNAVAILABLE_SOURCE"
+    },
+    {
+      "pair": "apcsf_10x7",
+      "source_ids": [
+        "uiuc_10x7sf",
+        "apc_10x7sf"
+      ],
+      "status": "UNAVAILABLE_SOURCE"
+    }
+  ],
+  "physical_validation": false,
+  "source_binding_sha256": "671564a29b867cf135d591405b9f4260e950d5bbc6be386e72c68953a247beba",
+  "source_exposed_descriptive_analysis": true,
+  "sources": [
+    {
+      "geometry": {
+        "id": "uiuc_10x5e",
+        "metadata": {
+          "beta_datum": "not established by this table",
+          "blade_count": null,
+          "kind": "uiuc",
+          "radius_in": null
+        },
+        "pair": "apce_10x5",
+        "rows": [
+          {
+            "line": 2,
+            "record_id": "uiuc_10x5e:line:2",
+            "source_values": {
+              "beta": {
+                "$q": "819/25"
+              },
+              "c_over_R": {
+                "$q": "13/100"
+              },
+              "r_over_R": {
+                "$q": "3/20"
+              }
+            },
+            "x": {
+              "$q": "3/20"
+            },
+            "y": {
+              "$q": "13/100"
+            }
+          },
+          {
+            "line": 3,
+            "record_id": "uiuc_10x5e:line:3",
+            "source_values": {
+              "beta": {
+                "$q": "3719/100"
+              },
+              "c_over_R": {
+                "$q": "149/1000"
+              },
+              "r_over_R": {
+                "$q": "1/5"
+              }
+            },
+            "x": {
+              "$q": "1/5"
+            },
+            "y": {
+              "$q": "149/1000"
+            }
+          },
+          {
+            "line": 4,
+            "record_id": "uiuc_10x5e:line:4",
+            "source_values": {
+              "beta": {
+                "$q": "1677/50"
+              },
+              "c_over_R": {
+                "$q": "173/1000"
+              },
+              "r_over_R": {
+                "$q": "1/4"
+              }
+            },
+            "x": {
+              "$q": "1/4"
+            },
+            "y": {
+              "$q": "173/1000"
+            }
+          },
+          {
+            "line": 5,
+            "record_id": "uiuc_10x5e:line:5",
+            "source_values": {
+              "beta": {
+                "$q": "117/4"
+              },
+              "c_over_R": {
+                "$q": "189/1000"
+              },
+              "r_over_R": {
+                "$q": "3/10"
+              }
+            },
+            "x": {
+              "$q": "3/10"
+            },
+            "y": {
+              "$q": "189/1000"
+            }
+          },
+          {
+            "line": 6,
+            "record_id": "uiuc_10x5e:line:6",
+            "source_values": {
+              "beta": {
+                "$q": "641/25"
+              },
+              "c_over_R": {
+                "$q": "197/1000"
+              },
+              "r_over_R": {
+                "$q": "7/20"
+              }
+            },
+            "x": {
+              "$q": "7/20"
+            },
+            "y": {
+              "$q": "197/1000"
+            }
+          },
+          {
+            "line": 7,
+            "record_id": "uiuc_10x5e:line:7",
+            "source_values": {
+              "beta": {
+                "$q": "1127/50"
+              },
+              "c_over_R": {
+                "$q": "201/1000"
+              },
+              "r_over_R": {
+                "$q": "2/5"
+              }
+            },
+            "x": {
+              "$q": "2/5"
+            },
+            "y": {
+              "$q": "201/1000"
+            }
+          },
+          {
+            "line": 8,
+            "record_id": "uiuc_10x5e:line:8",
+            "source_values": {
+              "beta": {
+                "$q": "2027/100"
+              },
+              "c_over_R": {
+                "$q": "1/5"
+              },
+              "r_over_R": {
+                "$q": "9/20"
+              }
+            },
+            "x": {
+              "$q": "9/20"
+            },
+            "y": {
+              "$q": "1/5"
+            }
+          },
+          {
+            "line": 9,
+            "record_id": "uiuc_10x5e:line:9",
+            "source_values": {
+              "beta": {
+                "$q": "923/50"
+              },
+              "c_over_R": {
+                "$q": "97/500"
+              },
+              "r_over_R": {
+                "$q": "1/2"
+              }
+            },
+            "x": {
+              "$q": "1/2"
+            },
+            "y": {
+              "$q": "97/500"
+            }
+          },
+          {
+            "line": 10,
+            "record_id": "uiuc_10x5e:line:10",
+            "source_values": {
+              "beta": {
+                "$q": "341/20"
+              },
+              "c_over_R": {
+                "$q": "93/500"
+              },
+              "r_over_R": {
+                "$q": "11/20"
+              }
+            },
+            "x": {
+              "$q": "11/20"
+            },
+            "y": {
+              "$q": "93/500"
+            }
+          },
+          {
+            "line": 11,
+            "record_id": "uiuc_10x5e:line:11",
+            "source_values": {
+              "beta": {
+                "$q": "1597/100"
+              },
+              "c_over_R": {
+                "$q": "87/500"
+              },
+              "r_over_R": {
+                "$q": "3/5"
+              }
+            },
+            "x": {
+              "$q": "3/5"
+            },
+            "y": {
+              "$q": "87/500"
+            }
+          },
+          {
+            "line": 12,
+            "record_id": "uiuc_10x5e:line:12",
+            "source_values": {
+              "beta": {
+                "$q": "1487/100"
+              },
+              "c_over_R": {
+                "$q": "4/25"
+              },
+              "r_over_R": {
+                "$q": "13/20"
+              }
+            },
+            "x": {
+              "$q": "13/20"
+            },
+            "y": {
+              "$q": "4/25"
+            }
+          },
+          {
+            "line": 13,
+            "record_id": "uiuc_10x5e:line:13",
+            "source_values": {
+              "beta": {
+                "$q": "1409/100"
+              },
+              "c_over_R": {
+                "$q": "29/200"
+              },
+              "r_over_R": {
+                "$q": "7/10"
+              }
+            },
+            "x": {
+              "$q": "7/10"
+            },
+            "y": {
+              "$q": "29/200"
+            }
+          },
+          {
+            "line": 14,
+            "record_id": "uiuc_10x5e:line:14",
+            "source_values": {
+              "beta": {
+                "$q": "1339/100"
+              },
+              "c_over_R": {
+                "$q": "16/125"
+              },
+              "r_over_R": {
+                "$q": "3/4"
+              }
+            },
+            "x": {
+              "$q": "3/4"
+            },
+            "y": {
+              "$q": "16/125"
+            }
+          },
+          {
+            "line": 15,
+            "record_id": "uiuc_10x5e:line:15",
+            "source_values": {
+              "beta": {
+                "$q": "321/25"
+              },
+              "c_over_R": {
+                "$q": "14/125"
+              },
+              "r_over_R": {
+                "$q": "4/5"
+              }
+            },
+            "x": {
+              "$q": "4/5"
+            },
+            "y": {
+              "$q": "14/125"
+            }
+          },
+          {
+            "line": 16,
+            "record_id": "uiuc_10x5e:line:16",
+            "source_values": {
+              "beta": {
+                "$q": "49/4"
+              },
+              "c_over_R": {
+                "$q": "12/125"
+              },
+              "r_over_R": {
+                "$q": "17/20"
+              }
+            },
+            "x": {
+              "$q": "17/20"
+            },
+            "y": {
+              "$q": "12/125"
+            }
+          },
+          {
+            "line": 17,
+            "record_id": "uiuc_10x5e:line:17",
+            "source_values": {
+              "beta": {
+                "$q": "1137/100"
+              },
+              "c_over_R": {
+                "$q": "81/1000"
+              },
+              "r_over_R": {
+                "$q": "9/10"
+              }
+            },
+            "x": {
+              "$q": "9/10"
+            },
+            "y": {
+              "$q": "81/1000"
+            }
+          },
+          {
+            "line": 18,
+            "record_id": "uiuc_10x5e:line:18",
+            "source_values": {
+              "beta": {
+                "$q": "1019/100"
+              },
+              "c_over_R": {
+                "$q": "61/1000"
+              },
+              "r_over_R": {
+                "$q": "19/20"
+              }
+            },
+            "x": {
+              "$q": "19/20"
+            },
+            "y": {
+              "$q": "61/1000"
+            }
+          },
+          {
+            "line": 19,
+            "record_id": "uiuc_10x5e:line:19",
+            "source_values": {
+              "beta": {
+                "$q": "899/100"
+              },
+              "c_over_R": {
+                "$q": "41/1000"
+              },
+              "r_over_R": {
+                "$q": "1"
+              }
+            },
+            "x": {
+              "$q": "1"
+            },
+            "y": {
+              "$q": "41/1000"
+            }
+          }
+        ]
+      },
+      "id": "uiuc_10x5e",
+      "pair": "apce_10x5",
+      "raw_sha256": "8f75a94d7fcac2cd4b6cdcb558e51f3c0dd4d6f46a01d4ab6095fbd511a666b2",
+      "refusal": null,
+      "status": "ADMITTED"
+    },
+    {
+      "geometry": null,
+      "id": "apc_10x5e",
+      "pair": "apce_10x5",
+      "raw_sha256": "b8befeda5ed073fedf35224d36ec11865794da82e6d853e14310b7020b62d0c4",
+      "refusal": "geometry domain",
+      "status": "GRAMMAR_REFUSED"
+    },
+    {
+      "geometry": {
+        "id": "uiuc_10x7e",
+        "metadata": {
+          "beta_datum": "not established by this table",
+          "blade_count": null,
+          "kind": "uiuc",
+          "radius_in": null
+        },
+        "pair": "apce_10x7",
+        "rows": [
+          {
+            "line": 2,
+            "record_id": "uiuc_10x7e:line:2",
+            "source_values": {
+              "beta": {
+                "$q": "1893/50"
+              },
+              "c_over_R": {
+                "$q": "69/500"
+              },
+              "r_over_R": {
+                "$q": "3/20"
+              }
+            },
+            "x": {
+              "$q": "3/20"
+            },
+            "y": {
+              "$q": "69/500"
+            }
+          },
+          {
+            "line": 3,
+            "record_id": "uiuc_10x7e:line:3",
+            "source_values": {
+              "beta": {
+                "$q": "2291/50"
+              },
+              "c_over_R": {
+                "$q": "77/500"
+              },
+              "r_over_R": {
+                "$q": "1/5"
+              }
+            },
+            "x": {
+              "$q": "1/5"
+            },
+            "y": {
+              "$q": "77/500"
+            }
+          },
+          {
+            "line": 4,
+            "record_id": "uiuc_10x7e:line:4",
+            "source_values": {
+              "beta": {
+                "$q": "4419/100"
+              },
+              "c_over_R": {
+                "$q": "7/40"
+              },
+              "r_over_R": {
+                "$q": "1/4"
+              }
+            },
+            "x": {
+              "$q": "1/4"
+            },
+            "y": {
+              "$q": "7/40"
+            }
+          },
+          {
+            "line": 5,
+            "record_id": "uiuc_10x7e:line:5",
+            "source_values": {
+              "beta": {
+                "$q": "767/20"
+              },
+              "c_over_R": {
+                "$q": "19/100"
+              },
+              "r_over_R": {
+                "$q": "3/10"
+              }
+            },
+            "x": {
+              "$q": "3/10"
+            },
+            "y": {
+              "$q": "19/100"
+            }
+          },
+          {
+            "line": 6,
+            "record_id": "uiuc_10x7e:line:6",
+            "source_values": {
+              "beta": {
+                "$q": "841/25"
+              },
+              "c_over_R": {
+                "$q": "99/500"
+              },
+              "r_over_R": {
+                "$q": "7/20"
+              }
+            },
+            "x": {
+              "$q": "7/20"
+            },
+            "y": {
+              "$q": "99/500"
+            }
+          },
+          {
+            "line": 7,
+            "record_id": "uiuc_10x7e:line:7",
+            "source_values": {
+              "beta": {
+                "$q": "299/10"
+              },
+              "c_over_R": {
+                "$q": "101/500"
+              },
+              "r_over_R": {
+                "$q": "2/5"
+              }
+            },
+            "x": {
+              "$q": "2/5"
+            },
+            "y": {
+              "$q": "101/500"
+            }
+          },
+          {
+            "line": 8,
+            "record_id": "uiuc_10x7e:line:8",
+            "source_values": {
+              "beta": {
+                "$q": "1351/50"
+              },
+              "c_over_R": {
+                "$q": "1/5"
+              },
+              "r_over_R": {
+                "$q": "9/20"
+              }
+            },
+            "x": {
+              "$q": "9/20"
+            },
+            "y": {
+              "$q": "1/5"
+            }
+          },
+          {
+            "line": 9,
+            "record_id": "uiuc_10x7e:line:9",
+            "source_values": {
+              "beta": {
+                "$q": "2467/100"
+              },
+              "c_over_R": {
+                "$q": "39/200"
+              },
+              "r_over_R": {
+                "$q": "1/2"
+              }
+            },
+            "x": {
+              "$q": "1/2"
+            },
+            "y": {
+              "$q": "39/200"
+            }
+          },
+          {
+            "line": 10,
+            "record_id": "uiuc_10x7e:line:10",
+            "source_values": {
+              "beta": {
+                "$q": "1131/50"
+              },
+              "c_over_R": {
+                "$q": "93/500"
+              },
+              "r_over_R": {
+                "$q": "11/20"
+              }
+            },
+            "x": {
+              "$q": "11/20"
+            },
+            "y": {
+              "$q": "93/500"
+            }
+          },
+          {
+            "line": 11,
+            "record_id": "uiuc_10x7e:line:11",
+            "source_values": {
+              "beta": {
+                "$q": "522/25"
+              },
+              "c_over_R": {
+                "$q": "87/500"
+              },
+              "r_over_R": {
+                "$q": "3/5"
+              }
+            },
+            "x": {
+              "$q": "3/5"
+            },
+            "y": {
+              "$q": "87/500"
+            }
+          },
+          {
+            "line": 12,
+            "record_id": "uiuc_10x7e:line:12",
+            "source_values": {
+              "beta": {
+                "$q": "484/25"
+              },
+              "c_over_R": {
+                "$q": "161/1000"
+              },
+              "r_over_R": {
+                "$q": "13/20"
+              }
+            },
+            "x": {
+              "$q": "13/20"
+            },
+            "y": {
+              "$q": "161/1000"
+            }
+          },
+          {
+            "line": 13,
+            "record_id": "uiuc_10x7e:line:13",
+            "source_values": {
+              "beta": {
+                "$q": "899/50"
+              },
+              "c_over_R": {
+                "$q": "29/200"
+              },
+              "r_over_R": {
+                "$q": "7/10"
+              }
+            },
+            "x": {
+              "$q": "7/10"
+            },
+            "y": {
+              "$q": "29/200"
+            }
+          },
+          {
+            "line": 14,
+            "record_id": "uiuc_10x7e:line:14",
+            "source_values": {
+              "beta": {
+                "$q": "837/50"
+              },
+              "c_over_R": {
+                "$q": "129/1000"
+              },
+              "r_over_R": {
+                "$q": "3/4"
+              }
+            },
+            "x": {
+              "$q": "3/4"
+            },
+            "y": {
+              "$q": "129/1000"
+            }
+          },
+          {
+            "line": 15,
+            "record_id": "uiuc_10x7e:line:15",
+            "source_values": {
+              "beta": {
+                "$q": "1579/100"
+              },
+              "c_over_R": {
+                "$q": "14/125"
+              },
+              "r_over_R": {
+                "$q": "4/5"
+              }
+            },
+            "x": {
+              "$q": "4/5"
+            },
+            "y": {
+              "$q": "14/125"
+            }
+          },
+          {
+            "line": 16,
+            "record_id": "uiuc_10x7e:line:16",
+            "source_values": {
+              "beta": {
+                "$q": "366/25"
+              },
+              "c_over_R": {
+                "$q": "12/125"
+              },
+              "r_over_R": {
+                "$q": "17/20"
+              }
+            },
+            "x": {
+              "$q": "17/20"
+            },
+            "y": {
+              "$q": "12/125"
+            }
+          },
+          {
+            "line": 17,
+            "record_id": "uiuc_10x7e:line:17",
+            "source_values": {
+              "beta": {
+                "$q": "693/50"
+              },
+              "c_over_R": {
+                "$q": "81/1000"
+              },
+              "r_over_R": {
+                "$q": "9/10"
+              }
+            },
+            "x": {
+              "$q": "9/10"
+            },
+            "y": {
+              "$q": "81/1000"
+            }
+          },
+          {
+            "line": 18,
+            "record_id": "uiuc_10x7e:line:18",
+            "source_values": {
+              "beta": {
+                "$q": "318/25"
+              },
+              "c_over_R": {
+                "$q": "61/1000"
+              },
+              "r_over_R": {
+                "$q": "19/20"
+              }
+            },
+            "x": {
+              "$q": "19/20"
+            },
+            "y": {
+              "$q": "61/1000"
+            }
+          },
+          {
+            "line": 19,
+            "record_id": "uiuc_10x7e:line:19",
+            "source_values": {
+              "beta": {
+                "$q": "1153/100"
+              },
+              "c_over_R": {
+                "$q": "1/25"
+              },
+              "r_over_R": {
+                "$q": "1"
+              }
+            },
+            "x": {
+              "$q": "1"
+            },
+            "y": {
+              "$q": "1/25"
+            }
+          }
+        ]
+      },
+      "id": "uiuc_10x7e",
+      "pair": "apce_10x7",
+      "raw_sha256": "5a0e4d7ae40e948cfce7d039f2a3b768dec7303cf47a595af97b7219b95dfa4f",
+      "refusal": null,
+      "status": "ADMITTED"
+    },
+    {
+      "geometry": null,
+      "id": "apc_10x7e",
+      "pair": "apce_10x7",
+      "raw_sha256": "031f933470b867889f537d7e77a90b47fd62b68115e1e980191a3644860707c5",
+      "refusal": "geometry domain",
+      "status": "GRAMMAR_REFUSED"
+    },
+    {
+      "geometry": {
+        "id": "uiuc_10x7sf",
+        "metadata": {
+          "beta_datum": "not established by this table",
+          "blade_count": null,
+          "kind": "uiuc",
+          "radius_in": null
+        },
+        "pair": "apcsf_10x7",
+        "rows": [
+          {
+            "line": 2,
+            "record_id": "uiuc_10x7sf:line:2",
+            "source_values": {
+              "beta": {
+                "$q": "1743/50"
+              },
+              "c_over_R": {
+                "$q": "109/1000"
+              },
+              "r_over_R": {
+                "$q": "3/20"
+              }
+            },
+            "x": {
+              "$q": "3/20"
+            },
+            "y": {
+              "$q": "109/1000"
+            }
+          },
+          {
+            "line": 3,
+            "record_id": "uiuc_10x7sf:line:3",
+            "source_values": {
+              "beta": {
+                "$q": "188/5"
+              },
+              "c_over_R": {
+                "$q": "33/250"
+              },
+              "r_over_R": {
+                "$q": "1/5"
+              }
+            },
+            "x": {
+              "$q": "1/5"
+            },
+            "y": {
+              "$q": "33/250"
+            }
+          },
+          {
+            "line": 4,
+            "record_id": "uiuc_10x7sf:line:4",
+            "source_values": {
+              "beta": {
+                "$q": "723/20"
+              },
+              "c_over_R": {
+                "$q": "31/200"
+              },
+              "r_over_R": {
+                "$q": "1/4"
+              }
+            },
+            "x": {
+              "$q": "1/4"
+            },
+            "y": {
+              "$q": "31/200"
+            }
+          },
+          {
+            "line": 5,
+            "record_id": "uiuc_10x7sf:line:5",
+            "source_values": {
+              "beta": {
+                "$q": "3387/100"
+              },
+              "c_over_R": {
+                "$q": "7/40"
+              },
+              "r_over_R": {
+                "$q": "3/10"
+              }
+            },
+            "x": {
+              "$q": "3/10"
+            },
+            "y": {
+              "$q": "7/40"
+            }
+          },
+          {
+            "line": 6,
+            "record_id": "uiuc_10x7sf:line:6",
+            "source_values": {
+              "beta": {
+                "$q": "125/4"
+              },
+              "c_over_R": {
+                "$q": "24/125"
+              },
+              "r_over_R": {
+                "$q": "7/20"
+              }
+            },
+            "x": {
+              "$q": "7/20"
+            },
+            "y": {
+              "$q": "24/125"
+            }
+          },
+          {
+            "line": 7,
+            "record_id": "uiuc_10x7sf:line:7",
+            "source_values": {
+              "beta": {
+                "$q": "712/25"
+              },
+              "c_over_R": {
+                "$q": "103/500"
+              },
+              "r_over_R": {
+                "$q": "2/5"
+              }
+            },
+            "x": {
+              "$q": "2/5"
+            },
+            "y": {
+              "$q": "103/500"
+            }
+          },
+          {
+            "line": 8,
+            "record_id": "uiuc_10x7sf:line:8",
+            "source_values": {
+              "beta": {
+                "$q": "128/5"
+              },
+              "c_over_R": {
+                "$q": "27/125"
+              },
+              "r_over_R": {
+                "$q": "9/20"
+              }
+            },
+            "x": {
+              "$q": "9/20"
+            },
+            "y": {
+              "$q": "27/125"
+            }
+          },
+          {
+            "line": 9,
+            "record_id": "uiuc_10x7sf:line:9",
+            "source_values": {
+              "beta": {
+                "$q": "2279/100"
+              },
+              "c_over_R": {
+                "$q": "111/500"
+              },
+              "r_over_R": {
+                "$q": "1/2"
+              }
+            },
+            "x": {
+              "$q": "1/2"
+            },
+            "y": {
+              "$q": "111/500"
+            }
+          },
+          {
+            "line": 10,
+            "record_id": "uiuc_10x7sf:line:10",
+            "source_values": {
+              "beta": {
+                "$q": "2049/100"
+              },
+              "c_over_R": {
+                "$q": "9/40"
+              },
+              "r_over_R": {
+                "$q": "11/20"
+              }
+            },
+            "x": {
+              "$q": "11/20"
+            },
+            "y": {
+              "$q": "9/40"
+            }
+          },
+          {
+            "line": 11,
+            "record_id": "uiuc_10x7sf:line:11",
+            "source_values": {
+              "beta": {
+                "$q": "187/10"
+              },
+              "c_over_R": {
+                "$q": "28/125"
+              },
+              "r_over_R": {
+                "$q": "3/5"
+              }
+            },
+            "x": {
+              "$q": "3/5"
+            },
+            "y": {
+              "$q": "28/125"
+            }
+          },
+          {
+            "line": 12,
+            "record_id": "uiuc_10x7sf:line:12",
+            "source_values": {
+              "beta": {
+                "$q": "857/50"
+              },
+              "c_over_R": {
+                "$q": "219/1000"
+              },
+              "r_over_R": {
+                "$q": "13/20"
+              }
+            },
+            "x": {
+              "$q": "13/20"
+            },
+            "y": {
+              "$q": "219/1000"
+            }
+          },
+          {
+            "line": 13,
+            "record_id": "uiuc_10x7sf:line:13",
+            "source_values": {
+              "beta": {
+                "$q": "391/25"
+              },
+              "c_over_R": {
+                "$q": "21/100"
+              },
+              "r_over_R": {
+                "$q": "7/10"
+              }
+            },
+            "x": {
+              "$q": "7/10"
+            },
+            "y": {
+              "$q": "21/100"
+            }
+          },
+          {
+            "line": 14,
+            "record_id": "uiuc_10x7sf:line:14",
+            "source_values": {
+              "beta": {
+                "$q": "719/50"
+              },
+              "c_over_R": {
+                "$q": "197/1000"
+              },
+              "r_over_R": {
+                "$q": "3/4"
+              }
+            },
+            "x": {
+              "$q": "3/4"
+            },
+            "y": {
+              "$q": "197/1000"
+            }
+          },
+          {
+            "line": 15,
+            "record_id": "uiuc_10x7sf:line:15",
+            "source_values": {
+              "beta": {
+                "$q": "1311/100"
+              },
+              "c_over_R": {
+                "$q": "9/50"
+              },
+              "r_over_R": {
+                "$q": "4/5"
+              }
+            },
+            "x": {
+              "$q": "4/5"
+            },
+            "y": {
+              "$q": "9/50"
+            }
+          },
+          {
+            "line": 16,
+            "record_id": "uiuc_10x7sf:line:16",
+            "source_values": {
+              "beta": {
+                "$q": "1183/100"
+              },
+              "c_over_R": {
+                "$q": "159/1000"
+              },
+              "r_over_R": {
+                "$q": "17/20"
+              }
+            },
+            "x": {
+              "$q": "17/20"
+            },
+            "y": {
+              "$q": "159/1000"
+            }
+          },
+          {
+            "line": 17,
+            "record_id": "uiuc_10x7sf:line:17",
+            "source_values": {
+              "beta": {
+                "$q": "213/20"
+              },
+              "c_over_R": {
+                "$q": "133/1000"
+              },
+              "r_over_R": {
+                "$q": "9/10"
+              }
+            },
+            "x": {
+              "$q": "9/10"
+            },
+            "y": {
+              "$q": "133/1000"
+            }
+          },
+          {
+            "line": 18,
+            "record_id": "uiuc_10x7sf:line:18",
+            "source_values": {
+              "beta": {
+                "$q": "953/100"
+              },
+              "c_over_R": {
+                "$q": "23/250"
+              },
+              "r_over_R": {
+                "$q": "19/20"
+              }
+            },
+            "x": {
+              "$q": "19/20"
+            },
+            "y": {
+              "$q": "23/250"
+            }
+          },
+          {
+            "line": 19,
+            "record_id": "uiuc_10x7sf:line:19",
+            "source_values": {
+              "beta": {
+                "$q": "843/100"
+              },
+              "c_over_R": {
+                "$q": "49/1000"
+              },
+              "r_over_R": {
+                "$q": "1"
+              }
+            },
+            "x": {
+              "$q": "1"
+            },
+            "y": {
+              "$q": "49/1000"
+            }
+          }
+        ]
+      },
+      "id": "uiuc_10x7sf",
+      "pair": "apcsf_10x7",
+      "raw_sha256": "72be27087e93389dbcb5e1feba0adae28d373671d4697e2290abf48154d97672",
+      "refusal": null,
+      "status": "ADMITTED"
+    },
+    {
+      "geometry": null,
+      "id": "apc_10x7sf",
+      "pair": "apcsf_10x7",
+      "raw_sha256": "cc75952f66dcea63432dd54511420140801633a18a2e72c75d371a630ee9826a",
+      "refusal": "geometry domain",
+      "status": "GRAMMAR_REFUSED"
+    }
+  ],
+  "status": "PASS",
+  "version": "ae03/geometry-source/1.0.0"
+}

@@ -1,0 +1,11 @@
+{
+  "sources": [
+    {"id":"uiuc_10x5e","pair":"apce_10x5","kind":"uiuc","label":"APC10x5ThinElectric","url":"https://m-selig.ae.illinois.edu/props/volume-1/data/apce_10x5_geom.txt"},
+    {"id":"apc_10x5e","pair":"apce_10x5","kind":"apc","label":"10x5E","url":"https://www.apcprop.com/propeller-technical-data-files/10x5E-PERF.PE0"},
+    {"id":"uiuc_10x7e","pair":"apce_10x7","kind":"uiuc","label":"APC10x7ThinElectric","url":"https://m-selig.ae.illinois.edu/props/volume-1/data/apce_10x7_geom.txt"},
+    {"id":"apc_10x7e","pair":"apce_10x7","kind":"apc","label":"10x7E","url":"https://www.apcprop.com/propeller-technical-data-files/10x7E-PERF.PE0"},
+    {"id":"uiuc_10x7sf","pair":"apcsf_10x7","kind":"uiuc","label":"APC10x7SlowFlyer","url":"https://m-selig.ae.illinois.edu/props/volume-1/data/apcsf_10x7_geom.txt"},
+    {"id":"apc_10x7sf","pair":"apcsf_10x7","kind":"apc","label":"10x7SF","url":"https://www.apcprop.com/propeller-technical-data-files/10x7SF-PERF.PE0"}
+  ],
+  "selection": "Same three nominal labels as the retained static study; no specimen, lot, year or revision equality asserted. All selected tables were browser-exposed during format review before this local freeze."
+}

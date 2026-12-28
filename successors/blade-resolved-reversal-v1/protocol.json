@@ -1,0 +1,16 @@
+{
+  "study": "ae03/blade-resolved-reversal/1.0.0",
+  "domain_receipt_sha256": "7102b8573b74d382e0abfd796b20fe84c885cceb236bd74f76f9ba3ce9ef08fa",
+  "reading_error_Hz": "1/100",
+  "square_root_fraction_bits": 56,
+  "target_bracket_ppm": 256,
+  "initial_upper_increments_ppm": [0, 2500, 10000, 50000, 150000],
+  "maximum_queries_per_case": 20,
+  "maximum_cells_per_query": 256,
+  "maximum_additional_depth_per_tile": 9,
+  "primary": "Bracket the smallest independent relative root-spring half-width that permits a resolvable full first-flap reversal anywhere on the inherited speed and common bending domain. Resolvable means both reversed adjacent hertz gaps exceed twice the registered hard error per frequency reading.",
+  "lower": "Certify on every rectangle that the largest outer-profile hertz gap is at most four times the reading error. Use the inherited signed squared-frequency margin and rational lower bounds on the sum of the extremal mode square roots.",
+  "upper": "At one common setting certify outer and both adjacent hertz margins at the adverse material and joint corners. Use continuity of the uniform mode between its two corners to establish a simultaneous witness. Test the archived strict witness at its own allowance as a reading-resolution control.",
+  "search": "Reuse the inherited signed cover and point. Test registered increments above the archived upper point, capped at the inherited maximum. Once a feasible endpoint is found, bisect the widest untried interval between endpoints and unsigned tests, preserving the bounded spatial search and all unsigned outcomes.",
+  "scope": "Conditional sensitivity of the inherited continuous centrifugally prestressed beam with authored mass and stiffness profiles. The reading error is a deterministic stress level. No empirically calibrated frequency error, attachment tolerance or operating limit is claimed."
+}

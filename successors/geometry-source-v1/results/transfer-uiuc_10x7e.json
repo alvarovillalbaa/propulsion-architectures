@@ -1,0 +1,19 @@
+{
+  "body": {
+    "bytes": 398,
+    "path": "raw/uiuc_10x7e.txt",
+    "sha256": "5a0e4d7ae40e948cfce7d039f2a3b768dec7303cf47a595af97b7219b95dfa4f"
+  },
+  "curl_returncode": 0,
+  "headers": {
+    "content-length": "398",
+    "content-type": "text/plain",
+    "date": "Thu, 19 Nov 2026 06:31:34 GMT",
+    "last-modified": "Sat, 30 May 2015 19:10:58 GMT"
+  },
+  "http_status": 200,
+  "id": "uiuc_10x7e",
+  "recorded_at": "2026-11-19T06:31:41.949712+00:00",
+  "status": "ACQUIRED",
+  "url": "https://m-selig.ae.illinois.edu/props/volume-1/data/apce_10x7_geom.txt"
+}

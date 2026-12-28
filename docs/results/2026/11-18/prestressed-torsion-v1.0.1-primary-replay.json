@@ -1,0 +1,94 @@
+{
+  "audit_result_excluded": "Original concurrent audit creates independent.json;all other existing stage files protected.",
+  "exit_code": 0,
+  "new_dependencies_or_environments": 0,
+  "runtime": "3.11.16",
+  "seconds": 3.023,
+  "source_export_or_fresh_install": false,
+  "stage_files_preserved_hash_bytes_string_ns": {
+    "README.md": {
+      "bytes": 2664,
+      "mtime_ns": "1794970993941346417",
+      "sha256": "4ef44052a06f12f64fa3c14ce28e4956b44bf828b11ae446870951280216309b"
+    },
+    "arithmetic.py": {
+      "bytes": 437,
+      "mtime_ns": "1794970993783235104",
+      "sha256": "6bb35ec161e1ac7e83780b70d1495bdc087cfff8806e27e7f33397f05bdec221"
+    },
+    "audit.py": {
+      "bytes": 6829,
+      "mtime_ns": "1794970993784556404",
+      "sha256": "92487c695fd31c6a5cdbc88ea9e471912f5d0a4bfc124dcb57c313c0d10b94e2"
+    },
+    "development.json": {
+      "bytes": 1193,
+      "mtime_ns": "1794971058670015552",
+      "sha256": "0177866e9d1d6e0afc9716d6cd9bd3891f4c0152461e98ce579d0db52c731fb3"
+    },
+    "deviation.json": {
+      "bytes": 1070,
+      "mtime_ns": "1794970993974697448",
+      "sha256": "11741fea1fcdc90ddea853e922e632b74d2345d1c010daf024f49be04e1d5079"
+    },
+    "freeze.json": {
+      "bytes": 1057,
+      "mtime_ns": "1794971079943237381",
+      "sha256": "2c8ec2e215090dc65fa6e1f14b809d66402c48a8ea77f949280c98e648b89b2e"
+    },
+    "protocol.json": {
+      "bytes": 3761,
+      "mtime_ns": "1794970993910306983",
+      "sha256": "50344b72bf6756cd4288650d924e78d61792b5b297b6080ef4853fdd8cd0ef6f"
+    },
+    "reference.md": {
+      "bytes": 8743,
+      "mtime_ns": "1794970993782415349",
+      "sha256": "853946e81ed0d6836cd05a331f754a63129fd39571e0bbc612e45ca8f582d7dd"
+    },
+    "reference.py": {
+      "bytes": 9802,
+      "mtime_ns": "1794970993784172735",
+      "sha256": "0b6f3719b390b0bd90b8c52ea59a856a2622d404278956c61045d5996d7b9d5f"
+    },
+    "results/first-attempt.json": {
+      "bytes": 124,
+      "mtime_ns": "1794971102617533439",
+      "sha256": "f0d8ab7ec24fa3781d5416da198f1972055f6fa21e5b7097c0380f4d98427dfd"
+    },
+    "results/first-audit-attempt.json": {
+      "bytes": 184,
+      "mtime_ns": "1794971174582879658",
+      "sha256": "43505f83dda9c2d95b1aefdef07c1829fe6f9aa1add289f708ee2a4688718e59"
+    },
+    "results/study.json": {
+      "bytes": 152613,
+      "mtime_ns": "1794971104873554076",
+      "sha256": "13fbee3e0000c6c0f3603576da781ce3579039f264b63f0098696ae5af0f3b3b"
+    },
+    "solver.py": {
+      "bytes": 4813,
+      "mtime_ns": "1794970993849329079",
+      "sha256": "b761ead4cfe5aa154d08f283c85e51a72b11382e41dcfd96264bbc0b8a30e943"
+    },
+    "source-contract.json": {
+      "bytes": 31127,
+      "mtime_ns": "1794971048981693506",
+      "sha256": "73c48ecad7c48caff6a8f5077779b21b140d2b82763415246cee9f43621862b3"
+    },
+    "study.py": {
+      "bytes": 6307,
+      "mtime_ns": "1794970993879278674",
+      "sha256": "01e1e600539defc0bdbf7ffb28b44907478be43ed27e1179c3dbc6845951e89f"
+    },
+    "tests/unit/test_prestress.py": {
+      "bytes": 8569,
+      "mtime_ns": "1794970993785733619",
+      "sha256": "72dcd732befe3661103a6f6fb030463ec33786419badc545949957d6df3561ee"
+    }
+  },
+  "status": "PASS",
+  "stderr": "0.25 0 0 captured\n0.25 0 1/4 captured\n0.25 0 1/2 captured\n0.25 1200 0 captured\n0.25 1200 1/4 captured\n0.25 1200 1/2 captured\n0.25 6000 0 captured\n0.25 6000 1/4 captured\n0.25 6000 1/2 captured\n0.25 12000 0 captured\n0.25 12000 1/4 captured\n0.25 12000 1/2 captured\n1/3 0 0 captured\n1/3 0 1/4 captured\n1/3 0 1/2 captured\n1/3 1200 0 captured\n1/3 1200 1/4 captured\n1/3 1200 1/2 captured\n1/3 6000 0 captured\n1/3 6000 1/4 captured\n1/3 6000 1/2 captured\n1/3 12000 0 captured\n1/3 12000 1/4 captured\n1/3 12000 1/2 captured\n0.4 0 0 captured\n0.4 0 1/4 captured\n0.4 0 1/2 captured\n0.4 1200 0 captured\n0.4 1200 1/4 captured\n0.4 1200 1/2 captured\n0.4 6000 0 captured\n0.4 6000 1/4 captured\n0.4 6000 1/2 captured\n0.4 12000 0 captured\n0.4 12000 1/4 captured\n0.4 12000 1/2 captured\n",
+  "stdout": "PASS exact replay 13fbee3e0000c6c0f3603576da781ce3579039f264b63f0098696ae5af0f3b3b\n",
+  "version": "1.0.1"
+}

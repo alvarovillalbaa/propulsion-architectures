@@ -1,0 +1,18 @@
+{
+  "before_first_complete_matrix": true,
+  "external_preregistration": false,
+  "files_sha256": {
+    "README.md": "69e606233f0c4ff820d93b70486c1f146c9f244681f229a7f82238692b97fb77",
+    "audit.py": "b51fa78ffa77c7e36cd1a4dbb3355e10f88725b47cf6b12e757f803f6cfa4875",
+    "optimum_audit.py": "298bf26bbe6585e7cf32a99a3fe8a1a114dc5756f1755da98cd9b4cf71a920e7",
+    "optimum_model.py": "f3ea24640974afcad5eea57463d965edd782ac0c99eb0dea33e9352e9f0270ab",
+    "optimum_records.py": "28a36e88060c90c649f781a8dfb7e43bf0f1abef986056b248f49973d58890a1",
+    "protocol.json": "5786a469659cecd64f4ec6fff12eabfb750030540d0b3c484273d091556a94c9",
+    "reference.md": "b6fad8e73a822f0cbae26bdca688f261afb75511464ad2c99e8444888f50d3e0",
+    "source-binding.json": "ef39fe393fd0a557744df746ebdb57d4efb67f281000490ac4f5d3bc2dbb1efa",
+    "study.py": "241ed5db9d1aea6f847487641ee0f7866ec8df048b44f6fa0db7397d02df51be",
+    "tests/unit/test_optimum.py": "15c5b7e394d4f4da2684bb185726c9d42f6b16ef127f2a9385928e27c7ada86b"
+  },
+  "recorded_at": "2026-11-19T23:31:49.826067+00:00",
+  "version": "ae03/service-optimum/1.0.0"
+}

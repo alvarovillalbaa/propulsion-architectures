@@ -1,0 +1,13 @@
+{
+  "before_seal": true,
+  "events": [
+    {
+      "attempt": 1,
+      "exit_code": 0,
+      "runtime": "existing3.12",
+      "stderr": "........\n----------------------------------------------------------------------\nRan 8 tests in 0.013s\n\nOK\n",
+      "stdout": ""
+    }
+  ],
+  "registered_source_geometry_evaluated": false
+}

@@ -1,0 +1,14 @@
+{
+  "files": {
+    "README.md": "7c5c996878c1a54347a3dc7ec04af29b6ae67db0ed619fa86b2544763f0ac323",
+    "conditioning.py": "90c7328b30e68d48de47a6e0f9ff1047484c566179b3163797a5e2dd6e1709fb",
+    "development.json": "f5eff0423eb93c2230ab1580887cd18ed3a4afa6729da8b899e0f6ee170c1d1e",
+    "independent.py": "661f106703d9c874a508f17b05ad48eaa1c3ae5f2903d2b3000b5d8bf0673bad",
+    "protocol.json": "0afd6e4677138528ea3a06951643f565a9b27c4bf18a55d163a60063f6ddf096",
+    "reference.md": "c198cd58aab48c9b072b14d8cd16d0f6231a3dbe32c03d85d562bc901b1b46b8",
+    "source-contract.json": "bdc4008535a010695b56b37a18a9ca0897ead6b628f979b0051aced599b9359d",
+    "study.py": "37115b270ba2033eb6dd490278a9ac79bed1185104864b2dd8c9a12dc6ed2907",
+    "tests/unit/test_conditioning.py": "ec3ecb52a938f8e43f8b9869653b1bed4a02d8123163b7e9ae7132e2bda52496"
+  },
+  "version": "ae03/cubic-pressure-conditioning/1.0.0"
+}

@@ -1,0 +1,17 @@
+{
+  "evidence": "Executed before successor seal; distinct development inputs recorded in frozen development.json. Native legacy28 tests and required checks recorded separately.",
+  "old_first_audit_status": "FAIL",
+  "old_gates_loosened": false,
+  "status": "PASS",
+  "successor_first_audit_status": "PASS",
+  "successor_tests": {
+    "3.11": {
+      "failures": 0,
+      "tests": 12
+    },
+    "3.12": {
+      "failures": 0,
+      "tests": 12
+    }
+  }
+}

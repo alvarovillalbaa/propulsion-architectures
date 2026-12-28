@@ -1,0 +1,18 @@
+{
+  "empirical_validation": false,
+  "fixture_scope": "Same distinct0.3m beam,720RPM force,2400RPM root cap,n4/8 and polynomial4/12 tests. No registered source-card128 crossing solve performed during development.",
+  "performed_before_successor_seal_and_first128_mesh_capture": true,
+  "predecessor_outcomes_already_exposed": true,
+  "predecessor_physics_engine_changed": false,
+  "runtime_tests": {
+    "3.11": {
+      "failures": 0,
+      "tests": 12
+    },
+    "3.12": {
+      "failures": 0,
+      "tests": 12
+    }
+  },
+  "schema_version": "rayleigh-development/1.0.1"
+}

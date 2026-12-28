@@ -1,0 +1,11 @@
+{
+  "freeze_sha256": "eebe2e40984f1f32a61906e22b1e7c8959b3c1a089531223ea5a517a5ee24cbf",
+  "local_form_integrations": 9198,
+  "material_and_joint_comparisons": 15,
+  "physical_parameter_corners": 9186,
+  "rectangles_verified": 2292,
+  "reversals_verified": 15,
+  "springs_checked": 5,
+  "status": "PASS",
+  "study_sha256": "12f49fda373178bad3a17c0a25af596c5d094c863ef21ebafe09d976ee42d3e0"
+}

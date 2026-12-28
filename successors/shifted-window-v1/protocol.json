@@ -1,0 +1,26 @@
+{
+  "version": "ae03/shifted-window/1.0.0",
+  "question": "Which beam RMS budget conclusions hold for every observation start and for arbitrary noninteger durations above a registered lower bound?",
+  "registration": "Freeze source,theory,code,grid and T2 controls before first complete new matrix. All parent outcomes exposed;no empirical holdout or external preregistration.",
+  "sources": {
+    "parent_freeze": {"path": "successors/finite-cycle-v1/freeze.json", "sha256": "c5488b4fb397781bb295ff7fa67d4bfd170eae94da56061338d0c68a5d303cfc"},
+    "parent_study": {"path": "successors/finite-cycle-v1/results/study.json", "sha256": "16a089aaa85d5a27e8951a7ebe44cef7d1f73da5b1e09584ea233b10886011f1"},
+    "parent_audit": {"path": "successors/finite-cycle-v1/results/audit.json", "sha256": "d1954778f9a4a31cb0ab68673551e47bddf95754b0eb39e935a16e93a067e1c8"}
+  },
+  "duration_boundaries_cycles": ["1/4","1/2","1","2","5","10","100","1000"],
+  "families": ["FIXED_LENGTH_ALL_STARTS","ALL_LONGER_REAL_LENGTHS_ALL_STARTS"],
+  "relative_RMS_budgets": ["1/100","1/20","1/10"],
+  "cohort": {"views":26,"queries":156,"conditional_queries":42,"windows":2496,"budget_roles":7488,"threshold_roles":936},
+  "coefficient_bits": 128,
+  "model": "Unchanged undamped fixed-spin clamped beam with q(x)sin(nu*t),t>=0,and zero incremental initial displacement/velocity. Reuse accepted P,S,L norms,continuum lambda1 lower ell,true-pi interval and mathematical period intervals. All observation starts a>=0 are covered;initial conditions are not varied.",
+  "theorem": "Set beta=nu^2/ell<1,H=P_upper*S_upper+8*P_upper^2/(1-beta),B=H+S_upper^2,rounded upward once to2^-128. For T=2*pi*r/nu and 2*pi*r>1,abs(R_(a,T)^2-L^2)<=B/(2*pi*r-1) for every a>=0. If 2*r is a positive integer,the actual reference sine energy is exactlyY*T/2 for every a,and the stronger H/(2*pi*r) applies. R uses the actual reference integral,not a fixed nominal amplitude denominator.",
+  "families_meaning": "FIXED_LENGTH covers every start at exactly the stated duration r;half-integer r uses the stronger exact-normalizer bound. ALL_LONGER_REAL_LENGTHS covers every start and every real duration r>=boundary,including noninteger lengths;always use B/(2*pi*boundary-1). No phase grid or maximum-duration cutoff substitutes for these universal quantifiers.",
+  "classification": "Use [max(0,L_lower^2-delta),L_upper^2+delta] and exact squared budgets:upper<=b^2 certifies,lower>b^2 refutes. Missing/zero/above-mode labels and all old source-domain labels remain unchanged. No finite threshold is inferred when the accepted long-time interval lacks a strict budget margin.",
+  "thresholds": "Two cards per old budget role. HALF_INTEGER_LENGTH_SEQUENCE gives the smallest positive integer k such that all later exact half-cycle counts are guaranteed,with r=k/2. CONTINUOUS_LENGTH_TAIL gives the rational conservative cutoff r0=(1+B/margin)/(2*pi_lower):inclusive for certification,strict for refutation. Also verify the smallest sufficient whole-cycle lower boundary and its preceding integer. These are thresholds of the registered numerical enclosures,not actual minimum physical durations.",
+  "audit": "Import no primary kernel/study. Independently form H=P*S+8*P^2*ell/(ell-nu^2),B=H+S^2,verify upward integer ceilings and rebuild every squared envelope. Find integer thresholds by doubling/binary search rather than primary closed formulas. Reuse accepted old norm/spectral/pi/period proof artifacts in place;shared Fraction,source IO and written theory remain explicit.",
+  "phase_controls": "One authored mode with omega=2nu,P=1/3,S=2/3,quarter-cycle duration and starts0or1/4cycle has exact squared ratios5/9-32/(27*pi) and5/9+32/(27*pi). Both are bounded by the universal estimate and straddle the long-time value5/9. These controls are not phase coverage or blade observations.",
+  "units": {"relative_RMS":"1","squared_relative_RMS":"1","convergence_coefficient":"1","duration_cycles":"1","window_boundary_duration":"s","forcing_squared_frequency":"1/s2","continuum_squared_frequency":"1/s2"},
+  "phase_wall_seconds":600,
+  "maximum_report_bytes":8388608,
+  "limits": {"new_measurements":0,"new_empirical_source_bodies":0,"physical_validation":false,"new_beam_or_eigenvalue_solve":false,"old_norm_spectral_pi_and_period_proofs_reused":true,"exact_source_transient_or_phase_supremum_computed":false,"actual_minimum_duration_identified":false,"physical_clock_forcing_initial_state_or_damping_identified":false,"physical_rotor_spinup":false,"stress_material_life_or_aeroelasticity":false,"old_source_domains_reclassified":false,"native_or_consumer_admission":false,"formal_proof_checker":false,"operating_authority":"none"}
+}

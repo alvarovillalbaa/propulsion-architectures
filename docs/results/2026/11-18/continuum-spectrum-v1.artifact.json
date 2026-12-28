@@ -1,0 +1,39 @@
+{
+  "artifact_id": "ae03-continuum-spectrum-v1",
+  "artifact_type": "ContinuousAxialTorsionFirstSpectra",
+  "evidence_class": "derived",
+  "limitations": [
+    "Only the inherited two-field reference-dead-load and displaced-radius operators are studied;source geometry,partial E/density and authored isotropic nu remain uncalibrated.",
+    "All source equilibria and finite eigenvectors are exposed and reused as proof inputs/trial generators,not new observations,static solves,fits or holdout confirmation.",
+    "Continuous enclosures use source static errors,global coefficient derivative bounds,aligned midpoint error,residual cell bounds and a second-eigenvalue lower bound. Derivation and shared directed scalar/section kernels remain trusted;no independent formal checker.",
+    "Only first continuum eigenfrequencies are enclosed. No higher-mode count,full rotor stability or physical model accuracy is inferred.",
+    "Independent flux shooting uses nominal interpolated backgrounds and floating RK4;its root/refinement checks are numerical controls,not mathematical error bounds or physical calibration.",
+    "The inherited27 static passes and9 failures retain their authored small-strain meaning;none admits a physical vibration amplitude,material allowable,strength or fatigue life.",
+    "No new warp restraint/inertia,flap/lag/gyroscopic/aeroelastic coupling,root compliance,damping,forced response,material identification,AE05 stress-history calibration or flight/control authority.",
+    "Failed Storage Guard permits bounded stdlib work and existing read-only runtimes only;no installation,source export,fresh-install proof,branch,commit,push,PR,deployment or physical operation.",
+    "FND checks raw integrity/structure,not mathematics,physics or authority."
+  ],
+  "payload_path": "successors/continuum-spectrum-v1/results/independent.json",
+  "payload_schema": "ae03/continuum-spectrum-audit/1.0.0",
+  "payload_sha256": "78b7d0d6fe24845db87217c6d8f79e0158ff7b98c4b1166837a79b7afe32d3c1",
+  "producer_version": "1.0.0",
+  "project_id": "AE-03",
+  "provenance": {
+    "created_at": "2026-11-18T06:18:04.615784+00:00",
+    "parent_artifact_ids": [
+      "ae03-centrifugal-feedback-v1.0.2",
+      "ae03-axial-torsion-v1"
+    ],
+    "producer_revision": "sha256:e3173cbf37a00651ca97ca03529085b7cbd6c43e43bf7daa2eed8ea135e98ff1",
+    "source_refs": [
+      "urn:sha256:1431d6933da89aa943d9a99208e5cdcc32996fe5d1febf50bba1510d76a98fa4",
+      "urn:sha256:b2b0a44ac752d0f271760cbd078ec48d79fcf150a2b7492bcd0c445bd843bc5d"
+    ]
+  },
+  "schema_version": "0.1.0",
+  "units": {
+    "eigenvalue": "dimensionless",
+    "frequency": "Hz",
+    "frequency_ratio": "dimensionless"
+  }
+}

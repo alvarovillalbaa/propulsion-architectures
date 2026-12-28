@@ -1,0 +1,130 @@
+{
+  "checker_sha256": "40e9e77951ffc88e1fbbb1c88476306d4423c631e3cc70eef28f6694bae21783",
+  "checks": [
+    {
+      "case": "drop_slot",
+      "rejected": true,
+      "structured_errors": [
+        {
+          "code": "load_shape_domain_refused",
+          "reason": "unaccepted whole study"
+        }
+      ]
+    },
+    {
+      "case": "drop_source",
+      "rejected": true,
+      "structured_errors": [
+        {
+          "code": "load_shape_domain_refused",
+          "reason": ""
+        }
+      ]
+    },
+    {
+      "case": "wrong_fixed_force",
+      "rejected": true,
+      "structured_errors": [
+        {
+          "code": "load_shape_domain_refused",
+          "reason": "independent source reconstruction differs"
+        }
+      ]
+    },
+    {
+      "case": "wrong_cubic_influence",
+      "rejected": true,
+      "structured_errors": [
+        {
+          "code": "load_shape_domain_refused",
+          "reason": "independent cubic identity differs"
+        }
+      ]
+    },
+    {
+      "case": "wrong_lower_bound",
+      "rejected": true,
+      "structured_errors": [
+        {
+          "code": "load_shape_domain_refused",
+          "reason": "independent displacement endpoints differ"
+        }
+      ]
+    },
+    {
+      "case": "wrong_extremal_support",
+      "rejected": true,
+      "structured_errors": [
+        {
+          "code": "load_shape_domain_refused",
+          "reason": "independent extremal interval construction differs"
+        }
+      ]
+    },
+    {
+      "case": "wrong_cap_applicability",
+      "rejected": true,
+      "structured_errors": [
+        {
+          "code": "load_shape_domain_refused",
+          "reason": "parent load cap applicability differs"
+        }
+      ]
+    },
+    {
+      "case": "claim_limit_attained",
+      "rejected": true,
+      "structured_errors": [
+        {
+          "code": "load_shape_domain_refused",
+          "reason": "ordinary-density limit mislabeled"
+        }
+      ]
+    },
+    {
+      "case": "erase_parent_exclusion",
+      "rejected": true,
+      "structured_errors": [
+        {
+          "code": "load_shape_domain_refused",
+          "reason": "slot source domain/centroid differs"
+        }
+      ]
+    },
+    {
+      "case": "wrong_convergence_bound",
+      "rejected": true,
+      "structured_errors": [
+        {
+          "code": "load_shape_domain_refused",
+          "reason": "quantitative convergence bound differs"
+        }
+      ]
+    },
+    {
+      "case": "claim_measurement",
+      "rejected": true,
+      "structured_errors": [
+        {
+          "code": "load_shape_domain_refused",
+          "reason": "whole-matrix boundary differs"
+        }
+      ]
+    },
+    {
+      "case": "claim_physical_bound",
+      "rejected": true,
+      "structured_errors": [
+        {
+          "code": "load_shape_domain_refused",
+          "reason": "whole-matrix boundary differs"
+        }
+      ]
+    }
+  ],
+  "complete_report_corruptions_refused": 12,
+  "positive_baseline_verified": true,
+  "scope": "Mutated in-memory whole reports are checked after trusted original file pins;tests domain refusal separately from raw-byte integrity.",
+  "status": "PASS",
+  "study_sha256": "5b0a3c861d3594f9874c04ed3e13ece27a0be2bbd108a54f2b0ddb797ea1ff87"
+}

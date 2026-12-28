@@ -1,0 +1,1782 @@
+{
+  "counts": {
+    "finite_density_approaches": 21,
+    "inherited_outside_domain_cases": 3,
+    "slots": 40,
+    "sources": 8,
+    "status_counts": {
+      "ATTAINED_DISTINCT_EXTREMA": 19,
+      "ATTAINED_UNIQUE_LOAD": 7,
+      "INFEASIBLE_CAP_MOMENTS": 2,
+      "SHARP_UNATTAINED_DENSITY_LIMITS": 7,
+      "UNIQUE_ZERO_LOAD": 5
+    }
+  },
+  "finite_density_limit_approaches": [
+    {
+      "cap_ratio": 16,
+      "case": "uniform",
+      "lower_error_bound_m": "2699999999999999973/183500800000000000000000",
+      "lower_excess_m": "2699999999999999973/367001600000000000000000",
+      "upper_deficit_m": "126899999999999998731/367001600000000000000000",
+      "upper_error_bound_m": "8099999999999999919/2867200000000000000000"
+    },
+    {
+      "cap_ratio": 256,
+      "case": "uniform",
+      "lower_error_bound_m": "2699999999999999973/46976204800000000000000000",
+      "lower_excess_m": "2699999999999999973/93952409600000000000000000",
+      "upper_deficit_m": "2070899999999999979291/93952409600000000000000000",
+      "upper_error_bound_m": "8099999999999999919/45875200000000000000000"
+    },
+    {
+      "cap_ratio": 4096,
+      "case": "uniform",
+      "lower_error_bound_m": "2699999999999999973/12025908428800000000000000000",
+      "lower_excess_m": "2699999999999999973/24051816857600000000000000000",
+      "upper_deficit_m": "33174899999999999668251/24051816857600000000000000000",
+      "upper_error_bound_m": "8099999999999999919/734003200000000000000000"
+    },
+    {
+      "cap_ratio": 16,
+      "case": "outward_triangular",
+      "lower_error_bound_m": "5400000000000000189/367001600000000000000000",
+      "lower_excess_m": "1800000000000000063/367001600000000000000000",
+      "upper_deficit_m": "2861844444444444544609/9175040000000000000000000",
+      "upper_error_bound_m": "16200000000000000567/5734400000000000000000"
+    },
+    {
+      "cap_ratio": 256,
+      "case": "outward_triangular",
+      "lower_error_bound_m": "5400000000000000189/93952409600000000000000000",
+      "lower_excess_m": "1800000000000000063/93952409600000000000000000",
+      "upper_deficit_m": "13311371177777778243675769/678806159360000000000000000000",
+      "upper_error_bound_m": "16200000000000000567/91750400000000000000000"
+    },
+    {
+      "cap_ratio": 4096,
+      "case": "outward_triangular",
+      "lower_error_bound_m": "5400000000000000189/24051816857600000000000000000",
+      "lower_excess_m": "1800000000000000063/24051816857600000000000000000",
+      "upper_deficit_m": "54947251040511113034264897529/44813946464501760000000000000000000",
+      "upper_error_bound_m": "16200000000000000567/1468006400000000000000000"
+    },
+    {
+      "cap_ratio": 16,
+      "case": "thin_outer_half",
+      "lower_error_bound_m": "2699999999999999973/5734400000000000000000",
+      "lower_excess_m": "11061899999999999889381/46976204800000000000000000",
+      "upper_deficit_m": "277346699999999997226533/46976204800000000000000000",
+      "upper_error_bound_m": "542699999999999994573/11468800000000000000000"
+    },
+    {
+      "cap_ratio": 256,
+      "case": "thin_outer_half",
+      "lower_error_bound_m": "2699999999999999973/1468006400000000000000000",
+      "lower_excess_m": "179541899999999998204581/192414534860800000000000000000",
+      "upper_deficit_m": "71127074699999999288729253/192414534860800000000000000000",
+      "upper_error_bound_m": "542699999999999994573/183500800000000000000000"
+    },
+    {
+      "cap_ratio": 4096,
+      "case": "thin_outer_half",
+      "lower_error_bound_m": "2699999999999999973/375809638400000000000000000",
+      "lower_excess_m": "2875221899999999971247781/788129934789836800000000000000000",
+      "upper_deficit_m": "18209901602699999817900983973/788129934789836800000000000000000",
+      "upper_error_bound_m": "542699999999999994573/2936012800000000000000000"
+    },
+    {
+      "cap_ratio": 16,
+      "case": "nasa_uniform",
+      "lower_error_bound_m": "2699999999999999973/181435974580283034828800",
+      "lower_excess_m": "2699999999999999973/362871949160566069657600",
+      "upper_deficit_m": "126899999999999998731/362871949160566069657600",
+      "upper_error_bound_m": "8099999999999999919/2834937102816922419200"
+    },
+    {
+      "cap_ratio": 256,
+      "case": "nasa_uniform",
+      "lower_error_bound_m": "2699999999999999973/46447609492552456916172800",
+      "lower_excess_m": "2699999999999999973/92895218985104913832345600",
+      "upper_deficit_m": "2070899999999999979291/92895218985104913832345600",
+      "upper_error_bound_m": "8099999999999999919/45358993645070758707200"
+    },
+    {
+      "cap_ratio": 4096,
+      "case": "nasa_uniform",
+      "lower_error_bound_m": "2699999999999999973/11890588030093428970540236800",
+      "lower_excess_m": "2699999999999999973/23781176060186857941080473600",
+      "upper_deficit_m": "33174899999999999668251/23781176060186857941080473600",
+      "upper_error_bound_m": "8099999999999999919/725743898321132139315200"
+    },
+    {
+      "cap_ratio": 16,
+      "case": "nasa_triangular",
+      "lower_error_bound_m": "5400000000000000189/362871949160566069657600",
+      "lower_excess_m": "1800000000000000063/362871949160566069657600",
+      "upper_deficit_m": "2861844444444444544609/9071798729014151741440000",
+      "upper_error_bound_m": "16200000000000000567/5669874205633844838400"
+    },
+    {
+      "cap_ratio": 256,
+      "case": "nasa_triangular",
+      "lower_error_bound_m": "5400000000000000189/92895218985104913832345600",
+      "lower_excess_m": "1800000000000000063/92895218985104913832345600",
+      "upper_deficit_m": "13311371177777778243675769/671167957167383002438696960000",
+      "upper_error_bound_m": "16200000000000000567/90717987290141517414400"
+    },
+    {
+      "cap_ratio": 4096,
+      "case": "nasa_triangular",
+      "lower_error_bound_m": "5400000000000000189/23781176060186857941080473600",
+      "lower_excess_m": "1800000000000000063/23781176060186857941080473600",
+      "upper_deficit_m": "54947251040511113034264897529/44309681764741658387269665423360000",
+      "upper_error_bound_m": "16200000000000000567/1451487796642264278630400"
+    },
+    {
+      "cap_ratio": 16,
+      "case": "outside_slenderness",
+      "lower_error_bound_m": "2699999999999999973/917504000000000000000000",
+      "lower_excess_m": "2699999999999999973/1835008000000000000000000",
+      "upper_deficit_m": "126899999999999998731/1835008000000000000000000",
+      "upper_error_bound_m": "8099999999999999919/14336000000000000000000"
+    },
+    {
+      "cap_ratio": 256,
+      "case": "outside_slenderness",
+      "lower_error_bound_m": "2699999999999999973/234881024000000000000000000",
+      "lower_excess_m": "2699999999999999973/469762048000000000000000000",
+      "upper_deficit_m": "2070899999999999979291/469762048000000000000000000",
+      "upper_error_bound_m": "8099999999999999919/229376000000000000000000"
+    },
+    {
+      "cap_ratio": 4096,
+      "case": "outside_slenderness",
+      "lower_error_bound_m": "2699999999999999973/60129542144000000000000000000",
+      "lower_excess_m": "2699999999999999973/120259084288000000000000000000",
+      "upper_deficit_m": "33174899999999999668251/120259084288000000000000000000",
+      "upper_error_bound_m": "8099999999999999919/3670016000000000000000000"
+    },
+    {
+      "cap_ratio": 16,
+      "case": "outside_small_deformation",
+      "lower_error_bound_m": "2699999999999999973/262144000000000000000",
+      "lower_excess_m": "2699999999999999973/524288000000000000000",
+      "upper_deficit_m": "126899999999999998731/524288000000000000000",
+      "upper_error_bound_m": "8099999999999999919/4096000000000000000"
+    },
+    {
+      "cap_ratio": 256,
+      "case": "outside_small_deformation",
+      "lower_error_bound_m": "2699999999999999973/67108864000000000000000",
+      "lower_excess_m": "2699999999999999973/134217728000000000000000",
+      "upper_deficit_m": "2070899999999999979291/134217728000000000000000",
+      "upper_error_bound_m": "8099999999999999919/65536000000000000000"
+    },
+    {
+      "cap_ratio": 4096,
+      "case": "outside_small_deformation",
+      "lower_error_bound_m": "2699999999999999973/17179869184000000000000000",
+      "lower_excess_m": "2699999999999999973/34359738368000000000000000",
+      "upper_deficit_m": "33174899999999999668251/34359738368000000000000000",
+      "upper_error_bound_m": "8099999999999999919/1048576000000000000000"
+    }
+  ],
+  "formal_proof_checker": false,
+  "freeze_sha256": "a0dc95de17fa547ed58e394e0920425b3b276d8aad35ade0a1fd7c730dc718ee",
+  "limits": [
+    "Load cap and parent geometry/loading remain authored;no identified aerodynamic distribution or density bound",
+    "All parent outside-domain labels remain;bounds certify the written operator only,not physical response",
+    "Partial NASA stiffness is a serialized reference value,not specimen calibration or qualified strength",
+    "No actual rotating-blade deflection bound,stress concentration,allowable,fatigue,flutter,material ranking or rotor qualification",
+    "No new source acquisition,measured specimen,independent holdout,native model or consumer admission",
+    "No aircraft,hardware,publication,operating authority or recovered-laptop merge",
+    "Source export and fresh installation remain storage-gated"
+  ],
+  "native_model_or_consumer_admitted": false,
+  "new_measurements": 0,
+  "operating_authority": "none",
+  "physical_deflection_bounds": false,
+  "slots": [
+    {
+      "cap_N_m": "11111111111111111/100000000000000",
+      "cap_ratio": "1",
+      "case": "uniform",
+      "centroid_m": "9/40",
+      "inherited_domain_status": "computed_within_declared_1D_domain",
+      "lower_load": [
+        {
+          "a": "0",
+          "b": "9/20",
+          "q0": "11111111111111111/100000000000000",
+          "q1": "11111111111111111/100000000000000"
+        }
+      ],
+      "lower_m": "8099999999999999919/716800000000000000000",
+      "occupied_length_m": "9/20",
+      "source_load_within_cap": true,
+      "status": "ATTAINED_UNIQUE_LOAD",
+      "total_lower_m": "8099999999999999919/716800000000000000000",
+      "total_upper_m": "8099999999999999919/716800000000000000000",
+      "upper_load": [
+        {
+          "a": "0",
+          "b": "9/20",
+          "q0": "11111111111111111/100000000000000",
+          "q1": "11111111111111111/100000000000000"
+        }
+      ],
+      "upper_m": "8099999999999999919/716800000000000000000"
+    },
+    {
+      "cap_N_m": "33333333333333333/200000000000000",
+      "cap_ratio": "3/2",
+      "case": "uniform",
+      "centroid_m": "9/40",
+      "inherited_domain_status": "computed_within_declared_1D_domain",
+      "lower_load": [
+        {
+          "a": "3/40",
+          "b": "3/8",
+          "q0": "33333333333333333/200000000000000",
+          "q1": "33333333333333333/200000000000000"
+        }
+      ],
+      "lower_m": "2099999999999999979/204800000000000000000",
+      "occupied_length_m": "3/10",
+      "source_load_within_cap": true,
+      "status": "ATTAINED_DISTINCT_EXTREMA",
+      "total_lower_m": "2099999999999999979/204800000000000000000",
+      "total_upper_m": "8699999999999999913/716800000000000000000",
+      "upper_load": [
+        {
+          "a": "0",
+          "b": "3/20",
+          "q0": "33333333333333333/200000000000000",
+          "q1": "33333333333333333/200000000000000"
+        },
+        {
+          "a": "3/10",
+          "b": "9/20",
+          "q0": "33333333333333333/200000000000000",
+          "q1": "33333333333333333/200000000000000"
+        }
+      ],
+      "upper_m": "8699999999999999913/716800000000000000000"
+    },
+    {
+      "cap_N_m": "11111111111111111/50000000000000",
+      "cap_ratio": "2",
+      "case": "uniform",
+      "centroid_m": "9/40",
+      "inherited_domain_status": "computed_within_declared_1D_domain",
+      "lower_load": [
+        {
+          "a": "9/80",
+          "b": "27/80",
+          "q0": "11111111111111111/50000000000000",
+          "q1": "11111111111111111/50000000000000"
+        }
+      ],
+      "lower_m": "8099999999999999919/819200000000000000000",
+      "occupied_length_m": "9/40",
+      "source_load_within_cap": true,
+      "status": "ATTAINED_DISTINCT_EXTREMA",
+      "total_lower_m": "8099999999999999919/819200000000000000000",
+      "total_upper_m": "72899999999999999271/5734400000000000000000",
+      "upper_load": [
+        {
+          "a": "0",
+          "b": "9/80",
+          "q0": "11111111111111111/50000000000000",
+          "q1": "11111111111111111/50000000000000"
+        },
+        {
+          "a": "27/80",
+          "b": "9/20",
+          "q0": "11111111111111111/50000000000000",
+          "q1": "11111111111111111/50000000000000"
+        }
+      ],
+      "upper_m": "72899999999999999271/5734400000000000000000"
+    },
+    {
+      "cap_N_m": "11111111111111111/25000000000000",
+      "cap_ratio": "4",
+      "case": "uniform",
+      "centroid_m": "9/40",
+      "inherited_domain_status": "computed_within_declared_1D_domain",
+      "lower_load": [
+        {
+          "a": "27/160",
+          "b": "9/32",
+          "q0": "11111111111111111/25000000000000",
+          "q1": "11111111111111111/25000000000000"
+        }
+      ],
+      "lower_m": "218699999999999997813/22937600000000000000000",
+      "occupied_length_m": "9/80",
+      "source_load_within_cap": true,
+      "status": "ATTAINED_DISTINCT_EXTREMA",
+      "total_lower_m": "218699999999999997813/22937600000000000000000",
+      "total_upper_m": "315899999999999996841/22937600000000000000000",
+      "upper_load": [
+        {
+          "a": "0",
+          "b": "9/160",
+          "q0": "11111111111111111/25000000000000",
+          "q1": "11111111111111111/25000000000000"
+        },
+        {
+          "a": "63/160",
+          "b": "9/20",
+          "q0": "11111111111111111/25000000000000",
+          "q1": "11111111111111111/25000000000000"
+        }
+      ],
+      "upper_m": "315899999999999996841/22937600000000000000000"
+    },
+    {
+      "cap_ratio": "unbounded",
+      "case": "uniform",
+      "centroid_m": "9/40",
+      "inherited_domain_status": "computed_within_declared_1D_domain",
+      "lower_m": "2699999999999999973/286720000000000000000",
+      "relaxed_lower_atoms": [
+        [
+          "9/40",
+          "99999999999999999/2000000000000000"
+        ]
+      ],
+      "relaxed_upper_atoms": [
+        [
+          "0",
+          "99999999999999999/4000000000000000"
+        ],
+        [
+          "9/20",
+          "99999999999999999/4000000000000000"
+        ]
+      ],
+      "source_load_within_cap": true,
+      "status": "SHARP_UNATTAINED_DENSITY_LIMITS",
+      "total_lower_m": "2699999999999999973/286720000000000000000",
+      "total_upper_m": "2699999999999999973/179200000000000000000",
+      "upper_m": "2699999999999999973/179200000000000000000"
+    },
+    {
+      "allowed_centroid_m": [
+        "9/40",
+        "9/40"
+      ],
+      "cap_N_m": "22222222222222223/200000000000000",
+      "cap_ratio": "1",
+      "case": "outward_triangular",
+      "centroid_m": "3/10",
+      "inherited_domain_status": "computed_within_declared_1D_domain",
+      "occupied_length_m": "9/20",
+      "status": "INFEASIBLE_CAP_MOMENTS"
+    },
+    {
+      "cap_N_m": "66666666666666669/400000000000000",
+      "cap_ratio": "3/2",
+      "case": "outward_triangular",
+      "centroid_m": "3/10",
+      "inherited_domain_status": "computed_within_declared_1D_domain",
+      "lower_load": [
+        {
+          "a": "3/20",
+          "b": "9/20",
+          "q0": "66666666666666669/400000000000000",
+          "q1": "66666666666666669/400000000000000"
+        }
+      ],
+      "lower_m": "5800000000000000203/358400000000000000000",
+      "occupied_length_m": "3/10",
+      "source_load_within_cap": false,
+      "status": "ATTAINED_UNIQUE_LOAD",
+      "total_lower_m": "5800000000000000203/358400000000000000000",
+      "total_upper_m": "5800000000000000203/358400000000000000000",
+      "upper_load": [
+        {
+          "a": "3/20",
+          "b": "9/20",
+          "q0": "66666666666666669/400000000000000",
+          "q1": "66666666666666669/400000000000000"
+        }
+      ],
+      "upper_m": "5800000000000000203/358400000000000000000"
+    },
+    {
+      "cap_N_m": "22222222222222223/100000000000000",
+      "cap_ratio": "2",
+      "case": "outward_triangular",
+      "centroid_m": "3/10",
+      "inherited_domain_status": "computed_within_declared_1D_domain",
+      "lower_load": [
+        {
+          "a": "3/16",
+          "b": "33/80",
+          "q0": "22222222222222223/100000000000000",
+          "q1": "22222222222222223/100000000000000"
+        }
+      ],
+      "lower_m": "91400000000000003199/5734400000000000000000",
+      "occupied_length_m": "9/40",
+      "source_load_within_cap": true,
+      "status": "ATTAINED_DISTINCT_EXTREMA",
+      "total_lower_m": "91400000000000003199/5734400000000000000000",
+      "total_upper_m": "50200000000000001757/2867200000000000000000",
+      "upper_load": [
+        {
+          "a": "0",
+          "b": "3/80",
+          "q0": "22222222222222223/100000000000000",
+          "q1": "22222222222222223/100000000000000"
+        },
+        {
+          "a": "21/80",
+          "b": "9/20",
+          "q0": "22222222222222223/100000000000000",
+          "q1": "22222222222222223/100000000000000"
+        }
+      ],
+      "upper_m": "50200000000000001757/2867200000000000000000"
+    },
+    {
+      "cap_N_m": "22222222222222223/50000000000000",
+      "cap_ratio": "4",
+      "case": "outward_triangular",
+      "centroid_m": "3/10",
+      "inherited_domain_status": "computed_within_declared_1D_domain",
+      "lower_load": [
+        {
+          "a": "39/160",
+          "b": "57/160",
+          "q0": "22222222222222223/50000000000000",
+          "q1": "22222222222222223/50000000000000"
+        }
+      ],
+      "lower_m": "360200000000000012607/22937600000000000000000",
+      "occupied_length_m": "9/80",
+      "source_load_within_cap": true,
+      "status": "ATTAINED_DISTINCT_EXTREMA",
+      "total_lower_m": "360200000000000012607/22937600000000000000000",
+      "total_upper_m": "432422222222222237357/22937600000000000000000",
+      "upper_load": [
+        {
+          "a": "0",
+          "b": "1/32",
+          "q0": "22222222222222223/50000000000000",
+          "q1": "22222222222222223/50000000000000"
+        },
+        {
+          "a": "59/160",
+          "b": "9/20",
+          "q0": "22222222222222223/50000000000000",
+          "q1": "22222222222222223/50000000000000"
+        }
+      ],
+      "upper_m": "432422222222222237357/22937600000000000000000"
+    },
+    {
+      "cap_ratio": "unbounded",
+      "case": "outward_triangular",
+      "centroid_m": "3/10",
+      "inherited_domain_status": "computed_within_declared_1D_domain",
+      "lower_m": "200000000000000007/12800000000000000000",
+      "relaxed_lower_atoms": [
+        [
+          "3/10",
+          "200000000000000007/4000000000000000"
+        ]
+      ],
+      "relaxed_upper_atoms": [
+        [
+          "0",
+          "66666666666666669/4000000000000000"
+        ],
+        [
+          "9/20",
+          "66666666666666669/2000000000000000"
+        ]
+      ],
+      "source_load_within_cap": true,
+      "status": "SHARP_UNATTAINED_DENSITY_LIMITS",
+      "total_lower_m": "200000000000000007/12800000000000000000",
+      "total_upper_m": "1800000000000000063/89600000000000000000",
+      "upper_m": "1800000000000000063/89600000000000000000"
+    },
+    {
+      "cap_N_m": "11111111111111111/100000000000000",
+      "cap_ratio": "1",
+      "case": "thin_outer_half",
+      "centroid_m": "9/40",
+      "inherited_domain_status": "outside_declared_1D_domain",
+      "lower_load": [
+        {
+          "a": "0",
+          "b": "9/20",
+          "q0": "11111111111111111/100000000000000",
+          "q1": "11111111111111111/100000000000000"
+        }
+      ],
+      "lower_m": "639899999999999993601/11468800000000000000000",
+      "occupied_length_m": "9/20",
+      "source_load_within_cap": true,
+      "status": "ATTAINED_UNIQUE_LOAD",
+      "total_lower_m": "639899999999999993601/11468800000000000000000",
+      "total_upper_m": "639899999999999993601/11468800000000000000000",
+      "upper_load": [
+        {
+          "a": "0",
+          "b": "9/20",
+          "q0": "11111111111111111/100000000000000",
+          "q1": "11111111111111111/100000000000000"
+        }
+      ],
+      "upper_m": "639899999999999993601/11468800000000000000000"
+    },
+    {
+      "cap_N_m": "33333333333333333/200000000000000",
+      "cap_ratio": "3/2",
+      "case": "thin_outer_half",
+      "centroid_m": "9/40",
+      "inherited_domain_status": "outside_declared_1D_domain",
+      "lower_load": [
+        {
+          "a": "3/40",
+          "b": "3/8",
+          "q0": "33333333333333333/200000000000000",
+          "q1": "33333333333333333/200000000000000"
+        }
+      ],
+      "lower_m": "3299999999999999967/102400000000000000000",
+      "occupied_length_m": "3/10",
+      "source_load_within_cap": true,
+      "status": "ATTAINED_DISTINCT_EXTREMA",
+      "total_lower_m": "3299999999999999967/102400000000000000000",
+      "total_upper_m": "8699999999999999913/114688000000000000000",
+      "upper_load": [
+        {
+          "a": "0",
+          "b": "3/20",
+          "q0": "33333333333333333/200000000000000",
+          "q1": "33333333333333333/200000000000000"
+        },
+        {
+          "a": "3/10",
+          "b": "9/20",
+          "q0": "33333333333333333/200000000000000",
+          "q1": "33333333333333333/200000000000000"
+        }
+      ],
+      "upper_m": "8699999999999999913/114688000000000000000"
+    },
+    {
+      "cap_N_m": "11111111111111111/50000000000000",
+      "cap_ratio": "2",
+      "case": "thin_outer_half",
+      "centroid_m": "9/40",
+      "inherited_domain_status": "outside_declared_1D_domain",
+      "lower_load": [
+        {
+          "a": "9/80",
+          "b": "27/80",
+          "q0": "11111111111111111/50000000000000",
+          "q1": "11111111111111111/50000000000000"
+        }
+      ],
+      "lower_m": "299699999999999997003/13107200000000000000000",
+      "occupied_length_m": "9/40",
+      "source_load_within_cap": true,
+      "status": "ATTAINED_DISTINCT_EXTREMA",
+      "total_lower_m": "299699999999999997003/13107200000000000000000",
+      "total_upper_m": "1628099999999999983719/18350080000000000000000",
+      "upper_load": [
+        {
+          "a": "0",
+          "b": "9/80",
+          "q0": "11111111111111111/50000000000000",
+          "q1": "11111111111111111/50000000000000"
+        },
+        {
+          "a": "27/80",
+          "b": "9/20",
+          "q0": "11111111111111111/50000000000000",
+          "q1": "11111111111111111/50000000000000"
+        }
+      ],
+      "upper_m": "1628099999999999983719/18350080000000000000000"
+    },
+    {
+      "cap_N_m": "11111111111111111/25000000000000",
+      "cap_ratio": "4",
+      "case": "thin_outer_half",
+      "centroid_m": "9/40",
+      "inherited_domain_status": "outside_declared_1D_domain",
+      "lower_load": [
+        {
+          "a": "27/160",
+          "b": "9/32",
+          "q0": "11111111111111111/25000000000000",
+          "q1": "11111111111111111/25000000000000"
+        }
+      ],
+      "lower_m": "9549899999999999904501/734003200000000000000000",
+      "occupied_length_m": "9/80",
+      "source_load_within_cap": true,
+      "status": "ATTAINED_DISTINCT_EXTREMA",
+      "total_lower_m": "9549899999999999904501/734003200000000000000000",
+      "total_upper_m": "16208099999999999837919/146800640000000000000000",
+      "upper_load": [
+        {
+          "a": "0",
+          "b": "9/160",
+          "q0": "11111111111111111/25000000000000",
+          "q1": "11111111111111111/25000000000000"
+        },
+        {
+          "a": "63/160",
+          "b": "9/20",
+          "q0": "11111111111111111/25000000000000",
+          "q1": "11111111111111111/25000000000000"
+        }
+      ],
+      "upper_m": "16208099999999999837919/146800640000000000000000"
+    },
+    {
+      "cap_ratio": "unbounded",
+      "case": "thin_outer_half",
+      "centroid_m": "9/40",
+      "inherited_domain_status": "outside_declared_1D_domain",
+      "lower_m": "2699999999999999973/286720000000000000000",
+      "relaxed_lower_atoms": [
+        [
+          "9/40",
+          "99999999999999999/2000000000000000"
+        ]
+      ],
+      "relaxed_upper_atoms": [
+        [
+          "0",
+          "99999999999999999/4000000000000000"
+        ],
+        [
+          "9/20",
+          "99999999999999999/4000000000000000"
+        ]
+      ],
+      "source_load_within_cap": true,
+      "status": "SHARP_UNATTAINED_DENSITY_LIMITS",
+      "total_lower_m": "2699999999999999973/286720000000000000000",
+      "total_upper_m": "191699999999999998083/1433600000000000000000",
+      "upper_m": "191699999999999998083/1433600000000000000000"
+    },
+    {
+      "cap_N_m": "11111111111111111/100000000000000",
+      "cap_ratio": "1",
+      "case": "nasa_uniform",
+      "centroid_m": "9/40",
+      "inherited_domain_status": "computed_within_declared_1D_domain",
+      "lower_load": [
+        {
+          "a": "0",
+          "b": "9/20",
+          "q0": "11111111111111111/100000000000000",
+          "q1": "11111111111111111/100000000000000"
+        }
+      ],
+      "lower_m": "8099999999999999919/708734275704230604800",
+      "occupied_length_m": "9/20",
+      "source_load_within_cap": true,
+      "status": "ATTAINED_UNIQUE_LOAD",
+      "total_lower_m": "8099999999999999919/708734275704230604800",
+      "total_upper_m": "8099999999999999919/708734275704230604800",
+      "upper_load": [
+        {
+          "a": "0",
+          "b": "9/20",
+          "q0": "11111111111111111/100000000000000",
+          "q1": "11111111111111111/100000000000000"
+        }
+      ],
+      "upper_m": "8099999999999999919/708734275704230604800"
+    },
+    {
+      "cap_N_m": "33333333333333333/200000000000000",
+      "cap_ratio": "3/2",
+      "case": "nasa_uniform",
+      "centroid_m": "9/40",
+      "inherited_domain_status": "computed_within_declared_1D_domain",
+      "lower_load": [
+        {
+          "a": "3/40",
+          "b": "3/8",
+          "q0": "33333333333333333/200000000000000",
+          "q1": "33333333333333333/200000000000000"
+        }
+      ],
+      "lower_m": "14699999999999999853/1417468551408461209600",
+      "occupied_length_m": "3/10",
+      "source_load_within_cap": true,
+      "status": "ATTAINED_DISTINCT_EXTREMA",
+      "total_lower_m": "14699999999999999853/1417468551408461209600",
+      "total_upper_m": "8699999999999999913/708734275704230604800",
+      "upper_load": [
+        {
+          "a": "0",
+          "b": "3/20",
+          "q0": "33333333333333333/200000000000000",
+          "q1": "33333333333333333/200000000000000"
+        },
+        {
+          "a": "3/10",
+          "b": "9/20",
+          "q0": "33333333333333333/200000000000000",
+          "q1": "33333333333333333/200000000000000"
+        }
+      ],
+      "upper_m": "8699999999999999913/708734275704230604800"
+    },
+    {
+      "cap_N_m": "11111111111111111/50000000000000",
+      "cap_ratio": "2",
+      "case": "nasa_uniform",
+      "centroid_m": "9/40",
+      "inherited_domain_status": "computed_within_declared_1D_domain",
+      "lower_load": [
+        {
+          "a": "9/80",
+          "b": "27/80",
+          "q0": "11111111111111111/50000000000000",
+          "q1": "11111111111111111/50000000000000"
+        }
+      ],
+      "lower_m": "56699999999999999433/5669874205633844838400",
+      "occupied_length_m": "9/40",
+      "source_load_within_cap": true,
+      "status": "ATTAINED_DISTINCT_EXTREMA",
+      "total_lower_m": "56699999999999999433/5669874205633844838400",
+      "total_upper_m": "72899999999999999271/5669874205633844838400",
+      "upper_load": [
+        {
+          "a": "0",
+          "b": "9/80",
+          "q0": "11111111111111111/50000000000000",
+          "q1": "11111111111111111/50000000000000"
+        },
+        {
+          "a": "27/80",
+          "b": "9/20",
+          "q0": "11111111111111111/50000000000000",
+          "q1": "11111111111111111/50000000000000"
+        }
+      ],
+      "upper_m": "72899999999999999271/5669874205633844838400"
+    },
+    {
+      "cap_N_m": "11111111111111111/25000000000000",
+      "cap_ratio": "4",
+      "case": "nasa_uniform",
+      "centroid_m": "9/40",
+      "inherited_domain_status": "computed_within_declared_1D_domain",
+      "lower_load": [
+        {
+          "a": "27/160",
+          "b": "9/32",
+          "q0": "11111111111111111/25000000000000",
+          "q1": "11111111111111111/25000000000000"
+        }
+      ],
+      "lower_m": "218699999999999997813/22679496822535379353600",
+      "occupied_length_m": "9/80",
+      "source_load_within_cap": true,
+      "status": "ATTAINED_DISTINCT_EXTREMA",
+      "total_lower_m": "218699999999999997813/22679496822535379353600",
+      "total_upper_m": "315899999999999996841/22679496822535379353600",
+      "upper_load": [
+        {
+          "a": "0",
+          "b": "9/160",
+          "q0": "11111111111111111/25000000000000",
+          "q1": "11111111111111111/25000000000000"
+        },
+        {
+          "a": "63/160",
+          "b": "9/20",
+          "q0": "11111111111111111/25000000000000",
+          "q1": "11111111111111111/25000000000000"
+        }
+      ],
+      "upper_m": "315899999999999996841/22679496822535379353600"
+    },
+    {
+      "cap_ratio": "unbounded",
+      "case": "nasa_uniform",
+      "centroid_m": "9/40",
+      "inherited_domain_status": "computed_within_declared_1D_domain",
+      "lower_m": "2699999999999999973/283493710281692241920",
+      "relaxed_lower_atoms": [
+        [
+          "9/40",
+          "99999999999999999/2000000000000000"
+        ]
+      ],
+      "relaxed_upper_atoms": [
+        [
+          "0",
+          "99999999999999999/4000000000000000"
+        ],
+        [
+          "9/20",
+          "99999999999999999/4000000000000000"
+        ]
+      ],
+      "source_load_within_cap": true,
+      "status": "SHARP_UNATTAINED_DENSITY_LIMITS",
+      "total_lower_m": "2699999999999999973/283493710281692241920",
+      "total_upper_m": "2699999999999999973/177183568926057651200",
+      "upper_m": "2699999999999999973/177183568926057651200"
+    },
+    {
+      "allowed_centroid_m": [
+        "9/40",
+        "9/40"
+      ],
+      "cap_N_m": "22222222222222223/200000000000000",
+      "cap_ratio": "1",
+      "case": "nasa_triangular",
+      "centroid_m": "3/10",
+      "inherited_domain_status": "computed_within_declared_1D_domain",
+      "occupied_length_m": "9/20",
+      "status": "INFEASIBLE_CAP_MOMENTS"
+    },
+    {
+      "cap_N_m": "66666666666666669/400000000000000",
+      "cap_ratio": "3/2",
+      "case": "nasa_triangular",
+      "centroid_m": "3/10",
+      "inherited_domain_status": "computed_within_declared_1D_domain",
+      "lower_load": [
+        {
+          "a": "3/20",
+          "b": "9/20",
+          "q0": "66666666666666669/400000000000000",
+          "q1": "66666666666666669/400000000000000"
+        }
+      ],
+      "lower_m": "5800000000000000203/354367137852115302400",
+      "occupied_length_m": "3/10",
+      "source_load_within_cap": false,
+      "status": "ATTAINED_UNIQUE_LOAD",
+      "total_lower_m": "5800000000000000203/354367137852115302400",
+      "total_upper_m": "5800000000000000203/354367137852115302400",
+      "upper_load": [
+        {
+          "a": "3/20",
+          "b": "9/20",
+          "q0": "66666666666666669/400000000000000",
+          "q1": "66666666666666669/400000000000000"
+        }
+      ],
+      "upper_m": "5800000000000000203/354367137852115302400"
+    },
+    {
+      "cap_N_m": "22222222222222223/100000000000000",
+      "cap_ratio": "2",
+      "case": "nasa_triangular",
+      "centroid_m": "3/10",
+      "inherited_domain_status": "computed_within_declared_1D_domain",
+      "lower_load": [
+        {
+          "a": "3/16",
+          "b": "33/80",
+          "q0": "22222222222222223/100000000000000",
+          "q1": "22222222222222223/100000000000000"
+        }
+      ],
+      "lower_m": "91400000000000003199/5669874205633844838400",
+      "occupied_length_m": "9/40",
+      "source_load_within_cap": true,
+      "status": "ATTAINED_DISTINCT_EXTREMA",
+      "total_lower_m": "91400000000000003199/5669874205633844838400",
+      "total_upper_m": "50200000000000001757/2834937102816922419200",
+      "upper_load": [
+        {
+          "a": "0",
+          "b": "3/80",
+          "q0": "22222222222222223/100000000000000",
+          "q1": "22222222222222223/100000000000000"
+        },
+        {
+          "a": "21/80",
+          "b": "9/20",
+          "q0": "22222222222222223/100000000000000",
+          "q1": "22222222222222223/100000000000000"
+        }
+      ],
+      "upper_m": "50200000000000001757/2834937102816922419200"
+    },
+    {
+      "cap_N_m": "22222222222222223/50000000000000",
+      "cap_ratio": "4",
+      "case": "nasa_triangular",
+      "centroid_m": "3/10",
+      "inherited_domain_status": "computed_within_declared_1D_domain",
+      "lower_load": [
+        {
+          "a": "39/160",
+          "b": "57/160",
+          "q0": "22222222222222223/50000000000000",
+          "q1": "22222222222222223/50000000000000"
+        }
+      ],
+      "lower_m": "360200000000000012607/22679496822535379353600",
+      "occupied_length_m": "9/80",
+      "source_load_within_cap": true,
+      "status": "ATTAINED_DISTINCT_EXTREMA",
+      "total_lower_m": "360200000000000012607/22679496822535379353600",
+      "total_upper_m": "432422222222222237357/22679496822535379353600",
+      "upper_load": [
+        {
+          "a": "0",
+          "b": "1/32",
+          "q0": "22222222222222223/50000000000000",
+          "q1": "22222222222222223/50000000000000"
+        },
+        {
+          "a": "59/160",
+          "b": "9/20",
+          "q0": "22222222222222223/50000000000000",
+          "q1": "22222222222222223/50000000000000"
+        }
+      ],
+      "upper_m": "432422222222222237357/22679496822535379353600"
+    },
+    {
+      "cap_ratio": "unbounded",
+      "case": "nasa_triangular",
+      "centroid_m": "3/10",
+      "inherited_domain_status": "computed_within_declared_1D_domain",
+      "lower_m": "1400000000000000049/88591784463028825600",
+      "relaxed_lower_atoms": [
+        [
+          "3/10",
+          "200000000000000007/4000000000000000"
+        ]
+      ],
+      "relaxed_upper_atoms": [
+        [
+          "0",
+          "66666666666666669/4000000000000000"
+        ],
+        [
+          "9/20",
+          "66666666666666669/2000000000000000"
+        ]
+      ],
+      "source_load_within_cap": true,
+      "status": "SHARP_UNATTAINED_DENSITY_LIMITS",
+      "total_lower_m": "1400000000000000049/88591784463028825600",
+      "total_upper_m": "1800000000000000063/88591784463028825600",
+      "upper_m": "1800000000000000063/88591784463028825600"
+    },
+    {
+      "cap_ratio": "1",
+      "case": "nasa_inertial_only",
+      "inherited_domain_status": "computed_within_declared_1D_domain",
+      "lower_load": [],
+      "lower_m": "0",
+      "source_load_within_cap": true,
+      "status": "UNIQUE_ZERO_LOAD",
+      "total_lower_m": "2948403522737138841/1771835689260576512000",
+      "total_upper_m": "2948403522737138841/1771835689260576512000",
+      "upper_load": [],
+      "upper_m": "0"
+    },
+    {
+      "cap_ratio": "3/2",
+      "case": "nasa_inertial_only",
+      "inherited_domain_status": "computed_within_declared_1D_domain",
+      "lower_load": [],
+      "lower_m": "0",
+      "source_load_within_cap": true,
+      "status": "UNIQUE_ZERO_LOAD",
+      "total_lower_m": "2948403522737138841/1771835689260576512000",
+      "total_upper_m": "2948403522737138841/1771835689260576512000",
+      "upper_load": [],
+      "upper_m": "0"
+    },
+    {
+      "cap_ratio": "2",
+      "case": "nasa_inertial_only",
+      "inherited_domain_status": "computed_within_declared_1D_domain",
+      "lower_load": [],
+      "lower_m": "0",
+      "source_load_within_cap": true,
+      "status": "UNIQUE_ZERO_LOAD",
+      "total_lower_m": "2948403522737138841/1771835689260576512000",
+      "total_upper_m": "2948403522737138841/1771835689260576512000",
+      "upper_load": [],
+      "upper_m": "0"
+    },
+    {
+      "cap_ratio": "4",
+      "case": "nasa_inertial_only",
+      "inherited_domain_status": "computed_within_declared_1D_domain",
+      "lower_load": [],
+      "lower_m": "0",
+      "source_load_within_cap": true,
+      "status": "UNIQUE_ZERO_LOAD",
+      "total_lower_m": "2948403522737138841/1771835689260576512000",
+      "total_upper_m": "2948403522737138841/1771835689260576512000",
+      "upper_load": [],
+      "upper_m": "0"
+    },
+    {
+      "cap_ratio": "unbounded",
+      "case": "nasa_inertial_only",
+      "inherited_domain_status": "computed_within_declared_1D_domain",
+      "lower_load": [],
+      "lower_m": "0",
+      "source_load_within_cap": true,
+      "status": "UNIQUE_ZERO_LOAD",
+      "total_lower_m": "2948403522737138841/1771835689260576512000",
+      "total_upper_m": "2948403522737138841/1771835689260576512000",
+      "upper_load": [],
+      "upper_m": "0"
+    },
+    {
+      "cap_N_m": "11111111111111111/100000000000000",
+      "cap_ratio": "1",
+      "case": "outside_slenderness",
+      "centroid_m": "9/40",
+      "inherited_domain_status": "outside_declared_1D_domain",
+      "lower_load": [
+        {
+          "a": "0",
+          "b": "9/20",
+          "q0": "11111111111111111/100000000000000",
+          "q1": "11111111111111111/100000000000000"
+        }
+      ],
+      "lower_m": "8099999999999999919/3584000000000000000000",
+      "occupied_length_m": "9/20",
+      "source_load_within_cap": true,
+      "status": "ATTAINED_UNIQUE_LOAD",
+      "total_lower_m": "8099999999999999919/3584000000000000000000",
+      "total_upper_m": "8099999999999999919/3584000000000000000000",
+      "upper_load": [
+        {
+          "a": "0",
+          "b": "9/20",
+          "q0": "11111111111111111/100000000000000",
+          "q1": "11111111111111111/100000000000000"
+        }
+      ],
+      "upper_m": "8099999999999999919/3584000000000000000000"
+    },
+    {
+      "cap_N_m": "33333333333333333/200000000000000",
+      "cap_ratio": "3/2",
+      "case": "outside_slenderness",
+      "centroid_m": "9/40",
+      "inherited_domain_status": "outside_declared_1D_domain",
+      "lower_load": [
+        {
+          "a": "3/40",
+          "b": "3/8",
+          "q0": "33333333333333333/200000000000000",
+          "q1": "33333333333333333/200000000000000"
+        }
+      ],
+      "lower_m": "2099999999999999979/1024000000000000000000",
+      "occupied_length_m": "3/10",
+      "source_load_within_cap": true,
+      "status": "ATTAINED_DISTINCT_EXTREMA",
+      "total_lower_m": "2099999999999999979/1024000000000000000000",
+      "total_upper_m": "8699999999999999913/3584000000000000000000",
+      "upper_load": [
+        {
+          "a": "0",
+          "b": "3/20",
+          "q0": "33333333333333333/200000000000000",
+          "q1": "33333333333333333/200000000000000"
+        },
+        {
+          "a": "3/10",
+          "b": "9/20",
+          "q0": "33333333333333333/200000000000000",
+          "q1": "33333333333333333/200000000000000"
+        }
+      ],
+      "upper_m": "8699999999999999913/3584000000000000000000"
+    },
+    {
+      "cap_N_m": "11111111111111111/50000000000000",
+      "cap_ratio": "2",
+      "case": "outside_slenderness",
+      "centroid_m": "9/40",
+      "inherited_domain_status": "outside_declared_1D_domain",
+      "lower_load": [
+        {
+          "a": "9/80",
+          "b": "27/80",
+          "q0": "11111111111111111/50000000000000",
+          "q1": "11111111111111111/50000000000000"
+        }
+      ],
+      "lower_m": "8099999999999999919/4096000000000000000000",
+      "occupied_length_m": "9/40",
+      "source_load_within_cap": true,
+      "status": "ATTAINED_DISTINCT_EXTREMA",
+      "total_lower_m": "8099999999999999919/4096000000000000000000",
+      "total_upper_m": "72899999999999999271/28672000000000000000000",
+      "upper_load": [
+        {
+          "a": "0",
+          "b": "9/80",
+          "q0": "11111111111111111/50000000000000",
+          "q1": "11111111111111111/50000000000000"
+        },
+        {
+          "a": "27/80",
+          "b": "9/20",
+          "q0": "11111111111111111/50000000000000",
+          "q1": "11111111111111111/50000000000000"
+        }
+      ],
+      "upper_m": "72899999999999999271/28672000000000000000000"
+    },
+    {
+      "cap_N_m": "11111111111111111/25000000000000",
+      "cap_ratio": "4",
+      "case": "outside_slenderness",
+      "centroid_m": "9/40",
+      "inherited_domain_status": "outside_declared_1D_domain",
+      "lower_load": [
+        {
+          "a": "27/160",
+          "b": "9/32",
+          "q0": "11111111111111111/25000000000000",
+          "q1": "11111111111111111/25000000000000"
+        }
+      ],
+      "lower_m": "218699999999999997813/114688000000000000000000",
+      "occupied_length_m": "9/80",
+      "source_load_within_cap": true,
+      "status": "ATTAINED_DISTINCT_EXTREMA",
+      "total_lower_m": "218699999999999997813/114688000000000000000000",
+      "total_upper_m": "315899999999999996841/114688000000000000000000",
+      "upper_load": [
+        {
+          "a": "0",
+          "b": "9/160",
+          "q0": "11111111111111111/25000000000000",
+          "q1": "11111111111111111/25000000000000"
+        },
+        {
+          "a": "63/160",
+          "b": "9/20",
+          "q0": "11111111111111111/25000000000000",
+          "q1": "11111111111111111/25000000000000"
+        }
+      ],
+      "upper_m": "315899999999999996841/114688000000000000000000"
+    },
+    {
+      "cap_ratio": "unbounded",
+      "case": "outside_slenderness",
+      "centroid_m": "9/40",
+      "inherited_domain_status": "outside_declared_1D_domain",
+      "lower_m": "2699999999999999973/1433600000000000000000",
+      "relaxed_lower_atoms": [
+        [
+          "9/40",
+          "99999999999999999/2000000000000000"
+        ]
+      ],
+      "relaxed_upper_atoms": [
+        [
+          "0",
+          "99999999999999999/4000000000000000"
+        ],
+        [
+          "9/20",
+          "99999999999999999/4000000000000000"
+        ]
+      ],
+      "source_load_within_cap": true,
+      "status": "SHARP_UNATTAINED_DENSITY_LIMITS",
+      "total_lower_m": "2699999999999999973/1433600000000000000000",
+      "total_upper_m": "2699999999999999973/896000000000000000000",
+      "upper_m": "2699999999999999973/896000000000000000000"
+    },
+    {
+      "cap_N_m": "11111111111111111/100000000000000",
+      "cap_ratio": "1",
+      "case": "outside_small_deformation",
+      "centroid_m": "9/40",
+      "inherited_domain_status": "outside_declared_1D_domain",
+      "lower_load": [
+        {
+          "a": "0",
+          "b": "9/20",
+          "q0": "11111111111111111/100000000000000",
+          "q1": "11111111111111111/100000000000000"
+        }
+      ],
+      "lower_m": "8099999999999999919/1024000000000000000",
+      "occupied_length_m": "9/20",
+      "source_load_within_cap": true,
+      "status": "ATTAINED_UNIQUE_LOAD",
+      "total_lower_m": "8099999999999999919/1024000000000000000",
+      "total_upper_m": "8099999999999999919/1024000000000000000",
+      "upper_load": [
+        {
+          "a": "0",
+          "b": "9/20",
+          "q0": "11111111111111111/100000000000000",
+          "q1": "11111111111111111/100000000000000"
+        }
+      ],
+      "upper_m": "8099999999999999919/1024000000000000000"
+    },
+    {
+      "cap_N_m": "33333333333333333/200000000000000",
+      "cap_ratio": "3/2",
+      "case": "outside_small_deformation",
+      "centroid_m": "9/40",
+      "inherited_domain_status": "outside_declared_1D_domain",
+      "lower_load": [
+        {
+          "a": "3/40",
+          "b": "3/8",
+          "q0": "33333333333333333/200000000000000",
+          "q1": "33333333333333333/200000000000000"
+        }
+      ],
+      "lower_m": "14699999999999999853/2048000000000000000",
+      "occupied_length_m": "3/10",
+      "source_load_within_cap": true,
+      "status": "ATTAINED_DISTINCT_EXTREMA",
+      "total_lower_m": "14699999999999999853/2048000000000000000",
+      "total_upper_m": "8699999999999999913/1024000000000000000",
+      "upper_load": [
+        {
+          "a": "0",
+          "b": "3/20",
+          "q0": "33333333333333333/200000000000000",
+          "q1": "33333333333333333/200000000000000"
+        },
+        {
+          "a": "3/10",
+          "b": "9/20",
+          "q0": "33333333333333333/200000000000000",
+          "q1": "33333333333333333/200000000000000"
+        }
+      ],
+      "upper_m": "8699999999999999913/1024000000000000000"
+    },
+    {
+      "cap_N_m": "11111111111111111/50000000000000",
+      "cap_ratio": "2",
+      "case": "outside_small_deformation",
+      "centroid_m": "9/40",
+      "inherited_domain_status": "outside_declared_1D_domain",
+      "lower_load": [
+        {
+          "a": "9/80",
+          "b": "27/80",
+          "q0": "11111111111111111/50000000000000",
+          "q1": "11111111111111111/50000000000000"
+        }
+      ],
+      "lower_m": "56699999999999999433/8192000000000000000",
+      "occupied_length_m": "9/40",
+      "source_load_within_cap": true,
+      "status": "ATTAINED_DISTINCT_EXTREMA",
+      "total_lower_m": "56699999999999999433/8192000000000000000",
+      "total_upper_m": "72899999999999999271/8192000000000000000",
+      "upper_load": [
+        {
+          "a": "0",
+          "b": "9/80",
+          "q0": "11111111111111111/50000000000000",
+          "q1": "11111111111111111/50000000000000"
+        },
+        {
+          "a": "27/80",
+          "b": "9/20",
+          "q0": "11111111111111111/50000000000000",
+          "q1": "11111111111111111/50000000000000"
+        }
+      ],
+      "upper_m": "72899999999999999271/8192000000000000000"
+    },
+    {
+      "cap_N_m": "11111111111111111/25000000000000",
+      "cap_ratio": "4",
+      "case": "outside_small_deformation",
+      "centroid_m": "9/40",
+      "inherited_domain_status": "outside_declared_1D_domain",
+      "lower_load": [
+        {
+          "a": "27/160",
+          "b": "9/32",
+          "q0": "11111111111111111/25000000000000",
+          "q1": "11111111111111111/25000000000000"
+        }
+      ],
+      "lower_m": "218699999999999997813/32768000000000000000",
+      "occupied_length_m": "9/80",
+      "source_load_within_cap": true,
+      "status": "ATTAINED_DISTINCT_EXTREMA",
+      "total_lower_m": "218699999999999997813/32768000000000000000",
+      "total_upper_m": "315899999999999996841/32768000000000000000",
+      "upper_load": [
+        {
+          "a": "0",
+          "b": "9/160",
+          "q0": "11111111111111111/25000000000000",
+          "q1": "11111111111111111/25000000000000"
+        },
+        {
+          "a": "63/160",
+          "b": "9/20",
+          "q0": "11111111111111111/25000000000000",
+          "q1": "11111111111111111/25000000000000"
+        }
+      ],
+      "upper_m": "315899999999999996841/32768000000000000000"
+    },
+    {
+      "cap_ratio": "unbounded",
+      "case": "outside_small_deformation",
+      "centroid_m": "9/40",
+      "inherited_domain_status": "outside_declared_1D_domain",
+      "lower_m": "2699999999999999973/409600000000000000",
+      "relaxed_lower_atoms": [
+        [
+          "9/40",
+          "99999999999999999/2000000000000000"
+        ]
+      ],
+      "relaxed_upper_atoms": [
+        [
+          "0",
+          "99999999999999999/4000000000000000"
+        ],
+        [
+          "9/20",
+          "99999999999999999/4000000000000000"
+        ]
+      ],
+      "source_load_within_cap": true,
+      "status": "SHARP_UNATTAINED_DENSITY_LIMITS",
+      "total_lower_m": "2699999999999999973/409600000000000000",
+      "total_upper_m": "2699999999999999973/256000000000000000",
+      "upper_m": "2699999999999999973/256000000000000000"
+    }
+  ],
+  "sources": [
+    {
+      "aerodynamic": [
+        {
+          "a": "0",
+          "b": "9/20",
+          "q0": "11111111111111111/100000000000000",
+          "q1": "11111111111111111/100000000000000"
+        }
+      ],
+      "aerodynamic_force_N": "99999999999999999/2000000000000000",
+      "aerodynamic_root_moment_N_m": "899999999999999991/80000000000000000",
+      "body": [
+        {
+          "a": "0",
+          "b": "9/20",
+          "q0": "0",
+          "q1": "0"
+        }
+      ],
+      "body_tip_deflection_m": "0",
+      "case": "uniform",
+      "inherited_domain_status": "computed_within_declared_1D_domain",
+      "inherited_tip_deflection_m": "2825055803571429/250000000000000000",
+      "kernel": [
+        {
+          "a": "0",
+          "b": "9/20",
+          "coefficients": [
+            "0",
+            "0",
+            "1/224",
+            "-5/1512"
+          ]
+        }
+      ],
+      "parent_decimal_reinterpretation_difference_m": "-6549/3584000000000000000000",
+      "sections": [
+        {
+          "EI": "252/5",
+          "a": "0",
+          "b": "9/20"
+        }
+      ],
+      "source_aerodynamic_tip_deflection_m": "8099999999999999919/716800000000000000000",
+      "source_total_tip_deflection_m": "8099999999999999919/716800000000000000000"
+    },
+    {
+      "aerodynamic": [
+        {
+          "a": "0",
+          "b": "9/20",
+          "q0": "0",
+          "q1": "22222222222222223/100000000000000"
+        }
+      ],
+      "aerodynamic_force_N": "200000000000000007/4000000000000000",
+      "aerodynamic_root_moment_N_m": "600000000000000021/40000000000000000",
+      "body": [
+        {
+          "a": "0",
+          "b": "9/20",
+          "q0": "0",
+          "q1": "0"
+        }
+      ],
+      "body_tip_deflection_m": "0",
+      "case": "outward_triangular",
+      "inherited_domain_status": "computed_within_declared_1D_domain",
+      "inherited_tip_deflection_m": "8286830357142857/500000000000000000",
+      "kernel": [
+        {
+          "a": "0",
+          "b": "9/20",
+          "coefficients": [
+            "0",
+            "0",
+            "1/224",
+            "-5/1512"
+          ]
+        }
+      ],
+      "parent_decimal_reinterpretation_difference_m": "3103/3584000000000000000000",
+      "sections": [
+        {
+          "EI": "252/5",
+          "a": "0",
+          "b": "9/20"
+        }
+      ],
+      "source_aerodynamic_tip_deflection_m": "59400000000000002079/3584000000000000000000",
+      "source_total_tip_deflection_m": "59400000000000002079/3584000000000000000000"
+    },
+    {
+      "aerodynamic": [
+        {
+          "a": "0",
+          "b": "9/40",
+          "q0": "11111111111111111/100000000000000",
+          "q1": "11111111111111111/100000000000000"
+        },
+        {
+          "a": "9/40",
+          "b": "9/20",
+          "q0": "11111111111111111/100000000000000",
+          "q1": "11111111111111111/100000000000000"
+        }
+      ],
+      "aerodynamic_force_N": "99999999999999999/2000000000000000",
+      "aerodynamic_root_moment_N_m": "899999999999999991/80000000000000000",
+      "body": [
+        {
+          "a": "0",
+          "b": "9/40",
+          "q0": "0",
+          "q1": "0"
+        },
+        {
+          "a": "9/40",
+          "b": "9/20",
+          "q0": "0",
+          "q1": "0"
+        }
+      ],
+      "body_tip_deflection_m": "0",
+      "case": "thin_outer_half",
+      "inherited_domain_status": "outside_declared_1D_domain",
+      "inherited_tip_deflection_m": "5579485212053569/100000000000000000",
+      "kernel": [
+        {
+          "a": "0",
+          "b": "9/40",
+          "coefficients": [
+            "0",
+            "0",
+            "1/224",
+            "-5/1512"
+          ]
+        },
+        {
+          "a": "9/40",
+          "b": "9/20",
+          "coefficients": [
+            "27/143360",
+            "27/17920",
+            "1/7",
+            "-40/189"
+          ]
+        }
+      ],
+      "parent_decimal_reinterpretation_difference_m": "272129/11468800000000000000000",
+      "sections": [
+        {
+          "EI": "252/5",
+          "a": "0",
+          "b": "9/40"
+        },
+        {
+          "EI": "63/80",
+          "a": "9/40",
+          "b": "9/20"
+        }
+      ],
+      "source_aerodynamic_tip_deflection_m": "639899999999999993601/11468800000000000000000",
+      "source_total_tip_deflection_m": "639899999999999993601/11468800000000000000000"
+    },
+    {
+      "aerodynamic": [
+        {
+          "a": "0",
+          "b": "9/20",
+          "q0": "11111111111111111/100000000000000",
+          "q1": "11111111111111111/100000000000000"
+        }
+      ],
+      "aerodynamic_force_N": "99999999999999999/2000000000000000",
+      "aerodynamic_root_moment_N_m": "899999999999999991/80000000000000000",
+      "body": [
+        {
+          "a": "0",
+          "b": "9/20",
+          "q0": "0",
+          "q1": "0"
+        }
+      ],
+      "body_tip_deflection_m": "0",
+      "case": "nasa_uniform",
+      "inherited_domain_status": "computed_within_declared_1D_domain",
+      "inherited_tip_deflection_m": "2285764997594189/200000000000000000",
+      "kernel": [
+        {
+          "a": "0",
+          "b": "9/20",
+          "coefficients": [
+            "0",
+            "0",
+            "31250000000000/6921233161174127",
+            "-625000000000000/186873295351701429"
+          ]
+        }
+      ],
+      "parent_decimal_reinterpretation_difference_m": "312359362651997/1384246632234825400000000000000000",
+      "sections": [
+        {
+          "EI": "62291098450567143/1250000000000000",
+          "a": "0",
+          "b": "9/20"
+        }
+      ],
+      "source_aerodynamic_tip_deflection_m": "8099999999999999919/708734275704230604800",
+      "source_total_tip_deflection_m": "8099999999999999919/708734275704230604800"
+    },
+    {
+      "aerodynamic": [
+        {
+          "a": "0",
+          "b": "9/20",
+          "q0": "0",
+          "q1": "22222222222222223/100000000000000"
+        }
+      ],
+      "aerodynamic_force_N": "200000000000000007/4000000000000000",
+      "aerodynamic_root_moment_N_m": "600000000000000021/40000000000000000",
+      "body": [
+        {
+          "a": "0",
+          "b": "9/20",
+          "q0": "0",
+          "q1": "0"
+        }
+      ],
+      "body_tip_deflection_m": "0",
+      "case": "nasa_triangular",
+      "inherited_domain_status": "computed_within_declared_1D_domain",
+      "inherited_tip_deflection_m": "16762276649024053/1000000000000000000",
+      "kernel": [
+        {
+          "a": "0",
+          "b": "9/20",
+          "coefficients": [
+            "0",
+            "0",
+            "31250000000000/6921233161174127",
+            "-625000000000000/186873295351701429"
+          ]
+        }
+      ],
+      "parent_decimal_reinterpretation_difference_m": "5204260730723269/6921233161174127000000000000000000",
+      "sections": [
+        {
+          "EI": "62291098450567143/1250000000000000",
+          "a": "0",
+          "b": "9/20"
+        }
+      ],
+      "source_aerodynamic_tip_deflection_m": "59400000000000002079/3543671378521153024000",
+      "source_total_tip_deflection_m": "59400000000000002079/3543671378521153024000"
+    },
+    {
+      "aerodynamic": [
+        {
+          "a": "0",
+          "b": "9/20",
+          "q0": "0",
+          "q1": "0"
+        }
+      ],
+      "aerodynamic_force_N": "0",
+      "aerodynamic_root_moment_N_m": "0",
+      "body": [
+        {
+          "a": "0",
+          "b": "9/20",
+          "q0": "4044449276731329/250000000000000",
+          "q1": "4044449276731329/250000000000000"
+        }
+      ],
+      "body_tip_deflection_m": "2948403522737138841/1771835689260576512000",
+      "case": "nasa_inertial_only",
+      "inherited_domain_status": "computed_within_declared_1D_domain",
+      "inherited_tip_deflection_m": "3328077812867139/2000000000000000000",
+      "kernel": [
+        {
+          "a": "0",
+          "b": "9/20",
+          "coefficients": [
+            "0",
+            "0",
+            "31250000000000/6921233161174127",
+            "-625000000000000/186873295351701429"
+          ]
+        }
+      ],
+      "parent_decimal_reinterpretation_difference_m": "-5944004995312653/13842466322348254000000000000000000",
+      "sections": [
+        {
+          "EI": "62291098450567143/1250000000000000",
+          "a": "0",
+          "b": "9/20"
+        }
+      ],
+      "source_aerodynamic_tip_deflection_m": "0",
+      "source_total_tip_deflection_m": "2948403522737138841/1771835689260576512000"
+    },
+    {
+      "aerodynamic": [
+        {
+          "a": "0",
+          "b": "9/20",
+          "q0": "11111111111111111/100000000000000",
+          "q1": "11111111111111111/100000000000000"
+        }
+      ],
+      "aerodynamic_force_N": "99999999999999999/2000000000000000",
+      "aerodynamic_root_moment_N_m": "899999999999999991/80000000000000000",
+      "body": [
+        {
+          "a": "0",
+          "b": "9/20",
+          "q0": "0",
+          "q1": "0"
+        }
+      ],
+      "body_tip_deflection_m": "0",
+      "case": "outside_slenderness",
+      "inherited_domain_status": "outside_declared_1D_domain",
+      "inherited_tip_deflection_m": "11300223214285713/5000000000000000000",
+      "kernel": [
+        {
+          "a": "0",
+          "b": "9/20",
+          "coefficients": [
+            "0",
+            "0",
+            "1/1120",
+            "-1/1512"
+          ]
+        }
+      ],
+      "parent_decimal_reinterpretation_difference_m": "4203/17920000000000000000000",
+      "sections": [
+        {
+          "EI": "252",
+          "a": "0",
+          "b": "9/20"
+        }
+      ],
+      "source_aerodynamic_tip_deflection_m": "8099999999999999919/3584000000000000000000",
+      "source_total_tip_deflection_m": "8099999999999999919/3584000000000000000000"
+    },
+    {
+      "aerodynamic": [
+        {
+          "a": "0",
+          "b": "9/20",
+          "q0": "11111111111111111/100000000000000",
+          "q1": "11111111111111111/100000000000000"
+        }
+      ],
+      "aerodynamic_force_N": "99999999999999999/2000000000000000",
+      "aerodynamic_root_moment_N_m": "899999999999999991/80000000000000000",
+      "body": [
+        {
+          "a": "0",
+          "b": "9/20",
+          "q0": "0",
+          "q1": "0"
+        }
+      ],
+      "body_tip_deflection_m": "0",
+      "case": "outside_small_deformation",
+      "inherited_domain_status": "outside_declared_1D_domain",
+      "inherited_tip_deflection_m": "7910156250000001/1000000000000000",
+      "kernel": [
+        {
+          "a": "0",
+          "b": "9/20",
+          "coefficients": [
+            "0",
+            "0",
+            "25/8",
+            "-125/54"
+          ]
+        }
+      ],
+      "parent_decimal_reinterpretation_difference_m": "-221/204800000000000000",
+      "sections": [
+        {
+          "EI": "9/125",
+          "a": "0",
+          "b": "9/20"
+        }
+      ],
+      "source_aerodynamic_tip_deflection_m": "8099999999999999919/1024000000000000000",
+      "source_total_tip_deflection_m": "8099999999999999919/1024000000000000000"
+    }
+  ],
+  "status": "PASS_WRITTEN_OPERATOR_ONLY",
+  "version": "ae03/load-shape-bounds/1.0.0"
+}

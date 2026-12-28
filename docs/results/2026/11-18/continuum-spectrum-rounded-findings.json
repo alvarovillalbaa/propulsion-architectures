@@ -1,0 +1,13 @@
+{
+  "central45_rows": [
+    "| 0 | [0.000000, 0.000000] | PASS |",
+    "| 1200 | [0.044851, 0.063152] | PASS |",
+    "| 6000 | [30.021784, 33.753345] | PASS |",
+    "| 12000 | [405.680892, 443.330084] | FAIL |"
+  ],
+  "maximum_increase_upper_in_static_PASS_ppm_outward": "35.575221",
+  "maximum_increase_upper_ppm_outward": "538.787419",
+  "maximum_model_frequency_relative_interval_width_ppm_outward": "22.155346",
+  "rounding": "Exact rational floor/ceiling outward to six decimals;ppm is1e-6 of model frequency,not a percent or physical uncertainty.",
+  "status": "PASS"
+}

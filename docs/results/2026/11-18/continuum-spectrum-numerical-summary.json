@@ -1,0 +1,31 @@
+{
+  "CSV_sha256": {
+    "continuum-spectrum-cases.csv": "edae33da918b4c75304baa2610947f0fe4da430df857eeb1137d7dce5b343f25",
+    "continuum-spectrum-controls.csv": "88fff6473c20c70ef0a649d95d77e324add91202250ecd96c1c38c2f24e70804",
+    "continuum-spectrum-models.csv": "d32ee4cee2d758bebd4df66c05a6b94c1344bab489dbdd923d042c2049252383",
+    "continuum-spectrum-refinements.csv": "fdc4808901ab11d31a6da76e2da23e02f72e11f9457fa5972967fbe4050e66d0"
+  },
+  "case_rows": 36,
+  "continuum_model_scope": true,
+  "maximum_relative_frequency_change_upper_in_static_PASS_exact": "3557522070868609836096663753131090035696031858065672119/100000000000000000000000000000000000000000000000000000000000",
+  "maximum_relative_frequency_interval_width_exact": "5876318026513739395727766657376579743013710763554584653/265232516367041077303996158432930716782309942794211114655308",
+  "model_rows": 72,
+  "new_observations_or_fits": 0,
+  "numerical_control_rows": 108,
+  "paired_resolution_counts": {
+    "EXACT_ZERO_SPIN_CONTINUUM": 9,
+    "RESOLVED_CONTINUUM_INCREASE": 27
+  },
+  "physical_confidence_interval": false,
+  "refinement_rows": 144,
+  "relative_frequency_change_envelope_exact": [
+    "0",
+    "53878741889131516038559385260282757289338759840977224619/100000000000000000000000000000000000000000000000000000000000"
+  ],
+  "scope": "Source static errors,continuous energy/residual cell errors and spectral gap are included. Shared derivation/scalar/section/static proofs remain trusted;no physical accuracy or full rotor claim.",
+  "source_static_screen_counts": {
+    "FAIL": 9,
+    "PASS": 27
+  },
+  "status": "PASS"
+}

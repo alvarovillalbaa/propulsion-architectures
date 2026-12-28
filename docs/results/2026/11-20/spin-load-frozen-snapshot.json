@@ -1,0 +1,60 @@
+{
+  "files": {
+    "README.md": {
+      "bytes": 2403,
+      "mtime_ns": "1795170792619310190",
+      "sha256": "213c4868b8f5e2c65144bc29b69076ff15a449ae483535e69d7221cbc3f0c071"
+    },
+    "audit.py": {
+      "bytes": 9684,
+      "mtime_ns": "1795170740377430591",
+      "sha256": "3dcd484a888ab72eb3201f6fc8452d156c28d87deeacb0d27d5defe1d1e3e4df"
+    },
+    "derivation.md": {
+      "bytes": 5622,
+      "mtime_ns": "1795170792589972780",
+      "sha256": "aa7f57ddd762551f6c5cb40187998d8efd1f054fde48600f515c13e302426985"
+    },
+    "freeze.json": {
+      "bytes": 1190,
+      "mtime_ns": "1795170793888801445",
+      "sha256": "db9ed1c61685d7022c23266e1d790a5f8918359d1f6f1d659f39ece506fa5169"
+    },
+    "protocol.json": {
+      "bytes": 3809,
+      "mtime_ns": "1795170556772658363",
+      "sha256": "dc39dbb6d945506f03fc9b0789649b91da426b29133995a0ab481508fc010a91"
+    },
+    "record.py": {
+      "bytes": 1613,
+      "mtime_ns": "1795170512696122760",
+      "sha256": "2393d11647444f9e141a07bac5f7dc080be7de0e0140ab021ccf4e09f1f58a78"
+    },
+    "science.py": {
+      "bytes": 4137,
+      "mtime_ns": "1795170512746829352",
+      "sha256": "28c5c4de384420b15675800fd691f294f9120f0cc00752ad47baa0518b06412d"
+    },
+    "source-binding.json": {
+      "bytes": 231626,
+      "mtime_ns": "1795170793886497986",
+      "sha256": "760a57c71d5d0c735420a478dac323aefb335bff93a45fc933aa1d965b9f92d4"
+    },
+    "study.py": {
+      "bytes": 4897,
+      "mtime_ns": "1795170556964468239",
+      "sha256": "896385275b77d7f4f2a99a1a81564aefd1b1328af8b5bfdd145dc70d5c5e8738"
+    },
+    "tests/README.md": {
+      "bytes": 408,
+      "mtime_ns": "1795170740469557689",
+      "sha256": "577c44b5b61d14963ac4a252ad7ce612af365614ffed04029fa89e06604efc4a"
+    },
+    "tests/unit/test_theorem.py": {
+      "bytes": 4728,
+      "mtime_ns": "1795170740555440756",
+      "sha256": "d87f002b6be2593e4a7d8f7955065dca5b2a80aacb7a578ab2e061aa6e04db40"
+    }
+  },
+  "freeze_sha256": "db9ed1c61685d7022c23266e1d790a5f8918359d1f6f1d659f39ece506fa5169"
+}

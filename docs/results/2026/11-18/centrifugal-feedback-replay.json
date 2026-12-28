@@ -1,0 +1,119 @@
+{
+  "checks": [
+    {
+      "action": "replay",
+      "exit_code": 0,
+      "runtime": "3.11.16",
+      "seconds": 4.593,
+      "stderr": "0.25 0 0 captured\n0.25 0 1/4 captured\n0.25 0 1/2 captured\n0.25 1200 0 captured\n0.25 1200 1/4 captured\n0.25 1200 1/2 captured\n0.25 6000 0 captured\n0.25 6000 1/4 captured\n0.25 6000 1/2 captured\n0.25 12000 0 captured\n0.25 12000 1/4 captured\n0.25 12000 1/2 captured\n1/3 0 0 captured\n1/3 0 1/4 captured\n1/3 0 1/2 captured\n1/3 1200 0 captured\n1/3 1200 1/4 captured\n1/3 1200 1/2 captured\n1/3 6000 0 captured\n1/3 6000 1/4 captured\n1/3 6000 1/2 captured\n1/3 12000 0 captured\n1/3 12000 1/4 captured\n1/3 12000 1/2 captured\n0.4 0 0 captured\n0.4 0 1/4 captured\n0.4 0 1/2 captured\n0.4 1200 0 captured\n0.4 1200 1/4 captured\n0.4 1200 1/2 captured\n0.4 6000 0 captured\n0.4 6000 1/4 captured\n0.4 6000 1/2 captured\n0.4 12000 0 captured\n0.4 12000 1/4 captured\n0.4 12000 1/2 captured\n",
+      "stdout": "PASS exact replay 14fa26e3bdb2dcf9295d213fd26e1a5b42b8d6b03588df3ec8d3296b39a7f67c\n"
+    },
+    {
+      "action": "audit-replay",
+      "exit_code": 0,
+      "runtime": "3.11.16",
+      "seconds": 88.513,
+      "stderr": "0.25 0 0 verified\n0.25 0 1/4 verified\n0.25 0 1/2 verified\n0.25 1200 0 verified\n0.25 1200 1/4 verified\n0.25 1200 1/2 verified\n0.25 6000 0 verified\n0.25 6000 1/4 verified\n0.25 6000 1/2 verified\n0.25 12000 0 verified\n0.25 12000 1/4 verified\n0.25 12000 1/2 verified\n1/3 0 0 verified\n1/3 0 1/4 verified\n1/3 0 1/2 verified\n1/3 1200 0 verified\n1/3 1200 1/4 verified\n1/3 1200 1/2 verified\n1/3 6000 0 verified\n1/3 6000 1/4 verified\n1/3 6000 1/2 verified\n1/3 12000 0 verified\n1/3 12000 1/4 verified\n1/3 12000 1/2 verified\n0.4 0 0 verified\n0.4 0 1/4 verified\n0.4 0 1/2 verified\n0.4 1200 0 verified\n0.4 1200 1/4 verified\n0.4 1200 1/2 verified\n0.4 6000 0 verified\n0.4 6000 1/4 verified\n0.4 6000 1/2 verified\n0.4 12000 0 verified\n0.4 12000 1/4 verified\n0.4 12000 1/2 verified\n",
+      "stdout": "PASS exact audit-replay 8335c2e646ebea9a5c9342c0e41af1e5bde3c91819ea94b97ccb7fc133d66b8f\n"
+    }
+  ],
+  "exact_primary_and_audit_cross_runtime_replays": 2,
+  "new_dependencies_or_environments": 0,
+  "producer_runtime": "3.12.14",
+  "replay_runtime": "3.11.16",
+  "scientific_audit_status": "PASS",
+  "source_export_or_fresh_install": false,
+  "stage_files_preserved_hash_bytes_string_ns": {
+    "README.md": {
+      "bytes": 2858,
+      "mtime_ns": "1794975764786381260",
+      "sha256": "03499fbd5a200999273fe3a92d9078c8a5e129825eb6f957eb4c5c9455d05083"
+    },
+    "audit.py": {
+      "bytes": 9633,
+      "mtime_ns": "1794975764758470893",
+      "sha256": "662c65504a2c1b1954473042a523631cb0b2b1a6de48ad23933cc0ff48ffe95f"
+    },
+    "bounds.py": {
+      "bytes": 6326,
+      "mtime_ns": "1794975764667685221",
+      "sha256": "24119c95746442a1403dc5de5956cbe4db679a8b412438cb07f2f196cb25d12e"
+    },
+    "control.py": {
+      "bytes": 3826,
+      "mtime_ns": "1794975764667924010",
+      "sha256": "04d2f46b6f74713e99ab70f0264fbcc830fcc9cb6a2ac3df2ae5aaeb9d808958"
+    },
+    "development.json": {
+      "bytes": 1198,
+      "mtime_ns": "1794978275281860672",
+      "sha256": "67bfef2b2e7562490167394c94fb63317d19fccedec04cee0d485f6eaf4dedb5"
+    },
+    "deviation.json": {
+      "bytes": 1111,
+      "mtime_ns": "1794975764931807385",
+      "sha256": "63578d5da9a5900441ec3c3b1e04b61a54a64627dafa2554200d42fbe610265d"
+    },
+    "feedback.py": {
+      "bytes": 3577,
+      "mtime_ns": "1794975764667397265",
+      "sha256": "153acbfaadb22f1026240b411b4f4bf1f6eaf99728ef81a42c5f5a401168c1e9"
+    },
+    "freeze.json": {
+      "bytes": 1134,
+      "mtime_ns": "1794978275512208432",
+      "sha256": "8315700ed6bd03ecdb6e9ce0d8c63b6f35867afd75cd63e85ed34685aac40c36"
+    },
+    "protocol.json": {
+      "bytes": 3060,
+      "mtime_ns": "1794975764930414895",
+      "sha256": "f0cca30aeefef89545af197afeeedc690a8ac923a76d0a45dbf36944264118e0"
+    },
+    "reference.md": {
+      "bytes": 8417,
+      "mtime_ns": "1794975764814127796",
+      "sha256": "be13548e0193f4aad183ecd822a255d58bee48a03dd47e8eae58cb434bfce455"
+    },
+    "results/first-attempt.json": {
+      "bytes": 124,
+      "mtime_ns": "1794978275669890179",
+      "sha256": "34175a72a3e8ce5f6579efcda184d4bb1892334de9ec0b64eb3713dddf98766a"
+    },
+    "results/first-audit-attempt.json": {
+      "bytes": 184,
+      "mtime_ns": "1794979366165163347",
+      "sha256": "ed545166eb4efbd8e6c044e9c6c354b626e2559786036edffd90c92837480294"
+    },
+    "results/independent.json": {
+      "bytes": 265390,
+      "mtime_ns": "1794979745014519066",
+      "sha256": "8335c2e646ebea9a5c9342c0e41af1e5bde3c91819ea94b97ccb7fc133d66b8f"
+    },
+    "results/study.json": {
+      "bytes": 1070373,
+      "mtime_ns": "1794978281972924607",
+      "sha256": "14fa26e3bdb2dcf9295d213fd26e1a5b42b8d6b03588df3ec8d3296b39a7f67c"
+    },
+    "source-contract.json": {
+      "bytes": 43142,
+      "mtime_ns": "1794975764931615803",
+      "sha256": "dbedb74c157b78f1b11be7386bebc1481b1504a2c3c23c6e3c8bbf46223c357f"
+    },
+    "study.py": {
+      "bytes": 7365,
+      "mtime_ns": "1794975764729736240",
+      "sha256": "8085b9941076d95e318a81de81d9d68e690d7c66821b3b4169c8e985af4b1278"
+    },
+    "tests/unit/test_feedback.py": {
+      "bytes": 6470,
+      "mtime_ns": "1794975764842159995",
+      "sha256": "40cd62345b3299dd998e47625226815f32da803d8633df7329d5ce8adfba6109"
+    },
+    "upstream.py": {
+      "bytes": 680,
+      "mtime_ns": "1794975764667153475",
+      "sha256": "a593dbbd18279b14406f1e8a30633d914416c6af1f5626c6c72b832638dcd051"
+    }
+  },
+  "status": "PASS"
+}

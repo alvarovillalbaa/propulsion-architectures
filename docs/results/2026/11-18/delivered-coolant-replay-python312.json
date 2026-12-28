@@ -1,0 +1,44 @@
+{
+  "status": "PASS",
+  "python": "3.12.14 (main, Aug 12 2026, 13:57:54) [Clang 21.0.0 (clang-2100.1.1.101)]",
+  "network_denial_probes": 3,
+  "copied_source_export": false,
+  "records": [
+    {
+      "action": "replay",
+      "argv": [
+        "successors/delivered-coolant-v1/study.py",
+        "replay",
+        "--freeze-sha256",
+        "3241229c33da7e93d28d06c7c395f297f83a7a11f8e71632b2879cddc515e890",
+        "--study-sha256",
+        "7f3b29548cc4e46b77362252ecbede4f3127e9fa86840735e8810127ec691965",
+        "--crosscheck-sha256",
+        "a4b8850b94adde19ae987213fa3aed9b8604745084bcab9e1d7140e65e4515a7"
+      ],
+      "returncode": 0,
+      "started_at": "2026-11-18T15:04:35.997501+00:00",
+      "finished_at": "2026-11-18T15:05:00.645347+00:00",
+      "stdout": "{\"profile_completed\": \"native_light\", \"mode\": \"primary\", \"rows\": 6}\n{\"profile_completed\": \"falling_30s\", \"mode\": \"primary\", \"rows\": 12}\n{\"profile_completed\": \"rising_30s\", \"mode\": \"primary\", \"rows\": 18}\n{\"profile_completed\": \"reversal_60s\", \"mode\": \"primary\", \"rows\": 24}\n{\"profile_completed\": \"steps_45s\", \"mode\": \"primary\", \"rows\": 30}\n{\"profile_completed\": \"constant_300s\", \"mode\": \"primary\", \"rows\": 36}\n{\"status\": \"PASS\", \"file\": \"study.json\", \"sha256\": \"7f3b29548cc4e46b77362252ecbede4f3127e9fa86840735e8810127ec691965\"}\n",
+      "stderr": ""
+    },
+    {
+      "action": "crosscheck-replay",
+      "argv": [
+        "successors/delivered-coolant-v1/study.py",
+        "crosscheck-replay",
+        "--freeze-sha256",
+        "3241229c33da7e93d28d06c7c395f297f83a7a11f8e71632b2879cddc515e890",
+        "--study-sha256",
+        "7f3b29548cc4e46b77362252ecbede4f3127e9fa86840735e8810127ec691965",
+        "--crosscheck-sha256",
+        "a4b8850b94adde19ae987213fa3aed9b8604745084bcab9e1d7140e65e4515a7"
+      ],
+      "returncode": 0,
+      "started_at": "2026-11-18T15:05:00.645957+00:00",
+      "finished_at": "2026-11-18T15:06:01.315878+00:00",
+      "stdout": "{\"profile_completed\": \"native_light\", \"mode\": \"crosscheck\", \"rows\": 6}\n{\"profile_completed\": \"falling_30s\", \"mode\": \"crosscheck\", \"rows\": 12}\n{\"profile_completed\": \"rising_30s\", \"mode\": \"crosscheck\", \"rows\": 18}\n{\"profile_completed\": \"reversal_60s\", \"mode\": \"crosscheck\", \"rows\": 24}\n{\"profile_completed\": \"steps_45s\", \"mode\": \"crosscheck\", \"rows\": 30}\n{\"profile_completed\": \"constant_300s\", \"mode\": \"crosscheck\", \"rows\": 36}\n{\"status\": \"PASS\", \"file\": \"crosscheck.json\", \"sha256\": \"a4b8850b94adde19ae987213fa3aed9b8604745084bcab9e1d7140e65e4515a7\"}\n",
+      "stderr": ""
+    }
+  ]
+}

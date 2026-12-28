@@ -1,0 +1,10 @@
+{
+  "version": "ae03/spinning-torsion/1.0.0",
+  "parent": "ae03/torsion-observation/1.0.0",
+  "change": "Add a separate isolated centrifugal section-torsion energy term,close nonlinear static twist,and bound the first torsional eigenfrequency around that equilibrium. Earlier stationary measurement/information designs remain unchanged.",
+  "reused_inputs": "Source geometry,partial NASA E/density card,three authored isotropic nu values and the admitted128-term J interval. All parent outputs exposed;no new observation or holdout.",
+  "new_authored_inputs": "Four spins and three root pitches. They are sensitivity coordinates,not qualified operating points.",
+  "omitted_physics": "Tension-twist and axial dynamics,nonlinear elastic rigidity,warping,flap/lag coupling,aeroelastic loads and damping. The new term does not complete spinning rotor mechanics.",
+  "old_scientific_files_modified": false,
+  "first_outputs_exclusive": true
+}

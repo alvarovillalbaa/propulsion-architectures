@@ -1,0 +1,29 @@
+{
+  "version": "ae03/intermittent-mass/1.0.0",
+  "question": "How much homogeneous bending energy is guaranteed to dissipate when bounded mass-proportional damping may vanish but meets an integral floor in every fixed time window?",
+  "registration": "Exploratory successor with previously exposed parent outcomes. Freeze before the complete calculation.",
+  "parent_study_sha256": "781240a2146dec227c4d88b20a6fc75e2928a357bd50612abe0deaf0407ab0b3",
+  "cohort": {
+    "families": 204,
+    "views": 312,
+    "parent_targets": 936,
+    "mass_only_positive_families": 51,
+    "mass_only_no_damping_families": 17,
+    "nonzero_material_viscosity_families": 136
+  },
+  "window_s": "1/4",
+  "integrated_floor_fractions_of_peak_times_window": ["1/4", "1/2"],
+  "target_powers": [1, 10, 20],
+  "exact_arithmetic": {
+    "frequency_lower_dyadic_bits": 64,
+    "pi_upper": "22/7",
+    "reciprocal_sqrt_two_upper": "5/7",
+    "ln_two_upper": "7/10"
+  },
+  "diagnostics": {
+    "frequency_multipliers": [1, 2, 100],
+    "periodic_window_patterns": ["front", "back", "split"],
+    "rounding_allowance": "1e-9"
+  },
+  "scope": "Fixed spin, stiffness and geometry. Positive mass-only cards retain their old upper rates and admit zero as instantaneous lower rate. Material-viscosity and undamped parent evidence are preserved. Synthetic exposure floors and sufficient homogeneous energy bounds."
+}

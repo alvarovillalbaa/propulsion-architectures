@@ -1,0 +1,35 @@
+{
+  "version": "ae03/unit-ceiling/1.0.1",
+  "question": "Are the21accepted unit upper ceilings exact whole-function efficiency suprema,and can any individual admitted curve attain unit efficiency?",
+  "registration": "Retrospective successor on432accepted source queries,six exposed UIUC sweeps and106signed rows. The21unit-upper queries are already exposed;no new sample,measurement,untouched holdout or priority claim. Freeze code,theory and30authored controls before the complete new target matrix. Preserve317incompatible queries and94strict-subunit enclosures verbatim. Version1.0.1 preserves the frozen1.0.0 first execution refusal at an unresolved cubic sign. Add exact rational/quadratic-surd primary sign fallback for closed zero contacts;do not change source,class,anchors,tolerances or outcomes. Forty authored controls before the new complete matrix;partial old exposure is explicit.",
+  "target_rule": "Select precisely parent compatible rows with accepted upper bound1. Use the parent's first RELAXATION_DUAL anchor x;all targets must be LIPSCHITZ. Retain an unresolved result whenever a source margin,zero-limit or top-curve check refuses. Do not change the seed or relax the class after seeing the matrix.",
+  "construction": "For source-admitted envelopes,require Tlo(x)<=0<Thi(x),Plo(x)<=0<Phi(x),x>0,L>0. Set K=1/x,tmax=min(1,Thi(x),L,Phi(x)/(x+K))/2. For every0<t<=tmax choose p(t)=x*t+K*t^2,Tt(y)=max(Tlo(y),t-L*abs(y-x)),Pt(y)=min(Phi(y),p(t)+L*abs(y-x)). Check closed zero-limit and positive top complete curves;the former is not an admitted strictly-positive-power curve.",
+  "continuum_proof": "The zero-limit gate gives F(y,max(Tlo(y),0))<=L*abs(y-x). The top gate and monotone thrust give F(y,Tt+)<=Phi(y) for all smaller t. For the anchored thrust cone z=max(t-L*abs(y-x),0),F(y,z)<=F(x,t)+t*abs(y-x)<=p(t)+L*abs(y-x),using F_J<=z,F nondecreasing in positive thrust,t<=L,and K>=2/(pi*x). Since F(max of thrust alternatives)=max of their F values,the full min-power curve passes for every0<t<=tmax. Source cone constraints and p(t)>0 ensure global strict-positive CP. Anchor eta=x^2/(x^2+t) tends to1,with0<1-eta<t/x^2. This is an all-positive-t theorem,not inference from the finite witnesses.",
+  "nonattainment": "At every positive thrust/J the ideal gate requires CP>=T*(J+sqrt(J^2+8T/pi))/2>J*T;at nonpositive thrust eta<=0. Every individual admitted curve has continuous globally positive CP on compact positive-J support,so its peak is attained strictly below1. Thus a certified class has exact supremum1 and no maximizing curve. The limit reaches zero CT/CP at the anchor and is outside the strict class.",
+  "audit": "Do not import new primary constructor or accepted primary anchor/gate model. Reconstruct source envelopes and anchored geometry using accepted independent audit arithmetic;check all endpoints,shape,continuity,anchor constraints,zero/top complete Bernstein gate supports,global strict positivity for each finite sample,and exact rational family parameters. Verify the continuum sufficient inequalities and the written argument separately from samples. Parent source/cone proofs and arithmetic plus written theory remain shared;no formal proof checker or physical ideal-disk validation.",
+  "sample_exponents": [
+    0,
+    4,
+    16,
+    32,
+    64
+  ],
+  "maximum_report_bytes": 4194304,
+  "maximum_new_evidence_bytes": 33554432,
+  "limits": {
+    "new_measurements": 0,
+    "continuous_positive_load_family": true,
+    "finite_samples_are_continuum_proof": false,
+    "zero_limit_in_strict_class": false,
+    "unit_supremum_claim_only_for_certified_targets": true,
+    "new_strict_subunit_optima_claimed": false,
+    "parent_source_cone_proofs_reused": true,
+    "physical_uncertainty": false,
+    "physical_validation": false,
+    "RPM_or_material_attribution": false,
+    "native_component_map_admitted": false,
+    "formal_proof_checker": false,
+    "operating_authority": "none"
+  },
+  "deviation": "See deviation.md. Original v1 freeze and first failure remain immutable. The primary correction proves cubic nonnegativity exactly;the separate audit retains Bernstein subdivision."
+}

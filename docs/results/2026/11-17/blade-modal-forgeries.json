@@ -1,0 +1,44 @@
+{
+  "first_audit_sha256": "702a524b925650a1becbdd6726186286d09fe75b01fbaf3b4b8aad94b7cb9cda",
+  "first_study_sha256": "198def2020a2b321a0f9e56bc6562d6a8978de7e3d55dc8672f8e6a481d98bfd",
+  "prospectively_registered_forgeries": [
+    {
+      "case": "first_mode_frequency_doubled",
+      "denied": true,
+      "reason": [
+        "0/64/frequency_Hz"
+      ]
+    },
+    {
+      "case": "free_tip_shape_sign_reversed",
+      "denied": true,
+      "reason": "clamp,phase or shape dimension differs"
+    },
+    {
+      "case": "geometric_energy_erased",
+      "denied": true,
+      "reason": [
+        "1500/64/1/geometric_form"
+      ]
+    },
+    {
+      "case": "scheduled_mesh_omitted",
+      "denied": true,
+      "reason": "mesh denominator differs"
+    },
+    {
+      "case": "harmonic_interval_removed",
+      "denied": true,
+      "reason": [
+        "FE_harmonic_crossing_intervals"
+      ]
+    },
+    {
+      "case": "empirical_header_forged",
+      "denied": true,
+      "reason": "report authority/evidence differs"
+    }
+  ],
+  "scientific_source_or_first_output_changed": false,
+  "status": "PASS"
+}

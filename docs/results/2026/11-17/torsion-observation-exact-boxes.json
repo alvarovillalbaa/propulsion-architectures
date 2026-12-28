@@ -1,0 +1,9 @@
+{
+  "augmented_Jacobians": 6,
+  "exact_rational_predicates": 6343,
+  "exact_vertices": 720,
+  "local_error_boxes": 54,
+  "physical_uncertainty_or_nonlinear_inverse_certificate": false,
+  "scope": "Exact identities of saved numerical observation Jacobians and local input boxes only.",
+  "status": "PASS"
+}

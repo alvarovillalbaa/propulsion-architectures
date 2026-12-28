@@ -1,0 +1,19 @@
+{
+  "before_first_complete_matrix": true,
+  "external_preregistration": false,
+  "files_sha256": {
+    "README.md": "29b71bd5a89fdf74f9efd0b7b035ed1b275c4e3f8846fb3476c5c7e9ed966903",
+    "audit.py": "d9da499620c271bd33b52c3f3276a188fbef0c4a97375599644113397fe816bf",
+    "counterexample.json": "6047af9c04bb9c2aaabcae2bf846a020748b28ca55c8f871df541d4e7779a6f9",
+    "inputs.json": "5e97d755b62e24c0138f150c27d26cc0a63206cfacb381820493c19b48785959",
+    "model.py": "4d94ad6be41daad9f354bbe5fbe78d2614ba0915fa16ca749c867017ebd17a65",
+    "protocol.json": "a8d4db7dea8c602fe821e933de3a0ca49b6e1826dbe6b35edad8ea3cb141b8ae",
+    "record.py": "2b97f0e98202310b8d89649b731d216598c8315be0c925a09b0fb61ef0b55cf1",
+    "reference.md": "02c476291206045d4dc70a1a01eea9a9ce1b6da47d72da8aae8bbef3d17418a0",
+    "source-binding.json": "d583d096a58f8c3f58353600a6635f05e6eeb3299ac4d56b8117e93fdccf7dbd",
+    "study.py": "53ef484b1aa258b2ed7a70eb8090966950235467c385841c95c82daf3a3ebd51",
+    "tests/unit/test_shared_coordinates.py": "1642e9eee4d1f82547e8f344b68c993cd801a2a37fa8552608f847f9bf691e22"
+  },
+  "recorded_at": "2026-11-19T15:12:26.761928+00:00",
+  "version": "ae03/shared-coordinates/1.0.0"
+}

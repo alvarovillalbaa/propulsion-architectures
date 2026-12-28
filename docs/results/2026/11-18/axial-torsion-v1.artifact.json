@@ -1,0 +1,38 @@
+{
+  "artifact_id": "ae03-axial-torsion-v1",
+  "artifact_type": "ReferenceLoadAxialTorsionDynamics",
+  "evidence_class": "derived",
+  "limitations": [
+    "Two mass-normalized linear dynamic fields around inherited static equilibria:axial displacement and torsion under the same prescribed reference centrifugal dead load. Restored axial inertia does not add load feedback through extension.",
+    "Initial twist gradient,restrained warping/inertia,flap/lag/gyroscopic coupling,root compliance,aerodynamic forces,damping,forced amplitudes and transients remain absent. This is not a full rotating-blade model.",
+    "The continuum first-frequency ratio follows a documented coercivity/resolvent comparison using admitted parent static bounds. Derivation and inherited directed scalar arithmetic remain trusted;no independent formal proof checker or physical error bound.",
+    "Exact integer inertia certificates apply only to the serialized finite Galerkin pencils. Numerical quadrature,static-background approximation and spatial truncation are outside those finite-root certificates. Higher continuum point eigenfrequencies are not certified.",
+    "Primary block/Simpson/Newton construction and reference outer-product/Gauss/bracketed-cubic construction are numerical controls. Their agreement is not empirical calibration. Matrix residual/root tolerances do not widen or substitute for the continuum ratio theorem.",
+    "The inherited strain screen concerns static approximation validity,not vibration amplitude,material yield,fatigue,safety or operating qualification. Preserve its nine failures;no passed static screen admits a physical dynamic state.",
+    "All source cases,partial NASA E/density,authored isotropic nu and prior failures are exposed. No new observation,fit,holdout,metrology or material/physical mode identification. Reused source evidence is not independent confirmation.",
+    "No full rotor stability,qualified strength/fatigue,hardware/flight capability or control authority. Failed Storage Guard permits bounded stdlib computation and existing read-only runtimes only;no installation,source export,fresh installation or publication.",
+    "FND checks raw artifact integrity and structure,not mathematical or physical validity."
+  ],
+  "payload_path": "successors/axial-torsion-v1/results/independent.json",
+  "payload_schema": "ae03/axial-torsion-audit/1.0.0",
+  "payload_sha256": "25afb1e9180448aa813a3e7d7af2f77ff022407ba239b2ad157239064742b54a",
+  "producer_version": "1.0.0",
+  "project_id": "AE-03",
+  "provenance": {
+    "created_at": "2026-11-18T03:45:27.553285+00:00",
+    "parent_artifact_ids": [
+      "ae03-prestressed-torsion-v1.0.1"
+    ],
+    "producer_revision": "sha256:52f11ae3a34da8a1f33f3053ec37eb380bdfe3c2cf63fb3fe26fad4fec92a780",
+    "source_refs": [
+      "urn:sha256:f20b81494a42f88a252c815eb288959af8a34eaacd47bb5f06438461a2f35a57",
+      "urn:sha256:8751c620526573fce7b5bfe543ec1574aeb73e707ff5d017de5080a5f1ea5246"
+    ]
+  },
+  "schema_version": "0.1.0",
+  "units": {
+    "eigenvalue": "dimensionless",
+    "frequency": "Hz",
+    "mass_fraction": "dimensionless"
+  }
+}

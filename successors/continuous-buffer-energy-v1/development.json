@@ -1,0 +1,19 @@
+{
+  "controls_receipt": "docs/results/2026/11-18/continuous-buffer-energy-authored-first.json",
+  "controls_receipt_sha256": "28cbf6a9055d7118020acf6eebce786fa911dc1bb963873e21156385e12c3b27",
+  "data_tier": "T2 authored interval/dispatch fixtures",
+  "preseal_choices": [
+    "Use all native drive/converter maps in main,including interior knots; constant maps only in authored controls.",
+    "Use exact source binary64 coefficients and native executed rating,with directed elementary enclosures and exact-rational reference steps.",
+    "Four fixed nested partitions and1% width diagnostic fixed before outcomes; no outcome-dependent refinement or profile selection.",
+    "Avoid default Decimal context in width/guard calculations; use explicit directed contexts before source capture."
+  ],
+  "runtime_versions": [
+    "Python3.12.14",
+    "Python3.11.16"
+  ],
+  "schema_version": "continuous-buffer-energy-development/1.0.0",
+  "source_exposure": "Native component maps,example mission and previous ramp peak counterexample exposed. No new continuous-energy case evaluated before this freeze.",
+  "status": "PASS_AUTHORED_CONTROLS_BEFORE_MAIN",
+  "unit_controls_per_runtime": 12
+}

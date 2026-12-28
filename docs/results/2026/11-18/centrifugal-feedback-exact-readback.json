@@ -1,0 +1,11 @@
+{
+  "authored_static_strain_counts": {
+    "FAIL": 9,
+    "PASS": 27
+  },
+  "cases": 36,
+  "exact_rational_predicates": 2125,
+  "finite_root_enclosures_read_back": 540,
+  "scope": "Exact rational contraction/error,unit,screen,energy bound,nesting and endpoint/index readback. Recomputed inertia is the separate frozen audit/replay. Broad continuum first bounds do not resolve finite parent contrasts in the continuum.",
+  "status": "PASS"
+}

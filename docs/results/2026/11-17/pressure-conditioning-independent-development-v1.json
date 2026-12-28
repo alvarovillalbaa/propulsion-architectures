@@ -1,0 +1,33 @@
+{
+  "checker_sha256": "d4c017e353ea1dc5c8ee985df31ed5c746e6aa9a3d01c0f3092433a856fb4a4d",
+  "comparisons": 566,
+  "consumer_inputs": [
+    {
+      "case_id": "T500-reference-reversible",
+      "name": "T500-reference-reversible.unit.json",
+      "raw_sha256": "1cecdc87a01a5d69a3dd2ebdaf3a4f830a49553d60c1365d271d20836bbc20f9"
+    },
+    {
+      "case_id": "T500-reference-lossy",
+      "name": "T500-reference-lossy.unit.json",
+      "raw_sha256": "4a1a369949a81d4e12470b110ec2037c7ff35f1eb3d8cbcb33ffd9d47f1c667f"
+    },
+    {
+      "case_id": "T700-all_high-reversible",
+      "name": "T700-all_high-reversible.unit.json",
+      "raw_sha256": "51a9e5d14f4b944afb702a5b4c0ca52cd50f8cf82f3c37c294bff66f7b0f3806"
+    },
+    {
+      "case_id": "T700-all_high-lossy",
+      "name": "T700-all_high-lossy.unit.json",
+      "raw_sha256": "0546a7f1c1c1189074893152fee9b4804c5cc4fe308e7ebf4db549924f670636"
+    }
+  ],
+  "errors": [],
+  "maximum_absolute_difference": "8.160693637E-65",
+  "numerical_support": "1E-50",
+  "oracle_sha256": "2314cb6ae105176b2a03fb7dd21f40f17d04bda40b688da652177f41df8e9139",
+  "reference_sha256": "b7572fcab0ab06146c669eac1f6fd7bdfbb74d172fc54546f2e048381052379e",
+  "result": "PASS",
+  "scope": "Independent data-only species/reaction/conditioning reconstruction; no project implementation imports, hardware performance or physical validation."
+}

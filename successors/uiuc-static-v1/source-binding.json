@@ -1,0 +1,10 @@
+{
+  "owner_files": {
+    "docs/references/model.md": "df56a4619f54ac3fb94b8b33b26b34d45b87a36fde278433594a863f645b049d",
+    "docs/sources/AE-03-propulsion-architectures.md": "3f1d4ae7f795f0d3ca92d574ca9ae9169f11b9f5d428c48eafc2cc877f973d1d",
+    "successors/propeller-material-v1/README.md": "2b2bb83c84fda1ad3fec3e7f98e4255eec887dc07ffe37608e2c6ecd4664ff93",
+    "successors/propeller-material-v1/protocol.json": "0f79ebc430490826dc503cb3c7d6007ad6791a467c0db0e06c39639e349c2f2f",
+    "successors/spanwise-blade-v1/source-audit.md": "176f4c71cb1fdfddaf28013254710b8486002b719067bff22fdb2725baaaf53c"
+  },
+  "scope": "Owner scope and earlier missing measured-aerodynamic evidence;no transfer of static data to spanwise/material/mechanics qualification."
+}

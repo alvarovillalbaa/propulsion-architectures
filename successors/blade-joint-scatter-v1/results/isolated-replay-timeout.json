@@ -1,0 +1,18 @@
+{
+  "comparison_to_first_outcome_performed": false,
+  "completed_spring_workers_N_m_per_rad": [
+    28,
+    112,
+    448,
+    7168
+  ],
+  "execution": "Python 3.11.16 isolated replay, one read-only worker per nominal stiffness row",
+  "exit_code": 1,
+  "freeze_sha256": "eebe2e40984f1f32a61906e22b1e7c8959b3c1a089531223ea5a517a5ee24cbf",
+  "handling": "Original Python 3.12 capture still live when checked. Preserve the first attempt and allow it to finish. A separate isolated certificate audit awaits a complete captured study. The one-to-two ppm result has its own verified evidence.",
+  "isolated_full_replay_proof": false,
+  "status": "INCOMPLETE",
+  "study": "ae03/blade-joint-scatter/1.0.0",
+  "timed_out_spring_worker_N_m_per_rad": 1792,
+  "worker_timeout_seconds": 1800
+}

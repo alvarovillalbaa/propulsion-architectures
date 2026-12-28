@@ -1,0 +1,15 @@
+{
+  "classification":"Prefreeze authored development and known analytic benchmark; no registered13-speed modal sweep",
+  "registered_modal_sweep_evaluated":false,
+  "authored_tests_per_runtime":11,
+  "runtimes":["existing Python3.12.14","existing Python3.11.16"],
+  "authored_test_status":"PASS",
+  "development_test_failures_observed":0,
+  "known_analytic_benchmark":"Zero-spin cosh(beta)*cos(beta)+1 roots; arithmetic reference, not a new specimen measurement",
+  "distinct_numeric_probes":"eta1/5,kappa23 on2/4/8 FE meshes; polynomial orders8/12; authored geometry720RPM; no source13-speed FE/polynomial grid call",
+  "source_gate":{"upstream_raw_files":29,"parent_scientific_freeze_files":10,"selected_card_sha256":"619cde67a6eb511deab250d7f9a4db67cfd083349fb5445e8c1f15d66d760db6","material_ancestry_hashes_verified":true},
+  "native_checks":{"tests":28,"independent_sizing_ledgers":3536,"pilot_replayed":272,"main_replayed":3264,"analysis":"PASS","diagnostics_independent_Decimal_intervals":30400,"diagnostics":"PASS","export_check":"PASS five cards and34 result arms","FND_envelopes":45,"linked_arm_bundles":34,"FND_tamper_denials":3,"source_export_executed":false},
+  "storage":{"free_GiB_observed":19.0,"required_GiB":34.0,"preflight_exit":2,"new_environments":0,"installations":0,"source_exports":0},
+  "source_access":"NASA CR2379 text/OCR and TU Graz cantilever equation inspected. Two NASA PDF screenshots failed with cache-miss errors; no visual equation audit or new coefficient transcription claimed.",
+  "limits":"Numerical benchmark, authored fixtures and prior synthetic replay do not validate actual rotating-blade frequencies, material strength, forcing, damping, fatigue, aircraft feasibility or operation."
+}

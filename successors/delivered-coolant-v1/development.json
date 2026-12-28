@@ -1,0 +1,17 @@
+{
+  "schema_version": "ae03-delivered-development/1.0.0",
+  "data_tier": "T2",
+  "source_matrix_computed_before_freeze": false,
+  "first_authored_controls": {
+    "tests": 18,
+    "passes": 15,
+    "failures": ["Two checks compared Decimal zero encodings as strings rather than numbers."],
+    "errors": ["The sufficient monotonicity bound on a whole linear span could not prove the positive derivative of the authored steep single-map fixture."]
+  },
+  "pre_freeze_corrections": [
+    "Compare exact zero numerically.",
+    "Apply the same exact rational sufficient derivative bound on 16 fixed subspans per map span; still reject any unproved domain.",
+    "Correct the authored inverse expectation: 8 = P/(0.5+P/20) gives P=20/3."
+  ],
+  "source_outcome_selected_changes": false
+}

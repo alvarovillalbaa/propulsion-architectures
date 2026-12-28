@@ -1,0 +1,10 @@
+anchor_label,body_sha256,curve_id,source_url
+Static,9d4f0434c5e31f6c53082e8551426d2dba40def4a60ee5aca5eeee60a514f2dd,apce_10x5,https://m-selig.ae.illinois.edu/props/volume-1/data/apce_10x5_static_pg0819.txt
+Static,736915625a2541d2b083053767a86e605f1650a7f676d30d1db7e7e827eeb9d1,apce_10x7,https://m-selig.ae.illinois.edu/props/volume-1/data/apce_10x7_static_pg0811.txt
+Static,db7b05e2b4998bf96c7522541b2d5228059f7c75d06188616f161ef527a8dd80,apcsf_10x7,https://m-selig.ae.illinois.edu/props/volume-1/data/apcsf_10x7_static_kt0827.txt
+4005,088add9d07eae933fb0098c187c980427e5f21525239791095e0dbb4ce2780ee,apce_10x5_4005,https://m-selig.ae.illinois.edu/props/volume-1/data/apce_10x5_pg0820_4005.txt
+6710,ac7bef0903f53c227883c68b3e44867242ae00beb27ab6c27a7d8b76ac30b8e3,apce_10x5_6710,https://m-selig.ae.illinois.edu/props/volume-1/data/apce_10x5_kt0826_6710.txt
+4007,8ee5ffa2e516f1d296f6253468b7fddb6427895dc163a826634f6c7df375be63,apce_10x7_4007,https://m-selig.ae.illinois.edu/props/volume-1/data/apce_10x7_pg0812_4007.txt
+6531,128215766526442a355d134534f00fccf2f9a296951c5d279e785ddf15670959,apce_10x7_6531,https://m-selig.ae.illinois.edu/props/volume-1/data/apce_10x7_pg0817_6531.txt
+3008,25859530a0f9ef35ef01f299e3a131a2dd26d11dc4230678bd3bf34c91ac7e74,apcsf_10x7_3008,https://m-selig.ae.illinois.edu/props/volume-1/data/apcsf_10x7_kt0828_3008.txt
+6014,b5c852c539e1552cbf4d177ed46e4f9af4e5694edf2b4ee75c8438f3ac683ded,apcsf_10x7_6014,https://m-selig.ae.illinois.edu/props/volume-1/data/apcsf_10x7_kt0834_6014.txt

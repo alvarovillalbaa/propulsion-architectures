@@ -1,0 +1,35 @@
+{
+  "artifact_id": "ae03-blade-identifiability-v1",
+  "artifact_type": "LocalMaterialGroupIdentifiability",
+  "evidence_class": "derived",
+  "limitations": [
+    "Two exact structural ambiguity directions within the fixed-geometry model;no measured material identification.",
+    "Exact error boxes concern saved numerical Jacobians and local linearization,not nonlinear inverse or physical confidence regions.",
+    "Conditional nu inference assumes isotropy and independently known shear correction.",
+    "No qualified strength,fatigue,continuum uncertainty or rotor operation.",
+    "FND checks envelope/raw integrity only."
+  ],
+  "payload_path": "successors/blade-identifiability-v1/results/study.json",
+  "payload_schema": "ae03/blade-identifiability/1.0.0",
+  "payload_sha256": "b96183bc8a5b22cde9800209a057af765ff5ba77508f80fb76fbaca429cd0470",
+  "producer_version": "1.0.0",
+  "project_id": "AE-03",
+  "provenance": {
+    "created_at": "2026-11-17T21:58:57.442349+00:00",
+    "parent_artifact_ids": [
+      "ae03-blade-shear-v1"
+    ],
+    "producer_revision": "sha256:614fe43ecbc830a9641dcc660dbf02b3de46f389d002de8d152538ed596be90c",
+    "source_refs": [
+      "urn:sha256:63901245058587b761b731d83698406051169a2917a94b5e80d4d21fadd40ecc",
+      "urn:sha256:bbc30abd036978ccf9315e9ac23e815b1c833fdcc0b4d4db1b1bbf649c5629d7"
+    ]
+  },
+  "schema_version": "0.1.0",
+  "units": {
+    "condition_number": "dimensionless",
+    "crossing": "RPM",
+    "log_error": "dimensionless",
+    "log_sensitivity": "dimensionless"
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "status": "PASS",
+  "in_memory_only": true,
+  "checks": [
+    {
+      "case": "omitted_row",
+      "rejected": true,
+      "reason": "incomplete matrix"
+    },
+    {
+      "case": "duplicated_identity",
+      "rejected": true,
+      "reason": "incomplete matrix"
+    },
+    {
+      "case": "omitted_refinement",
+      "rejected": true,
+      "reason": "failed/omitted level"
+    },
+    {
+      "case": "negative_remaining_inventory",
+      "rejected": true,
+      "reason": "intersection differs"
+    },
+    {
+      "case": "forged_exact_service",
+      "rejected": true,
+      "reason": "service/thermal screen differs"
+    },
+    {
+      "case": "forged_temperature",
+      "rejected": true,
+      "reason": "service/thermal screen differs"
+    },
+    {
+      "case": "invented_stored_energy",
+      "rejected": true,
+      "reason": "intersection differs"
+    },
+    {
+      "case": "omitted_system_balance",
+      "rejected": true,
+      "reason": "'system_ledger_residual_J'"
+    }
+  ]
+}

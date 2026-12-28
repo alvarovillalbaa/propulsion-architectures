@@ -1,0 +1,16 @@
+{
+  "pairs": [
+    {"id": "apce_10x5", "runs": ["apce_10x5_4005", "apce_10x5_6710"]},
+    {"id": "apce_10x7", "runs": ["apce_10x7_4007", "apce_10x7_6531"]},
+    {"id": "apcsf_10x7", "runs": ["apcsf_10x7_3008", "apcsf_10x7_6014"]}
+  ],
+  "channels": ["CT", "CP"],
+  "shape_families": ["LIPSCHITZ", "NONINCREASING_LIPSCHITZ"],
+  "cohorts": ["LOW", "HIGH", "POOLED"],
+  "slope_caps": ["0", "1/20", "1/10", "1/5", "1/2", "1"],
+  "extra_absolute_coefficient_budgets": ["0", "1/10000", "1/1000", "1/200"],
+  "coordinate_boxes": "Independent closed half-last-decimal printing intervals around every J lexeme; same conditional rule as CT/CP printing boxes, not instrument uncertainty.",
+  "maximum_orders_per_family": 16,
+  "maximum_cycle_updates_per_order": 256,
+  "provenance": "Same exposed106rows and212coefficient observations; all parent labels, shapes, caps and budgets retained. Coordinate assignments are channel-specific existential witnesses, not one common CT/CP coordinate calibration. No new measurement, metrology model or causal RPM intervention."
+}

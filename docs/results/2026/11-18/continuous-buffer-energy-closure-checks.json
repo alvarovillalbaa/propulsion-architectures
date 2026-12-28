@@ -1,0 +1,51 @@
+{
+  "AST_files": 8,
+  "CSV_cells": 306,
+  "CSV_rows": 18,
+  "corrected_frozen_files": 11,
+  "corrected_source_bindings": 25,
+  "current_goal_turn_classification": "PROGRESS",
+  "energy_width_resolved": 17,
+  "energy_width_unresolved": 1,
+  "explicit_navigation_edits": [
+    "README.md",
+    "propulsion-architectures/README.md",
+    "research-workspace.json"
+  ],
+  "git_diff_checks": 24,
+  "goal_status": "active",
+  "head_tree_branch_comparisons": 24,
+  "identical_kernel_and_input_files": 3,
+  "local_links_before_final_receipt": 179,
+  "original_failed_study_sha256": "9bdd2a5a95fd6b83185ac6cc3eb4f97b7f003c874c0462146d20e812bd349ae2",
+  "owner_non_navigation_bytes_and_mtime_unchanged": 857,
+  "owner_prior_files": 858,
+  "prior_raw_bindings": 2641,
+  "prior_raw_bindings_unchanged": 2638,
+  "recorded_at": "2026-11-18T11:27:34.393364+00:00",
+  "registry_other_content_unchanged": true,
+  "registry_prior_mechanical_gap_preserved": true,
+  "resource_indeterminate": 8,
+  "resource_insufficient": 9,
+  "resource_sufficient": 1,
+  "root_unit_command": {
+    "argv": [
+      "python3",
+      "-B",
+      "-m",
+      "unittest",
+      "discover",
+      "-s",
+      "tests/unit",
+      "-p",
+      "test_workspace.py"
+    ],
+    "returncode": 0,
+    "stderr": "..................\n----------------------------------------------------------------------\nRan 18 tests in 0.932s\n\nOK\n",
+    "stdout": ""
+  },
+  "root_unit_tests": 18,
+  "schema_version": "continuous-buffer-energy-closure/1.0.0",
+  "status": "PASS",
+  "strict_JSON_files_before_final_receipts": 37
+}

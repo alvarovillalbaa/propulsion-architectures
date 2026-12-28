@@ -1,0 +1,19 @@
+{
+  "study": "ae03/hunter-twisted-blade/1.0.0",
+  "source": "NASA TN D-6064, Hunter, 1970, Tables 1 and 2, printed pp. 59–60",
+  "segments": 9,
+  "station_spacing_m": "0.0508",
+  "root_radius_m": "0.1524",
+  "pitches_deg": [0, 20, 40],
+  "measured_rows_by_pitch_and_mode": [[5, 4], [5, 2], [4, 3]],
+  "elements_per_segment": [1, 2, 4],
+  "ritz_order_per_direction": 16,
+  "fine_mesh_agreement_Hz": "0.05",
+  "independent_agreement_Hz": "0.05",
+  "uniform_fixture_relative_error_max": "0.00005",
+  "descriptive_relative_error_threshold": "0.05",
+  "variants": ["rotating_frame", "tension_only"],
+  "primary": "Unfitted mean absolute relative frequency error by mode and pitch, with complete paired counts. Contrast with the same model omitting the tangential inertial term. Retain the signed difference with shaft frequency at measured first-mode points.",
+  "secondary": "Two zero-speed calculated-only controls and the original Hunter calculation. Imperial-to-SI property rounding sensitivity on all observed rows.",
+  "scope": "One historical scale blade in a vacuum chamber. Independent numerical check of the transverse vibration model. Reported frequencies have no calibrated sensor error bars."
+}

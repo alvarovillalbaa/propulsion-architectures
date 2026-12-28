@@ -1,0 +1,128 @@
+{
+  "CSV": {
+    "geometry-source-cells.csv": {
+      "bytes": 70948,
+      "rows": 176,
+      "sha256": "e3a7bce6ee08c3f2a79b28fde48648354b21611511053cf67cf04f60d81646ed"
+    },
+    "geometry-source-knots.csv": {
+      "bytes": 9975,
+      "rows": 179,
+      "sha256": "297c6be0b129b3659b456b64a2148ec6db66e974e80f82d854a68793ad12d923"
+    },
+    "geometry-source-sources.csv": {
+      "bytes": 77748,
+      "rows": 207,
+      "sha256": "0e8fb3411739224c64ec418d5284ccf7f09a5f706434acd6ed49368a94de1691"
+    },
+    "geometry-source-summary.csv": {
+      "bytes": 1730,
+      "rows": 3,
+      "sha256": "e449dc6575a30861889d78720899035aaaecf577cf4f5de76e703211c414f7a7"
+    }
+  },
+  "all_maxima_at_outer_common_endpoint": true,
+  "counts": {
+    "comparison_cells": 176,
+    "comparison_knots": 179,
+    "pair_statuses": {
+      "COMPARED": 3
+    },
+    "pairs": 3,
+    "source_rows": 207,
+    "source_statuses": {
+      "ADMITTED": 6
+    },
+    "sources": 6
+  },
+  "independent_Boole_integrals": 1936,
+  "interpretation": "Exact piecewise-linear serialized chord differences, not measured uncertainties, design-revision attribution, aerodynamic prediction or specimen authentication.",
+  "physical_validation": false,
+  "pins": {
+    "acquisition": "9b517417beac19c2e3ec150efce281fe302c0dcc55c17a7107e1e3a3e8f6cc68",
+    "audit": "75fce8a13cfe5d3f8a4e301e3922ac70065473143aeec6518c695a9c80bf2a9b",
+    "freeze": "bfb46578f28491376e84174ac1b76df9408f3a0237cf64e17f9815dcc23a4857",
+    "study": "dad1da3169523da1a21e8ec7400d975f756e1d98d1a8bffd6ad3e09b89cc9b94"
+  },
+  "source_exposed_descriptive_analysis": true,
+  "source_numeric_fields_checked": 2304,
+  "status": "PASS",
+  "summary_rows": [
+    {
+      "apc_moment_0_exact": "633353793/4750000000",
+      "apc_moment_1_exact": "982357807683301/14250000000000000",
+      "apc_moment_2_exact": "29921765185014218593/712500000000000000000",
+      "apc_moment_3_exact": "3402575949844558575590807/118750000000000000000000000",
+      "domain_lower_exact": "3/20",
+      "domain_upper_exact": "1",
+      "interior_crossings": 1,
+      "maximizers_x_exact": "1",
+      "maximum_chord_difference_exact": "1887/50000",
+      "mean_square_difference_exact": "386479226278702250173297/4539893125722187500000000000",
+      "minimum_equal_allowance_exact": "1887/100000",
+      "pair": "apce_10x5",
+      "physical_correspondence": "UNVERIFIED",
+      "relative_L1_percent_exact": "728451651034/128122379375",
+      "relative_L1_percent_lower_out6": "5.685592",
+      "relative_L1_percent_upper_out6": "5.685593",
+      "relative_signed_percent_exact": "64245086/12024625",
+      "relative_signed_percent_lower_out6": "5.342793",
+      "relative_signed_percent_upper_out6": "5.342794",
+      "uiuc_moment_0_exact": "5063/40000",
+      "uiuc_moment_1_exact": "156881/2400000",
+      "uiuc_moment_2_exact": "3806359/96000000",
+      "uiuc_moment_3_exact": "86086149/3200000000"
+    },
+    {
+      "apc_moment_0_exact": "7347482951/55000000000",
+      "apc_moment_1_exact": "22766248236031/330000000000000",
+      "apc_moment_2_exact": "34659143173265154913/825000000000000000000",
+      "apc_moment_3_exact": "394107026092742125197319/13750000000000000000000000",
+      "domain_lower_exact": "3/20",
+      "domain_upper_exact": "1",
+      "interior_crossings": 1,
+      "maximizers_x_exact": "1",
+      "maximum_chord_difference_exact": "1837/50000",
+      "mean_square_difference_exact": "4214362297767037406747/59346111670312500000000000",
+      "minimum_equal_allowance_exact": "1837/100000",
+      "pair": "apce_10x7",
+      "physical_correspondence": "UNVERIFIED",
+      "relative_L1_percent_exact": "181061194921/34964930000",
+      "relative_L1_percent_lower_out6": "5.178365",
+      "relative_L1_percent_upper_out6": "5.178366",
+      "relative_signed_percent_exact": "340482951/70070000",
+      "relative_signed_percent_lower_out6": "4.859182",
+      "relative_signed_percent_upper_out6": "4.859183",
+      "uiuc_moment_0_exact": "637/5000",
+      "uiuc_moment_1_exact": "39359/600000",
+      "uiuc_moment_2_exact": "317823/8000000",
+      "uiuc_moment_3_exact": "2693069/100000000"
+    },
+    {
+      "apc_moment_0_exact": "93939051651/595000000000",
+      "apc_moment_1_exact": "7878700991018819/89250000000000000",
+      "apc_moment_2_exact": "33869163885002283183/595000000000000000000",
+      "apc_moment_3_exact": "29998287057360928523550289/743750000000000000000000000",
+      "domain_lower_exact": "3/20",
+      "domain_upper_exact": "1",
+      "interior_crossings": 1,
+      "maximizers_x_exact": "1",
+      "maximum_chord_difference_exact": "2251/50000",
+      "mean_square_difference_exact": "95036934263679907501/960357256113281250000000",
+      "minimum_equal_allowance_exact": "2251/100000",
+      "pair": "apcsf_10x7",
+      "physical_correspondence": "UNVERIFIED",
+      "relative_L1_percent_exact": "1220697373473/238783317500",
+      "relative_L1_percent_lower_out6": "5.112155",
+      "relative_L1_percent_upper_out6": "5.112156",
+      "relative_signed_percent_exact": "4213051651/897260000",
+      "relative_signed_percent_lower_out6": "4.695463",
+      "relative_signed_percent_upper_out6": "4.695464",
+      "uiuc_moment_0_exact": "377/2500",
+      "uiuc_moment_1_exact": "13521/160000",
+      "uiuc_moment_2_exact": "34837/640000",
+      "uiuc_moment_3_exact": "24621649/640000000"
+    }
+  ],
+  "version": "ae03/geometry-source/1.0.1"
+}

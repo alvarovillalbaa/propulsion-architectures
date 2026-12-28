@@ -1,0 +1,13 @@
+{
+  "cases": 36,
+  "exit_code": 0,
+  "freeze_sha256": "8315700ed6bd03ecdb6e9ce0d8c63b6f35867afd75cd63e85ed34685aac40c36",
+  "report_bytes": 1070373,
+  "retained_failure_cases": 0,
+  "runtime": "3.12.14",
+  "seconds": 6.491,
+  "status": "CAPTURE_COMPLETE_PENDING_AUDIT",
+  "stderr": "0.25 0 0 captured\n0.25 0 1/4 captured\n0.25 0 1/2 captured\n0.25 1200 0 captured\n0.25 1200 1/4 captured\n0.25 1200 1/2 captured\n0.25 6000 0 captured\n0.25 6000 1/4 captured\n0.25 6000 1/2 captured\n0.25 12000 0 captured\n0.25 12000 1/4 captured\n0.25 12000 1/2 captured\n1/3 0 0 captured\n1/3 0 1/4 captured\n1/3 0 1/2 captured\n1/3 1200 0 captured\n1/3 1200 1/4 captured\n1/3 1200 1/2 captured\n1/3 6000 0 captured\n1/3 6000 1/4 captured\n1/3 6000 1/2 captured\n1/3 12000 0 captured\n1/3 12000 1/4 captured\n1/3 12000 1/2 captured\n0.4 0 0 captured\n0.4 0 1/4 captured\n0.4 0 1/2 captured\n0.4 1200 0 captured\n0.4 1200 1/4 captured\n0.4 1200 1/2 captured\n0.4 6000 0 captured\n0.4 6000 1/4 captured\n0.4 6000 1/2 captured\n0.4 12000 0 captured\n0.4 12000 1/4 captured\n0.4 12000 1/2 captured\n",
+  "stdout": "14fa26e3bdb2dcf9295d213fd26e1a5b42b8d6b03588df3ec8d3296b39a7f67c\n",
+  "study_sha256": "14fa26e3bdb2dcf9295d213fd26e1a5b42b8d6b03588df3ec8d3296b39a7f67c"
+}

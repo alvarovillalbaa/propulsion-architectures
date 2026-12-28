@@ -1,0 +1,14 @@
+{
+  "status":"FAIL",
+  "phase":"pre_freeze_authored_controls",
+  "command":["/opt/homebrew/bin/python3.11","-B","-m","unittest","discover","-s","propulsion-architectures/successors/load-harmonic-v1/tests/unit"],
+  "tests_run":24,
+  "errors":1,
+  "case":"test_uniform_exact_tip",
+  "exception":"TypeError: unsupported operand type(s) for +: 'int' and 'list'",
+  "cause":"The test indexed the first cell's field tuple rather than its deflection coefficient vector.",
+  "correction":"Change test accessor poly[0]to poly[0][0];no model,audit,budget or source value changed.",
+  "source_matrix_executed":false,
+  "scientific_freeze_created":false,
+  "full_scientific_outcome_emitted":false
+}

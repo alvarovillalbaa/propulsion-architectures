@@ -1,0 +1,31 @@
+{
+  "checks": [
+    {
+      "exit_code": 0,
+      "fixture_sha256": "b57beca289a7a6418687ba12228b60615be24c3313f6549a5b8ebb776fb19c86",
+      "runtime": "3.12.14",
+      "seconds": 2.073,
+      "stderr": ".........................\n----------------------------------------------------------------------\nRan 25 tests in 1.818s\n\nOK\n",
+      "stdout": ""
+    },
+    {
+      "exit_code": 0,
+      "fixture_sha256": "b57beca289a7a6418687ba12228b60615be24c3313f6549a5b8ebb776fb19c86",
+      "runtime": "3.11.16",
+      "seconds": 1.991,
+      "stderr": ".........................\n----------------------------------------------------------------------\nRan 25 tests in 1.786s\n\nOK\n",
+      "stdout": ""
+    }
+  ],
+  "distinct_fixture_cross_runtime_bytes_identical": true,
+  "fixture": "Constant two-field operator chi13,h.03,k1.4,V.07;not registered blade input.",
+  "new_dependencies_or_environments": 0,
+  "new_physical_observations": 0,
+  "preseal_test_failures": [],
+  "registered_dynamic_cases_evaluated_before_freeze": 0,
+  "stage": "preseal",
+  "status": "PASS",
+  "tests_per_runtime": 25,
+  "tiers": "T1 exact integer inertia/index/energy identities;T2 constant-coefficient coupled rods,distinct dimensional parent control,independent matrix route and false-promotion/forgery guards.",
+  "version": "ae03/axial-torsion/1.0.0"
+}

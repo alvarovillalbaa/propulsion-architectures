@@ -1,0 +1,23 @@
+{
+  "study": "ae03/blade-balanced-modes/1.0.0",
+  "question": "Can fixed mass, centroid and polar inertia leave first flap frequency underdetermined in the preserved beam?",
+  "parent_receipt": "docs/results/2026/11-27/blade-balanced-mass-verification.json",
+  "parent_receipt_sha256": "edd1d583e8f5655e04b95ac03e0a087a45030786724b05654aefa0774020ecc7",
+  "parent_study": "successors/blade-balanced-mass-v1/results/study.json",
+  "beam_fixture": "successors/spanwise-blade-v1/examples/beam.json",
+  "profile_selector": {
+    "station": "3/4",
+    "coefficient": "centrifugal_per_omega_squared",
+    "constraints": "also_polar_inertia"
+  },
+  "profiles": ["uniform", "outboard_force_witness", "complement"],
+  "selection": "Use the parent level with largest attained section integral, first in archived order for ties. Use it as-is and retain its complement. No selection by modal outcome.",
+  "curvature_cells": [24, 48],
+  "power_iterations": 12,
+  "trial_integer_scale": 1000000000000,
+  "pi_enclosure": ["3.14159265358979323846", "3.14159265358979323847"],
+  "display_scale": 1000000,
+  "ordering": "Use stationary continuum intervals and report every adjacent comparison at the finer frozen mesh. For a strict gap report the sufficient steady-spin interval from the slower profile's prestress trace. Otherwise retain an indeterminate comparison.",
+  "analytic_control": "First positive uniform root of cos(b) cosh(b) + 1 = 0 within (1.87510406, 1.87510408).",
+  "applicability": "Authored beam, linear undamped Euler-Bernoulli flap, clamped-free, steady centrifugal tension only in the spin extension. No forcing, damping, hub or attachment flexibility, shear, rotary inertia, aerodynamic feedback or fatigue. Finite witness comparison without an extremum claim over all mass profiles."
+}

@@ -1,0 +1,14 @@
+{
+  "study": "ae03/blade-compliant-rigidity/1.0.0",
+  "root_receipt_sha256": "b12b56a1032d6d4c1caf6a916a1d520bf1e0ffea667f83c35f0ac378de733bab",
+  "spring_alpha": ["1/4", "1", "4", "16", "64"],
+  "speed_range_rpm": [0, 3000],
+  "point_rpm": [0, 1500, 3000],
+  "fraction_scale": 10000000,
+  "max_tolerance_units": 200000,
+  "maximum_bisection_depth": 4,
+  "shape": "Same mass profiles and physical springs as the parent. Independent positive pointwise relative bending rigidity, with constant corners by the minimum principle.",
+  "search": "At each spring, start at no variation and at the 2 percent cap. Check registered points first, followed by all inherited speed bands. Use fine trials on bands when needed. Refine a certified order and a strict reversal on the integer grid, retaining unresolved evaluations.",
+  "primary": "Report all-speed strict order up to a certified relative rigidity and a counterexample at the first certified upper endpoint when present.",
+  "design": "Retrospective beam-model successor. Root-only and clamped-only results preceded registration. Real attachment and material uncertainty remain open."
+}

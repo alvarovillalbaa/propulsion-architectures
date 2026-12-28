@@ -1,0 +1,11 @@
+{
+  "study": "ae03/hunter-held-out-pitch/1.0.0",
+  "shared_pitch_receipt_sha256": "a132d1207bd53b146c1f88555d38f65e5b8207796e99afa3ca017857aeda92c2",
+  "question": "Can the archived first mode at an entire held-out pitch be predicted within its displayed windows from the other two pitches, both one reading at a time and as a joint shape?",
+  "roster": "Each of the three measured pitch series is held out once. Reuse the 14 first-mode readings and preserve the other measurements and computed stationary values by pinned source reference.",
+  "training": "Keep the original shared stationary value, slope and angular inequalities. Use only donor frequencies and the requested target speeds to fit the shape. Test feasibility without extra donor allowance. An outward relaxation uses all independent half-rpm training windows and verified upper sine bounds. A guaranteed inner fit uses printed donor speeds and verified lower sine bounds. Abstain if even the relaxation needs additional donor allowance; retain uncertainty if only the relaxation fits.",
+  "projection": "On each viable fold, fix zero extra donor allowance and find the exact minimum and maximum squared-frequency ordinates at each withheld printed speed in both training sets. Intersect the inner interval with the target frequency display window at its printed speed. Use the relaxed outer target interval as a necessary condition for compatibility anywhere in the admitted speed range.",
+  "joint_readback": "After the envelope is frozen for scoring, test whether the same donor-feasible shape can meet all target windows at the known full-data minimum expansion with the extra allowance confined to the held pitch. Try the printed source and the pinned active-chord speed placements as separate cases. A feasible witness proves equality with the inherited lower bound for target-only expansion; retain any unresolved case.",
+  "audit": "Verify source identities, training and projection certificates by exact primal-dual equality, the independent sine enclosures, every target intersection, joint readback bounds and no use of target frequencies in training.",
+  "limits": "Retrospective leave-one-pitch-out test of a first-mode shape family on one specimen in the archived vacuum campaign. No mechanical parameter fit, mount or sensor calibration, or extrapolation to new specimens."
+}

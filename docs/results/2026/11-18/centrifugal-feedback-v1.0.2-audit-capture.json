@@ -1,0 +1,15 @@
+{
+  "audit_sha256": "8335c2e646ebea9a5c9342c0e41af1e5bde3c91819ea94b97ccb7fc133d66b8f",
+  "audit_status": "PASS",
+  "checks": 4034,
+  "continuous_equilibria_enclosed": 36,
+  "errors": [],
+  "exact_integer_inertia_evaluations": 1188,
+  "exit_code": 0,
+  "finite_root_enclosures": 540,
+  "runtime": "3.12.14",
+  "seconds": 90.315,
+  "status": "PASS",
+  "stderr": "0.25 0 0 verified\n0.25 0 1/4 verified\n0.25 0 1/2 verified\n0.25 1200 0 verified\n0.25 1200 1/4 verified\n0.25 1200 1/2 verified\n0.25 6000 0 verified\n0.25 6000 1/4 verified\n0.25 6000 1/2 verified\n0.25 12000 0 verified\n0.25 12000 1/4 verified\n0.25 12000 1/2 verified\n1/3 0 0 verified\n1/3 0 1/4 verified\n1/3 0 1/2 verified\n1/3 1200 0 verified\n1/3 1200 1/4 verified\n1/3 1200 1/2 verified\n1/3 6000 0 verified\n1/3 6000 1/4 verified\n1/3 6000 1/2 verified\n1/3 12000 0 verified\n1/3 12000 1/4 verified\n1/3 12000 1/2 verified\n0.4 0 0 verified\n0.4 0 1/4 verified\n0.4 0 1/2 verified\n0.4 1200 0 verified\n0.4 1200 1/4 verified\n0.4 1200 1/2 verified\n0.4 6000 0 verified\n0.4 6000 1/4 verified\n0.4 6000 1/2 verified\n0.4 12000 0 verified\n0.4 12000 1/4 verified\n0.4 12000 1/2 verified\n",
+  "stdout": "8335c2e646ebea9a5c9342c0e41af1e5bde3c91819ea94b97ccb7fc133d66b8f\n"
+}

@@ -1,0 +1,33 @@
+{
+  "schema": "research-source-access/1.0.0",
+  "study_id": "AE03-centrifugal-stiffening-v1",
+  "access_date": "2026-11-17",
+  "sources": [
+    {
+      "title": "Applied Mechanics of Solids, section10.3.3",
+      "author": "A.F.Bower",
+      "url": "https://solidmechanics.org/Text/Chapter10_3/Chapter10_3.html",
+      "inspected": "Author text and equations for straight elastic beams with small transverse deflections and significant axial force, including moment-curvature and distributed axial-force terms.",
+      "local_download": false
+    },
+    {
+      "title": "Sensitivity Analysis of Torsional Vibration Characteristics of Helicopter Rotor Blades, PartI",
+      "authors": ["Theodore Bratanow", "Akin Ecer"],
+      "report": "NASA-CR-2379",
+      "publication": "March1974",
+      "url": "https://ntrs.nasa.gov/api/citations/19740009497/downloads/19740009497.pdf",
+      "inspected": "PDF metadata and text/OCR from AppendixA equationA1 and AppendixC geometric-stiffness discussion/equationC9. No empirical rotor table is transcribed.",
+      "screenshot_attempts": [{"zero_based_page": 18, "result": "cache_miss"}, {"zero_based_page": 27, "result": "cache_miss"}],
+      "visual_equation_audit": false,
+      "local_download": false
+    }
+  ],
+  "unavailable_candidates": [
+    {"report": "NACA-TR-914", "document_id": "19930091979", "result": "PDF403; no full-paper reading claimed"},
+    {"report": "NACA-TN-3459", "document_id": "19930084187", "result": "Tool declined39961687byte PDF as too large; no local download or full reading"}
+  ],
+  "material_source": "Density/modulus are consumed from the sealed local spanwise NASA partial-reference result, with its source hashes/provenance. The original material paper was not reacquired or newly transcribed in this stage.",
+  "our_derivations": ["static out-of-plane specialization and reduced slope equation", "centrifugal axial-force integral and root restoring-moment identity", "fixed-load compliance monotonicity and computational comparison normalizations"],
+  "new_measurements": 0,
+  "physical_validation": false
+}

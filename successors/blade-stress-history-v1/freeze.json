@@ -1,0 +1,21 @@
+{
+  "copied_source_bytes": 0,
+  "evidence_class": "authored_software_fixtures",
+  "files": {
+    "README.md": "c7cbbdfbc7234d2104f6411025e8103ccd69aceac6a9738748e8577d0f218c47",
+    "authored.py": "a9ef3beb443d48958b6c0d7d6f084b6eb53beef73f4b8668064f30a1287dd6fe",
+    "development-checks.json": "1579d78d211d4d70020efbf1f2e7bcc176559d6837fb011781f0afc180e67cd9",
+    "matrix.json": "a13f117406715fda37edc28238a4d7429b4f8f5e7113659058904e168186ae7a",
+    "protocol.json": "2faac8d3b2d162d95eaed37e75c3f208f1d13306560ef65ea63615c825a14bb0",
+    "src/blade_stress_history.py": "328a4a06aecc0146d8f251e43c6c2c3a43ca1dfd07089ea03045064739c05675",
+    "study.py": "091701fb2ee7fc73fc94bfd2a8ad6af4291eb6c9244d982c398eab5407a8256a",
+    "tests/test_history.py": "7c5d1026a18be85f29236673fe686c349999cb95db8191fc372b8abd4c8a0580"
+  },
+  "frozen_mechanics": {
+    "successors/nasa6061-reference-v1/parameters.json": "0e523cabe19f9cbf2a11ab87769b0e610bf633a41410127f5fc1f9ac05f699ef",
+    "successors/nasa6061-reference-v1/src/nasa6061_reference.py": "6a80927a7b519aaa6f7127ea5210cc160b451ffc23b4740e651f357742192d51",
+    "successors/propeller-material-v1/src/propeller_materials.py": "3f0134d78908d0456b065743def6ec03094d85979dc7ff99769a6a593cc37de9",
+    "successors/spanwise-blade-v1/src/spanwise_blade.py": "e2e80f65eff60f1245895fb49c6ebb19618f0592e2c1696732ade6288f2ed7fb"
+  },
+  "schema_version": "blade-history-source-freeze/1.0.0"
+}

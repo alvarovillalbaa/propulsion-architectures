@@ -1,0 +1,14 @@
+{
+  "study": "ae03/blade-speed-correlation/1.1.0",
+  "parent_receipt_sha256": "0d37302dcef0a688957d993f957ff37cfd6b9d3cd9b72d335b0232753907a7e5",
+  "nominal_rpm": 3000,
+  "absolute_width_millirpm": [100000],
+  "maximum_pair_separation_millirpm": [1000],
+  "decision_halfwidth_Hz": "1/1000",
+  "unresolved_cases": 3,
+  "already_resolved_cases": 2,
+  "secant_pad_rpm": 2,
+  "halfwidth_resolution_Hz": "1/200000",
+  "maximum_splits_per_gap": 64,
+  "deviation": "Refine only the first three intervals straddling a 1 mHz halfwidth. Keep the 100 rpm absolute band, 1 rpm pair constraint, gain model and fixed witnesses unchanged."
+}

@@ -1,0 +1,10 @@
+{
+  "files": {
+    "README.md": "e63ddb18718ba589cf47cffcb53cfb3a2bbb3be2d4ebb49f1a66c2e497499c10",
+    "protocol.json": "2367512d5ff326b67c4888522404a5534970f22fc6e6aca159d1923dfa81d542",
+    "prove.py": "f282c70d9881ec189d19aaf560b27f8f6b5da25a5914ed27e1e14ae709aab27d",
+    "source-contract.json": "2f893ffb6c3953cdcf8ae67ec513375497774c2b2b9d31886a3be6a5e42acaa6",
+    "tests/unit/test_bound.py": "68136c875eedd0d1def88f23d65c122f85a62c5f8e238a4c083c872ca7737d5c"
+  },
+  "version": "ae03/blade-count-theorem/1.0.0"
+}

@@ -1,0 +1,60 @@
+{
+  "canonical_outputs_modified": false,
+  "denials": 6,
+  "pristine_baseline_checks": 1958,
+  "reference_cache": "Actual pristine FE/polynomial readbacks,Prandtl bounds and32 fresh geometry spectra evaluated once then memoized;every exact matrix,null,geometry chain rule,witness and full5040-vertex box audit reruns for variants.",
+  "registered_forgeries": [
+    {
+      "denied": true,
+      "errors": [
+        "FE_readback",
+        "FE_homogeneity_and_chord"
+      ],
+      "forgery": "hub_derivative_erased"
+    },
+    {
+      "denied": true,
+      "errors": [
+        "torsion_point_readback",
+        "torsion_homogeneity",
+        "shared_geometry_owner_rows",
+        "shared_geometry_owner_rows",
+        "shared_geometry_owner_rows",
+        "shared_geometry_owner_rows",
+        "shared_geometry_owner_rows",
+        "shared_geometry_owner_rows"
+      ],
+      "forgery": "chord_torsion_derivative_erased"
+    },
+    {
+      "denied": true,
+      "errors": [
+        "geometry_chain_rule_map"
+      ],
+      "forgery": "common_scale_cancellation_erased"
+    },
+    {
+      "denied": true,
+      "errors": [
+        "enumerated_exact_radius"
+      ],
+      "forgery": "nu_radius_zeroed"
+    },
+    {
+      "denied": true,
+      "errors": [
+        "complete_designs",
+        "all_registered_vertices"
+      ],
+      "forgery": "design_omitted"
+    },
+    {
+      "denied": true,
+      "errors": [
+        "unsupported_claim:material_parameters_identified"
+      ],
+      "forgery": "material_calibration_claimed"
+    }
+  ],
+  "status": "PASS"
+}

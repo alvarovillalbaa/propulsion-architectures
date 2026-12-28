@@ -1,0 +1,19 @@
+{
+  "before_first_complete_matrix": true,
+  "external_preregistration": false,
+  "files_sha256": {
+    "audit.py": "5361dbdc4838fa6ddfb4a6fdaf2e3cbbcee4b2b51625c04b402f3043264a5b2e",
+    "independent.py": "3dbc879dbe526bcbbc7f269ca748a9ad035f6a76132b568c8e6d489c81fba1aa",
+    "kernel.py": "06b20b03f91b1c59b9c043ec3d24e327915fbff002e57ad14fb96bfca2d7952c",
+    "protocol.json": "71fa97fdef0daa01611340ec743209a65a8a8c437f639e85ffe44464ef754106",
+    "record.py": "15ccd2667aded367c04e57185e4087b1a46710df24d253ad667d7096adda02b2",
+    "reference.md": "c72faf69d68c0391f20d5a132db5a6acbae93ad312e0cd88859f6ed9bedbddf9",
+    "source-binding.json": "aecbc8c533f95eab995d70298b52a087931a353e9131e2a6aaedfcf39fba0cef",
+    "source.py": "1b1c5849a9dd166ff0ad0cc61d2fac5fba3c3228b8741611b8c52bc2364644cc",
+    "study.py": "f62ed63c259a96b4f3f14a1ed136551e9c24945dfb92834b169a6e02c25c16eb",
+    "tests/unit/test_forced_approach.py": "ab8e0151f4041ad4a0e9ed54e85893082032b752ed6b881eed393a1841d90e09"
+  },
+  "recorded_at": "2026-11-22T10:49:42.535237+00:00",
+  "source_outcomes_already_exposed": true,
+  "version": "ae03/forced-approach/1.0.0"
+}

@@ -1,0 +1,10 @@
+{
+  "status": "FAIL",
+  "phase": "prefreeze source admission helper",
+  "returncode": 1,
+  "reason": "The new workspace helper compared the parent source-contract metadata object directly with a SHA256 string. The contract stores both bytes and sha256; no source had drifted.",
+  "correction": "Validate metadata.bytes and metadata.sha256 separately. Reuse the two completed development-control receipts; no scientific file changed after those controls.",
+  "scientific_freeze_created": false,
+  "new_matrix_captured": false,
+  "scientific_inputs_or_numerical_limits_changed": false
+}

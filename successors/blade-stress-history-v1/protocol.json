@@ -1,0 +1,21 @@
+{
+  "study_id": "AE03-fixed-material-point-closed-block-v1",
+  "question": "At one fixed signed blade surface, can two authored blocks with equal load extrema and period have different counted cycle exposure?",
+  "case_ids": ["constant", "simple", "nested", "plateau", "repeated", "phase"],
+  "matrix": "matrix.json",
+  "consumer": "../../../propulsion-durability/successors/closed-blade-cycles-v1/",
+  "registration": "All6 authored inputs and full computational source hashes frozen before the first main handoff; retain all errors/refusals.",
+  "expected_checks": {
+    "constant": "zero cycles despite steady positive RPM and load",
+    "simple_nested": "same load extrema,40s duration and20scale-seconds integral; nested adds one half-range full cycle",
+    "plateau": "same cycle histogram as nested without filtering",
+    "repeated": "twice simple count over twice duration",
+    "phase": "same simple count/range/mean despite seam not at reversal"
+  },
+  "evidence_class": "authored_software_sensitivity",
+  "physical_validation": false,
+  "fatigue_curve": null,
+  "Miner_damage": null,
+  "remaining_life": null,
+  "limits": "Quasi-static snapshots assume rather than establish neglected dynamics; no RPM-to-cycle inference, measured reversal completeness, notch stress, damage, life or aircraft/rotor qualification."
+}

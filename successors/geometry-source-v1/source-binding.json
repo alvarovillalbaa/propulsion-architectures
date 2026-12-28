@@ -1,0 +1,17 @@
+{
+  "owner_files": {
+    "AGENTS.md": "638d8551c9bfe82596e1547223efdfe4d49fec23dfeb08d4a653df30d048eb33",
+    "docs/references/model.md": "df56a4619f54ac3fb94b8b33b26b34d45b87a36fde278433594a863f645b049d",
+    "docs/results/2026/11-19/static-propeller-findings.md": "479d050e76a11979b571185147fe5e18ef69930af44095bbc767f3ad2c6110b6",
+    "docs/sources/AE-03-propulsion-architectures.md": "3f1d4ae7f795f0d3ca92d574ca9ae9169f11b9f5d428c48eafc2cc877f973d1d",
+    "experiments/main-v2-protocol.json": "58392e5e27f71ac810fe9808061629f756264d8827ed8570efdfee42f789936d",
+    "src/propulsion_architectures/model.py": "3c39f179b797551acdca998a048a5ee07edcc1a5ecbc5b97997b8ab10437eb75",
+    "successors/spanwise-blade-v1/source-audit.md": "176f4c71cb1fdfddaf28013254710b8486002b719067bff22fdb2725baaaf53c",
+    "successors/uiuc-static-v1/freeze.json": "44998b342d5c54c83ffde66fc7aa56d6a0d3e4c98e3407a1d9ffe39792292d48",
+    "successors/uiuc-static-v1/protocol.json": "244f17a3500fe201f6ceb8e1c1cb97fc80f9882d8b61bba063b55d60af5a73ee",
+    "successors/uiuc-static-v1/requests.json": "e64e69fcd36f0e1f5f92efd1355f874676dd4fd21ad2c96e340356dea3db0a66",
+    "successors/uiuc-static-v1/results/audit.json": "ac4623c6c5a7a357bceaae860d36e117c403efd0c20ab7e9f9adace4a2d1f855",
+    "successors/uiuc-static-v1/results/study.json": "828c3959de68d9f48b078f57b6cd97da5b392f5f364f9fe972e48fc8ca6a2a1d"
+  },
+  "scope": "Existing static labels and scientific boundaries; geometry is not automatically attached to measured specimens or older structural cards."
+}

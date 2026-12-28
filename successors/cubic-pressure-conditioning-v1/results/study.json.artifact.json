@@ -1,0 +1,36 @@
+{
+  "artifact_id": "ae03-cubic-pressure-conditioning-v1",
+  "artifact_type": "PureStreamPRConditioningReferenceStudy",
+  "evidence_class": "derived",
+  "limitations": [
+    "Pure separated PR streams between same-temperature matched100000Pa endpoints; no feed thermal preparation.",
+    "Reused exposed source conditions, authored efficiencies1/0.8; no empirical accuracy or independent physical confirmation.",
+    "Reversible cancellation is a state-function identity; all signed conditioning work, real-gas enthalpy and heat remain visible.",
+    "No mixture, kinetics, cryogenics, installed equipment, device delivery, flight or safety qualification.",
+    "FND validates envelope and raw payload integrity only, not thermodynamics or provenance authenticity."
+  ],
+  "payload_path": "results/study.json",
+  "payload_schema": "ae03/cubic-pressure-conditioning/1.0.0",
+  "payload_sha256": "fb9218c1ce057095b8d36530ba8a2fb209f51c82f2cac066232f27a86d332985",
+  "producer_version": "1.0.0",
+  "project_id": "AE-03",
+  "provenance": {
+    "created_at": "2026-11-17T17:47:18.394933+00:00",
+    "parent_artifact_ids": [
+      "en02-cubic-gas-thermodynamics-v1"
+    ],
+    "producer_revision": "sha256:90c7328b30e68d48de47a6e0f9ff1047484c566179b3163797a5e2dd6e1709fb",
+    "source_refs": [
+      "urn:sha256:98bbed017ba854eef69d34a1015777f33de1ec4d7f57f6fe048754638388269d",
+      "urn:sha256:bdc4008535a010695b56b37a18a9ca0897ead6b628f979b0051aced599b9359d",
+      "urn:sha256:c01658f6fa88016467d201f9c3cdba7717e4826e0b282a0c34816972b39ac66e"
+    ]
+  },
+  "schema_version": "0.1.0",
+  "units": {
+    "energy": "J/mol H2 consumed",
+    "entropy": "J/(mol H2 K)",
+    "pressure": "Pa",
+    "temperature": "K"
+  }
+}

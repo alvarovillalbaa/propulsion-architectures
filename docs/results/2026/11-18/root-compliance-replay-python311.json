@@ -1,0 +1,37 @@
+{
+  "OS_syscall_namespace_claimed": false,
+  "checks": [
+    {
+      "command": [
+        "/opt/homebrew/bin/python3.11",
+        "-B",
+        "successors/root-compliance-v1/replay.py",
+        "replay",
+        "5dc69c01e1ced3e6158466e679906fd423d40a3a81e5bebf5705aa5fe6facf4f",
+        "14b08337156fef5216b658fdb88b769caf9476990224f470360209a93d647e83",
+        "6e7b132b2fcd96608032f9347fb6de5aafa796c7f43c014ca1f25b104d3bb77b"
+      ],
+      "elapsed_s": 10.946666875010123,
+      "returncode": 0,
+      "stderr": "",
+      "stdout": "{\"status\": \"PASS\", \"sha256\": \"14b08337156fef5216b658fdb88b769caf9476990224f470360209a93d647e83\", \"bytes\": 63076}\nPython socket/DNS denial probes: 3 PASS; no OS syscall sandbox claimed\n"
+    },
+    {
+      "command": [
+        "/opt/homebrew/bin/python3.11",
+        "-B",
+        "successors/root-compliance-v1/replay.py",
+        "audit-replay",
+        "5dc69c01e1ced3e6158466e679906fd423d40a3a81e5bebf5705aa5fe6facf4f",
+        "14b08337156fef5216b658fdb88b769caf9476990224f470360209a93d647e83",
+        "6e7b132b2fcd96608032f9347fb6de5aafa796c7f43c014ca1f25b104d3bb77b"
+      ],
+      "elapsed_s": 11.864152583992109,
+      "returncode": 0,
+      "stderr": "",
+      "stdout": "{\"status\": \"PASS\", \"sha256\": \"6e7b132b2fcd96608032f9347fb6de5aafa796c7f43c014ca1f25b104d3bb77b\", \"bytes\": 11382}\nPython socket/DNS denial probes: 3 PASS; no OS syscall sandbox claimed\n"
+    }
+  ],
+  "socket_and_DNS_denial_probes_per_phase": 3,
+  "status": "PASS"
+}

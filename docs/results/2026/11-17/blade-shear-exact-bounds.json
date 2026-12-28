@@ -1,0 +1,12 @@
+{
+  "coercivity_scope": "Since psi(0)=0,integral psi^2<=integral psi_s^2/2. K>=guard*bending+sigma*shear+kappa*tension,positive under u(0)=psi(0)=0 for all recorded nu. This is model coercivity,not a continuum crossing-count or response-error theorem.",
+  "control_authority": "none",
+  "empirical_validation": false,
+  "errors": [],
+  "exact_field_predicates": 3360,
+  "exact_positive_stiffness_multiplier": "276741550238134732465415406749078395692453196862597837310734192494407657584794087572118220418940043476046743646193104117/276849326446965080000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+  "fields_checked": 168,
+  "independent_sha256": "4c7d36cc4232530b2c4099d4ddb09deb30489ca30beacdf349ddd5d94070d0de",
+  "primary_sha256": "ed7f591b1310ab2225f7c72f74b0219474cdd02d00c83a6f94b883c779b72eef",
+  "status": "PASS"
+}

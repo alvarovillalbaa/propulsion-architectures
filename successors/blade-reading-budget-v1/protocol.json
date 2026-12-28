@@ -1,0 +1,8 @@
+{
+  "study": "ae03/blade-reading-budget/1.0.0",
+  "mismatch_receipt_sha256": "37afabb2a2ee3925f35c59bba88249053c4f2337dc324bde0e6092cc20cf6d53",
+  "widths_millirpm": [0, 100, 1000, 10000],
+  "target_error_width_Hz": "1/20000",
+  "maximum_diagonal_probes": 12,
+  "maximum_middle_splits": 20
+}

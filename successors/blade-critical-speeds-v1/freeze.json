@@ -1,0 +1,15 @@
+{
+  "files": {
+    "README.md": "24b1fdedce0ff580e152e049a1d8c8d4f2a1e3153ff863b8d64fbbdeca26238a",
+    "audit.py": "f6f0dec4401a1e5eb3181b29e459c36a771a638ad026d5f0a71285c45fd370b4",
+    "critical.py": "95de82be885261ad26f483d62f25a94681b76a3a27ca55f8926bfe29aa70bcde",
+    "development.json": "66903777055d0a9b0e543b33b5cf9f566b9974b342accc67c363afc1a3eb676c",
+    "protocol.json": "1092afffac2ecd7067493078219bcbaf2d17e158601ac128e9d7d73315e9881f",
+    "reference.md": "fc9768f81f7aceaec8c99eec6380f5a33df778d6509376f47e954aa5c74dd918",
+    "reference_solver.py": "ae67d57d3107158c14c1d7660a5dfd316ba28da8fb068c6f2420034c3fab1cb6",
+    "source-contract.json": "bb591bc353a796c0f64b795cc43a281af8b76ad9e3a57867ab134341367b2b1b",
+    "study.py": "216e82674dadde46a224fccb7f2101f5e027fbe303bcc9674caa786fc6f5a1e9",
+    "tests/unit/test_critical.py": "6abfab64881c9785d193c24bf00b13d39b2a8b4f20255397fb3d3f296f74b8fa"
+  },
+  "version": "ae03/blade-critical-speeds/1.0.0"
+}

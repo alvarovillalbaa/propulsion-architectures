@@ -1,0 +1,13 @@
+{
+  "study": "ae03/hunter-shared-pitch/1.1.0",
+  "parent_freeze_sha256": "a62604ef983bfd174d61750e193025c0123d8054aaa537717b47556fe1be22fc",
+  "parent_study_sha256": "07c97d3016739fc520814bc24cf4dbb37dc6fca6f989b3ef2d17545efb746946",
+  "registered_after": "Inspection of the printed-speed dual and initial outer interval. This is a closure of the same mathematical comparison.",
+  "active_pitch_deg": 20,
+  "chord_rpm": [4513, 6016, 6983],
+  "endpoints": ["high", "low", "high"],
+  "sin_lower": {"20": "0.342020", "40": "0.642787"},
+  "method": "The dual names a 20-degree concavity chord. Independently shifted reading speeds minimize the high endpoint weight at the high-low-high corners. Convert that chord to a global necessary additive squared-frequency allowance. Then fix the three rows at those corners and every other row at printed speed. Construct a coupled fit with stricter, downward-rounded sine constraints.",
+  "check": "Verify all corners of the chord, exact rational upward and downward sine enclosures, zero-speed equality, native measurement windows and the LP certificate of the shifted fit.",
+  "limits": "The parent experimental scope and first-mode shape family remain. The data and result are not an independent campaign or a fitted mechanical model."
+}

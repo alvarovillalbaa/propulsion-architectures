@@ -1,0 +1,10 @@
+{
+  "schema_version": "ae03-coolant-deviation/1.0.0",
+  "relationship": "Additive thermal successor to frozen continuous-buffer-energy 1.0.1; parent and failed 1.0.0 remain immutable",
+  "changed_question": "Continuous coolant maximum, final state and signed energy balance for required dispatch; thermal comparison combined with inherited buffer resource assessment",
+  "new_authored_conditions": "Two ambient histories per inherited dispatch case: original and constant 320 K",
+  "retained": "Native card/maps, exact producer missions, FC fractions, four fixed meshes, native executed cooling coefficients, all inherited resource failures and unknowns",
+  "not_transferred": "No empirical fuel-cell voltage calibration, physical cooling calibration, qualified material/aircraft limits or actual shortage/fault dynamics",
+  "first_capture_rule": "Freeze code/protocol/inputs before thermal matrix; retain failure bytes and use successor version for post-freeze correction",
+  "publication": "Local-only; no fresh installation, provider operation, hardware or flight authority"
+}

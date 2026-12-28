@@ -1,0 +1,13 @@
+{
+  "phase": "pre-freeze development; no main capture",
+  "checks": [
+    {
+      "command": "PYTHONDONTWRITEBYTECODE=1 PYTHONPATH=successors/blade-stress-history-v1:successors/blade-stress-history-v1/src python3.12 -m unittest discover -s successors/blade-stress-history-v1/tests",
+      "exit_code": 1,
+      "tests_run": 9,
+      "failures": 1,
+      "failure": "test_fixed_signed_uniform_section_independent_decimal: asserted bottom stress minimum <0 for scales up to0.4; actual minimum1112955.683577733Pa >0 at the chosen midspan point.",
+      "resolution": "Correct the authored test peak to1.0 to exercise zero crossing; no mechanics equation or main outcome changed."
+    }
+  ]
+}

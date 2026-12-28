@@ -1,0 +1,103 @@
+{
+  "exact_complete_report_replays": {
+    "Python3.11.16": [
+      "primary",
+      "independent"
+    ],
+    "Python3.12.14": [
+      "primary",
+      "independent"
+    ]
+  },
+  "first_independent_sha256": "702a524b925650a1becbdd6726186286d09fe75b01fbaf3b4b8aad94b7cb9cda",
+  "first_primary_sha256": "198def2020a2b321a0f9e56bc6562d6a8978de7e3d55dc8672f8e6a481d98bfd",
+  "scientific_source_and_first_outcome_overwritten": false,
+  "stage_files_after_replay": {
+    "README.md": {
+      "bytes": 1901,
+      "mtime_ns": "1794938969251003932",
+      "sha256": "7415693ebe16ae9bbd0f57cfb2c81c694f31fcaebf5fc1ec391abcb002805548"
+    },
+    "development.json": {
+      "bytes": 1732,
+      "mtime_ns": "1794939192406490537",
+      "sha256": "3cfd2c5918eec030fc04b6ade1fe55e011632b53b03b89e48f02ac0cc439a71c"
+    },
+    "freeze.json": {
+      "bytes": 1047,
+      "mtime_ns": "1794939192754754081",
+      "sha256": "384d4aa359c56941215e82e5851b0fd9eea8d5077a517942617def7d605ab984"
+    },
+    "independent_check.py": {
+      "bytes": 10908,
+      "mtime_ns": "1794939152829659438",
+      "sha256": "1d153fdb8ff4433bfff54c60e351422c00138da0572b89e24994e256bab40224"
+    },
+    "matrix.json": {
+      "bytes": 470,
+      "mtime_ns": "1794938969215338549",
+      "sha256": "d51f60324d6e71452e378d379a303b1798251a8c5326b462180dc3d23f179892"
+    },
+    "modal.py": {
+      "bytes": 7162,
+      "mtime_ns": "1794938496645838590",
+      "sha256": "b86508189363762dc488e075f8765112cea537596fc020c0f3acfd55d04680d3"
+    },
+    "protocol.json": {
+      "bytes": 6354,
+      "mtime_ns": "1794939152871236125",
+      "sha256": "bc301fbdc8b07456b1ddf412d71cdf5cd17e3ba1e1192d9bcf6cd0b0ec9d0e3c"
+    },
+    "reference.md": {
+      "bytes": 3793,
+      "mtime_ns": "1794938969232967929",
+      "sha256": "7832d4467b0cdcc3c78d3728b0cb162c4eb0818ae80f9ce34c82cd7d134ec76d"
+    },
+    "results/first-attempt.json": {
+      "bytes": 186,
+      "mtime_ns": "1794939205287813121",
+      "sha256": "3551406e05f4a47dd552f0c4103a65eb4c9cf4b6ff46908883a286e21cfcc768"
+    },
+    "results/first-audit-attempt.json": {
+      "bytes": 176,
+      "mtime_ns": "1794939250966928757",
+      "sha256": "ade6b79023dea0fe3e82311c717af6e3655d28409686978942969ab1c79258c3"
+    },
+    "results/independent.json": {
+      "bytes": 570036,
+      "mtime_ns": "1794939254942629493",
+      "sha256": "702a524b925650a1becbdd6726186286d09fe75b01fbaf3b4b8aad94b7cb9cda"
+    },
+    "results/study.json": {
+      "bytes": 873191,
+      "mtime_ns": "1794939214254857148",
+      "sha256": "198def2020a2b321a0f9e56bc6562d6a8978de7e3d55dc8672f8e6a481d98bfd"
+    },
+    "results/study.json.artifact.json": {
+      "bytes": 1885,
+      "mtime_ns": "1794939343664847360",
+      "sha256": "9e972a3c5eb12529fadf853ee977458bbb69e530874319f1d9998be80ceb9346"
+    },
+    "source-contract.json": {
+      "bytes": 5472,
+      "mtime_ns": "1794939059568328472",
+      "sha256": "35f6facd99d139f830f9352ea6e4b2cfe01cdd8018a67652181d114a622bf1a6"
+    },
+    "spectral.py": {
+      "bytes": 6738,
+      "mtime_ns": "1794939152853095999",
+      "sha256": "da06a5668b97fa834655d05ae211bf0608071b9e7be53352ac584430a7e0351d"
+    },
+    "study.py": {
+      "bytes": 9264,
+      "mtime_ns": "1794938969161751037",
+      "sha256": "bf4859c00081858a8d8b14f906d619ad8b5acd958fa1619ee430a46a62e09686"
+    },
+    "tests/unit/test_modal.py": {
+      "bytes": 4852,
+      "mtime_ns": "1794939059321229219",
+      "sha256": "e42eb58043e20464ffb366ff855988a1da1a73a3f8d1958a10e5d28db4e8fe7f"
+    }
+  },
+  "status": "PASS"
+}

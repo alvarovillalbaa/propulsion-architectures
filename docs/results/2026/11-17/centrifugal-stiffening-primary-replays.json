@@ -1,0 +1,116 @@
+{
+  "capture_invoked": false,
+  "commands": [
+    {
+      "command": "EXISTING_PYTHON3_12 -B successors/centrifugal-stiffening-v1/study.py --check --freeze-sha256 2b81a2ae6928639bff3b3349ad85dd5aba363d17c57777a5812d3afbfe079fe5 --source-root .",
+      "cwd": "propulsion-architectures",
+      "elapsed_seconds": 0.20713529098429717,
+      "environment": {
+        "PYTHONDONTWRITEBYTECODE": "1"
+      },
+      "exit_code": 0,
+      "runtime_python": "3.12.14",
+      "runtime_version_exit": 0,
+      "started_at_utc": "2026-11-17T07:34:19.534195+00:00",
+      "stderr": "",
+      "stdout": "{\"bytes\": 979348, \"exact_replay_bytes_match\": true, \"mode\": \"check\", \"outside_domain_mesh_outcomes\": 0, \"primary_gate_failures\": [], \"sha256\": \"85df5f0cd3e9a675ff2901f5f0fea9e948458d050ca4e9c1c14e4f287fb71029\", \"status\": \"complete_primary_assessment\", \"target_bytes_met\": true}\n"
+    },
+    {
+      "command": "EXISTING_PYTHON3_11 -B successors/centrifugal-stiffening-v1/study.py --check --freeze-sha256 2b81a2ae6928639bff3b3349ad85dd5aba363d17c57777a5812d3afbfe079fe5 --source-root .",
+      "cwd": "propulsion-architectures",
+      "elapsed_seconds": 0.2656236669863574,
+      "environment": {
+        "PYTHONDONTWRITEBYTECODE": "1"
+      },
+      "exit_code": 0,
+      "runtime_python": "3.11.16",
+      "runtime_version_exit": 0,
+      "started_at_utc": "2026-11-17T07:34:19.785659+00:00",
+      "stderr": "",
+      "stdout": "{\"bytes\": 979348, \"exact_replay_bytes_match\": true, \"mode\": \"check\", \"outside_domain_mesh_outcomes\": 0, \"primary_gate_failures\": [], \"sha256\": \"85df5f0cd3e9a675ff2901f5f0fea9e948458d050ca4e9c1c14e4f287fb71029\", \"status\": \"complete_primary_assessment\", \"target_bytes_met\": true}\n"
+    }
+  ],
+  "first_study_sha256": "85df5f0cd3e9a675ff2901f5f0fea9e948458d050ca4e9c1c14e4f287fb71029",
+  "frozen_scientific_files": 10,
+  "independent_capture_or_replay_invoked": false,
+  "model_or_source_edits": false,
+  "preservation_drift": [],
+  "proof_limits": [
+    "Replay verifies these sealed primary computations and bytes; continuum/mechanics agreement remains a separate independent assessment.",
+    "No material allowable, fatigue/life, physical measurement, rotor qualification or flight authority follows."
+  ],
+  "protected_after_equal": true,
+  "protected_before": {
+    "README.md": {
+      "bytes": 2001,
+      "mtime_ns": "1794898693520379646",
+      "sha256": "ce13c0a40d399930be569f1b8bf1ce09ac95eaa038f53bd141a72a43c55ef42b"
+    },
+    "card.json": {
+      "bytes": 721,
+      "mtime_ns": "1794898405710180228",
+      "sha256": "619cde67a6eb511deab250d7f9a4db67cfd083349fb5445e8c1f15d66d760db6"
+    },
+    "freeze.json": {
+      "bytes": 1499,
+      "mtime_ns": "1794900746701350455",
+      "sha256": "2b81a2ae6928639bff3b3349ad85dd5aba363d17c57777a5812d3afbfe079fe5"
+    },
+    "independent_check.py": {
+      "bytes": 67374,
+      "mtime_ns": "1794900554436342787",
+      "sha256": "2945da7ecd89a68bc564173f9a52b1648fb9fb149a5989d9169477582feba3ae"
+    },
+    "matrix.json": {
+      "bytes": 1517,
+      "mtime_ns": "1794898405744463033",
+      "sha256": "e648b09a0612f37dc2fa868ad3cca7e787ca95d95594a53f2e1048d3ad997244"
+    },
+    "mechanics.py": {
+      "bytes": 14822,
+      "mtime_ns": "1794898486057462408",
+      "sha256": "cdf4fe0b4c08d2ed129bc7f22bf033133bac2b0e5c36ae21e9b073ad963236a5"
+    },
+    "protocol.json": {
+      "bytes": 7629,
+      "mtime_ns": "1794899854899063471",
+      "sha256": "b8bb45615f7d420db819e789ac602effd9dfaf7aae9232747fadb49ef57caaab"
+    },
+    "reference.md": {
+      "bytes": 8126,
+      "mtime_ns": "1794899111510983742",
+      "sha256": "8afc6aec60fc2ca3948006e45fa335ef3a68b3890992c93470ca534addfe384c"
+    },
+    "results/capture-claim.json": {
+      "bytes": 3256,
+      "mtime_ns": "1794900765937581530",
+      "sha256": "01732065500eb7462239aa47a67bff883fc43cc8069768a00ade6aec288e9645"
+    },
+    "results/study.json": {
+      "bytes": 979348,
+      "mtime_ns": "1794900766055208422",
+      "sha256": "85df5f0cd3e9a675ff2901f5f0fea9e948458d050ca4e9c1c14e4f287fb71029"
+    },
+    "source-contract.json": {
+      "bytes": 3561,
+      "mtime_ns": "1794898405727508592",
+      "sha256": "6d79dc9310a64023a1805f16e5cde6e36847dcd9cc086a4c040cb37e7b65376e"
+    },
+    "study.py": {
+      "bytes": 34443,
+      "mtime_ns": "1794899712507391521",
+      "sha256": "44e80d368a74c712a9446e20eea13df89ccfaad613068a6306fb88213904b62c"
+    },
+    "tests/test_mechanics.py": {
+      "bytes": 11464,
+      "mtime_ns": "1794898963653696733",
+      "sha256": "966f509ff904f5d0aa307df3f7cfbb5adf0388777408695d98c20ea6160a0ce8"
+    }
+  },
+  "recorded_at_utc": "2026-11-17T07:34:20.052556+00:00",
+  "schema": "ae03-centrifugal-primary-replays/1.0.0",
+  "scope": "Read-only primary exact-first-byte replay on two existing runtimes; independent capture/checker not invoked.",
+  "source_freeze_sha256": "2b81a2ae6928639bff3b3349ad85dd5aba363d17c57777a5812d3afbfe079fe5",
+  "started_at_utc": "2026-11-17T07:34:19.513153+00:00",
+  "status": "PASS_PRIMARY_REPLAY_ONLY"
+}

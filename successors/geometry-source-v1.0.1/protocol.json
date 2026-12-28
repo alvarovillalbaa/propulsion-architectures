@@ -1,0 +1,14 @@
+{
+  "version": "ae03/geometry-source/1.0.1",
+  "original_freeze_sha256": "d29ccb33b9e3303a50d728a90ba8c11469db39d552bb9b21a24511810b795fb7",
+  "original_study_sha256": "be5cdc4754ae7fb65e916e2f7b8baad66bae1912851c59fdebfcb749f2c09f38",
+  "original_audit_sha256": "8a02463137ee327d1bdd38b263e2077e79ed4e0f9ecd6da81125494ce5d56455",
+  "acquisition_sha256": "9b517417beac19c2e3ec150efce281fe302c0dcc55c17a7107e1e3a3e8f6cc68",
+  "deviation": "All six direct GETs succeeded; original parsers both assumed that data immediately followed the APC units line. All three retained files have one empty separator there. Their first grammar refusals, unavailable pair results and four exact refusal replays remain. This successor permits zero or exactly one empty leading separator in that specific location, preserving original source line IDs and all numerical fields. No additional GET, raw copy, model, integration, comparison metric, threshold or source choice changes.",
+  "registration": "Freeze this explicit formatting correction before the first admitted APC comparison. Original source tables were already browser-exposed. The original three source-refusal outcomes are not erased or relabeled as numeric verification.",
+  "view_scope": "An ephemeral in-memory ASCII line view only; independently constructed primary and audit line mappings. No physical units, source values, header facts or source bytes are invented. Multiple separators or a malformed first data row remain refused.",
+  "scientific_semantics": "Original version1.0.0 normalization, common-span domain, linear profiles, continuous extrema, exact crossings, four moments and compatibility allowance remain unchanged. Primary uses the frozen monomial kernel; audit uses the frozen barycentric/Boole kernel. Shared matrix construction and metadata/serialization are explicit.",
+  "first_outcomes": "Exclusive corrective captures, exact phase replay3.11/3.12, original results and hashes bound. No independent measurement, untouched holdout or physical identification follows.",
+  "physical_validation": false,
+  "operating_authority": "none"
+}

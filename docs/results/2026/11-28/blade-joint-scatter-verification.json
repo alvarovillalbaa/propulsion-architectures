@@ -1,0 +1,54 @@
+{
+  "study": "ae03/blade-joint-scatter/1.0.0",
+  "status": "PASS",
+  "scope": "Mathematical audit of the first five-spring capture, the separate 28 N m/rad one-ppm bound and the three matched stationary controls. Authored continuum model.",
+  "first_capture_and_audit": {
+    "springs": 5,
+    "material_and_joint_comparisons": 15,
+    "continuous_rectangles": 2292,
+    "physical_parameter_corners": 9186,
+    "reversals": 15,
+    "local_form_integrations": 9198,
+    "retained_unresolved_search_attempts": 4,
+    "audit_runtime": "Python 3.12.14",
+    "isolated_export_files": 99,
+    "isolated_export_logical_bytes": 9216830,
+    "isolated_export_copied_payload_bytes": 0,
+    "isolation_probes": 5
+  },
+  "original_full_search_replay": {
+    "status": "INCOMPLETE",
+    "completed_springs_N_m_per_rad": [
+      28,
+      112,
+      448,
+      7168
+    ],
+    "timed_out_spring_N_m_per_rad": 1792,
+    "worker_timeout_seconds": 1800
+  },
+  "matched_stationary_controls": {
+    "status": "PASS",
+    "rotating_reversals": 3,
+    "stationary_intervals": 8,
+    "audit_runtimes": [
+      "Python 3.11.16",
+      "Python 3.12.14"
+    ],
+    "audit_bytes_equal": true
+  },
+  "files_sha256": {
+    "successors/blade-joint-scatter-v1/README.md": "2d46af2328cf1fd8e73c83ec29e72b79849ca613827d72eb2a677b9bda6b3aba",
+    "successors/blade-joint-scatter-v1/protocol.json": "fe4670f7c171d9f2ccda54f3de8e38e015fb6de193f585f05b26e96cf517b411",
+    "successors/blade-joint-scatter-v1/freeze.json": "eebe2e40984f1f32a61906e22b1e7c8959b3c1a089531223ea5a517a5ee24cbf",
+    "successors/blade-joint-scatter-v1/results/first-attempt.json": "5fc860bf2160fd36160dbaeaefe66cb093c0803d3b66dca4381896beae45b93f",
+    "successors/blade-joint-scatter-v1/results/study.json": "12f49fda373178bad3a17c0a25af596c5d094c863ef21ebafe09d976ee42d3e0",
+    "successors/blade-joint-scatter-v1/results/audit.json": "22c2c5540f5326b5cfac7a9e0185f06ac1af9285d491672b9ab1dbc86bdd3a65",
+    "successors/blade-joint-scatter-v1/results/audit-export.json": "105d7f8efb4dd773b466ce4f83983f32c1513470a91f5603bd260397ac55103c",
+    "successors/blade-joint-scatter-v1/results/isolated-replay-timeout.json": "6e2d136314d1e2e7e01d7db1ebcc040a6fbe9c5bb5adf4ef6228ef705a7c6e93",
+    "successors/blade-joint-scatter-v1.0.1/stationary-control/freeze.json": "1955d3f55ad9ed53e683fd7f8a2989035f2b61cbf874f81c3d4d7bc617e088e9",
+    "successors/blade-joint-scatter-v1.0.1/stationary-control/result.json": "8a25fcf668de5a2e0505fba30b95faa9196eb3e239e73fbdab9574e314b646fa",
+    "successors/blade-joint-scatter-v1.0.1/stationary-control/audit.json": "eaf1b8174b221d10bec476efffe5204301b8ac9a40205ac44800a2996de74f2e",
+    "docs/results/2026/11-28/blade-joint-28-verification.json": "e7beb0f9bc4bef37e17752a32ee57d42e961fc8208e4084e2e677dd6a6337d17"
+  }
+}

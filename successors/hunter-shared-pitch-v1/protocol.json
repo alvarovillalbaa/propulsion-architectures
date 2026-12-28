@@ -1,0 +1,16 @@
+{
+  "study": "ae03/hunter-shared-pitch/1.0.0",
+  "speed_window_receipt_sha256": "debf1849498327f533069556d530c4e370f377a9d5225a9904b0643211dbb462",
+  "pitches_deg": [0, 20, 40],
+  "frequency_halfwidth_Hz": "0.005",
+  "speed_halfwidth_rpm": "0.5",
+  "sin_upper": {"20": "0.342021", "40": "0.642788"},
+  "objective_offset_Hz_squared": "20000",
+  "question": "Can the first bending mode at 0, 20 and 40 degrees satisfy the shared stationary spectrum and the angular perturbation bounds of Hunter's rotating-frame model?",
+  "observations": "All 14 measured first-mode frequencies at their native speeds. Preserve the nine second-mode readings and both calculated stationary values by source reference. The latter values do not impose a stationary measurement.",
+  "arms": "Independent pitch fits, a shared stationary value only, and the full shared-pitch inequalities at fixed printed speeds. A fourth arm is an outer relaxation allowing independent speed rounding.",
+  "objective": "Minimize the uniform additive extension in squared-frequency units beyond each squared frequency-display interval. Use nonnegative piecewise-linear ordinates in squared revolutions per second, first-mode concavity and a lower slope of minus one. For the shared arms use an equal zero-speed value. For the full arms enforce the angular modal bound and the midpoint inequality on the common knot grid.",
+  "speed_relaxation": "At each printed knot relax the observation using nonnegative stationary squared frequency, concavity and the lower slope bound over the full admitted speed interval. Optimize the relaxed linear problem for a lower bound. The printed-speed coupled fit supplies an attainable shape upper bound within the speed allowances.",
+  "audit": "Reconstruct every constraint and verify exact primal and dual certificates; certify upward rational enclosures for the sine terms and test the relaxed observation inequalities.",
+  "limits": "First-mode shape test for a single blade under a symmetric affine-in-squared-speed stiffness form, isotropic centrifugal tension and a rotating mass projection. Does not fit elastic sections or establish a full mechanical witness, measured support stiffness or calibrated instrument uncertainty."
+}

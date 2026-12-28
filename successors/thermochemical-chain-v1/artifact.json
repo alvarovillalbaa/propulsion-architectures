@@ -1,0 +1,35 @@
+{
+  "artifact_id": "ae03-thermochemical-reference-study-v1",
+  "artifact_type": "thermochemical-reference-study",
+  "evidence_class": "derived",
+  "limitations": [
+    "Derived central-value reference calculation with authored power/efficiency/retention assumptions.",
+    "No actual device, feed, thermal hardware, installed mass or aircraft feasibility claim.",
+    "No new measurements, independent confirmatory units or physical uncertainty model."
+  ],
+  "payload_path": "results/study.json",
+  "payload_schema": "ae03-thermochemical-reference-study-1.0.0",
+  "payload_sha256": "898c2b9dd44b4b46bd98f093e15f720e623e010d324dc3c0fe430a716498afed",
+  "producer_version": "1.0.0",
+  "project_id": "AE-03",
+  "provenance": {
+    "created_at": "2026-11-16T21:34:00.513811Z",
+    "parent_artifact_ids": [],
+    "producer_revision": "sha256:f0a98895e8e26f9d03a9d797520416bd019057bf4c2777c5ed29a59742c79a19",
+    "source_refs": [
+      "urn:sha256:095aba5efdba25945d83532b440ff62f407a53d0d01ae7cf57af65a1c6181b78",
+      "urn:sha256:c67754acfd50df802f8fdb6f8d0a61b3e33e5d0cdad26fa00b73bbd889891189",
+      "urn:sha256:bbc63d7813ba0f82a522e6ee71911bb3059146243b8a985d64f5f87bd047d7c2",
+      "urn:sha256:dbcd4a0fd605a22b46227bef1a6d4385f916901dfc8e722a64455399a9d19c5f"
+    ]
+  },
+  "schema_version": "0.1.0",
+  "units": {
+    "efficiency": "1",
+    "energy": "J",
+    "entropy": "J/K",
+    "mass": "kg",
+    "power": "W",
+    "time": "s"
+  }
+}

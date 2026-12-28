@@ -1,0 +1,34 @@
+{
+  "version": "ae03/kelvin-bending/1.0.0",
+  "question": "What uniform steady phasor-error bounds follow when material-rate bending C=alpha*M+tau*K0 replaces mass-only damping in the same fixed-spin continuum beam?",
+  "registration": "Before the first complete new matrix. All source cards, spectra, mass-damping and undamped/onset/window results exposed. No independent confirmation, external preregistration or novelty claim.",
+  "cohort": {"source_views":26,"operator_speed_pairs":17,"source_queries":156,"parent_mass_rows":624,"query_material_roles":1872,"budget_roles":5616},
+  "mass_cards": [
+    {"id":"undamped","alpha_interval_s_minus1":["0","0"]},
+    {"id":"rate_0p1_to_1","alpha_interval_s_minus1":["1/10","1"]},
+    {"id":"rate_1_to_10","alpha_interval_s_minus1":["1","10"]},
+    {"id":"rate_10_to_100","alpha_interval_s_minus1":["10","100"]}
+  ],
+  "material_cards": [
+    {"id":"no_material_viscosity","tau_interval_s":["0","0"]},
+    {"id":"tau_1e_minus5_to_1e_minus3","tau_interval_s":["1/100000","1/1000"]},
+    {"id":"tau_1e_minus3_to_1e_minus2","tau_interval_s":["1/1000","1/100"]}
+  ],
+  "relative_energy_error_budgets": ["1/100","1/20","1/10"],
+  "model": "Retain M,K0,G and K=K0+Omega^2*G. Add bending moment viscosity tau*B*u_xxt and mass viscosity alpha*M. C=alpha*M+tau*K0; centrifugal G is not dissipative. One common alpha,tau pair per hypothetical system, fixed across modes/speeds/frequencies. Closed intervals are parameter families, not time modulation or fitted material uncertainty. Steady complex phasor only.",
+  "form_bound": "Cauchy gives G<=Dg*K0, Dg=integral T(x)*integral_0^x 1/B(s)ds dx. z=Omega2*Dg, eta=z/(1+z) imply 0<=Omega2*K^-1/2*G*K^-1/2<=eta*I and K0 normalized>=1-eta. Exact cubic integration; separate Fubini-order audit.",
+  "reference_resolvent": "Auxiliary Rayleigh C_R=alpha*M+tau*K is only a comparison operator. For lambda>t, F=(t^2+t*(alpha+tau*lambda)^2)/((lambda-t)^2+t*(alpha+tau*lambda)^2) decreases in lambda. In each parameter rectangle min/max use the lower/lower and upper/upper corners; evaluate at spectral U/L for exact best/worst brackets. Its lambda derivative is -2t*((t*tau^2+alpha*tau)*lambda^2+(alpha^2+t)*(lambda-t))/denominator^2<0 at t>0.",
+  "material_perturbation": "For t<L let d=1-t/L. Real coercivity gives ||R_K||<=1/d; reference modulus gives ||R_R||<=1/sqrt(d^2+t*tau^2). Resolvent identity bounds ||R_K-R_R||<=sqrt(t)*tau*eta/(d*sqrt(d^2+t*tau^2)). This increases with tau, so its upper endpoint covers the rectangle. Expand both reference norm intervals by this common defect; use outward dyadic square roots at80bits. This is a conservative operator bound, not the exact spinning Kelvin norm or independent modal diagonalization.",
+  "high_mode_floor": "K-normalized M and G are compact on the clamped H2 form space. The material phasor error is (-i*nu*tau/(1+i*nu*tau))*I plus compact. Its essential norm gives error^2>=t*tau^2/(1+t*tau^2). This is a lower bound on the supremum over loads, not on every load. Tau>0 gives imaginary coercivity nu*tau*(1-eta), hence invertibility at every positive frequency and error upper<=1+1/(nu*tau*(1-eta)); no first-mode exclusion is silently erased. Record inherited separation independently, and apply the floor beyond it only when tau_min>0.",
+  "decisions": "Squared upper<=budget^2 certifies all parameter pairs/all nonzero spatial loads. Best lower>budget^2 refutes the uniform budget at every parameter pair; else worst lower>budget^2 refutes it at some pair. Remaining finite intervals are unresolved. At tau=0 all1872old mass-damping decisions and exact intervals must match. Old source-domain labels remain unchanged.",
+  "root_bits":80,
+  "audit": "No new primary kernel or study import. Independent normalized phasor arithmetic, Fubini integral order and integer binary-search roots at112bits must contain all reported rational intervals. All source joins,1872mass parities and5616decisions rebuilt. Source,Fraction,written continuum theory remain shared; no formal proof assistant or measured validation.",
+  "unit_roles": {"mass_rate":"1/s","bending_viscosity_time":"s","centrifugal_trace":"s2","squared_frequency":"1/s2","relative_squared_energy_norm_error":"1","rotation":"rpm"},
+  "limits": [
+    "Hypothetical common tau is a viscosity-to-elastic bending ratio, not identified material loss, calibrated uncertainty or a recommended coefficient. Piecewise B retains the same common ratio. No frequency/temperature dependence, local damping or viscoelastic memory is inferred.",
+    "Nonproportional spinning material damping is bounded using forms and a Rayleigh comparison; source modes do not diagonalize it. No exact spinning error, actual aerodynamic-pattern error, resonance peak, stress, fatigue, life, initial transient, settling or spinup claim.",
+    "The infinite-mode floor belongs to the written Euler-Bernoulli continuum and arbitrary spatial loads; high-mode shear, rotary inertia, material dispersion and physical load bandwidth are unqualified. It is not a physical minimum blade error.",
+    "All old cases,domains,spectra,numerical benchmark discrepancies,failures and first outcomes remain. No new beam/eigenvalue solve, measurement, empirical body, native/consumer admission, hardware, operating authority, publication or recovered-laptop merge. Fresh export/install remain storage-gated."
+  ],
+  "failure_policy":"Exclusive scientific outcomes. Preserve all1872rows/5616decisions and negative/unresolved findings. Scientific changes after freeze require a successor and deviation record."
+}

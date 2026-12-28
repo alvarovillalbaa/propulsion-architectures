@@ -1,0 +1,70 @@
+{
+  "audit_passed_with_primary_scientific_functions_replaced_by_refusals": true,
+  "checker_sha256": "3e92ff5f355ee973e375569eb36d4c25eee07f34620e6025712edf6841ca054a",
+  "checks": [
+    {
+      "case": "missing-source",
+      "reason": "complete independent view/Boole comparison",
+      "rejected": true
+    },
+    {
+      "case": "source-number",
+      "reason": "complete independent view/Boole comparison",
+      "rejected": true
+    },
+    {
+      "case": "source-line",
+      "reason": "complete independent view/Boole comparison",
+      "rejected": true
+    },
+    {
+      "case": "missing-knot",
+      "reason": "complete independent view/Boole comparison",
+      "rejected": true
+    },
+    {
+      "case": "signed-difference",
+      "reason": "complete independent view/Boole comparison",
+      "rejected": true
+    },
+    {
+      "case": "crossing",
+      "reason": "complete independent view/Boole comparison",
+      "rejected": true
+    },
+    {
+      "case": "moment",
+      "reason": "complete independent view/Boole comparison",
+      "rejected": true
+    },
+    {
+      "case": "absolute-integral",
+      "reason": "complete independent view/Boole comparison",
+      "rejected": true
+    },
+    {
+      "case": "uniform-allowance",
+      "reason": "complete independent view/Boole comparison",
+      "rejected": true
+    },
+    {
+      "case": "physical-promotion",
+      "reason": "complete independent view/Boole comparison",
+      "rejected": true
+    },
+    {
+      "case": "count",
+      "reason": "complete independent view/Boole comparison",
+      "rejected": true
+    },
+    {
+      "case": "wrong-freeze",
+      "reason": "complete independent view/Boole comparison",
+      "rejected": true
+    }
+  ],
+  "complete_report_corruptions_refused": 12,
+  "shared_slot_driver_and_metadata": true,
+  "status": "PASS",
+  "study_sha256": "dad1da3169523da1a21e8ec7400d975f756e1d98d1a8bffd6ad3e09b89cc9b94"
+}

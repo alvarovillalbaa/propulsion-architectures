@@ -1,0 +1,870 @@
+{
+  "change": "New coupled static equilibria with radius feedback and the corresponding negative axial spin tangent. Same source geometry/material assumptions and exposed conditions;no prior file altered.",
+  "files": {
+    "successors/axial-torsion-v1/README.md": {
+      "bytes": 2341,
+      "sha256": "868a60abfdd80ab48fe96f09d1576b0e42807a623eb31def9b1ea3fcaf2d93ff"
+    },
+    "successors/axial-torsion-v1/audit.py": {
+      "bytes": 9037,
+      "sha256": "044e2e4e96ccf445c5897f86bd73e48d5bb504b3ab8e0f22674f7d900658a443"
+    },
+    "successors/axial-torsion-v1/development.json": {
+      "bytes": 1336,
+      "sha256": "4f80212d16448947f6a3f5886b8513093f6717037294bd6b7ed080bd3d0e8d82"
+    },
+    "successors/axial-torsion-v1/deviation.json": {
+      "bytes": 690,
+      "sha256": "fbeb6b31e5e973e0abcb2288b68b4044f9cf57754ead2b9c79d1522889a632ad"
+    },
+    "successors/axial-torsion-v1/dynamics.py": {
+      "bytes": 4827,
+      "sha256": "696fce320b5be18e466e9e0e09cf3a340ac9516427bffb7cb6bb0fbd5db17616"
+    },
+    "successors/axial-torsion-v1/freeze.json": {
+      "bytes": 1050,
+      "sha256": "f20b81494a42f88a252c815eb288959af8a34eaacd47bb5f06438461a2f35a57"
+    },
+    "successors/axial-torsion-v1/protocol.json": {
+      "bytes": 3808,
+      "sha256": "facae51e4579f607f2af87320ea52f1d1507659742c461ad1481d69d002f1d05"
+    },
+    "successors/axial-torsion-v1/reference.md": {
+      "bytes": 7714,
+      "sha256": "8d07436b356fa9047a1104b17c367be7262a4a8b2668e8039b86fa712cfd559f"
+    },
+    "successors/axial-torsion-v1/reference.py": {
+      "bytes": 6566,
+      "sha256": "2991b3c576f28435ae60534e5f205cafb6d1062e2ddf4d871b4b85c7fd1d7d7e"
+    },
+    "successors/axial-torsion-v1/results/first-attempt.json": {
+      "bytes": 124,
+      "sha256": "2713dc7540ab6f99a8f827fab428e6291ccfa6b583d15480e673df6cd5962e4a"
+    },
+    "successors/axial-torsion-v1/results/first-audit-attempt.json": {
+      "bytes": 184,
+      "sha256": "9b0077090fd8fc0753d19eaa7d047347b267f629c04eb9109605519e51868b8b"
+    },
+    "successors/axial-torsion-v1/results/independent.json": {
+      "bytes": 183081,
+      "sha256": "25afb1e9180448aa813a3e7d7af2f77ff022407ba239b2ad157239064742b54a"
+    },
+    "successors/axial-torsion-v1/results/study.json": {
+      "bytes": 768879,
+      "sha256": "8751c620526573fce7b5bfe543ec1574aeb73e707ff5d017de5080a5f1ea5246"
+    },
+    "successors/axial-torsion-v1/source-contract.json": {
+      "bytes": 34140,
+      "sha256": "39462c9292efb9552e21d93284e31697596ab02db2828db68ea51ce65eda89b0"
+    },
+    "successors/axial-torsion-v1/study.py": {
+      "bytes": 6833,
+      "sha256": "52f11ae3a34da8a1f33f3053ec37eb380bdfe3c2cf63fb3fe26fad4fec92a780"
+    },
+    "successors/axial-torsion-v1/tests/unit/test_dynamics.py": {
+      "bytes": 10261,
+      "sha256": "c48396531d7b3339a70ee8e0753f3f51784ba3a7a3d61b581c566cd62234ddf8"
+    },
+    "successors/axial-torsion-v1/upstream.py": {
+      "bytes": 835,
+      "sha256": "3a05ea097118e0afb953dae41eed181d8aed48f4ca80173dfbfd2c8d81e9c174"
+    },
+    "successors/blade-critical-speeds-v1/README.md": {
+      "bytes": 1688,
+      "sha256": "24b1fdedce0ff580e152e049a1d8c8d4f2a1e3153ff863b8d64fbbdeca26238a"
+    },
+    "successors/blade-critical-speeds-v1/audit.py": {
+      "bytes": 8941,
+      "sha256": "f6f0dec4401a1e5eb3181b29e459c36a771a638ad026d5f0a71285c45fd370b4"
+    },
+    "successors/blade-critical-speeds-v1/critical.py": {
+      "bytes": 5632,
+      "sha256": "95de82be885261ad26f483d62f25a94681b76a3a27ca55f8926bfe29aa70bcde"
+    },
+    "successors/blade-critical-speeds-v1/development.json": {
+      "bytes": 1465,
+      "sha256": "66903777055d0a9b0e543b33b5cf9f566b9974b342accc67c363afc1a3eb676c"
+    },
+    "successors/blade-critical-speeds-v1/freeze.json": {
+      "bytes": 972,
+      "sha256": "073509b9a4cd13d8f7dd9e6289eb7b35ff21d5d37c663e8c818e14cded601a40"
+    },
+    "successors/blade-critical-speeds-v1/protocol.json": {
+      "bytes": 5820,
+      "sha256": "1092afffac2ecd7067493078219bcbaf2d17e158601ac128e9d7d73315e9881f"
+    },
+    "successors/blade-critical-speeds-v1/reference.md": {
+      "bytes": 3275,
+      "sha256": "fc9768f81f7aceaec8c99eec6380f5a33df778d6509376f47e954aa5c74dd918"
+    },
+    "successors/blade-critical-speeds-v1/reference_solver.py": {
+      "bytes": 3918,
+      "sha256": "ae67d57d3107158c14c1d7660a5dfd316ba28da8fb068c6f2420034c3fab1cb6"
+    },
+    "successors/blade-critical-speeds-v1/results/independent.json": {
+      "bytes": 40297,
+      "sha256": "ac6f42a6b14c91ee9ea6c6d06c4661054886ec7ce3bb29439089150dcaa689df"
+    },
+    "successors/blade-critical-speeds-v1/results/study.json": {
+      "bytes": 49564,
+      "sha256": "f089e5dbe03b8b8256ebe881df91347e54afe6f2f98000a4f63ec43a1b0aa95b"
+    },
+    "successors/blade-critical-speeds-v1/source-contract.json": {
+      "bytes": 7916,
+      "sha256": "bb591bc353a796c0f64b795cc43a281af8b76ad9e3a57867ab134341367b2b1b"
+    },
+    "successors/blade-critical-speeds-v1/study.py": {
+      "bytes": 7979,
+      "sha256": "216e82674dadde46a224fccb7f2101f5e027fbe303bcc9674caa786fc6f5a1e9"
+    },
+    "successors/blade-critical-speeds-v1/tests/unit/test_critical.py": {
+      "bytes": 3885,
+      "sha256": "6abfab64881c9785d193c24bf00b13d39b2a8b4f20255397fb3d3f296f74b8fa"
+    },
+    "successors/blade-forced-response-v1/README.md": {
+      "bytes": 1761,
+      "sha256": "f36d83d31cbfb7781fa68baa7dfced6caead124d03871db8ff8fe8d4e840fdf0"
+    },
+    "successors/blade-forced-response-v1/audit.py": {
+      "bytes": 7569,
+      "sha256": "87c589979f5aa6ae2bfb63a43421d5d3cd90879a7219e89e0c6df072a3b41c50"
+    },
+    "successors/blade-forced-response-v1/development.json": {
+      "bytes": 820,
+      "sha256": "2c78c7cb2bfebc2199a27e3711345fb7a24971ed586dbf126e802785d98e2b3a"
+    },
+    "successors/blade-forced-response-v1/freeze.json": {
+      "bytes": 965,
+      "sha256": "9a7c8b49cfa59606d454d7b10dd3c47075a02e9fffb20854c47a4ca070624309"
+    },
+    "successors/blade-forced-response-v1/protocol.json": {
+      "bytes": 3716,
+      "sha256": "d41992d581fe6da96e26ede5bdc18e6e42f7d992a029b3469d1272b378548414"
+    },
+    "successors/blade-forced-response-v1/reference.md": {
+      "bytes": 3383,
+      "sha256": "9c2eaee354c265625756605b26b79df7c186673ccb0d54a846694934a6a01505"
+    },
+    "successors/blade-forced-response-v1/reference.py": {
+      "bytes": 2591,
+      "sha256": "33a53a0f28cdb3e47710dffc40016789e9c44dd5f30f9bf2e1cc59b1952c63b6"
+    },
+    "successors/blade-forced-response-v1/response.py": {
+      "bytes": 9361,
+      "sha256": "d663420aeffd22d851756a47acb4fc3d942a49347779cc0481b2753824eb03fd"
+    },
+    "successors/blade-forced-response-v1/results/first-attempt.json": {
+      "bytes": 137,
+      "sha256": "597b506e2d10d299a794f88c43b2718661db8fc560a3956674b2e6e13f51828a"
+    },
+    "successors/blade-forced-response-v1/results/first-audit-attempt.json": {
+      "bytes": 197,
+      "sha256": "b35d3ab968d954b34272073c73d1883b8ecec5f1146d06029c119822aaf4dfef"
+    },
+    "successors/blade-forced-response-v1/results/independent.json": {
+      "bytes": 1195858,
+      "sha256": "a3f74fb70772dc160163b61f3741ed1391530aa5fb0e86783f7e84edcd361c3b"
+    },
+    "successors/blade-forced-response-v1/results/study.json": {
+      "bytes": 2007568,
+      "sha256": "82ee9857b5ea97f0184031163e2e4579b2cc3e83b6f7f90353eaa40071b39cd0"
+    },
+    "successors/blade-forced-response-v1/results/study.json.artifact.json": {
+      "bytes": 1526,
+      "sha256": "84c191153d5f2cfcc8ed3a015810d84b790a88ac48edc9918ecfc428ed8e5909"
+    },
+    "successors/blade-forced-response-v1/source-contract.json": {
+      "bytes": 9887,
+      "sha256": "2bd62abeee5b7dca53f38fbd1fee1ac80a1e95a66eeb64dd2a0810053ce482ba"
+    },
+    "successors/blade-forced-response-v1/study.py": {
+      "bytes": 7735,
+      "sha256": "bd56f8ce775bacc019e3250d455f8afa88d3ec2d02646a2c965cb66364e91a24"
+    },
+    "successors/blade-forced-response-v1/tests/unit/test_response.py": {
+      "bytes": 4808,
+      "sha256": "ddb93a41f37f4ee02568bf5037d320feb4955420dda5b6e98712acf642ecaab5"
+    },
+    "successors/blade-identifiability-v1/README.md": {
+      "bytes": 1408,
+      "sha256": "afffd6cc85b14fe0e6b7bd2b8a158552faf21b59805b3a8e263560653a59d48c"
+    },
+    "successors/blade-identifiability-v1/audit.py": {
+      "bytes": 11443,
+      "sha256": "b4ff128c117125cbabce17bfe6c5333d552811ecfeb7d51bc44be10452eaa980"
+    },
+    "successors/blade-identifiability-v1/development.json": {
+      "bytes": 1611,
+      "sha256": "159c49f2e07279cf2d1f20183af0521e25308b1053af2e0aa2ad73cf4040e780"
+    },
+    "successors/blade-identifiability-v1/freeze.json": {
+      "bytes": 965,
+      "sha256": "63901245058587b761b731d83698406051169a2917a94b5e80d4d21fadd40ecc"
+    },
+    "successors/blade-identifiability-v1/identify.py": {
+      "bytes": 4623,
+      "sha256": "dfeb9cdc4a0d08b7e9361e94f8961686b1b157506d9a9837d013b3420e4a7e7a"
+    },
+    "successors/blade-identifiability-v1/protocol.json": {
+      "bytes": 4322,
+      "sha256": "b8dfab71c446d2216f3fea369c591c27dc96927fa9da52b0b19c13c57582ec84"
+    },
+    "successors/blade-identifiability-v1/reference.md": {
+      "bytes": 2992,
+      "sha256": "56d9e14e81aa172a257462fc5acb827e3752eac0fb2a3a203c7cfda473c5e29c"
+    },
+    "successors/blade-identifiability-v1/reference.py": {
+      "bytes": 3719,
+      "sha256": "49c11ee343b67fb9dfd0684e1390676abbaac91b098b23aa6be2a0d6ad8dead4"
+    },
+    "successors/blade-identifiability-v1/results/first-attempt.json": {
+      "bytes": 137,
+      "sha256": "3a8fd0051beca614797e0205b83087ffc7da491432651ad45ffa948482905623"
+    },
+    "successors/blade-identifiability-v1/results/first-audit-attempt.json": {
+      "bytes": 197,
+      "sha256": "2df3e649be2d77ae7241e25f6b7acaa61656e8aee41a30217d50382a3face6d4"
+    },
+    "successors/blade-identifiability-v1/results/independent.json": {
+      "bytes": 266644,
+      "sha256": "c671bf1eb195e90cec5b8f514587ecbf30829799f85ec386555e2cb68505a49d"
+    },
+    "successors/blade-identifiability-v1/results/study.json": {
+      "bytes": 688293,
+      "sha256": "b96183bc8a5b22cde9800209a057af765ff5ba77508f80fb76fbaca429cd0470"
+    },
+    "successors/blade-identifiability-v1/source-contract.json": {
+      "bytes": 20196,
+      "sha256": "bbc30abd036978ccf9315e9ac23e815b1c833fdcc0b4d4db1b1bbf649c5629d7"
+    },
+    "successors/blade-identifiability-v1/study.py": {
+      "bytes": 7672,
+      "sha256": "614fe43ecbc830a9641dcc660dbf02b3de46f389d002de8d152538ed596be90c"
+    },
+    "successors/blade-identifiability-v1/tests/unit/test_identify.py": {
+      "bytes": 3777,
+      "sha256": "c41704ffe4cfcd87320ecba783e7a327da03b817901c073e95561769d94f6ef4"
+    },
+    "successors/blade-modes-v1/README.md": {
+      "bytes": 1901,
+      "sha256": "7415693ebe16ae9bbd0f57cfb2c81c694f31fcaebf5fc1ec391abcb002805548"
+    },
+    "successors/blade-modes-v1/development.json": {
+      "bytes": 1732,
+      "sha256": "3cfd2c5918eec030fc04b6ade1fe55e011632b53b03b89e48f02ac0cc439a71c"
+    },
+    "successors/blade-modes-v1/freeze.json": {
+      "bytes": 1047,
+      "sha256": "384d4aa359c56941215e82e5851b0fd9eea8d5077a517942617def7d605ab984"
+    },
+    "successors/blade-modes-v1/independent_check.py": {
+      "bytes": 10908,
+      "sha256": "1d153fdb8ff4433bfff54c60e351422c00138da0572b89e24994e256bab40224"
+    },
+    "successors/blade-modes-v1/matrix.json": {
+      "bytes": 470,
+      "sha256": "d51f60324d6e71452e378d379a303b1798251a8c5326b462180dc3d23f179892"
+    },
+    "successors/blade-modes-v1/modal.py": {
+      "bytes": 7162,
+      "sha256": "b86508189363762dc488e075f8765112cea537596fc020c0f3acfd55d04680d3"
+    },
+    "successors/blade-modes-v1/protocol.json": {
+      "bytes": 6354,
+      "sha256": "bc301fbdc8b07456b1ddf412d71cdf5cd17e3ba1e1192d9bcf6cd0b0ec9d0e3c"
+    },
+    "successors/blade-modes-v1/reference.md": {
+      "bytes": 3793,
+      "sha256": "7832d4467b0cdcc3c78d3728b0cb162c4eb0818ae80f9ce34c82cd7d134ec76d"
+    },
+    "successors/blade-modes-v1/results/independent.json": {
+      "bytes": 570036,
+      "sha256": "702a524b925650a1becbdd6726186286d09fe75b01fbaf3b4b8aad94b7cb9cda"
+    },
+    "successors/blade-modes-v1/results/study.json": {
+      "bytes": 873191,
+      "sha256": "198def2020a2b321a0f9e56bc6562d6a8978de7e3d55dc8672f8e6a481d98bfd"
+    },
+    "successors/blade-modes-v1/results/study.json.artifact.json": {
+      "bytes": 1885,
+      "sha256": "9e972a3c5eb12529fadf853ee977458bbb69e530874319f1d9998be80ceb9346"
+    },
+    "successors/blade-modes-v1/source-contract.json": {
+      "bytes": 5472,
+      "sha256": "35f6facd99d139f830f9352ea6e4b2cfe01cdd8018a67652181d114a622bf1a6"
+    },
+    "successors/blade-modes-v1/spectral.py": {
+      "bytes": 6738,
+      "sha256": "da06a5668b97fa834655d05ae211bf0608071b9e7be53352ac584430a7e0351d"
+    },
+    "successors/blade-modes-v1/study.py": {
+      "bytes": 9264,
+      "sha256": "bf4859c00081858a8d8b14f906d619ad8b5acd958fa1619ee430a46a62e09686"
+    },
+    "successors/blade-modes-v1/tests/unit/test_modal.py": {
+      "bytes": 4852,
+      "sha256": "e42eb58043e20464ffb366ff855988a1da1a73a3f8d1958a10e5d28db4e8fe7f"
+    },
+    "successors/blade-rayleigh-v1.0.1/README.md": {
+      "bytes": 1659,
+      "sha256": "ba98298d55e37a33935120d1d30d6ebcb87f9b7bb469c0b79c7d55566d2ff5af"
+    },
+    "successors/blade-rayleigh-v1.0.1/audit.py": {
+      "bytes": 9223,
+      "sha256": "a04000610912194821c237eb55133040f4687be6e835be07286483270bd07cb7"
+    },
+    "successors/blade-rayleigh-v1.0.1/development.json": {
+      "bytes": 575,
+      "sha256": "6c61af0f4afde21f6a887ead4817201c952dba1d13f29d94d1aadd04f7dcc0b1"
+    },
+    "successors/blade-rayleigh-v1.0.1/deviation.json": {
+      "bytes": 1387,
+      "sha256": "8f46e2e613fd0d40dd2db09fe00281201ab160d17ec9284ac859269cbdb121a0"
+    },
+    "successors/blade-rayleigh-v1.0.1/engine.py": {
+      "bytes": 402,
+      "sha256": "9d2ab776340fcaa468837b66678b72c660632c9c214f88ab371f4effda01e2a1"
+    },
+    "successors/blade-rayleigh-v1.0.1/freeze.json": {
+      "bytes": 958,
+      "sha256": "2b4202dca8a6c7d739c2dd612d4bbe3f99f8f411a181c9186058ece782b069d2"
+    },
+    "successors/blade-rayleigh-v1.0.1/protocol.json": {
+      "bytes": 4140,
+      "sha256": "bbc9ab4fe781533132afffc5693449fcab4299d90255829c7d9260dfb292c2ef"
+    },
+    "successors/blade-rayleigh-v1.0.1/reference.md": {
+      "bytes": 833,
+      "sha256": "ff2c14444d52867ae3eb7b1bd9da31dbfa72f17eab47aa3267a6f1b7b7fe2bd0"
+    },
+    "successors/blade-rayleigh-v1.0.1/results/first-attempt.json": {
+      "bytes": 137,
+      "sha256": "2cd65acfb505ef6145d2c5bf01b7492a854246a41a1bb2887a10b1270c9e8d8e"
+    },
+    "successors/blade-rayleigh-v1.0.1/results/first-audit-attempt.json": {
+      "bytes": 197,
+      "sha256": "7ab26b055d2d39aa7a218020a13dabf73dd5f4e174131a2b01fdfd98ee6b0b3a"
+    },
+    "successors/blade-rayleigh-v1.0.1/results/independent.json": {
+      "bytes": 1348234,
+      "sha256": "b3c23f7726a24ac8ed4171824200f6a31569118716d417012e9e84da8affc1e6"
+    },
+    "successors/blade-rayleigh-v1.0.1/results/study.json": {
+      "bytes": 2706921,
+      "sha256": "5485cc82bd35eeb6fcc79f32f45411dd2db96c6e9bf4f11272211e334e5f944a"
+    },
+    "successors/blade-rayleigh-v1.0.1/results/study.json.artifact.json": {
+      "bytes": 1729,
+      "sha256": "5ea538cfe6b8464b8b50e1abe61d014f5fc413c4592ffae411407780bf007b06"
+    },
+    "successors/blade-rayleigh-v1.0.1/source-contract.json": {
+      "bytes": 14979,
+      "sha256": "47314a0b20a02bebf8c674697aac51632e4261c027cfba0ee717b4482a22f75b"
+    },
+    "successors/blade-rayleigh-v1.0.1/study.py": {
+      "bytes": 7845,
+      "sha256": "956789416f386db7f2bb36a9afb84c2506ffeb463bcdd09ae7c5c1817894e45c"
+    },
+    "successors/blade-rayleigh-v1.0.1/tests/unit/test_rayleigh.py": {
+      "bytes": 5837,
+      "sha256": "d5fc7e7b3502683233e39ba236a2501c3c4754259430bffdf2d8ac3a1075ae11"
+    },
+    "successors/blade-rayleigh-v1/README.md": {
+      "bytes": 1842,
+      "sha256": "d3ffaefb0ef229e1f5edea94be1dec49250828fa80e045215f838739929793fb"
+    },
+    "successors/blade-rayleigh-v1/audit.py": {
+      "bytes": 9213,
+      "sha256": "2b56d780576aebc0be945a7170fed6e2023e80f59d6e42c24fc86a61089f24bc"
+    },
+    "successors/blade-rayleigh-v1/development.json": {
+      "bytes": 938,
+      "sha256": "6d9f82088bfd6d56ca4f4d7182887a860f7c0100dd4e87ae1b4f26a6e9961f11"
+    },
+    "successors/blade-rayleigh-v1/engine.py": {
+      "bytes": 12674,
+      "sha256": "b0fc716374f10fd0b67dae74e035ef54399c2b4d0d36b12460a80bce4078fd03"
+    },
+    "successors/blade-rayleigh-v1/freeze.json": {
+      "bytes": 868,
+      "sha256": "f50386a17585cff9a5d6d8894d2a7e9fd9e3e87b80a4d29c794ea6dce3ee2f25"
+    },
+    "successors/blade-rayleigh-v1/protocol.json": {
+      "bytes": 3756,
+      "sha256": "b7ed38f7d0a89187efb4e31e4d602377b598bad94d516855763ab10d27a109fa"
+    },
+    "successors/blade-rayleigh-v1/reference.md": {
+      "bytes": 4377,
+      "sha256": "37bd58772c9bbfb508f32bcde707752229c519581059c41d27c19910e7ebd09c"
+    },
+    "successors/blade-rayleigh-v1/results/first-attempt.json": {
+      "bytes": 137,
+      "sha256": "bc82069c3be199dd9f13fee97cc5809c5016b924fe1512bd92a2fd1bf40c2d11"
+    },
+    "successors/blade-rayleigh-v1/results/first-audit-attempt.json": {
+      "bytes": 197,
+      "sha256": "f35239ef5d38b947ddf2e2c9a1f1d723c0ce02f51ba1b5142afc83729042a675"
+    },
+    "successors/blade-rayleigh-v1/results/independent.json": {
+      "bytes": 1348382,
+      "sha256": "2e67900347f0936ec6b2b0d3545d54c6d6e5021aed136871e6f9236a9d7a50fe"
+    },
+    "successors/blade-rayleigh-v1/results/study.json": {
+      "bytes": 2643299,
+      "sha256": "81823371c00a990cc2ddc8efb34e5cf098f58b8ad03bf636030ce0aec511791c"
+    },
+    "successors/blade-rayleigh-v1/source-contract.json": {
+      "bytes": 12666,
+      "sha256": "cddf3ebc2816fdf0d2aa02f9ae6d8a2ee4456ae8b064a70f688c5b7ef1055018"
+    },
+    "successors/blade-rayleigh-v1/study.py": {
+      "bytes": 7823,
+      "sha256": "6bace70e545e6df285408f6b307ed37c02a5a6c904230031af81d62ea2b55e28"
+    },
+    "successors/blade-rayleigh-v1/tests/unit/test_rayleigh.py": {
+      "bytes": 5837,
+      "sha256": "d5fc7e7b3502683233e39ba236a2501c3c4754259430bffdf2d8ac3a1075ae11"
+    },
+    "successors/blade-shear-v1/README.md": {
+      "bytes": 1699,
+      "sha256": "bcce67ce143b588ea8b1079b7ef9ae8f37b4552e67b335b9241a321a4fde7713"
+    },
+    "successors/blade-shear-v1/audit.py": {
+      "bytes": 8892,
+      "sha256": "5a080ebe5c8999af02950e92afa05a78e4ebeb9ce50790a9cc54c6c8e6cb80a2"
+    },
+    "successors/blade-shear-v1/development.json": {
+      "bytes": 1805,
+      "sha256": "e226f8f047b0a5a4e5771c8c68be932d644955c8994c9f7d8ce1218e25987377"
+    },
+    "successors/blade-shear-v1/engine.py": {
+      "bytes": 12579,
+      "sha256": "83c5ce6cb31be36cafa30fc45feb64ef5dd52ed0846e12b56dc61a4b7c4051a1"
+    },
+    "successors/blade-shear-v1/freeze.json": {
+      "bytes": 952,
+      "sha256": "412bf3f6d51e203eaee4a410c61af0bc18f401fe4dcfaed97b1ffd7547f1d0e1"
+    },
+    "successors/blade-shear-v1/independent.py": {
+      "bytes": 5254,
+      "sha256": "f24c8be83c9ab54e9d8e0214b37078859edc37d908a56f61657f600a228f636e"
+    },
+    "successors/blade-shear-v1/protocol.json": {
+      "bytes": 4582,
+      "sha256": "940c4c88e1cc8e893f3a130b601fd9fab54afe3518895d4dae6521f1cc0b7e59"
+    },
+    "successors/blade-shear-v1/reference.md": {
+      "bytes": 4503,
+      "sha256": "f98814a93c73c7f5206809946174e071a7f4528cded92ece1eb6fafb29306f32"
+    },
+    "successors/blade-shear-v1/results/first-attempt.json": {
+      "bytes": 137,
+      "sha256": "6ff155a03c891bc09490bafa9dacf8233053694deb559fd9381d40e524b30e29"
+    },
+    "successors/blade-shear-v1/results/first-audit-attempt.json": {
+      "bytes": 197,
+      "sha256": "5ec5362c262c8466ce13e0cbc4fe25c37e22eabbe4872d76f4bf9b6487e297b4"
+    },
+    "successors/blade-shear-v1/results/independent.json": {
+      "bytes": 2315563,
+      "sha256": "4c7d36cc4232530b2c4099d4ddb09deb30489ca30beacdf349ddd5d94070d0de"
+    },
+    "successors/blade-shear-v1/results/study.json": {
+      "bytes": 5277077,
+      "sha256": "ed7f591b1310ab2225f7c72f74b0219474cdd02d00c83a6f94b883c779b72eef"
+    },
+    "successors/blade-shear-v1/source-contract.json": {
+      "bytes": 17776,
+      "sha256": "88d2e87cb5aae9635c6befbe273bd80b86a293e86dcead096e09458df531c71f"
+    },
+    "successors/blade-shear-v1/study.py": {
+      "bytes": 7917,
+      "sha256": "e56000c7f5f8ba4d199521041c50f2093ea7fcbc56779d65f1b85ee172104a0e"
+    },
+    "successors/blade-shear-v1/tests/unit/test_shear.py": {
+      "bytes": 5707,
+      "sha256": "692ed21507c931fdbd248d4972e7889e71d140d5c397bb85eee593f1fb13127e"
+    },
+    "successors/centrifugal-stiffening-v1/README.md": {
+      "bytes": 2001,
+      "sha256": "ce13c0a40d399930be569f1b8bf1ce09ac95eaa038f53bd141a72a43c55ef42b"
+    },
+    "successors/centrifugal-stiffening-v1/card.json": {
+      "bytes": 721,
+      "sha256": "619cde67a6eb511deab250d7f9a4db67cfd083349fb5445e8c1f15d66d760db6"
+    },
+    "successors/centrifugal-stiffening-v1/freeze.json": {
+      "bytes": 1499,
+      "sha256": "2b81a2ae6928639bff3b3349ad85dd5aba363d17c57777a5812d3afbfe079fe5"
+    },
+    "successors/centrifugal-stiffening-v1/independent_check.py": {
+      "bytes": 67374,
+      "sha256": "2945da7ecd89a68bc564173f9a52b1648fb9fb149a5989d9169477582feba3ae"
+    },
+    "successors/centrifugal-stiffening-v1/matrix.json": {
+      "bytes": 1517,
+      "sha256": "e648b09a0612f37dc2fa868ad3cca7e787ca95d95594a53f2e1048d3ad997244"
+    },
+    "successors/centrifugal-stiffening-v1/mechanics.py": {
+      "bytes": 14822,
+      "sha256": "cdf4fe0b4c08d2ed129bc7f22bf033133bac2b0e5c36ae21e9b073ad963236a5"
+    },
+    "successors/centrifugal-stiffening-v1/protocol.json": {
+      "bytes": 7629,
+      "sha256": "b8bb45615f7d420db819e789ac602effd9dfaf7aae9232747fadb49ef57caaab"
+    },
+    "successors/centrifugal-stiffening-v1/reference.md": {
+      "bytes": 8126,
+      "sha256": "8afc6aec60fc2ca3948006e45fa335ef3a68b3890992c93470ca534addfe384c"
+    },
+    "successors/centrifugal-stiffening-v1/results/independent.json": {
+      "bytes": 490690,
+      "sha256": "ff4aa681496d02674722dff18b5905a30c1c82759804fd55328f5ecd55495dad"
+    },
+    "successors/centrifugal-stiffening-v1/results/study.json": {
+      "bytes": 979348,
+      "sha256": "85df5f0cd3e9a675ff2901f5f0fea9e948458d050ca4e9c1c14e4f287fb71029"
+    },
+    "successors/centrifugal-stiffening-v1/results/study.json.artifact.json": {
+      "bytes": 1320,
+      "sha256": "3709d081f476823aaa0801ac51d4c983cff27b3186c6360be6ce52961acb4e0f"
+    },
+    "successors/centrifugal-stiffening-v1/source-contract.json": {
+      "bytes": 3561,
+      "sha256": "6d79dc9310a64023a1805f16e5cde6e36847dcd9cc086a4c040cb37e7b65376e"
+    },
+    "successors/centrifugal-stiffening-v1/study.py": {
+      "bytes": 34443,
+      "sha256": "44e80d368a74c712a9446e20eea13df89ccfaad613068a6306fb88213904b62c"
+    },
+    "successors/centrifugal-stiffening-v1/tests/test_mechanics.py": {
+      "bytes": 11464,
+      "sha256": "966f509ff904f5d0aa307df3f7cfbb5adf0388777408695d98c20ea6160a0ce8"
+    },
+    "successors/nasa6061-reference-v1/parameters.json": {
+      "bytes": 3304,
+      "sha256": "0e523cabe19f9cbf2a11ab87769b0e610bf633a41410127f5fc1f9ac05f699ef"
+    },
+    "successors/nasa6061-reference-v1/src/nasa6061_reference.py": {
+      "bytes": 5327,
+      "sha256": "6a80927a7b519aaa6f7127ea5210cc160b451ffc23b4740e651f357742192d51"
+    },
+    "successors/prestressed-torsion-v1.0.1/README.md": {
+      "bytes": 2664,
+      "sha256": "4ef44052a06f12f64fa3c14ce28e4956b44bf828b11ae446870951280216309b"
+    },
+    "successors/prestressed-torsion-v1.0.1/arithmetic.py": {
+      "bytes": 437,
+      "sha256": "6bb35ec161e1ac7e83780b70d1495bdc087cfff8806e27e7f33397f05bdec221"
+    },
+    "successors/prestressed-torsion-v1.0.1/audit.py": {
+      "bytes": 6829,
+      "sha256": "92487c695fd31c6a5cdbc88ea9e471912f5d0a4bfc124dcb57c313c0d10b94e2"
+    },
+    "successors/prestressed-torsion-v1.0.1/development.json": {
+      "bytes": 1193,
+      "sha256": "0177866e9d1d6e0afc9716d6cd9bd3891f4c0152461e98ce579d0db52c731fb3"
+    },
+    "successors/prestressed-torsion-v1.0.1/deviation.json": {
+      "bytes": 1070,
+      "sha256": "11741fea1fcdc90ddea853e922e632b74d2345d1c010daf024f49be04e1d5079"
+    },
+    "successors/prestressed-torsion-v1.0.1/freeze.json": {
+      "bytes": 1057,
+      "sha256": "2c8ec2e215090dc65fa6e1f14b809d66402c48a8ea77f949280c98e648b89b2e"
+    },
+    "successors/prestressed-torsion-v1.0.1/protocol.json": {
+      "bytes": 3761,
+      "sha256": "50344b72bf6756cd4288650d924e78d61792b5b297b6080ef4853fdd8cd0ef6f"
+    },
+    "successors/prestressed-torsion-v1.0.1/reference.md": {
+      "bytes": 8743,
+      "sha256": "853946e81ed0d6836cd05a331f754a63129fd39571e0bbc612e45ca8f582d7dd"
+    },
+    "successors/prestressed-torsion-v1.0.1/reference.py": {
+      "bytes": 9802,
+      "sha256": "0b6f3719b390b0bd90b8c52ea59a856a2622d404278956c61045d5996d7b9d5f"
+    },
+    "successors/prestressed-torsion-v1.0.1/results/first-attempt.json": {
+      "bytes": 124,
+      "sha256": "f0d8ab7ec24fa3781d5416da198f1972055f6fa21e5b7097c0380f4d98427dfd"
+    },
+    "successors/prestressed-torsion-v1.0.1/results/first-audit-attempt.json": {
+      "bytes": 184,
+      "sha256": "43505f83dda9c2d95b1aefdef07c1829fe6f9aa1add289f708ee2a4688718e59"
+    },
+    "successors/prestressed-torsion-v1.0.1/results/independent.json": {
+      "bytes": 99860,
+      "sha256": "672618898bea39fc40e5b5572927985bb4848a71685aac05899545f60b819633"
+    },
+    "successors/prestressed-torsion-v1.0.1/results/study.json": {
+      "bytes": 152613,
+      "sha256": "13fbee3e0000c6c0f3603576da781ce3579039f264b63f0098696ae5af0f3b3b"
+    },
+    "successors/prestressed-torsion-v1.0.1/solver.py": {
+      "bytes": 4813,
+      "sha256": "b761ead4cfe5aa154d08f283c85e51a72b11382e41dcfd96264bbc0b8a30e943"
+    },
+    "successors/prestressed-torsion-v1.0.1/source-contract.json": {
+      "bytes": 31127,
+      "sha256": "73c48ecad7c48caff6a8f5077779b21b140d2b82763415246cee9f43621862b3"
+    },
+    "successors/prestressed-torsion-v1.0.1/study.py": {
+      "bytes": 6307,
+      "sha256": "01e1e600539defc0bdbf7ffb28b44907478be43ed27e1179c3dbc6845951e89f"
+    },
+    "successors/prestressed-torsion-v1.0.1/tests/unit/test_prestress.py": {
+      "bytes": 8569,
+      "sha256": "72dcd732befe3661103a6f6fb030463ec33786419badc545949957d6df3561ee"
+    },
+    "successors/prestressed-torsion-v1/README.md": {
+      "bytes": 2201,
+      "sha256": "b52f61a349041e28046e5688e74aa4b284666597a0baafa8f9eee3af787b5f70"
+    },
+    "successors/prestressed-torsion-v1/arithmetic.py": {
+      "bytes": 437,
+      "sha256": "6bb35ec161e1ac7e83780b70d1495bdc087cfff8806e27e7f33397f05bdec221"
+    },
+    "successors/prestressed-torsion-v1/audit.py": {
+      "bytes": 6829,
+      "sha256": "92487c695fd31c6a5cdbc88ea9e471912f5d0a4bfc124dcb57c313c0d10b94e2"
+    },
+    "successors/prestressed-torsion-v1/development.json": {
+      "bytes": 1016,
+      "sha256": "fe936eb6c7ac282972ef7c8ccdbf4d6c900e762b5cd2b2802a473d0f884b2299"
+    },
+    "successors/prestressed-torsion-v1/deviation.json": {
+      "bytes": 726,
+      "sha256": "1e67d7a872550d0eccbb0cc3ca9ec08bb57d38af59ccbdfc96243173d0acd1b2"
+    },
+    "successors/prestressed-torsion-v1/freeze.json": {
+      "bytes": 1057,
+      "sha256": "81e75d6a78cb56693a3337c7163809ae77ecfba88a2f9cdec043af8718a40eb7"
+    },
+    "successors/prestressed-torsion-v1/protocol.json": {
+      "bytes": 3630,
+      "sha256": "d1c20c93ee657d44ef6cde5f9323435bea9bbdc9833fb7a4efaa3d2b48c2f8f9"
+    },
+    "successors/prestressed-torsion-v1/reference.md": {
+      "bytes": 8743,
+      "sha256": "853946e81ed0d6836cd05a331f754a63129fd39571e0bbc612e45ca8f582d7dd"
+    },
+    "successors/prestressed-torsion-v1/reference.py": {
+      "bytes": 9802,
+      "sha256": "0b6f3719b390b0bd90b8c52ea59a856a2622d404278956c61045d5996d7b9d5f"
+    },
+    "successors/prestressed-torsion-v1/results/first-attempt.json": {
+      "bytes": 124,
+      "sha256": "d90f48c55cb4e88083a97e64fc69f4590576a765988019344ca780162eb1886e"
+    },
+    "successors/prestressed-torsion-v1/results/first-audit-attempt.json": {
+      "bytes": 184,
+      "sha256": "d43ea3664b54dcd123f49029073f6e38bcf3b8cc32e5c8eadac9dbc7dc308c92"
+    },
+    "successors/prestressed-torsion-v1/results/independent.json": {
+      "bytes": 99860,
+      "sha256": "ff88ddd136375102d80a711ba3d61a1d866b3da6088d3d4545dcd74ef6b2e67d"
+    },
+    "successors/prestressed-torsion-v1/results/study.json": {
+      "bytes": 152613,
+      "sha256": "77a235eea8696fd215d4c92527b48285d7501190def6d6d41c674cc9c6c8ca76"
+    },
+    "successors/prestressed-torsion-v1/solver.py": {
+      "bytes": 4807,
+      "sha256": "a73d2c82a5e4afd3b09ec7272217f07e30c1c78fee55ad2080990bc600d41985"
+    },
+    "successors/prestressed-torsion-v1/source-contract.json": {
+      "bytes": 28283,
+      "sha256": "663372d138bdbb23716d8cd274954a9cbd0d1ae110c790433080785971514d4b"
+    },
+    "successors/prestressed-torsion-v1/study.py": {
+      "bytes": 6307,
+      "sha256": "b3a26480670cfbdca219aa575c4d0ef41bc5931e2bd60c79becb13d681461f7e"
+    },
+    "successors/prestressed-torsion-v1/tests/unit/test_prestress.py": {
+      "bytes": 8569,
+      "sha256": "72dcd732befe3661103a6f6fb030463ec33786419badc545949957d6df3561ee"
+    },
+    "successors/propeller-material-v1/examples/screen.json": {
+      "bytes": 1584,
+      "sha256": "806ed107a6fba256c237d15b1a3d71dd1dfb4daa5677e4050aebb9390306aa92"
+    },
+    "successors/propeller-material-v1/src/propeller_materials.py": {
+      "bytes": 12613,
+      "sha256": "3f0134d78908d0456b065743def6ec03094d85979dc7ff99769a6a593cc37de9"
+    },
+    "successors/spanwise-blade-v1/README.md": {
+      "bytes": 9027,
+      "sha256": "de2c85a278e3ab354c19e13830c47e501fe0b8bbacba8809b1b3c1c0d8f9f6ae"
+    },
+    "successors/spanwise-blade-v1/examples/beam.json": {
+      "bytes": 1607,
+      "sha256": "de4732013df2974bd174298fa6aa55333eee02bdf934ecccdadc078a7e204170"
+    },
+    "successors/spanwise-blade-v1/fixtures.py": {
+      "bytes": 2226,
+      "sha256": "11ea3be6403d55d08f1fe36c1b64a05f970e16bacb210c40386620eb194e0eb4"
+    },
+    "successors/spanwise-blade-v1/freeze.json": {
+      "bytes": 1872,
+      "sha256": "e3d22eef2994c3953573565d554069a2393ed4b5cb9fd4643d0c0eafbfde8fdb"
+    },
+    "successors/spanwise-blade-v1/protocol.json": {
+      "bytes": 2464,
+      "sha256": "4ea218fa34c9d6c29a21067eea9fcaba906a9c81ea587415ec1ec0b7079dbea8"
+    },
+    "successors/spanwise-blade-v1/results/diagnostic.json": {
+      "bytes": 100369,
+      "sha256": "297174b0865c34e286290d36a748fa7e5caab1421f5ed7a9611c4f0f6a815bcd"
+    },
+    "successors/spanwise-blade-v1/source-audit.md": {
+      "bytes": 3292,
+      "sha256": "176f4c71cb1fdfddaf28013254710b8486002b719067bff22fdb2725baaaf53c"
+    },
+    "successors/spanwise-blade-v1/source_manifest.py": {
+      "bytes": 2696,
+      "sha256": "6ab3c20f7fe22f14726e37811da226ac89c1175f238e0598e036675c5619e945"
+    },
+    "successors/spanwise-blade-v1/src/spanwise_blade.py": {
+      "bytes": 18229,
+      "sha256": "e2e80f65eff60f1245895fb49c6ebb19618f0592e2c1696732ade6288f2ed7fb"
+    },
+    "successors/spanwise-blade-v1/study.py": {
+      "bytes": 5022,
+      "sha256": "9c54150b7943aa9008de46f6f9b1d516c15b17b642b1ac3253e091af2a7ff5b8"
+    },
+    "successors/spanwise-blade-v1/tests/test_spanwise.py": {
+      "bytes": 16897,
+      "sha256": "9c828c14ac5285dc6433961308b010f2824819209818111243f5e1201a60a98a"
+    },
+    "successors/spinning-torsion-v1/README.md": {
+      "bytes": 2177,
+      "sha256": "b8c5bd4dd37e665093a0c8ce7a42a9d90bc308ead695f1a57a81f928b4ef4277"
+    },
+    "successors/spinning-torsion-v1/audit.py": {
+      "bytes": 5876,
+      "sha256": "47a6601390ffea98db3af671d2392e2db6ada7a6c0ce21966cb7421a36e2e73a"
+    },
+    "successors/spinning-torsion-v1/development.json": {
+      "bytes": 1005,
+      "sha256": "3d441d48a5267854b9d54fae01bf28aa2f4678f1b58ac78331904dd7abce94ea"
+    },
+    "successors/spinning-torsion-v1/deviation.json": {
+      "bytes": 939,
+      "sha256": "00994c94940f6aa2e41d401330c9340c9023aae109213a9a8c735661113ab771"
+    },
+    "successors/spinning-torsion-v1/freeze.json": {
+      "bytes": 1046,
+      "sha256": "5614a228ccf387cbc8fc4f78f51a8ead738d9afc8bd3178d5696172dca7c4c77"
+    },
+    "successors/spinning-torsion-v1/intervals.py": {
+      "bytes": 3543,
+      "sha256": "1dea18f5f3838d2137783a0555d45f69a7702e1cc8a22b71b460e1c5b2dc2ecd"
+    },
+    "successors/spinning-torsion-v1/protocol.json": {
+      "bytes": 3041,
+      "sha256": "978633a0e19991983ba7730155828b22787c1baaadde0e69c81837c4f5c73569"
+    },
+    "successors/spinning-torsion-v1/reference.md": {
+      "bytes": 7512,
+      "sha256": "4491a24679e560fbd7c0b589bd325c73f0807e769b8b12bac5271d86da8b529a"
+    },
+    "successors/spinning-torsion-v1/reference.py": {
+      "bytes": 6204,
+      "sha256": "9e19f9cb6f49cd3463fc936f7021d28dbcf9bef99ad03d6689c4ab9542de7471"
+    },
+    "successors/spinning-torsion-v1/results/first-attempt.json": {
+      "bytes": 124,
+      "sha256": "d216870514112ec26df8dfdc4a37120abcb2d780b7627ce0cf425c7b9585e6db"
+    },
+    "successors/spinning-torsion-v1/results/first-audit-attempt.json": {
+      "bytes": 184,
+      "sha256": "759dbbd57bfbe46934b0a6eb09df561141a7ce2e070223934a511cb878d0aa12"
+    },
+    "successors/spinning-torsion-v1/results/independent.json": {
+      "bytes": 89673,
+      "sha256": "d7df70456ade0ab3a6a7fb33d2a16caffbd0ca6f75cf22ac08fdc93af00bb8a3"
+    },
+    "successors/spinning-torsion-v1/results/study.json": {
+      "bytes": 137533,
+      "sha256": "6549f95554e72e43c60cd066a0aa5618e08549b322a923507b2ec4ae828fbb4d"
+    },
+    "successors/spinning-torsion-v1/source-contract.json": {
+      "bytes": 25419,
+      "sha256": "8de665b6851b7ba27b90b2d8e2678dcaa351b76df607989b6beb3c6cdf2b7b9b"
+    },
+    "successors/spinning-torsion-v1/spin.py": {
+      "bytes": 2655,
+      "sha256": "8395643a102a002862a141362316ef6a404ecc4cce005f363791d0955a1a58fc"
+    },
+    "successors/spinning-torsion-v1/study.py": {
+      "bytes": 6423,
+      "sha256": "85ea70c90f75f1ed91be6fffe14974fc0049783324e5f691c92719d39081b01a"
+    },
+    "successors/spinning-torsion-v1/tests/unit/test_spin.py": {
+      "bytes": 7005,
+      "sha256": "fa69d67d6b1a7362a84ba581bb5840a9798b0aa0b88075d189d88d4697de9c6a"
+    },
+    "successors/torsion-observation-v1/README.md": {
+      "bytes": 1459,
+      "sha256": "6f21e1edb476242497a8a3b9c6e114c03e336a275273924cad9b42f9c5d47698"
+    },
+    "successors/torsion-observation-v1/audit.py": {
+      "bytes": 10738,
+      "sha256": "985d5b96e1ea3f07e9d66803300695d44620c1142881aec59ff200c4ca00ca56"
+    },
+    "successors/torsion-observation-v1/development.json": {
+      "bytes": 1302,
+      "sha256": "86dc25a81e6310816599669cc612686f36d4c1ffcdd379bb2fdcaaaec4f09c28"
+    },
+    "successors/torsion-observation-v1/freeze.json": {
+      "bytes": 961,
+      "sha256": "93ef4cacfcd80e3c956c66611fded6369687fe58a33e3d9cac30de24b55d698c"
+    },
+    "successors/torsion-observation-v1/observe.py": {
+      "bytes": 6682,
+      "sha256": "f66501c85500ecdcd0d55108d8c92c1f1262dec77b78eb107fc2a529d406aae6"
+    },
+    "successors/torsion-observation-v1/protocol.json": {
+      "bytes": 4270,
+      "sha256": "d24a17bf3411b29c83dd485adee8e9db4582943b9561967a0828ff9b988e0779"
+    },
+    "successors/torsion-observation-v1/reference.md": {
+      "bytes": 3480,
+      "sha256": "f2dcb26c02c75c3ced185145e24e4ce7caa26b08687ef7ea178cf7c711b222d8"
+    },
+    "successors/torsion-observation-v1/reference.py": {
+      "bytes": 3135,
+      "sha256": "008d8d16133bd62388957762e0b681dd5a2b3fac0f357388210f0833894f5ee3"
+    },
+    "successors/torsion-observation-v1/results/first-attempt.json": {
+      "bytes": 137,
+      "sha256": "7eb969d3d09ce3462d435a11d0e8684cc7683a59a767867d28f68b82ff38238c"
+    },
+    "successors/torsion-observation-v1/results/first-audit-attempt.json": {
+      "bytes": 197,
+      "sha256": "a9e6ccf71fdf39b51827652f4af4cf5bf1ffc0de56ae2dfbb3274d7b9396ccbe"
+    },
+    "successors/torsion-observation-v1/results/independent.json": {
+      "bytes": 64324,
+      "sha256": "088cc07a3e5511ef2e7b3f133f96fcecd200aede4ab61196e9e5fd4b28a1ca08"
+    },
+    "successors/torsion-observation-v1/results/study.json": {
+      "bytes": 630478,
+      "sha256": "51a050e16a1e14291f1a0a947c3c4228d75f8378af46cc9e1197b298fed7a84a"
+    },
+    "successors/torsion-observation-v1/source-contract.json": {
+      "bytes": 22847,
+      "sha256": "d21c53e6691ed2ee2b547893b88a14083fb1b4503d90186f40e58185ff4633df"
+    },
+    "successors/torsion-observation-v1/study.py": {
+      "bytes": 6925,
+      "sha256": "afc50310c87b63fb3ab7870a02c70b02bde566e8a338989a39676fce7298e8c5"
+    },
+    "successors/torsion-observation-v1/tests/unit/test_observe.py": {
+      "bytes": 4739,
+      "sha256": "49a0b497338824c9084f4a3bbd068ab6cfb36f79d80b8c12abc127fe29f57f16"
+    }
+  },
+  "schema_id": "ae03/centrifugal-feedback-source-contract/1"
+}

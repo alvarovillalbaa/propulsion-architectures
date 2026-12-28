@@ -1,0 +1,58 @@
+{
+  "distinct_fixture_inputs": {
+    "E_Pa": "70000000000",
+    "FE_elements": [
+      2,
+      4,
+      8
+    ],
+    "chord_m": "0.03",
+    "forced_rpm": "720",
+    "independent_orders": [
+      4,
+      12
+    ],
+    "lambda0_fixture": "12",
+    "nu": "0.3",
+    "rho_kg_m3": "2700",
+    "root_cap_rpm": "2400",
+    "root_radius_m": "0.06",
+    "shear_factor": "0.8",
+    "span_m": "0.3",
+    "thickness_m": "0.004",
+    "zeta_ref": "0.03"
+  },
+  "early_fixture_failure": {
+    "correction_before_freeze": "Represent derivatives of constants as zero polynomials.",
+    "issue": "Constant section rotation produced an empty derivative polynomial in finite-field envelopes.",
+    "observed": true,
+    "original_registered_cases_already_computed": false
+  },
+  "empirical_validation": false,
+  "fixtures": [
+    "Static uniform/triangular tip deflection and nonzero root displacement slope",
+    "High-shear-stiffness limit on2 elements without static locking",
+    "Exact compatible cubic zero-shear field and slope-release field",
+    "Independent exact global forms and dynamic/reference agreement",
+    "Reconstructed field weak residual and energy forms",
+    "Two-basis crossing count on distinct geometry",
+    "Normal strain uses section-rotation gradient",
+    "Private Decimal context and strict source/JSON admission"
+  ],
+  "performed_before_seal_and_registered_sweep": true,
+  "runtime_tests": {
+    "3.11": {
+      "failures": 0,
+      "tests": 11
+    },
+    "3.12": {
+      "failures": 0,
+      "tests": 11
+    }
+  },
+  "schema_version": "shear-development/1",
+  "sources": {
+    "Sage_HTML": "Read equations3,24,25,29-31 and shear-correction discussion;no wind-turbine data transferred.",
+    "TU_Delft": "Search extracts only;both direct course URLs timed out. Full text not read."
+  }
+}

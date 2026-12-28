@@ -1,0 +1,32 @@
+{
+  "card": "successors/centrifugal-stiffening-v1/card.json",
+  "files": {
+    "successors/blade-critical-speeds-v1/freeze.json": {
+      "bytes": 972,
+      "sha256": "073509b9a4cd13d8f7dd9e6289eb7b35ff21d5d37c663e8c818e14cded601a40"
+    },
+    "successors/blade-critical-speeds-v1/protocol.json": {
+      "bytes": 5820,
+      "sha256": "1092afffac2ecd7067493078219bcbaf2d17e158601ac128e9d7d73315e9881f"
+    },
+    "successors/blade-critical-speeds-v1/results/independent.json": {
+      "bytes": 40297,
+      "sha256": "ac6f42a6b14c91ee9ea6c6d06c4661054886ec7ce3bb29439089150dcaa689df"
+    },
+    "successors/blade-critical-speeds-v1/results/study.json": {
+      "bytes": 49564,
+      "sha256": "f089e5dbe03b8b8256ebe881df91347e54afe6f2f98000a4f63ec43a1b0aa95b"
+    },
+    "successors/blade-modes-v1/protocol.json": {
+      "bytes": 6354,
+      "sha256": "bc301fbdc8b07456b1ddf412d71cdf5cd17e3ba1e1192d9bcf6cd0b0ec9d0e3c"
+    },
+    "successors/centrifugal-stiffening-v1/card.json": {
+      "bytes": 721,
+      "sha256": "619cde67a6eb511deab250d7f9a4db67cfd083349fb5445e8c1f15d66d760db6"
+    }
+  },
+  "pi_protocol": "successors/blade-modes-v1/protocol.json",
+  "schema_id": "ae03/blade-count-proof-source/1.0.0",
+  "timing": "Analytic followup after numeric outcomes were exposed; separate source freeze, no alteration of parent claims."
+}

@@ -1,0 +1,354 @@
+{
+  "change": "Original physics/kernel unchanged; retain failed v1 and refine crossing meshes only,without loosening gates.",
+  "files": {
+    "successors/blade-critical-speeds-v1/README.md": {
+      "bytes": 1688,
+      "sha256": "24b1fdedce0ff580e152e049a1d8c8d4f2a1e3153ff863b8d64fbbdeca26238a"
+    },
+    "successors/blade-critical-speeds-v1/audit.py": {
+      "bytes": 8941,
+      "sha256": "f6f0dec4401a1e5eb3181b29e459c36a771a638ad026d5f0a71285c45fd370b4"
+    },
+    "successors/blade-critical-speeds-v1/critical.py": {
+      "bytes": 5632,
+      "sha256": "95de82be885261ad26f483d62f25a94681b76a3a27ca55f8926bfe29aa70bcde"
+    },
+    "successors/blade-critical-speeds-v1/development.json": {
+      "bytes": 1465,
+      "sha256": "66903777055d0a9b0e543b33b5cf9f566b9974b342accc67c363afc1a3eb676c"
+    },
+    "successors/blade-critical-speeds-v1/freeze.json": {
+      "bytes": 972,
+      "sha256": "073509b9a4cd13d8f7dd9e6289eb7b35ff21d5d37c663e8c818e14cded601a40"
+    },
+    "successors/blade-critical-speeds-v1/protocol.json": {
+      "bytes": 5820,
+      "sha256": "1092afffac2ecd7067493078219bcbaf2d17e158601ac128e9d7d73315e9881f"
+    },
+    "successors/blade-critical-speeds-v1/reference.md": {
+      "bytes": 3275,
+      "sha256": "fc9768f81f7aceaec8c99eec6380f5a33df778d6509376f47e954aa5c74dd918"
+    },
+    "successors/blade-critical-speeds-v1/reference_solver.py": {
+      "bytes": 3918,
+      "sha256": "ae67d57d3107158c14c1d7660a5dfd316ba28da8fb068c6f2420034c3fab1cb6"
+    },
+    "successors/blade-critical-speeds-v1/results/independent.json": {
+      "bytes": 40297,
+      "sha256": "ac6f42a6b14c91ee9ea6c6d06c4661054886ec7ce3bb29439089150dcaa689df"
+    },
+    "successors/blade-critical-speeds-v1/results/study.json": {
+      "bytes": 49564,
+      "sha256": "f089e5dbe03b8b8256ebe881df91347e54afe6f2f98000a4f63ec43a1b0aa95b"
+    },
+    "successors/blade-critical-speeds-v1/source-contract.json": {
+      "bytes": 7916,
+      "sha256": "bb591bc353a796c0f64b795cc43a281af8b76ad9e3a57867ab134341367b2b1b"
+    },
+    "successors/blade-critical-speeds-v1/study.py": {
+      "bytes": 7979,
+      "sha256": "216e82674dadde46a224fccb7f2101f5e027fbe303bcc9674caa786fc6f5a1e9"
+    },
+    "successors/blade-critical-speeds-v1/tests/unit/test_critical.py": {
+      "bytes": 3885,
+      "sha256": "6abfab64881c9785d193c24bf00b13d39b2a8b4f20255397fb3d3f296f74b8fa"
+    },
+    "successors/blade-forced-response-v1/README.md": {
+      "bytes": 1761,
+      "sha256": "f36d83d31cbfb7781fa68baa7dfced6caead124d03871db8ff8fe8d4e840fdf0"
+    },
+    "successors/blade-forced-response-v1/audit.py": {
+      "bytes": 7569,
+      "sha256": "87c589979f5aa6ae2bfb63a43421d5d3cd90879a7219e89e0c6df072a3b41c50"
+    },
+    "successors/blade-forced-response-v1/development.json": {
+      "bytes": 820,
+      "sha256": "2c78c7cb2bfebc2199a27e3711345fb7a24971ed586dbf126e802785d98e2b3a"
+    },
+    "successors/blade-forced-response-v1/freeze.json": {
+      "bytes": 965,
+      "sha256": "9a7c8b49cfa59606d454d7b10dd3c47075a02e9fffb20854c47a4ca070624309"
+    },
+    "successors/blade-forced-response-v1/protocol.json": {
+      "bytes": 3716,
+      "sha256": "d41992d581fe6da96e26ede5bdc18e6e42f7d992a029b3469d1272b378548414"
+    },
+    "successors/blade-forced-response-v1/reference.md": {
+      "bytes": 3383,
+      "sha256": "9c2eaee354c265625756605b26b79df7c186673ccb0d54a846694934a6a01505"
+    },
+    "successors/blade-forced-response-v1/reference.py": {
+      "bytes": 2591,
+      "sha256": "33a53a0f28cdb3e47710dffc40016789e9c44dd5f30f9bf2e1cc59b1952c63b6"
+    },
+    "successors/blade-forced-response-v1/response.py": {
+      "bytes": 9361,
+      "sha256": "d663420aeffd22d851756a47acb4fc3d942a49347779cc0481b2753824eb03fd"
+    },
+    "successors/blade-forced-response-v1/results/first-attempt.json": {
+      "bytes": 137,
+      "sha256": "597b506e2d10d299a794f88c43b2718661db8fc560a3956674b2e6e13f51828a"
+    },
+    "successors/blade-forced-response-v1/results/first-audit-attempt.json": {
+      "bytes": 197,
+      "sha256": "b35d3ab968d954b34272073c73d1883b8ecec5f1146d06029c119822aaf4dfef"
+    },
+    "successors/blade-forced-response-v1/results/independent.json": {
+      "bytes": 1195858,
+      "sha256": "a3f74fb70772dc160163b61f3741ed1391530aa5fb0e86783f7e84edcd361c3b"
+    },
+    "successors/blade-forced-response-v1/results/study.json": {
+      "bytes": 2007568,
+      "sha256": "82ee9857b5ea97f0184031163e2e4579b2cc3e83b6f7f90353eaa40071b39cd0"
+    },
+    "successors/blade-forced-response-v1/results/study.json.artifact.json": {
+      "bytes": 1526,
+      "sha256": "84c191153d5f2cfcc8ed3a015810d84b790a88ac48edc9918ecfc428ed8e5909"
+    },
+    "successors/blade-forced-response-v1/source-contract.json": {
+      "bytes": 9887,
+      "sha256": "2bd62abeee5b7dca53f38fbd1fee1ac80a1e95a66eeb64dd2a0810053ce482ba"
+    },
+    "successors/blade-forced-response-v1/study.py": {
+      "bytes": 7735,
+      "sha256": "bd56f8ce775bacc019e3250d455f8afa88d3ec2d02646a2c965cb66364e91a24"
+    },
+    "successors/blade-forced-response-v1/tests/unit/test_response.py": {
+      "bytes": 4808,
+      "sha256": "ddb93a41f37f4ee02568bf5037d320feb4955420dda5b6e98712acf642ecaab5"
+    },
+    "successors/blade-modes-v1/README.md": {
+      "bytes": 1901,
+      "sha256": "7415693ebe16ae9bbd0f57cfb2c81c694f31fcaebf5fc1ec391abcb002805548"
+    },
+    "successors/blade-modes-v1/development.json": {
+      "bytes": 1732,
+      "sha256": "3cfd2c5918eec030fc04b6ade1fe55e011632b53b03b89e48f02ac0cc439a71c"
+    },
+    "successors/blade-modes-v1/freeze.json": {
+      "bytes": 1047,
+      "sha256": "384d4aa359c56941215e82e5851b0fd9eea8d5077a517942617def7d605ab984"
+    },
+    "successors/blade-modes-v1/independent_check.py": {
+      "bytes": 10908,
+      "sha256": "1d153fdb8ff4433bfff54c60e351422c00138da0572b89e24994e256bab40224"
+    },
+    "successors/blade-modes-v1/matrix.json": {
+      "bytes": 470,
+      "sha256": "d51f60324d6e71452e378d379a303b1798251a8c5326b462180dc3d23f179892"
+    },
+    "successors/blade-modes-v1/modal.py": {
+      "bytes": 7162,
+      "sha256": "b86508189363762dc488e075f8765112cea537596fc020c0f3acfd55d04680d3"
+    },
+    "successors/blade-modes-v1/protocol.json": {
+      "bytes": 6354,
+      "sha256": "bc301fbdc8b07456b1ddf412d71cdf5cd17e3ba1e1192d9bcf6cd0b0ec9d0e3c"
+    },
+    "successors/blade-modes-v1/reference.md": {
+      "bytes": 3793,
+      "sha256": "7832d4467b0cdcc3c78d3728b0cb162c4eb0818ae80f9ce34c82cd7d134ec76d"
+    },
+    "successors/blade-modes-v1/results/independent.json": {
+      "bytes": 570036,
+      "sha256": "702a524b925650a1becbdd6726186286d09fe75b01fbaf3b4b8aad94b7cb9cda"
+    },
+    "successors/blade-modes-v1/results/study.json": {
+      "bytes": 873191,
+      "sha256": "198def2020a2b321a0f9e56bc6562d6a8978de7e3d55dc8672f8e6a481d98bfd"
+    },
+    "successors/blade-modes-v1/results/study.json.artifact.json": {
+      "bytes": 1885,
+      "sha256": "9e972a3c5eb12529fadf853ee977458bbb69e530874319f1d9998be80ceb9346"
+    },
+    "successors/blade-modes-v1/source-contract.json": {
+      "bytes": 5472,
+      "sha256": "35f6facd99d139f830f9352ea6e4b2cfe01cdd8018a67652181d114a622bf1a6"
+    },
+    "successors/blade-modes-v1/spectral.py": {
+      "bytes": 6738,
+      "sha256": "da06a5668b97fa834655d05ae211bf0608071b9e7be53352ac584430a7e0351d"
+    },
+    "successors/blade-modes-v1/study.py": {
+      "bytes": 9264,
+      "sha256": "bf4859c00081858a8d8b14f906d619ad8b5acd958fa1619ee430a46a62e09686"
+    },
+    "successors/blade-modes-v1/tests/unit/test_modal.py": {
+      "bytes": 4852,
+      "sha256": "e42eb58043e20464ffb366ff855988a1da1a73a3f8d1958a10e5d28db4e8fe7f"
+    },
+    "successors/blade-rayleigh-v1/README.md": {
+      "bytes": 1842,
+      "sha256": "d3ffaefb0ef229e1f5edea94be1dec49250828fa80e045215f838739929793fb"
+    },
+    "successors/blade-rayleigh-v1/audit.py": {
+      "bytes": 9213,
+      "sha256": "2b56d780576aebc0be945a7170fed6e2023e80f59d6e42c24fc86a61089f24bc"
+    },
+    "successors/blade-rayleigh-v1/development.json": {
+      "bytes": 938,
+      "sha256": "6d9f82088bfd6d56ca4f4d7182887a860f7c0100dd4e87ae1b4f26a6e9961f11"
+    },
+    "successors/blade-rayleigh-v1/engine.py": {
+      "bytes": 12674,
+      "sha256": "b0fc716374f10fd0b67dae74e035ef54399c2b4d0d36b12460a80bce4078fd03"
+    },
+    "successors/blade-rayleigh-v1/freeze.json": {
+      "bytes": 868,
+      "sha256": "f50386a17585cff9a5d6d8894d2a7e9fd9e3e87b80a4d29c794ea6dce3ee2f25"
+    },
+    "successors/blade-rayleigh-v1/protocol.json": {
+      "bytes": 3756,
+      "sha256": "b7ed38f7d0a89187efb4e31e4d602377b598bad94d516855763ab10d27a109fa"
+    },
+    "successors/blade-rayleigh-v1/reference.md": {
+      "bytes": 4377,
+      "sha256": "37bd58772c9bbfb508f32bcde707752229c519581059c41d27c19910e7ebd09c"
+    },
+    "successors/blade-rayleigh-v1/results/first-attempt.json": {
+      "bytes": 137,
+      "sha256": "bc82069c3be199dd9f13fee97cc5809c5016b924fe1512bd92a2fd1bf40c2d11"
+    },
+    "successors/blade-rayleigh-v1/results/first-audit-attempt.json": {
+      "bytes": 197,
+      "sha256": "f35239ef5d38b947ddf2e2c9a1f1d723c0ce02f51ba1b5142afc83729042a675"
+    },
+    "successors/blade-rayleigh-v1/results/independent.json": {
+      "bytes": 1348382,
+      "sha256": "2e67900347f0936ec6b2b0d3545d54c6d6e5021aed136871e6f9236a9d7a50fe"
+    },
+    "successors/blade-rayleigh-v1/results/study.json": {
+      "bytes": 2643299,
+      "sha256": "81823371c00a990cc2ddc8efb34e5cf098f58b8ad03bf636030ce0aec511791c"
+    },
+    "successors/blade-rayleigh-v1/source-contract.json": {
+      "bytes": 12666,
+      "sha256": "cddf3ebc2816fdf0d2aa02f9ae6d8a2ee4456ae8b064a70f688c5b7ef1055018"
+    },
+    "successors/blade-rayleigh-v1/study.py": {
+      "bytes": 7823,
+      "sha256": "6bace70e545e6df285408f6b307ed37c02a5a6c904230031af81d62ea2b55e28"
+    },
+    "successors/blade-rayleigh-v1/tests/unit/test_rayleigh.py": {
+      "bytes": 5837,
+      "sha256": "d5fc7e7b3502683233e39ba236a2501c3c4754259430bffdf2d8ac3a1075ae11"
+    },
+    "successors/centrifugal-stiffening-v1/README.md": {
+      "bytes": 2001,
+      "sha256": "ce13c0a40d399930be569f1b8bf1ce09ac95eaa038f53bd141a72a43c55ef42b"
+    },
+    "successors/centrifugal-stiffening-v1/card.json": {
+      "bytes": 721,
+      "sha256": "619cde67a6eb511deab250d7f9a4db67cfd083349fb5445e8c1f15d66d760db6"
+    },
+    "successors/centrifugal-stiffening-v1/freeze.json": {
+      "bytes": 1499,
+      "sha256": "2b81a2ae6928639bff3b3349ad85dd5aba363d17c57777a5812d3afbfe079fe5"
+    },
+    "successors/centrifugal-stiffening-v1/independent_check.py": {
+      "bytes": 67374,
+      "sha256": "2945da7ecd89a68bc564173f9a52b1648fb9fb149a5989d9169477582feba3ae"
+    },
+    "successors/centrifugal-stiffening-v1/matrix.json": {
+      "bytes": 1517,
+      "sha256": "e648b09a0612f37dc2fa868ad3cca7e787ca95d95594a53f2e1048d3ad997244"
+    },
+    "successors/centrifugal-stiffening-v1/mechanics.py": {
+      "bytes": 14822,
+      "sha256": "cdf4fe0b4c08d2ed129bc7f22bf033133bac2b0e5c36ae21e9b073ad963236a5"
+    },
+    "successors/centrifugal-stiffening-v1/protocol.json": {
+      "bytes": 7629,
+      "sha256": "b8bb45615f7d420db819e789ac602effd9dfaf7aae9232747fadb49ef57caaab"
+    },
+    "successors/centrifugal-stiffening-v1/reference.md": {
+      "bytes": 8126,
+      "sha256": "8afc6aec60fc2ca3948006e45fa335ef3a68b3890992c93470ca534addfe384c"
+    },
+    "successors/centrifugal-stiffening-v1/results/independent.json": {
+      "bytes": 490690,
+      "sha256": "ff4aa681496d02674722dff18b5905a30c1c82759804fd55328f5ecd55495dad"
+    },
+    "successors/centrifugal-stiffening-v1/results/study.json": {
+      "bytes": 979348,
+      "sha256": "85df5f0cd3e9a675ff2901f5f0fea9e948458d050ca4e9c1c14e4f287fb71029"
+    },
+    "successors/centrifugal-stiffening-v1/results/study.json.artifact.json": {
+      "bytes": 1320,
+      "sha256": "3709d081f476823aaa0801ac51d4c983cff27b3186c6360be6ce52961acb4e0f"
+    },
+    "successors/centrifugal-stiffening-v1/source-contract.json": {
+      "bytes": 3561,
+      "sha256": "6d79dc9310a64023a1805f16e5cde6e36847dcd9cc086a4c040cb37e7b65376e"
+    },
+    "successors/centrifugal-stiffening-v1/study.py": {
+      "bytes": 34443,
+      "sha256": "44e80d368a74c712a9446e20eea13df89ccfaad613068a6306fb88213904b62c"
+    },
+    "successors/centrifugal-stiffening-v1/tests/test_mechanics.py": {
+      "bytes": 11464,
+      "sha256": "966f509ff904f5d0aa307df3f7cfbb5adf0388777408695d98c20ea6160a0ce8"
+    },
+    "successors/nasa6061-reference-v1/parameters.json": {
+      "bytes": 3304,
+      "sha256": "0e523cabe19f9cbf2a11ab87769b0e610bf633a41410127f5fc1f9ac05f699ef"
+    },
+    "successors/nasa6061-reference-v1/src/nasa6061_reference.py": {
+      "bytes": 5327,
+      "sha256": "6a80927a7b519aaa6f7127ea5210cc160b451ffc23b4740e651f357742192d51"
+    },
+    "successors/propeller-material-v1/examples/screen.json": {
+      "bytes": 1584,
+      "sha256": "806ed107a6fba256c237d15b1a3d71dd1dfb4daa5677e4050aebb9390306aa92"
+    },
+    "successors/propeller-material-v1/src/propeller_materials.py": {
+      "bytes": 12613,
+      "sha256": "3f0134d78908d0456b065743def6ec03094d85979dc7ff99769a6a593cc37de9"
+    },
+    "successors/spanwise-blade-v1/README.md": {
+      "bytes": 9027,
+      "sha256": "de2c85a278e3ab354c19e13830c47e501fe0b8bbacba8809b1b3c1c0d8f9f6ae"
+    },
+    "successors/spanwise-blade-v1/examples/beam.json": {
+      "bytes": 1607,
+      "sha256": "de4732013df2974bd174298fa6aa55333eee02bdf934ecccdadc078a7e204170"
+    },
+    "successors/spanwise-blade-v1/fixtures.py": {
+      "bytes": 2226,
+      "sha256": "11ea3be6403d55d08f1fe36c1b64a05f970e16bacb210c40386620eb194e0eb4"
+    },
+    "successors/spanwise-blade-v1/freeze.json": {
+      "bytes": 1872,
+      "sha256": "e3d22eef2994c3953573565d554069a2393ed4b5cb9fd4643d0c0eafbfde8fdb"
+    },
+    "successors/spanwise-blade-v1/protocol.json": {
+      "bytes": 2464,
+      "sha256": "4ea218fa34c9d6c29a21067eea9fcaba906a9c81ea587415ec1ec0b7079dbea8"
+    },
+    "successors/spanwise-blade-v1/results/diagnostic.json": {
+      "bytes": 100369,
+      "sha256": "297174b0865c34e286290d36a748fa7e5caab1421f5ed7a9611c4f0f6a815bcd"
+    },
+    "successors/spanwise-blade-v1/source-audit.md": {
+      "bytes": 3292,
+      "sha256": "176f4c71cb1fdfddaf28013254710b8486002b719067bff22fdb2725baaaf53c"
+    },
+    "successors/spanwise-blade-v1/source_manifest.py": {
+      "bytes": 2696,
+      "sha256": "6ab3c20f7fe22f14726e37811da226ac89c1175f238e0598e036675c5619e945"
+    },
+    "successors/spanwise-blade-v1/src/spanwise_blade.py": {
+      "bytes": 18229,
+      "sha256": "e2e80f65eff60f1245895fb49c6ebb19618f0592e2c1696732ade6288f2ed7fb"
+    },
+    "successors/spanwise-blade-v1/study.py": {
+      "bytes": 5022,
+      "sha256": "9c54150b7943aa9008de46f6f9b1d516c15b17b642b1ac3253e091af2a7ff5b8"
+    },
+    "successors/spanwise-blade-v1/tests/test_spanwise.py": {
+      "bytes": 16897,
+      "sha256": "9c828c14ac5285dc6433961308b010f2824819209818111243f5e1201a60a98a"
+    }
+  },
+  "schema_id": "ae03/rayleigh-source-contract/1.0.1"
+}

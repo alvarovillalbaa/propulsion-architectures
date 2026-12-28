@@ -1,0 +1,12 @@
+{
+  "cases": 36,
+  "exact_rational_predicates": 1856,
+  "finite_root_enclosures_read_back": 648,
+  "inherited_static_strain_screen_counts": {
+    "FAIL": 9,
+    "INDETERMINATE": 0,
+    "PASS": 27
+  },
+  "scope": "Exact theorem inequality,unit identity,nesting and stored root-endpoint/index readback. Exact inertia recomputation is the separate frozen audit and replay;finite roots are not continuum point bounds.",
+  "status": "PASS"
+}

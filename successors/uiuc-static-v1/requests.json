@@ -1,0 +1,10 @@
+{
+  "index": "https://m-selig.ae.illinois.edu/props/volume-1/propDB-volume-1.html",
+  "index_version": "Volume1,Version3,2015-02-03",
+  "selection": "Metadata-selected APC10x5ThinElectric,10x7ThinElectric,and10x7SlowFlyer static sweeps. The nominal diameter/pitch labels do not establish identical geometry,material or independent specimens. No selected data file or performance plot opened before freeze.",
+  "curves": [
+    {"id": "apce_10x5", "label": "APC10x5ThinElectric", "url": "https://m-selig.ae.illinois.edu/props/volume-1/data/apce_10x5_static_pg0819.txt"},
+    {"id": "apce_10x7", "label": "APC10x7ThinElectric", "url": "https://m-selig.ae.illinois.edu/props/volume-1/data/apce_10x7_static_pg0811.txt"},
+    {"id": "apcsf_10x7", "label": "APC10x7SlowFlyer", "url": "https://m-selig.ae.illinois.edu/props/volume-1/data/apcsf_10x7_static_kt0827.txt"}
+  ]
+}

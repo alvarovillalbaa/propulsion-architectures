@@ -1,0 +1,186 @@
+{
+  "capture_checker_policy": "check_gas_pressure_capture_v1.py requires external producer-receipt and consumer-result raw pins, reads all successful payloads independently, checks18/36ordered identities and comparisons, typed causes and complete fit data. Structural/arithmetic pass is separate from all-required-science completion; retained scientific failure exits nonzero.",
+  "complete_main_capture_checker_executed_by_this_summary": false,
+  "coordinated_source_freezes": [
+    {
+      "bytes": 20717,
+      "files": 13,
+      "frozen_at_utc": "2026-11-17T01:31:22.262658Z",
+      "path": "storage-density/successors/gas-thermodynamics-v1/freeze.json",
+      "sha256": "76d8ffc88a7c5f430545ab65192a67ee38e3513abbd842d69417ac5fbca80fc2"
+    },
+    {
+      "bytes": 3515,
+      "files": 11,
+      "frozen_at_utc": "2026-11-17T01:31:22.357074Z",
+      "path": "propulsion-architectures/successors/pressure-conditioning-v1/freeze.json",
+      "sha256": "90b715d47615a123a98302da17c4bf741f7afae139ee8178661d3a31d78def43"
+    }
+  ],
+  "coordination_note": "Two earlier summary writers stopped before file creation when their absence assumptions became stale as root advanced source seals and producer capture. No scientific source/output was overwritten and no scientific attempt was retried.",
+  "current_reviewed_source_pins": [
+    {
+      "bytes": 11545,
+      "path": "storage-density/successors/gas-thermodynamics-v1/src/gas_thermodynamics_v1.py",
+      "sha256": "c859428df77d5fccc6bcbe887b8fd2346e99d93f893505db5ee1450b4de12b6b"
+    },
+    {
+      "bytes": 5524,
+      "path": "storage-density/successors/gas-thermodynamics-v1/reference.json",
+      "sha256": "b7572fcab0ab06146c669eac1f6fd7bdfbb74d172fc54546f2e048381052379e"
+    },
+    {
+      "bytes": 5029,
+      "path": "storage-density/successors/gas-thermodynamics-v1/protocol.json",
+      "sha256": "bdc957d61488718bb3e48bf7b23ad834fec38fc4aae2be2f5de3fb54af15b9a6"
+    },
+    {
+      "bytes": 6554,
+      "path": "storage-density/successors/gas-thermodynamics-v1/schema.json",
+      "sha256": "38975ea29e33e47c53c62da77135ea3c8c50f5a5863b98ebcf52425358a95d6f"
+    },
+    {
+      "bytes": 12368,
+      "path": "storage-density/successors/gas-thermodynamics-v1/scripts/study.py",
+      "sha256": "ee91c433173ff9f5b5627b9fee69eef895026f3b85e0d19d7e1f5872070a3888"
+    },
+    {
+      "bytes": 18653,
+      "path": "propulsion-architectures/successors/pressure-conditioning-v1/pressure_conditioning.py",
+      "sha256": "2a3da0b98138c3c9fa54cda32deeb66549e360d1856630490d3c33033d6dbd99"
+    },
+    {
+      "bytes": 20201,
+      "path": "propulsion-architectures/successors/pressure-conditioning-v1/study.py",
+      "sha256": "e9fb279d56341d33acb3b79d62f74df85279fed068f7035ca8c104d0c17f457f"
+    },
+    {
+      "bytes": 23863,
+      "path": "propulsion-architectures/successors/pressure-conditioning-v1/input-contract.json",
+      "sha256": "711189baf5990e17e8e0686b1036666696e59f99fcf30aec74296659a6c30eff"
+    },
+    {
+      "bytes": 4964,
+      "path": "propulsion-architectures/docs/research/2026/2026-11-17/pressure-conditioning-boundary-v1.md",
+      "sha256": "8eb95d33a82354abf7ab7769352ef41d53136eb21ebb469bc04f9386b076d199"
+    }
+  ],
+  "downstream_state_observed_at_summary_time": {
+    "propulsion-architectures/successors/pressure-conditioning-v1/input-seal.json": {
+      "bytes": 10182,
+      "path": "propulsion-architectures/successors/pressure-conditioning-v1/input-seal.json",
+      "sha256": "dd6230c0e159c4f8e89d1cb19d196c553bc585809c2c59057293a9eb7afff2a0"
+    },
+    "propulsion-architectures/successors/pressure-conditioning-v1/results/study.json": {
+      "bytes": 332537,
+      "path": "propulsion-architectures/successors/pressure-conditioning-v1/results/study.json",
+      "sha256": "904ee45b76a007936a0f9a3ed86954ef5ace464bfe058fefd551e44160d7c1aa"
+    }
+  },
+  "driver_policy": "All18 producer slots and36 consumer slots/comparisons remain in the denominator. Valid typed source failures can register and propagate to failed/unavailable outcomes and nonzero scientific status. Missing, malformed or contradictory claims deny. A missing reference makes comparisons unavailable rather than a zero effect.",
+  "executed_checks": {
+    "absolute_numerical_support": "1e-50 in each named output unit; arithmetic comparison support, not physical uncertainty.",
+    "consumer_unit_comparisons": 566,
+    "implementation_independence": "Checkers import only the Python standard library and each other, never EN02/AE03 implementation modules. Exact Fraction polynomials in kelvin and a fully specified private80digit Decimal context provide independent values.",
+    "inert_metadata_probes": 7,
+    "maximum_absolute_difference": "8.160693637E-65",
+    "metadata_scope": "Authored inert18failed-slot/36propagated-slot fixtures; zero scientific payload generation, no candidate implementation import. Typed empty exception messages retained; malformed causes and missing repinned slots denied.",
+    "negative_denials": 4,
+    "negative_meaning": "Rehashed missing water fixed298H, missing pressure entropy, wrong J/kJ units and negative expansion divided by efficiency were denied. The last mutation preserved aggregate energy/entropy closure and positive total loss; per-leg physics caught it.",
+    "oxygen700_upper_minus_lower": {
+      "cp": "0.000679941653061224489795918367346938775510204081632653061224489795918367346939",
+      "h": "-1.714022032142857142857142857142857142857142857142857142857142857142857142858",
+      "s": "-0.00344613072833856410471648140299123799228645637122392301144161878011217340066"
+    },
+    "producer_reference_comparisons": 174,
+    "unit_scope": "Two exposed producer unit packets and four consumer unit outputs, not the registered18/36matrix or independent measured specimens."
+  },
+  "executed_independent_records": [
+    {
+      "bytes": 1386,
+      "path": "propulsion-architectures/docs/results/2026/11-17/gas-pressure-independent-development-v1.json",
+      "sha256": "777bc681656b17336d07ca5f78ff9bf2f631fc5f2f3e05f8bbcb08982f4dd648"
+    },
+    {
+      "bytes": 1371,
+      "path": "propulsion-architectures/docs/results/2026/11-17/pressure-conditioning-independent-development-v1.json",
+      "sha256": "78d13e7f442332ee1f1562311fb40eed923062b69c8eba081866d70a1982ec0c"
+    },
+    {
+      "bytes": 1702,
+      "path": "propulsion-architectures/docs/results/2026/11-17/gas-pressure-independent-negative-probes-v1.json",
+      "sha256": "c4a0e3841a9a5325cff593cdffe4b62bcb7a4963d56bc2ab7d1f1f123ff1126f"
+    },
+    {
+      "bytes": 1319,
+      "path": "propulsion-architectures/docs/results/2026/11-17/gas-pressure-capture-checker-development-v1.json",
+      "sha256": "320647f0775876c19553f8f3f00ce0f5e221a6a5624b6f1a9b5651ec7dcb02a1"
+    }
+  ],
+  "independent_checker_closure": [
+    {
+      "bytes": 16572,
+      "path": "propulsion-architectures/docs/results/2026/11-17/check_gas_pressure_v1.py",
+      "sha256": "2314cb6ae105176b2a03fb7dd21f40f17d04bda40b688da652177f41df8e9139"
+    },
+    {
+      "bytes": 7517,
+      "path": "propulsion-architectures/docs/results/2026/11-17/check_pressure_conditioning_v1.py",
+      "sha256": "d4c017e353ea1dc5c8ee985df31ed5c746e6aa9a3d01c0f3092433a856fb4a4d"
+    },
+    {
+      "bytes": 11764,
+      "path": "propulsion-architectures/docs/results/2026/11-17/check_gas_pressure_capture_v1.py",
+      "sha256": "f85c217925aab65c687054768638c753aaf10b4fa383949b91b4e42034e0bc31"
+    }
+  ],
+  "local_date": "2026-11-17",
+  "overarching_goal": "Active; bounded reference arithmetic does not complete the research portfolio.",
+  "owner_reported_targeted_tests": "Final EN02 fourteen focused tests and AE03 nineteen focused tests pass on existing Python3.11/3.12 runtimes. This reviewer read final code/regressions and did not repeat unchanged broad native suites.",
+  "producer_first_capture_observed": {
+    "bytes": 10644,
+    "failed": 0,
+    "fit_boundary": "complete",
+    "path": "storage-density/successors/gas-thermodynamics-v1/results/receipt.json",
+    "recorded_at_utc": "2026-11-17T01:32:48.706200Z",
+    "scheduled": 18,
+    "scope": "Observed first receipt metadata only; complete main-data independent reconstruction awaits both stages outputs.",
+    "sha256": "bfcba605a938abad4f4a0142b18fcf5caad9def54d5f644fd7bed7af7aaf0f8c",
+    "succeeded": 18
+  },
+  "proof_limits": [
+    "Coefficient transcription is accepted from the pinned NIST card inspected by source/root owners. This checker verifies algebra, calculus and units, not source ownership or metrological accuracy.",
+    "Central fit values, long decimals, source fit jumps and local hashes are not empirical uncertainty, physical validation, authenticated provenance, rights grants or operating authority.",
+    "Pure ideal-gas, prescribed-species and same-temperature reservoirs exclude fugacity, phase stability, dissociation, actual air/feed heating, real compressor/stack power, transients and installed hardware.",
+    "No registered matrix was executed by this reviewer. No source export, environment, installation, implementation edit, commit or publication occurred."
+  ],
+  "recorded_at_local": "2026-11-17T02:36:10.810886+01:00",
+  "recorded_at_utc": "2026-11-17T01:36:10.810886Z",
+  "resolved_driver_findings": [
+    "Root found required producer fit-boundary failure could return exit0; final ee91 driver retains cause and returns nonzero, with unchanged scientific core.",
+    "Independent review found consumer intake omitted fit-boundary binding; final driver checks complete raw/body/numeric O2 data while preserving typed failed diagnostics.",
+    "Independent review found producer failed-row causes were not typed; final e9fb driver requires nonempty string class plus string reason, allowing genuine empty exception text. Public inert-manifest regression covers malformed values."
+  ],
+  "review_records_precede_both_seals_by_recorded_local_mtimes": true,
+  "reviewed_science": [
+    "Cp/S are J/(mol K); Shomate enthalpy increments are converted from kJ/mol. The reference is100000Pa; exact SI constants give R=N_A*k_B and F=N_A*e, with a two-electron voltage basis.",
+    "Species h(T) uses the same fit H coefficient plus its sensible increment. H2/O2 sensible enthalpy is retained. Water\u2212241826.4J/mol is the selected fit anchor, not a replacement for prior JANAF298 evidence.",
+    "Only500\u20131000K is supported; O2 upper branch at700 and H2 lower branch including1000. Published O2Cp/H/S jumps are retained; cross-branch Cp and Cp/T integrals include them without invented coefficient offsets.",
+    "Pressure entropy is s=s0\u2212Rln(p/p0), giving G=G0+RTlnQ and signed reactor heat\u2212TdeltaS. Ideal-gas enthalpy is pressure independent.",
+    "Reactants move p0 to reactor pressures and water returns to p0. Compression input divides byeta_c; negative expansion input multiplies byeta_e. Per-leg L>=0, Wnet=\u2212G0\u2212L, Qtotal+Wnet=\u2212deltaH and Sgen=L/T.",
+    "All comparisons have common-temperature endpoint streams. No free feed-heating, environmental-exergy, actual stack, installed hardware or measured-efficiency benefit is inferred."
+  ],
+  "root_coordinated_registration": {
+    "bytes": 1507,
+    "path": "docs/results/2026/11-17/gas-pressure-coordinated-registration.json",
+    "sha256": "beaba7c295751229d000154b1afff54a71be953e2ca4a9829f5cc0599a6002bd"
+  },
+  "root_prefreeze_record": {
+    "bytes": 8372,
+    "path": "docs/results/2026/11-17/gas-pressure-prefreeze-review.json",
+    "sha256": "58a808dd32b5d5a82596d502ee83910af58799c7183b5be264ec0e0198be35c0"
+  },
+  "schema_version": "gas-pressure-independent-review-summary/1.0.0",
+  "status": "PASS_RECORDED_SCIENCE_AND_DRIVER_REVIEW",
+  "timing": "The independent checker sources, four executed numerical/negative/metadata records and final physics/driver PASS messages preceded both source seals. Root bound them in its pre-freeze review and coordinated registration. This summary is written after those seals and the first EN02 capture; it is not represented as a pre-capture artifact."
+}

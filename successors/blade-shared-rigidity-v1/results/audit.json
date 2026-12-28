@@ -1,0 +1,13 @@
+{
+  "counts": {
+    "corners_verified": 3257,
+    "local_reintegrations": 3262,
+    "rectangles_verified": 813,
+    "reversals_verified": 5,
+    "springs": 5
+  },
+  "freeze_sha256": "6592974fb01ae65dba4f70648388bf284c1941aa89d50e92efc91376769a3b55",
+  "status": "PASS",
+  "study": "ae03/blade-shared-rigidity/1.0.0",
+  "study_sha256": "c7b262902826779dc36c5552c7fa95590e5a5bc11b1f8125be5d420c15e58245"
+}

@@ -1,0 +1,19 @@
+{
+  "added_development_control": "Highest order12 distinct fixture compares corrected primary2048 with referenceGauss512.",
+  "diagnostic_path": "../../docs/results/2026/11-18/centrifugal-feedback-quadrature-diagnostic.json",
+  "diagnostic_sha256": "e287b641eafbb0cd3a181e0c39480e5af6ebde132585f1bb702d29db7b00a2e9",
+  "new_holdout_or_confirmation": false,
+  "numerical_correction": "Primary Simpson512 ->2048 cells. Independent Gauss512 and every tolerance unchanged.",
+  "original_first_audit_status": "FAIL",
+  "original_independent_matrix_gate_failures": 10,
+  "reason": "Original512-cell primary quadrature fails10 fixed1e-7 independent matrix gates;postfailure three-case512/1024/2048 diagnosis isolates integration resolution.",
+  "schema_id": "ae03/centrifugal-feedback-deviation/1.0.1",
+  "scientific_successor_of": "ae03/centrifugal-feedback/1.0.0",
+  "unchanged": [
+    "Physical inputs and all36 exposed conditions",
+    "Static equations,solver,meshes,profiles and contraction proofs",
+    "Dynamic Hessian,negative spin tangent,basis orders and exact inertia rules",
+    "Independent RK4/Gauss algorithms and all tolerances",
+    "Earlier first outputs and failures"
+  ]
+}

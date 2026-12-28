@@ -1,0 +1,14 @@
+{
+  "files": {
+    "README.md": "d3ffaefb0ef229e1f5edea94be1dec49250828fa80e045215f838739929793fb",
+    "audit.py": "2b56d780576aebc0be945a7170fed6e2023e80f59d6e42c24fc86a61089f24bc",
+    "development.json": "6d9f82088bfd6d56ca4f4d7182887a860f7c0100dd4e87ae1b4f26a6e9961f11",
+    "engine.py": "b0fc716374f10fd0b67dae74e035ef54399c2b4d0d36b12460a80bce4078fd03",
+    "protocol.json": "b7ed38f7d0a89187efb4e31e4d602377b598bad94d516855763ab10d27a109fa",
+    "reference.md": "37bd58772c9bbfb508f32bcde707752229c519581059c41d27c19910e7ebd09c",
+    "source-contract.json": "cddf3ebc2816fdf0d2aa02f9ae6d8a2ee4456ae8b064a70f688c5b7ef1055018",
+    "study.py": "6bace70e545e6df285408f6b307ed37c02a5a6c904230031af81d62ea2b55e28",
+    "tests/unit/test_rayleigh.py": "d5fc7e7b3502683233e39ba236a2501c3c4754259430bffdf2d8ac3a1075ae11"
+  },
+  "version": "ae03/blade-rayleigh/1.0.0"
+}

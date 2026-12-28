@@ -1,0 +1,28 @@
+{
+  "first_v1_audit_status": "FAIL",
+  "identical_core_files": [
+    "upstream.py",
+    "feedback.py",
+    "bounds.py",
+    "control.py",
+    "audit.py",
+    "reference.md"
+  ],
+  "new_independent_confirmation": false,
+  "primary_Simpson_cells_before_after": [
+    512,
+    2048
+  ],
+  "protocol_fields_changed": [
+    "primary_Simpson_cells",
+    "schema_id",
+    "version"
+  ],
+  "reference_Gauss_cells_before_after": [
+    512,
+    512
+  ],
+  "same_parameter_and_static_mesh_cases": 36,
+  "status": "PASS",
+  "tolerances_changed": false
+}

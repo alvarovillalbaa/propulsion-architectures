@@ -1,0 +1,40 @@
+{
+  "artifact_id": "ae03-blade-shear-v1",
+  "artifact_type": "RotatingTimoshenkoCrossingsAndForcedResponse",
+  "evidence_class": "derived",
+  "limitations": [
+    "Poisson ratios and5/6 shear factor are authored sensitivities,not identified properties.",
+    "Paired exposed conditions,formal out-of-regime fields and derived force scalings are not independent empirical validation.",
+    "Finite-basis counts and finite-field bounds do not certify continuum errors,strength,fatigue or operation.",
+    "Five authored approximation criteria include mean shear,not a resolved cross-section shear peak.",
+    "FND verifies envelope/raw payload integrity,not physics or source authenticity."
+  ],
+  "payload_path": "successors/blade-shear-v1/results/study.json",
+  "payload_schema": "ae03/blade-shear/1.0.0",
+  "payload_sha256": "ed7f591b1310ab2225f7c72f74b0219474cdd02d00c83a6f94b883c779b72eef",
+  "producer_version": "1.0.0",
+  "project_id": "AE-03",
+  "provenance": {
+    "created_at": "2026-11-17T20:07:55.817334+00:00",
+    "parent_artifact_ids": [
+      "ae03-blade-rayleigh-v1-0-1",
+      "ae03-blade-forced-response-v1"
+    ],
+    "producer_revision": "sha256:e56000c7f5f8ba4d199521041c50f2093ea7fcbc56779d65f1b85ee172104a0e",
+    "source_refs": [
+      "urn:sha256:412bf3f6d51e203eaee4a410c61af0bc18f401fe4dcfaed97b1ffd7547f1d0e1",
+      "urn:sha256:88d2e87cb5aae9635c6befbe273bd80b86a293e86dcead096e09458df531c71f"
+    ]
+  },
+  "schema_version": "0.1.0",
+  "units": {
+    "cycle_average_energy": "J",
+    "cycle_average_power": "W",
+    "deflection": "m",
+    "force": "N",
+    "mean_shear_strain": "dimensionless",
+    "nominal_normal_strain": "dimensionless",
+    "section_rotation": "rad",
+    "speed": "RPM"
+  }
+}
