@@ -852,3 +852,6 @@ results. The current runner only provides the already frozen pilot/main IDs;
 instantaneous buffer peak-power sizing. The superseded v1 source and outcomes
 remain unchanged and replayable in `experiments/history/v1-source.tar.gz`.
 Current commands select v2; the source-export check replays both lineages.
+
+Use the [portable export launcher](tools/portable-export.md) to replay
+archived verification commands on systems with a different temporary directory.
