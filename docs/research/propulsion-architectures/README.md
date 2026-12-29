@@ -7,7 +7,7 @@
 
 ## Hypotheses
 
-Working interpretation of the [study scope](../../../docs/provenance/AE-03-propulsion-architectures.md). An ordering based on a single subsystem may change once installation limits are included.
+Working interpretation of the [study scope](../../../docs/sources/AE-03-propulsion-architectures.md). An ordering based on a single subsystem may change once installation limits are included.
 
 ## Reasoning
 

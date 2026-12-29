@@ -5,7 +5,7 @@ gross reversible gas-reaction work remains after complete feed and product
 conditioning between identical endpoints. It independently checks immutable
 EN-02 H2/O2/H2O(g) Shomate data, then reports signed work, heat, losses and
 entropy generation for pure separated ideal streams. The
-[canonical derivation](../../docs/results/2026/11-17/pressure-conditioning-boundary-v1.md)
+[canonical derivation](../../docs/research/2026/2026-11-17/pressure-conditioning-boundary-v1.md)
 defines the accounting boundary and equations.
 
 The registered matrix is exactly 3 temperatures (500, 700, 1000 K), 6 pressure

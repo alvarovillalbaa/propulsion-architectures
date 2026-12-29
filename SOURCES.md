@@ -2,11 +2,11 @@
 
 ## Study inputs
 
-The [original specification](docs/provenance/AE-03-propulsion-architectures.md) records the proposed scope. Use the [current research unit](docs/research/propulsion-architectures/README.md) to distinguish proposed questions from measured outcomes.
+The [original specification](docs/sources/AE-03-propulsion-architectures.md) records the proposed scope. Use the [current research unit](docs/research/propulsion-architectures/README.md) to distinguish proposed questions from measured outcomes.
 
-- [01-research-method.md](docs/provenance/01-research-method.md)
-- [02-interface-contracts.md](docs/provenance/02-interface-contracts.md)
-- [README.md](docs/provenance/README.md)
+- [01-research-method.md](docs/sources/01-research-method.md)
+- [02-interface-contracts.md](docs/sources/02-interface-contracts.md)
+- [README.md](docs/sources/README.md)
 
 ## Publication evidence
 
