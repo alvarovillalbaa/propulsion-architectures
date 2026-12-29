@@ -261,7 +261,7 @@ runtime replays and separate reconstructions pass. Source-domain labels remain;
 old steady/onset phasors do not automatically transfer to variable damping.
 Physical material histories, initial energy, spinup, stress/fatigue and rotor
 qualification remain open. The
-[owner receipt](docs/results/2026/11-22/variable-damping-verification.json)
+[owner receipt](SOURCES.md#variable-damping-verification)
 records source and outcome preservation.
 
 The [forced-approach successor](successors/forced-approach-v1/README.md) now
@@ -570,7 +570,7 @@ Native pilot/main replay and the full verifier now pass on Python 3.11 and 3.12.
 The [restoration findings](docs/results/2026/11-18/native-replay-restoration-findings.md)
 record the byte-preserving relocation of a postcapture analysis helper to
 [`tools/`](tools/README.md), with frozen runtime code, protocols and inputs unchanged.
-The [current verification](docs/results/2026/11-18/native-replay-restoration-verification.json)
+The [current verification](SOURCES.md#native-replay-restoration-verification)
 keeps historical refusals separate from current execution evidence.
 
 The [massless stationary root-compliance successor](successors/root-compliance-v1/README.md)
@@ -766,7 +766,7 @@ continuous models,without physical calibration or qualified rotor/material claim
 
 The [fixed-point stress-history producer](successors/blade-stress-history-v1/README.md)
 now exports signed nominal stress for explicitly authored closed duty blocks.
-Its [AE-05 consumer](../propulsion-durability/successors/closed-blade-cycles-v1/README.md)
+Its [AE-05 consumer](https://github.com/alvarovillalbaa/propulsion-durability/blob/50136499fece3cafe69a03ee9a246b0f94915d47/successors/closed-blade-cycles-v1/README.md)
 independently reconstructs section equilibrium and counts cycle ranges/means
 without importing this repository. Equal peaks and mean flap load can conceal
 different cycle exposure; qualified fatigue damage and life remain unknown.
@@ -855,3 +855,5 @@ Current commands select v2; the source-export check replays both lineages.
 
 Use the [portable export launcher](tools/portable-export.md) to replay
 archived verification commands on systems with a different temporary directory.
+
+[References](REFERENCES.md) · [Sources](SOURCES.md) · [Evidence limits](GAPS.md)
