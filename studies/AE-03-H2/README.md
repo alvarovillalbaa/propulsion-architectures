@@ -53,7 +53,7 @@ component data and add realistic ground dwell and turnaround costs.
 [The solver](../matched_missions.py) calls the [native AE-03 engine](../../src/propulsion_architectures/model.py)
 with the existing [light](../../reference_missions/light.json) and
 [regional](../../reference_missions/regional.json) profiles. Their
-[public reference scales](../../docs/sources/README.md) identify approximate
+[public reference scales](../../docs/provenance/README.md) identify approximate
 power and payload. The component curves, timing, dry mass, installation limits
 and prices are hypothetical. The 160 km pilot uses a +5 K offset. Main profiles
 use half, one and one-and-a-half times each cruise distance with offsets of

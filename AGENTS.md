@@ -2,7 +2,7 @@
 
 Last updated: 2026-11-04
 
-Implement AE-03 only. Read README.md, docs/sources/AE-03-propulsion-architectures.md,
+Implement AE-03 only. Read README.md, docs/provenance/AE-03-propulsion-architectures.md,
 docs/references/model.md and the selected experiments/*protocol.json first.
 Keep runtime offline and standard-library only. Preserve frozen protocols,
 code bindings and outcomes. Corrections after freezing require a new version.
@@ -14,3 +14,5 @@ Required checks: `PYTHONPATH=src python3.12 -m unittest discover -s tests/unit`,
 in README.md, and `git diff --check`. The spec explicitly requires numerical
 fixtures and held-out checks. No dependencies, environments or large builds
 while Storage Guard fails. No hardware, flight operation or provider calls.
+
+Use the [frozen replay procedure](docs/runbooks/frozen-replay.md) before running a study that checks historical paths or file hashes. Preserve the original bindings and outcomes.

@@ -2,11 +2,11 @@
 
 ## Study inputs
 
-The [original specification](docs/sources/AE-03-propulsion-architectures.md) records the proposed scope. Use the [current research unit](docs/research/propulsion-architectures/README.md) to distinguish proposed questions from measured outcomes.
+The [original specification](docs/provenance/AE-03-propulsion-architectures.md) records the proposed scope. Use the [current research unit](docs/research/propulsion-architectures/README.md) to distinguish proposed questions from measured outcomes.
 
-- [01-research-method.md](docs/sources/01-research-method.md)
-- [02-interface-contracts.md](docs/sources/02-interface-contracts.md)
-- [README.md](docs/sources/README.md)
+- [01-research-method.md](docs/provenance/01-research-method.md)
+- [02-interface-contracts.md](docs/provenance/02-interface-contracts.md)
+- [README.md](docs/provenance/README.md)
 
 ## Publication evidence
 
@@ -27,3 +27,7 @@ These entries locate review copies in the published JSON. Match the source field
 - Source `docs/results/2026/11-22/variable-damping-verification.json`
 - [Portable record](docs/results/2026/12-14/portable/11-22.json)
 - Original SHA-256 `6ed3a6a484ac0faabdb8a1d01f61560e9bd54f1fa8ae1033bb7b69478128e072`
+
+## Frozen evidence
+
+The [replay guide](docs/runbooks/frozen-replay.md) maps the original inputs to their current locations. Historical paths and hashes in receipts refer to the [published snapshot](https://github.com/alvarovillalbaa/propulsion-architectures/tree/bc4cafc1d7ea93d91138bc42209a8b7ec82bdaef).

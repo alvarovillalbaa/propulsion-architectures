@@ -33,7 +33,7 @@ work offline. The outputs expose missing feasibility evidence rather than hiding
 it behind an apparent optimum. No customer demand or financial viability is
 established.
 
-The [source register](../docs/sources/README.md) distinguishes retrieved primary
+The [source register](../docs/provenance/README.md) distinguishes retrieved primary
 references from assumptions. NASA's historical X-57 Mod IV specification fixes
 a 120 kW light electric reference scale and 172 mph design cruise. ATR's June
 2022 sheet fixes a two-engine, 2400 SHP-per-engine regional reference scale; its
