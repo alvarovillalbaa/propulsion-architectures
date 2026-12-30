@@ -4,6 +4,8 @@
 > **Project family:** [Engineering Research](https://github.com/alvarovillalbaa#engineering-research) · **Area:** Aerospace
 <!-- project-family:end -->
 
+Use the [source register](SOURCES.md) for new work. Run `python3 -B successors/source-layout-v2/study.py replay` to check the [version 2 study](successors/source-layout-v2/README.md). Before running historical commands below, [stage the published layout](docs/runbooks/frozen-replay.md). Commands that need Git use the pinned revision in the guide.
+
 ## Field studies
 
 - [AE-03-E · Battery range versus drive mass](studies/AE-03-E/README.md)
@@ -261,7 +263,7 @@ runtime replays and separate reconstructions pass. Source-domain labels remain;
 old steady/onset phasors do not automatically transfer to variable damping.
 Physical material histories, initial energy, spinup, stress/fatigue and rotor
 qualification remain open. The
-[owner receipt](docs/results/2026/11-22/variable-damping-verification.json)
+[owner receipt](SOURCES.md#variable-damping-verification)
 records source and outcome preservation.
 
 The [forced-approach successor](successors/forced-approach-v1/README.md) now
@@ -570,7 +572,7 @@ Native pilot/main replay and the full verifier now pass on Python 3.11 and 3.12.
 The [restoration findings](docs/results/2026/11-18/native-replay-restoration-findings.md)
 record the byte-preserving relocation of a postcapture analysis helper to
 [`tools/`](tools/README.md), with frozen runtime code, protocols and inputs unchanged.
-The [current verification](docs/results/2026/11-18/native-replay-restoration-verification.json)
+The [current verification](SOURCES.md#native-replay-restoration-verification)
 keeps historical refusals separate from current execution evidence.
 
 The [massless stationary root-compliance successor](successors/root-compliance-v1/README.md)
@@ -766,7 +768,7 @@ continuous models,without physical calibration or qualified rotor/material claim
 
 The [fixed-point stress-history producer](successors/blade-stress-history-v1/README.md)
 now exports signed nominal stress for explicitly authored closed duty blocks.
-Its [AE-05 consumer](../propulsion-durability/successors/closed-blade-cycles-v1/README.md)
+Its [AE-05 consumer](https://github.com/alvarovillalbaa/propulsion-durability/blob/50136499fece3cafe69a03ee9a246b0f94915d47/successors/closed-blade-cycles-v1/README.md)
 independently reconstructs section equilibrium and counts cycle ranges/means
 without importing this repository. Equal peaks and mean flap load can conceal
 different cycle exposure; qualified fatigue damage and life remain unknown.
@@ -795,7 +797,7 @@ authored losses lower net work. Real-gas enthalpy changes remain in heat account
 Physical accuracy, actual air, feed thermal preparation and installed equipment
 performance remain unqualified.
 
-A [new fatigue-source readiness note](docs/research/2026/2026-11-17/6061-fatigue-source-readiness-v1.md)
+A [new fatigue-source readiness note](docs/results/2026/11-17/6061-fatigue-source-readiness-v1.md)
 preserves a published 6061 coupon candidate whose stress definition and missing
 tabulated outcomes need resolution before fatigue-model transfer.
 
@@ -825,13 +827,13 @@ git diff --check
 The authoritative frozen v2 study completed 3,264 evaluations across 96 profiles: 2,240
 conditional and 1,024 infeasible. Buffer optimization did not meet its 2% mass
 improvement threshold. See the [thesis](reports/thesis.md),
-[acceptance map](docs/references/acceptance.md) and [source register](docs/sources/README.md).
+[acceptance map](docs/references/acceptance.md) and [source register](docs/provenance/original-register.md).
 All frontiers, paired effects, break-even brackets and technology thresholds
 are in `results/main-v2/analysis.json`. Portable system cards are in
 `examples/system-cards-v2.json`; their required applicability checks remain explicit.
 
 The [model reference](docs/references/model.md) defines every boundary and API.
-The [original spec](docs/sources/AE-03-propulsion-architectures.md) owns scope.
+The [original spec](docs/provenance/AE-03-propulsion-architectures.md) owns scope.
 Source facts are separate from invented component maps and chosen mission
 segments. Local Storage Guard fails its reserve; no new environment is installed.
 Human research review is deferred by the explicit user instruction. Code and
@@ -855,3 +857,5 @@ Current commands select v2; the source-export check replays both lineages.
 
 Use the [portable export launcher](tools/portable-export.md) to replay
 archived verification commands on systems with a different temporary directory.
+
+[References](REFERENCES.md) · [Sources](SOURCES.md) · [Evidence limits](GAPS.md)

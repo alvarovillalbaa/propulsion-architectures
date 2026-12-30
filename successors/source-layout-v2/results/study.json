@@ -1,0 +1,12 @@
+{
+  "bound_inputs": 11,
+  "consumer_records": 39,
+  "digest_checks": 280,
+  "freeze_sha256": "430d0213a7bcd9d5d273462f35a93ffc6d519954a55e32d20c14869637fa31ed",
+  "mismatches": 0,
+  "published_entries": 2623,
+  "relocated_entries": 27,
+  "revision": "bc4cafc1d7ea93d91138bc42209a8b7ec82bdaef",
+  "study": "AE-03/source-layout-v2",
+  "symlinks": 0
+}

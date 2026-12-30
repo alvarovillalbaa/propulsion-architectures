@@ -25,7 +25,7 @@ H2-only, O2-only or water-only at 10 bar with the other streams at 1 bar.
 The consumer crosses these 18 conditions with reversible efficiencies and the
 explicitly hypothetical 0.8/0.8 isothermal work-efficiency sensitivity.
 
-The [EN02 producer](../../../../../storage-density/successors/gas-thermodynamics-v1/README.md)
+The [EN02 producer](https://github.com/alvarovillalbaa/storage-density/blob/932ccd72635caec05f2bead04072f6fd01666c75/successors/gas-thermodynamics-v1/README.md)
 evaluates the NIST WebBook Shomate Cp, sensible enthalpy and standard entropy
 fits. It uses each fit's own formation-enthalpy reference coefficient, including
 water's −241826.4 J/mol anchor. Elemental sensible enthalpy is retained; a
@@ -41,7 +41,7 @@ contract before calculating each conditioning leg. It imports no producer code.
 For each leg, reversible work input is `n*R*T*ln(p_out/p_in)`. Positive compression
 work is divided by its efficiency; negative expansion work is multiplied by
 its efficiency. The difference from reversible work is nonnegative loss L.
-The [domain derivation](../../../research/2026/2026-11-17/pressure-conditioning-boundary-v1.md)
+The [domain derivation](pressure-conditioning-boundary-v1.md)
 shows `Wnet=-dG_standard-L`, total heat plus net work equal to enthalpy release,
 and total entropy generation `L/T`. Negative conditioning heat/work remains
 signed. Treating an expansion with the compression divisor is rejected even
@@ -62,7 +62,7 @@ blinded or independent empirical confirmation. A later-written review summary
 records its actual timing without relabeling it as a pre-capture document.
 
 Verification is bound in the [AE03 receipt](pressure-conditioning-v1-verification.json)
-and [EN02 receipt](../../../../../storage-density/docs/results/2026/11-17/gas-thermodynamics-v1-verification.json):
+and [EN02 receipt](https://github.com/alvarovillalbaa/storage-density/blob/932ccd72635caec05f2bead04072f6fd01666c75/docs/results/2026/11-17/gas-thermodynamics-v1-verification.json):
 
 - 33 focused tests on Python 3.11 and 3.12; original 25 EN02 and 28 AE03 units
   remain separately verified, with all retained old outcomes unchanged.
@@ -93,7 +93,7 @@ remain unqualified. No physical experiment was added and no source uncertainty
 model was invented. Copied code-export and fresh-install proof remain behind
 the storage reserve; no installation or publication occurred.
 
-The separate [6061 fatigue-source readiness note](../../../research/2026/2026-11-17/6061-fatigue-source-readiness-v1.md)
+The separate [6061 fatigue-source readiness note](6061-fatigue-source-readiness-v1.md)
 preserves a later empirical candidate with unresolved stress definition and
 planned-versus-tabulated denominator. It supplies no blade fatigue curve or
 life. The full portfolio research objective and recovered-laptop reconciliation
