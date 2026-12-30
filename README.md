@@ -4,7 +4,7 @@
 > **Project family:** [Engineering Research](https://github.com/alvarovillalbaa#engineering-research) · **Area:** Aerospace
 <!-- project-family:end -->
 
-Use the [source register](SOURCES.md) for new work. The [replay guide](docs/runbooks/frozen-replay.md) identifies immutable inputs and explains how to recover the original publication.
+Use the [source register](SOURCES.md) for new work. Run `python3 -B successors/source-layout-v2/study.py replay` to check the [version 2 study](successors/source-layout-v2/README.md). Before running historical commands below, [stage the published layout](docs/runbooks/frozen-replay.md). Commands that need Git use the pinned revision in the guide.
 
 ## Field studies
 
@@ -797,7 +797,7 @@ authored losses lower net work. Real-gas enthalpy changes remain in heat account
 Physical accuracy, actual air, feed thermal preparation and installed equipment
 performance remain unqualified.
 
-A [new fatigue-source readiness note](docs/research/2026/2026-11-17/6061-fatigue-source-readiness-v1.md)
+A [new fatigue-source readiness note](docs/results/2026/11-17/6061-fatigue-source-readiness-v1.md)
 preserves a published 6061 coupon candidate whose stress definition and missing
 tabulated outcomes need resolution before fatigue-model transfer.
 
@@ -827,13 +827,13 @@ git diff --check
 The authoritative frozen v2 study completed 3,264 evaluations across 96 profiles: 2,240
 conditional and 1,024 infeasible. Buffer optimization did not meet its 2% mass
 improvement threshold. See the [thesis](reports/thesis.md),
-[acceptance map](docs/references/acceptance.md) and [source register](docs/sources/README.md).
+[acceptance map](docs/references/acceptance.md) and [source register](docs/provenance/original-register.md).
 All frontiers, paired effects, break-even brackets and technology thresholds
 are in `results/main-v2/analysis.json`. Portable system cards are in
 `examples/system-cards-v2.json`; their required applicability checks remain explicit.
 
 The [model reference](docs/references/model.md) defines every boundary and API.
-The [original spec](docs/sources/AE-03-propulsion-architectures.md) owns scope.
+The [original spec](docs/provenance/AE-03-propulsion-architectures.md) owns scope.
 Source facts are separate from invented component maps and chosen mission
 segments. Local Storage Guard fails its reserve; no new environment is installed.
 Human research review is deferred by the explicit user instruction. Code and
